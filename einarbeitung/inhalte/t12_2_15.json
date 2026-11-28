@@ -2,153 +2,269 @@
  "titel": "Die Bewältigung von Erfahrungen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Die Bewältigung von Erfahrungen** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: Frau Schmitt lernt Selbstfürsorge",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie ein Mensch mit **Inkongruenz** umgehen kann\n- Warum **Selbstachtung** entscheidend ist\n- Was das für die **Selbstfürsorge** in sozialen Berufen bedeutet"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Eine Frau ist wütend auf ihren Mann, obwohl sie eine liebevolle Ehefrau sein will. Sie kann ihre Wut nicht in ihr Selbstbild einordnen."
+     "text": "Frau Schmitt ist erschöpft und braucht Ruhe. Aber in ihrem Kopf steht: „Ich bin an erster Stelle für andere da.“ Darf sie auch auf sich achten?",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Bei **hoher Selbstachtung** ist das Selbstkonzept **flexibel**: Die Person **erweitert** es und integriert die neue Erfahrung. Rogers nennt das **Offenheit für Erfahrung**."
-    },
-    {
-     "typ": "text",
-     "text": "Bei **geringer Selbstachtung** ist das Selbstkonzept **starr**: Es wird **verteidigt** durch **Wahrnehmungsverleugnung** oder **Wahrnehmungsverzerrung**. Der Konflikt bleibt bestehen."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Hohe Selbstachtung → Erweiterung → Kongruenz. Geringe Selbstachtung → Abwehr → Inkongruenz bleibt."
+     "typ": "frei",
+     "frage": "Welche zwei Antworten kann Frau Schmitt auf diese Frage finden? Beschreibe beide kurz.",
+     "hinweis": "3–4 Sätze",
+     "muster": "Antwort A: „Ich darf auch auf mich achten.“ Das Selbstbild wird erweitert. Antwort B: „Ich darf mich nicht so wichtig nehmen.“ Das Selbstbild wird verteidigt und der Konflikt bleibt."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Zwei Wege, mit Inkongruenz umzugehen",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Wie geht ein Mensch mit hoher Selbstachtung mit Inkongruenz um?",
-     "optionen": [
-      "Er erweitert sein Selbstkonzept",
-      "Er verleugnet",
-      "Er ignoriert den Körper"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Er erweitert sein Selbstkonzept"
+     "typ": "text",
+     "text": "Der Schlüssel liegt im Selbstkonzept: Kann es neue Erfahrungen, auch unangenehme Gefühle, aufnehmen und integrieren, oder nicht? Das hängt von der **Selbstachtung** ab."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Weg die Merkmale zu.",
      "paare": [
       [
-       "„Ich bin für andere da, darf mich aber auch um mich kümmern.“",
-       "Weg A: Erweiterung"
+       "Weg A: hohe Selbstachtung",
+       "flexibles Selbstkonzept: Erweiterung, Kongruenz, Entfaltung des „wahren Selbst“, gesunde seelische Entwicklung"
       ],
       [
-       "„Wenn ich für andere da bin, darf ich mich nicht wichtig nehmen.“",
-       "Weg B: starres Selbstkonzept"
-      ],
-      [
-       "Die Frau erkennt: „Ich darf auch wütend auf meinen Mann sein.“",
-       "Erweiterung des Selbstkonzepts"
-      ],
-      [
-       "Die Frau spürt ihren Ärger gar nicht.",
-       "Wahrnehmungsverleugnung"
-      ],
-      [
-       "Die Frau deutet ihren Ärger als „Müdigkeit“ um.",
-       "Wahrnehmungsverzerrung"
-      ],
-      [
-       "Eine Erzieherin plant bewusst Pausen für sich.",
-       "Selbstfürsorge"
+       "Weg B: geringe Selbstachtung",
+       "starres Selbstkonzept: Aufrechterhaltung, Abwehrreaktionen, Inkongruenz bleibt, innerer Konflikt, Stagnation, psychische Störung"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Bei hoher {{Selbstachtung}} kann das Selbstkonzept {{erweitert}} werden. Rogers nennt das völlige {{Offenheit}} für Erfahrung. Bei geringer Selbstachtung wird das Selbstkonzept {{verteidigt}}: durch Wahrnehmungsverleugnung oder {{Wahrnehmungsverzerrung}}. Der {{Konflikt}} bleibt bestehen.",
-     "woerter": [
-      "Selbstachtung",
-      "erweitert",
-      "Offenheit",
-      "verteidigt",
-      "Wahrnehmungsverzerrung",
-      "Konflikt",
-      "Trieb",
-      "Projektion",
-      "Rollenspiel"
+     "typ": "zuordnung",
+     "titel": "Ordne Frau Schmitts Gedanken dem Weg zu.",
+     "paare": [
+      [
+       "„Ich bin für andere da, gleichzeitig darf ich mich aber auch um mich selbst kümmern.“",
+       "Weg A: Erweiterung des Selbstkonzepts"
+      ],
+      [
+       "„Wenn ich für andere da sein will, darf ich mich selbst nicht so wichtig nehmen.“",
+       "Weg B: Verteidigung des Selbstkonzepts"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Weg A: Das Selbstkonzept wird erweitert",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Menschen mit überwiegend hoher Selbstachtung haben meist ein **flexibles Selbstkonzept**. Sie überwinden die Unstimmigkeit, indem sie das Bewusstsein über sich selbst verändern und das Selbstkonzept den neuen Erfahrungen anpassen."
+    },
+    {
+     "typ": "situation",
+     "text": "Eine Frau ist wütend auf ihren Mann, obwohl sie eine liebevolle Ehefrau sein will. Sie zeigt die Wut in angemessener Weise und denkt dann: „Als liebevolle Ehefrau darf ich wütend sein.“ So bleibt oder wird sie kongruent.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "merke",
+     "text": "Rogers: Optimale psychische Ausgeglichenheit besteht, wenn das Selbstkonzept so gestaltet ist, dass alle Erfahrungen in die Selbststruktur aufgenommen werden können: völlige **Offenheit für Erfahrung**.",
+     "label": "Ziel"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Weg B: Das Selbstkonzept wird verteidigt",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Viele Menschen können ihr Selbstkonzept neuen Erfahrungen nicht anpassen, vor allem bei **geringer Selbstachtung**. Sie begegnen widersprüchlichen Erfahrungen mit Abwehr: **Wahrnehmungsverleugnung** (nicht wahrnehmen) und **Wahrnehmungsverzerrung** (umdeuten). Der Konflikt zwischen Erleben und Selbstkonzept bleibt bestehen."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe den Weg B in die richtige Reihenfolge.",
+     "hinweis": "Weg B",
+     "absaetze": [
+      "Geringe Selbstachtung führt zu einem starren Selbstkonzept.",
+      "Die neue Erfahrung widerspricht dem Selbstkonzept.",
+      "Es kommt zu Abwehr (Verleugnung oder Verzerrung).",
+      "Die Inkongruenz bleibt bestehen, der Konflikt kann zu psychischer Störung führen."
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Gerade in sozialen Berufen besteht die Gefahr, sich selbst zu vergessen. Wer für andere da ist, braucht die Balance zwischen der Sorge für andere und der Sorge für sich selbst. Wer das in sein Selbstkonzept aufnimmt, bleibt langfristig gesund und leistungsfähig.",
+     "label": "Selbstfürsorge"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Der Erzieher Daniel",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Daniel (28) arbeitet als Erzieher und sieht sich als jemand, der „immer geduldig“ ist. Nach einem anstrengenden Tag merkt er, dass er wütend auf die Kinder ist. Variante A: Er denkt: „Auch ein geduldiger Erzieher darf mal genervt sein. Ich brauche heute eine Pause.“ Variante B: Er sagt sich: „Ich bin nicht wütend, ich bin nur müde“, und macht ohne Pause weiter.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Varianten zu.",
+     "paare": [
+      [
+       "Variante A",
+       "Weg A: Erweiterung des Selbstkonzepts, Kongruenz"
+      ],
+      [
+       "Variante B",
+       "Weg B: Verteidigung, Wahrnehmungsverzerrung, Inkongruenz bleibt"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zu Weg A treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Das Selbstkonzept wird erweitert.",
+       "text": "Hohe Selbstachtung geht meist mit einem flexiblen Selbstkonzept einher.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Erfahrungen können integriert werden."
       },
       {
-       "text": "Es entsteht dauerhafte Abwehr.",
+       "text": "Bei Weg B verschwindet die Inkongruenz von selbst.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Der Konflikt bleibt bestehen."
       },
       {
-       "text": "Hohe Selbstachtung begünstigt ihn.",
+       "text": "Selbstfürsorge sollte Teil des Selbstkonzepts sozialer Fachkräfte werden.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Balance zwischen Sorge für andere und für sich."
       },
       {
-       "text": "Das Ergebnis ist Kongruenz.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Weg A",
-       "items": [
-        "hohe Selbstachtung",
-        "flexibles Selbstkonzept",
-        "Erweiterung",
-        "Kongruenz"
-       ]
-      },
-      {
-       "name": "Weg B",
-       "items": [
-        "geringe Selbstachtung",
-        "starres Selbstkonzept",
-        "Abwehr",
-        "Inkongruenz bleibt"
-       ]
+       "text": "Offenheit für Erfahrung heißt, unangenehme Erfahrungen zu verleugnen.",
+       "richtig": false,
+       "erklaerung": "Sie heißt, alle Erfahrungen in die Selbststruktur aufzunehmen."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Anna und Sara sind erschöpft. Anna denkt: „Für die Kinder da zu sein, ist wichtig, aber ich darf auch auf mich achten.“ Sie nimmt sich eine Pause. Sara denkt: „Wenn ich für andere da bin, darf ich mich nicht wichtig nehmen.“ Sie arbeitet durch und schiebt ihre Erschöpfung weg. Ordne Anna und Sara je einem Weg zu.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Anna: Weg A; Sara: Weg B.",
+     "frage": "Erkläre Daniels Variante B und beschreibe, welche Folgen sie langfristig haben kann.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Daniels Selbstkonzept „immer geduldig“ ist starr. Die Wut widerspricht ihm und bedroht es. Er verzerrt die Erfahrung („nur müde“), statt sie zu integrieren: Wahrnehmungsverzerrung. Die Inkongruenz bleibt bestehen. Langfristig drohen innerer Konflikt, Stagnation der Selbstentfaltung und Risiko für psychische Störung.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Starr",
+      "Abwehr",
+      "Folgen"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Bewältigung von Erfahrungen**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die zwei Wege, mit Inkongruenz umzugehen.\n- Erklären Sie, wie sich hohe und geringe Selbstachtung auswirken.\n- Verdeutlichen Sie am Fall die Bewältigung der Person."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Möglich sind die Erweiterung des Selbstkonzepts (Weg A) und die Verteidigung des Selbstkonzepts durch Abwehr (Weg B)."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Bei hoher Selbstachtung ist das Selbstkonzept flexibel, wird erweitert und führt zu Kongruenz und gesunder Entwicklung. Bei geringer Selbstachtung ist es starr, es kommt zu Abwehr, die Inkongruenz bleibt und es besteht das Risiko einer psychischen Störung."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) denkt Daniel in Variante A: „Auch ein geduldiger Erzieher darf mal genervt sein.“ Er erweitert sein Selbstkonzept und wird kongruent."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Beide Wege klar trennen und den Zusammenhang Selbstachtung, Flexibilität, Folge nennen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Pflegekraft stellt Bedürfnisse nach Erholung hinten an („Ich darf mich nicht wichtig nehmen“). Beurteile und gib eine Empfehlung nach Rogers.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das starre Selbstkonzept widerspricht dem Bedürfnis nach Erholung: Inkongruenz, die durch Abwehr bestehen bleibt, mit Risiko für psychische Probleme. Empfehlung: das Selbstkonzept erweitern („Ich bin für andere da und darf auch für mich sorgen“) und Selbstfürsorge als Balance aufnehmen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- die zwei Wege der Bewältigung unterscheiden\n- die Rolle der Selbstachtung erklären\n- Abwehr und Erweiterung am Fall erkennen\n- Selbstfürsorge pädagogisch einordnen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

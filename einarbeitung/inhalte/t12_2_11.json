@@ -2,160 +2,342 @@
  "titel": "Identität und das Identitätsmodell nach Marcia: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Identität und das Identitätsmodell nach Marcia** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Identität",
+   "titel": "Einstieg: Wer bin ich, und wer will ich werden?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **Identität** in der Psychologie bedeutet\n- Die **vier Identitätstypen** nach Marcia\n- Wie du **Fälle zuordnest** und pädagogisch reagierst"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Andreas (17) soll sich für eine Ausbildung entscheiden. Er hat mit einem Sozialarbeiter und einem Berufsberater gesprochen und seine Zweifel durchdacht."
+     "text": "Andreas steht fest zu seinem Plan: Religionspädagogik. Christine probiert noch aus und zweifelt. Diana weiß gar nicht, was sie will. Vier Mitschüler, vier Wege zur Frage „Wer bin ich?“.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Identität** bedeutet das Selbstverständnis eines Menschen als **einmalige und unverwechselbare Person** in der eigenen Betrachtung und in der seiner sozialen Umwelt. Sie entwickelt sich in der Auseinandersetzung mit Werten und Normen, besonders im Jugendalter."
-    },
-    {
-     "typ": "text",
-     "text": "Nach **Marcia** entscheiden **Verpflichtung** und **Experimentierfreudigkeit** über den Typ: **erarbeitet**, **übernommen**, **kritisch (Moratorium)**, **diffus**. Die Typen sind keine feste Abfolge."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Identität = Selbstverständnis als einmalige Person. Marcia: Verpflichtung × Experimentierfreudigkeit → vier Typen."
+     "typ": "frei",
+     "frage": "Wer von den dreien hat es nach deiner Einschätzung am leichtesten, und wer am schwersten? Begründe.",
+     "hinweis": "3–5 Sätze",
+     "muster": "Individuelle Antwort. Marcia unterscheidet nach Verpflichtung und Experimentierfreude. Keine Position ist automatisch „gut“: Entscheidend ist, ob geprüft und entschieden wurde."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Identität",
+   "titel": "Was bedeutet „Identität“?",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was bedeutet Identität in der Psychologie?",
-     "optionen": [
-      "Selbstverständnis als einmalige, unverwechselbare Person",
-      "Name und Alter",
-      "Die Gesamtheit aller Körpermerkmale"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Selbstverständnis als einmalige, unverwechselbare Person"
+     "typ": "text",
+     "text": "Im Alltag meint man mit Identität persönliche und unverwechselbare Daten: Name, Alter, Geschlecht, Größe, Augenfarbe. Deshalb nennt man den Personalausweis auch Identitätsausweis. In der Psychologie ist der Begriff weiter."
+    },
+    {
+     "typ": "merke",
+     "text": "Identität bedeutet das Selbstverständnis eines Menschen als einmalige und unverwechselbare Person sowohl in der eigenen Betrachtung als auch in der seiner sozialen Umwelt.",
+     "label": "Definition: Identität"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Kriterium die Leitfrage zu.",
      "paare": [
       [
-       "Andreas hat intensiv recherchiert und sich dann bewusst für den Beruf entschieden.",
-       "erarbeitete Identität"
+       "die Person, für die man sich selbst hält",
+       "Wer bin ich, wie bin ich?"
       ],
       [
-       "Ein Jugendlicher übernimmt den Betrieb der Eltern, ohne Alternativen zu prüfen.",
-       "übernommene Identität"
+       "die Person, die man gern sein und werden möchte",
+       "Wer möchte ich sein?"
       ],
       [
-       "Eine Schülerin probiert viele Praktika aus und kann sich noch nicht festlegen.",
-       "kritische Identität (Moratorium)"
+       "die Person, wie man zu werden glaubt",
+       "Wie glaube ich, dass ich werde?"
       ],
       [
-       "Ein Jugendlicher hat kein Interesse an Berufswahl und lässt alles auf sich zukommen.",
-       "diffuse Identität"
+       "die Person, für die einen andere halten",
+       "Für wen hält man mich?"
       ],
       [
-       "„Wer bin ich, wie bin ich?“",
-       "Leitfrage der Selbstsicht"
-      ],
-      [
-       "Identität in der Betrachtung der sozialen Umwelt",
-       "Fremdbild"
+       "die Person, wie andere einen haben möchten",
+       "Wie möchten andere mich haben?"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "{{Identität}} ist das Selbstverständnis eines Menschen als einmalige und {{unverwechselbare}} Person. Marcia beschreibt vier Typen anhand von {{Verpflichtung}} und {{Experimentierfreudigkeit}}. Bei der {{erarbeiteten}} Identität sind beide hoch. Bei der {{übernommenen}} Identität ist die Verpflichtung hoch, das Experimentieren {{niedrig}}.",
-     "woerter": [
-      "Identität",
-      "unverwechselbare",
-      "Verpflichtung",
-      "Experimentierfreudigkeit",
-      "erarbeiteten",
-      "übernommenen",
-      "niedrig",
-      "diffusen",
-      "Moratorium",
-      "gering"
+     "typ": "text",
+     "text": "Die Identitätsfindung erfolgt vor allem in der Auseinandersetzung mit **grundlegenden Werten und Normen** der Gesellschaft und der Festlegung auf eigene Positionen. Sie ist eine **zentrale Aufgabe des Jugendalters**."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Identität",
+   "titel": "Das Modell nach James E. Marcia",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Der Psychoanalytiker Erik Erikson beschrieb die Abschnitte der menschlichen Entwicklung. Darauf aufbauend entwickelte der Entwicklungspsychologe **James E. Marcia** ein Identitätsmodell. Sein Ausgangspunkt: Kinder übernehmen bis zur Pubertät die Werthaltungen ihrer Eltern. Als Jugendliche sind sie diesen mehr oder weniger verpflichtet und probieren zugleich eigene Werthaltungen aus. So ergeben sich **zwei Dimensionen**: Verpflichtung gegenüber Werthaltungen (hoch – niedrig) und Experimentierfreudigkeit gegenüber Werthaltungen (hoch – niedrig)."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Identitätstyp die Dimensionen zu.",
+     "paare": [
+      [
+       "erarbeitete Identität",
+       "Verpflichtung hoch, Experimentieren hoch"
+      ],
+      [
+       "übernommene Identität",
+       "Verpflichtung hoch, Experimentieren niedrig"
+      ],
+      [
+       "kritische Identität (Moratorium)",
+       "Verpflichtung niedrig, Experimentieren hoch"
+      ],
+      [
+       "diffuse Identität",
+       "Verpflichtung niedrig, Experimentieren niedrig"
+      ]
+     ]
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Typ die Merkmale zu.",
+     "paare": [
+      [
+       "erarbeitete Identität",
+       "Überzeugungen kritisch geprüft; feste Standpunkte, großes Selbstwertgefühl, stressresistent, ausdauernd"
+      ],
+      [
+       "übernommene Identität",
+       "übernimmt Werte der Familie ohne kritische Auseinandersetzung; hohes Selbstwertgefühl, aber stressanfälliger und verletzbarer"
+      ],
+      [
+       "kritische Identität",
+       "intensive Suche, wenig Verpflichtung; nicht stabil, relativ ängstlich, krisenhafte Situation"
+      ],
+      [
+       "diffuse Identität",
+       "weder Werte übernommen noch auf der Suche; unentschlossen, desinteressiert; geringer Selbstwert, Hoffnungslosigkeit, depressive Stimmungen"
+      ]
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Die Typen sind keine feste zeitliche Abfolge: Sie können bei verschiedenen Personen in unterschiedlicher Ausprägung vorkommen. Als wünschenswertes Ziel gilt, dass ein Mensch nach einer Zeit des Experimentierens klare persönliche Entscheidungen über Ziele, Überzeugungen und Wertvorstellungen trifft.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Identität",
+   "titel": "Beispiel: Berufliche Identität",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Am Beispiel der Berufswahl zeigen sich die Typen deutlich:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Fall dem Typ zu.",
+     "paare": [
+      [
+       "Andreas: Gespräche mit Sozialarbeiter und Berufsberater, hat Zweifel durchdacht",
+       "erarbeitet"
+      ],
+      [
+       "Jemand steigt selbstverständlich ins elterliche Geschäft ein.",
+       "übernommen"
+      ],
+      [
+       "Christine probiert Schulen und Ausbildung, ist weiter auf der Suche.",
+       "kritisch (Moratorium)"
+      ],
+      [
+       "Diana: ratlos, die Wahl fällt schwer, wünscht sich mehr Unterstützung.",
+       "diffus"
+      ]
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Pädagogische Maßnahmen richten sich nach dem Typ: übernommen: Gelegenheit zum Hinterfragen und Ausprobieren geben; kritisch: Sicherheit geben, Entscheidungen begleiten; diffus: Interesse wecken, kleine überschaubare Schritte, Ermutigung; erarbeitet: Entscheidung bestätigen und Perspektiven eröffnen.",
+     "label": "Für die Praxis"
+    },
+    {
+     "typ": "mc",
+     "frage": "Wie unterstützt man eine Person mit diffuser Identität?",
+     "optionen": [
+      "Interesse wecken, kleine überschaubare Schritte, Ermutigung",
+      "Die Entscheidung der Eltern bestätigen",
+      "Ihr möglichst viele Optionen gleichzeitig vorstellen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Bei diffuser Identität helfen Interesse, kleine Schritte und Ermutigung."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Identität",
+   "titel": "Anwenden: Drei Jugendliche",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Jule (17) wird Erzieherin, weil ihre Mutter und Oma auch Erzieherinnen waren. Sie hat nie über andere Berufe nachgedacht. Ben (17) hat Praktika in Pflege, Handwerk und Kita gemacht, kann sich aber nicht festlegen und ist verunsichert. Lara (17) hat nach einem Freiwilligenjahr und vielen Gesprächen entschieden, Soziale Arbeit zu studieren.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Jule",
+       "übernommene Identität"
+      ],
+      [
+       "Ben",
+       "kritische Identität (Moratorium)"
+      ],
+      [
+       "Lara",
+       "erarbeitete Identität"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zu Marcias Modell treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Verpflichtung und Experimentierfreudigkeit sind die beiden Dimensionen.",
+       "text": "Übernommene Identität: hohe Verpflichtung, niedriges Experimentieren.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Werte der Familie werden ohne Auseinandersetzung übernommen."
       },
       {
-       "text": "Die Typen folgen einer festen Reihenfolge.",
+       "text": "Die kritische Identität ist ein stabiler Endzustand.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Sie ist nicht stabil, relativ ängstlich und krisenhaft."
       },
       {
-       "text": "Typen können in unterschiedlicher Ausprägung vorkommen.",
+       "text": "Die Identitätstypen sind eine feste zeitliche Abfolge.",
+       "richtig": false,
+       "erklaerung": "Sie können bei verschiedenen Personen unterschiedlich vorkommen."
+      },
+      {
+       "text": "Wünschenswert ist, dass nach einer Zeit des Experimentierens klare Entscheidungen getroffen werden.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Es beschreibt vor allem körperliche Entwicklung.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "erarbeitet",
-       "items": [
-        "kritisch geprüft, feste Standpunkte",
-        "hohes Selbstwertgefühl, stressresistent",
-        "bewusste Berufsentscheidung"
-       ]
-      },
-      {
-       "name": "übernommen",
-       "items": [
-        "Werte der Familie übernommen",
-        "keine kritische Auseinandersetzung",
-        "Berufsentscheidung ohne Alternativen"
-       ]
-      },
-      {
-       "name": "diffus",
-       "items": [
-        "kaum Festlegung",
-        "niedriges Interesse an Werten",
-        "unsicher, wenig Ziele"
-       ]
+       "erklaerung": "Das entspricht der erarbeiteten Identität."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Andreas hat mit Sozialarbeiter und Berufsberater gesprochen und sich bewusst für ein Studium entschieden. Lena übernimmt das Geschäft ihres Vaters und hat nie über Alternativen nachgedacht. Kevin kann sich nicht entscheiden und probiert verschiedene Praktika aus. Ordne jede Person einem Identitätstyp zu.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Andreas: erarbeitet; Lena: übernommen; Kevin: kritisch (Moratorium)/Experimentieren.",
+     "frage": "Beschreibe Jule im Dreischritt (Typ nennen, Dimensionen erklären, am Fall belegen) und gib eine pädagogische Empfehlung.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Jule hat eine übernommene Identität. Sie ist stark verpflichtet (Beruf der Familie), experimentiert aber kaum und hat keine kritische Auseinandersetzung (sie hat nie über andere Berufe nachgedacht). Empfehlung: Gelegenheit zum Hinterfragen und Ausprobieren geben, zum Beispiel Praktika in anderen Feldern.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Typ",
+      "Dimensionen",
+      "Fallbeleg",
+      "Empfehlung"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Identität",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **das Identitätsmodell nach Marcia**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Identitätstypen nach Marcia.\n- Erklären Sie den Begriff Identität und die zwei Dimensionen des Modells.\n- Verdeutlichen Sie am Fall den Identitätstyp einer Person."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Marcia unterscheidet erarbeitete, übernommene, kritische (Moratorium) und diffuse Identität."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Identität bedeutet das Selbstverständnis eines Menschen als einmalige und unverwechselbare Person in der eigenen Betrachtung und der seiner sozialen Umwelt. Marcia unterscheidet nach Verpflichtung und Experimentierfreudigkeit gegenüber Werthaltungen (jeweils hoch oder niedrig)."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 1) übernimmt Jule den Beruf ihrer Familie ohne Auseinandersetzung: hohe Verpflichtung, niedriges Experimentieren, also übernommene Identität."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Typ nennen, beide Dimensionen erklären, mit einer Textstelle belegen. Die Typen sind keine feste Abfolge.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Schüler wirkt desinteressiert, weiß nicht, was er werden will, und sucht auch nicht. Ordne ihn Marcia zu und empfehle ein Vorgehen.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Der Schüler zeigt niedrige Verpflichtung und niedriges Experimentieren: diffuse Identität. Typisch sind Unentschlossenheit, Desinteresse, geringer Selbstwert. Empfehlung: Interesse wecken, kleine überschaubare Schritte planen und ermutigen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Identität",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Identität definieren\n- die vier Identitätstypen nach Marcia mit Dimensionen und Merkmalen beschreiben\n- Fälle den Typen zuordnen\n- pädagogische Maßnahmen je Typ ableiten"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

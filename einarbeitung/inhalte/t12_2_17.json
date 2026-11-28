@@ -1,155 +1,346 @@
 {
- "titel": "Bedeutung der personenzentrierten Theorie für die Erziehung: Selbstlernkurs",
+ "titel": "Die Bedeutung der personenzentrierten Theorie für die Erziehung: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Bedeutung der personenzentrierten Theorie für die Erziehung** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: „Ich mag dich nur, wenn …“",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **positive** und **bedingungslose positive Beachtung** bedeuten\n- Wie **Bewertungsbedingungen** wirken\n- Welche **Haltungen** nach Tausch und Tausch Kinder fördern"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "„Ich mag dich erst wieder, wenn du dein Zimmer aufräumst.“ – „Du bist ein liebes Kind, wenn du nicht so aggressiv bist.“ Was machen solche Sätze mit einem Kind?"
+     "text": "„Ich mag dich nur, wenn du den Teller leer isst!“ Viele haben solche Sätze gehört, oft gut gemeint.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Positive Beachtung** ist eine gefühlsmäßige Grundhaltung, die sich in Achtung, Anerkennung und Wärme zeigt. **Bedingungslose** positive Beachtung ist nicht an Bedingungen geknüpft. **Selbstachtung** ist die wertende Einstellung zu sich selbst."
-    },
-    {
-     "typ": "text",
-     "text": "Fehlt bedingungslose Beachtung, entwickeln Kinder **Bewertungsbedingungen**, ein starres Selbstkonzept und **Inkongruenz**. Förderlich sind **Wertschätzung**, **Verstehen** und **Echtheit** (Rogers-Variablen)."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Bedingungslose positive Beachtung → Selbstachtung → flexibles Selbstkonzept. Rogers-Variablen: Wertschätzung, Verstehen, Echtheit."
+     "typ": "frei",
+     "frage": "Was lernt ein Kind aus diesem Satz über sich selbst? Formuliere seinen Gedanken.",
+     "hinweis": "2–3 Sätze",
+     "muster": "„Ich bin nur liebenswert, wenn ich den Teller leer esse.“ Das ist eine Bewertungsbedingung."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Positive Beachtung und Selbstachtung",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was ist positive Beachtung?",
-     "optionen": [
-      "Gefühlsmäßige Grundhaltung aus Achtung, Anerkennung und Wärme",
-      "Eine Belohnung",
-      "Eine Note"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Gefühlsmäßige Grundhaltung aus Achtung, Anerkennung und Wärme"
+     "typ": "merke",
+     "text": "Positive Beachtung ist eine gefühlsmäßige Grundhaltung gegenüber einer anderen Person, die sich in Achtung, Anerkennung und Wärme zeigt.",
+     "label": "Definition: Positive Beachtung"
+    },
+    {
+     "typ": "merke",
+     "text": "Bedingungslose positive Beachtung besteht darin, dass Achtung, Anerkennung und Wärme nicht mit Bedingungen verknüpft oder davon abhängig gemacht werden.",
+     "label": "Definition: Bedingungslose positive Beachtung"
+    },
+    {
+     "typ": "merke",
+     "text": "Selbstachtung ist die gefühlsmäßig wertende Einstellung einer Person zu sich selbst, zu ihrer eigenen Person und die Wertschätzung, die eine Person für sich selbst und für ihr Selbst empfindet.",
+     "label": "Definition: Selbstachtung"
+    },
+    {
+     "typ": "text",
+     "text": "So wie die Bezugspersonen das Kind sehen und achten, so wird es sich auch selbst sehen und achten. Positive Beachtung ist nach Rogers **notwendig**, damit sich das Kind seelisch gesund entwickeln und sich selbst achten kann."
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition.",
+     "text": "Bedingungslose positive Beachtung besteht darin, dass {{Achtung}}, Anerkennung und Wärme nicht mit {{Bedingungen}} verknüpft oder davon {{abhängig}} gemacht werden.",
+     "woerter": [
+      "Achtung",
+      "Bedingungen",
+      "abhängig",
+      "Leistung",
+      "Strafe"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Bedingte Zuwendung: Bewertungsbedingungen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Viele Kinder erleben: „Ich werde nur gemocht, wenn …“. Dann entwickeln sie **Bewertungsbedingungen**: Wertmaßstäbe anderer Personen, die das Kind erfüllen muss, um Zuneigung und Wertschätzung zu erhalten."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Satz der Eltern das Selbstkonzept des Kindes zu.",
      "paare": [
       [
        "„Ich mag dich erst wieder, wenn du dein Zimmer aufräumst.“",
-       "Bewertungsbedingung"
+       "„Ich bin nur liebenswert, wenn ich Ordnung halte.“"
       ],
+      [
+       "„Du bist für mich ein liebes Kind, wenn du nicht immer so aggressiv bist.“",
+       "„Ich darf keine Wut haben.“"
+      ],
+      [
+       "„Ich mag dich nur, wenn du den Teller leer isst.“",
+       "„Ich bin nur liebenswert, wenn ich den Teller leer esse, den Bruder nicht schlage und immer lieb bin.“"
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Erlebt das Kind Gefühle wie Hass, Wut oder Trauer als Bedrohung (Verlust der Liebe), nimmt es sie mit der Zeit gar nicht mehr wahr. Die ursprünglichen Aktualisierungstendenzen sind aber nicht ausgeschaltet. Das Ergebnis ist eine **Entfremdung von wesentlichen Teilen des Erlebens**, nach Rogers die wesentliche Ursache seelischer Störungen."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Mit oder ohne bedingungslose positive Beachtung?",
+     "kategorien": [
+      {
+       "name": "Mit",
+       "items": [
+        "hohe Selbstachtung",
+        "flexibles Selbstkonzept",
+        "Erfahrungen werden integriert: Kongruenz",
+        "Das Kind vertraut seinem Erleben und handelt danach."
+       ]
+      },
+      {
+       "name": "Ohne",
+       "items": [
+        "geringe Selbstachtung",
+        "starres Selbstkonzept",
+        "Erfahrungen werden abgewehrt: Inkongruenz",
+        "Symptome sind möglich."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Die förderlichen Haltungen („Rogers-Variablen“)",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Tausch und Tausch zeigten, dass bestimmte Erziehungshaltungen die Persönlichkeitsentwicklung von Kindern und Jugendlichen unterstützen:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne der Haltung die Bedeutung zu.",
+     "paare": [
+      [
+       "Wertschätzung (Akzeptanz)",
+       "Achtung, Anerkennung, Wärme; Akzeptierung (nicht Billigung) der Gefühle und der Person"
+      ],
+      [
+       "Verstehen (Empathie)",
+       "Einfühlen in die innere Welt des anderen, nicht wertend; Verstehen heißt nicht Billigen"
+      ],
+      [
+       "Echtheit (Kongruenz)",
+       "Aufrichtigkeit; das Verhalten stimmt mit den Einstellungen überein, keine Fassade"
+      ],
+      [
+       "nichtdirigierende Einzeltätigkeiten",
+       "Angebote, Anregungen, Alternativen, Rückmeldungen; Freiräume und Selbstbestimmung, bei Bedarf klare, begründete Grenzen"
+      ]
+     ]
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Satz der Erzieherin die Haltung zu.",
+     "paare": [
       [
        "„Ich sehe, dass du wütend bist, und ich mag dich trotzdem.“",
        "Wertschätzung"
       ],
       [
-       "Die Erzieherin fragt nach, wie es dem Kind geht.",
-       "Verstehen"
+       "„Du bist traurig, weil dein Freund nicht mit dir spielen wollte, stimmt’s?“",
+       "Verstehen (Empathie)"
       ],
       [
-       "Die Erzieherin ist ehrlich über ihre Gefühle.",
+       "„Ich bin gerade ärgerlich, weil das Spielzeug kaputt ist.“",
        "Echtheit"
       ],
       [
-       "Ein Kind wird geliebt, auch wenn es schlechte Noten hat.",
-       "bedingungslose positive Beachtung"
-      ],
-      [
-       "Das Kind sagt: „Ich bin nur liebenswert, wenn ich Ordnung halte.“",
-       "Selbstkonzept aus Bewertungsbedingung"
+       "Sie bietet drei Bastelideen an, das Kind wählt.",
+       "nichtdirigierende Einzeltätigkeiten"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "{{Positive Beachtung}} ist eine gefühlsmäßige Grundhaltung aus Achtung, Anerkennung und {{Wärme}}. Sie ist {{bedingungslos}}, wenn sie nicht an Bedingungen geknüpft ist. Fehlt sie, entwickeln Kinder {{Bewertungsbedingungen}}. Förderliche Haltungen sind {{Wertschätzung}}, {{Verstehen}} und {{Echtheit}}.",
-     "woerter": [
-      "Positive Beachtung",
-      "Wärme",
-      "bedingungslos",
-      "Bewertungsbedingungen",
-      "Wertschätzung",
-      "Verstehen",
-      "Echtheit",
-      "Strafe",
-      "Lob",
-      "Kontrolle"
+     "typ": "merke",
+     "text": "Voraussetzung für eine positive Entwicklung ist bedingungslose positive Beachtung. Sie äußert sich in Wertschätzung, Verstehen, Echtheit und nichtdirigierenden Einzeltätigkeiten (Rogers-Variablen). Fehlt sie, entstehen Bewertungsbedingungen, ein starres Selbstkonzept und Inkongruenz.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Leon und seine Wut",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Leon (5) schreit in der Kita, weil ein Freund seinen Turm umgeworfen hat. Erzieherin A sagt: „So ein lieber Junge schreit nicht! Wenn du weiter schreist, spiele ich nicht mehr mit dir.“ Erzieherin B hockt sich zu ihm: „Du bist sehr wütend, weil dein Turm kaputt ist. Das verstehe ich. Schreien tut den anderen aber in den Ohren weh. Magst du den Turm mit mir neu bauen?“",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Erzieherin A",
+       "Bewertungsbedingung: Zuwendung nur bei Wohlverhalten"
+      ],
+      [
+       "Erzieherin B: „Du bist sehr wütend.“",
+       "Verstehen (Empathie)"
+      ],
+      [
+       "Erzieherin B: „Schreien tut den anderen weh.“",
+       "begründete Grenze (nichtdirigierend)"
+      ],
+      [
+       "Erzieherin B: „Magst du den Turm mit mir neu bauen?“",
+       "Angebot, Selbstbestimmung"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zu Bewertungsbedingungen treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Sie entstehen bei bedingter Zuwendung.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Sie fördern Selbstachtung.",
+       "text": "Verstehen heißt, das Verhalten des Kindes zu billigen.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Verstehen heißt nicht Billigen."
       },
       {
-       "text": "Das Kind blendet Gefühle aus, die als Bedrohung erlebt werden.",
+       "text": "Bewertungsbedingungen können zur Entfremdung von Teilen des Erlebens führen.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Das Kind nimmt Gefühle nicht mehr wahr."
       },
       {
-       "text": "Sie sind Teil bedingungsloser Beachtung.",
+       "text": "Bedingungslose positive Beachtung führt zu hoher Selbstachtung.",
+       "richtig": true,
+       "erklaerung": "Das Selbstkonzept wird flexibel."
+      },
+      {
+       "text": "Klare, begründete Grenzen widersprechen den Rogers-Variablen.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Mit bedingungsloser Beachtung",
-       "items": [
-        "hohe Selbstachtung",
-        "flexibles Selbstkonzept",
-        "Kongruenz",
-        "Kind vertraut seinem Erleben"
-       ]
-      },
-      {
-       "name": "Ohne bedingungslose Beachtung",
-       "items": [
-        "geringe Selbstachtung",
-        "starres Selbstkonzept",
-        "Inkongruenz",
-        "Entfremdung vom Erleben"
-       ]
+       "erklaerung": "Sie gehören bei Bedarf dazu."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Der vierjährige Lukas schreit im Supermarkt und wirft sich auf den Boden. Seine Mutter sagt: „So ein böses Kind mag ich nicht.“ Eine andere Mutter beobachtet das und sagt zu ihrem Kind in ähnlicher Lage: „Du bist wütend, weil du keine Süßigkeit bekommst. Ich verstehe das, aber ich kaufe sie heute nicht.“ Erkläre, was die erste Mutter dem Kind vermittelt.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Bewertungsbedingung: Zuneigung gibt es nur, wenn man „lieb“ ist. Wut ist unerwünscht.",
+     "frage": "Beurteile das Verhalten beider Erzieherinnen mit Begriffen aus dem Kurs. Welche Folgen sind für Leons Selbstkonzept möglich?",
+     "hinweis": "6–8 Sätze",
+     "muster": "Erzieherin A knüpft Zuwendung an Wohlverhalten: Bewertungsbedingung. Leon lernt „Ich darf keine Wut zeigen“, nimmt Wut evtl. nicht mehr wahr, Inkongruenz und starres Selbstkonzept sind möglich. Erzieherin B zeigt Verstehen, Wertschätzung, begründete Grenzen und Angebot: bedingungslose positive Beachtung, die zu hoher Selbstachtung und flexiblem Selbstkonzept führen kann.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "A beurteilt",
+      "B beurteilt",
+      "Folgen"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Bedeutung der personenzentrierten Theorie für die Erziehung**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die förderlichen Haltungen nach Rogers.\n- Erklären Sie die Bedeutung der bedingungslosen positiven Beachtung für die Entwicklung des Kindes.\n- Verdeutlichen Sie am Fall, wie die Fachkraft handelt."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Förderlich sind Wertschätzung, Verstehen, Echtheit und nichtdirigierende Einzeltätigkeiten."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Bedingungslose positive Beachtung besteht darin, dass Achtung, Anerkennung und Wärme nicht an Bedingungen geknüpft werden. Sie führt zu hoher Selbstachtung, flexiblem Selbstkonzept und Kongruenz. Fehlt sie, entstehen Bewertungsbedingungen, ein starres Selbstkonzept und Inkongruenz."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 3) sagt Erzieherin B: „Du bist sehr wütend, weil dein Turm kaputt ist.“ Das ist Verstehen. Sie nennt eine begründete Grenze und macht ein Angebot."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Jede Haltung mit Fallbeleg nennen. Wertschätzung heißt Akzeptierung, nicht Billigung.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Mutter sagt: „Ich mag dich nur, wenn du gute Noten schreibst.“ Beurteile und mache einen Gegenvorschlag.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das ist eine Bewertungsbedingung: Zuneigung wird an Leistung geknüpft. Das Kind kann denken „Ich bin nur liebenswert, wenn ich gute Noten schreibe“, Misserfolg wird als Bedrohung erlebt, das Selbstkonzept wird starr. Besser: Wertschätzung unabhängig von Noten, Verstehen der Gefühle („Du bist enttäuscht“) und gemeinsame Hilfen anbieten.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- die drei Definitionen sicher nennen\n- Bewertungsbedingungen und Folgen erklären\n- die Rogers-Variablen unterscheiden\n- Fachkräfte-Verhalten beurteilen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

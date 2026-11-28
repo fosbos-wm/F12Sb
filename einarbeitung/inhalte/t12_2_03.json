@@ -1,162 +1,321 @@
 {
- "titel": "Big Five – Info: Selbstlernkurs",
+ "titel": "Big Five: Info: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Big Five – Info** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Einstieg: 18 000 Wörter für Menschen",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie aus tausenden Eigenschaftswörtern **fünf Faktoren** wurden\n- Die fünf Dimensionen **OCEAN** mit ihren Polen\n- Was eine **niedrige Ausprägung** bedeutet und wo das Modell an Grenzen stößt"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Im Bewerbungstraining sollst du dich mit „fünf Wörtern“ beschreiben. Dein Sitznachbar nimmt: neugierig, ordentlich, gesellig, hilfsbereit, gelassen. Welche Dimensionen stecken dahinter?"
+     "text": "Ein Wörterbuch kennt tausende Wörter, mit denen man Menschen beschreiben kann: freundlich, pünktlich, nervös, neugierig … Wie soll man da den Überblick behalten?",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Das **Fünf-Faktoren-Modell** („Big Five“) von Costa und McCrae unterscheidet fünf Grundfaktoren: **O**penness, **C**onscientiousness, **E**xtraversion, **A**greeableness, **N**euroticism (**OCEAN**)."
-    },
-    {
-     "typ": "text",
-     "text": "Die Faktoren wurden mit der **Faktorenanalyse** gewonnen. Das Modell **beschreibt** die Persönlichkeit, erklärt sie aber nicht."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "OCEAN: Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit, Neurotizismus. Beschreiben, nicht erklären."
+     "typ": "frei",
+     "frage": "Beschreibe einen Menschen aus deinem Umfeld mit fünf Eigenschaftswörtern. Fallen dir Eigenschaften ein, die zusammenpassen?",
+     "hinweis": "Stichpunkte",
+     "muster": "Individuelle Antwort. Die Psychologie fasst viele Eigenschaften, die zusammengehören, zu wenigen Grunddimensionen zusammen."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Von 18 000 Wörtern zu fünf Faktoren",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Wofür steht das C in OCEAN?",
-     "optionen": [
-      "Conscientiousness (Gewissenhaftigkeit)",
-      "Charakter",
-      "Creativity"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Conscientiousness (Gewissenhaftigkeit)"
+     "typ": "text",
+     "text": "Schon 1936 sammelten die Amerikaner **Allport und Odbert** aus einem Wörterbuch etwa 18 000 Adjektive und filterten daraus 4 504 Begriffe für stabile Persönlichkeitszüge. Damit man damit arbeiten kann, wird die Menge mit einem statistischen Verfahren verkleinert."
+    },
+    {
+     "typ": "merke",
+     "text": "Faktorenanalyse ist ein statistisches Verfahren, das eine große Anzahl von Wesenszügen bzw. Eigenschaften auf eine kleine Anzahl grundlegender Dimensionen oder Faktoren zurückführt.",
+     "label": "Definition: Faktorenanalyse"
+    },
+    {
+     "typ": "text",
+     "text": "Ein frühes Beispiel ist **Hans-Jürgen Eysenck**, der viele Eigenschaften auf zwei Faktoren zurückführte: „emotionale Stabilität – Instabilität“ und „Introversion – Extraversion“. Mitte der 1980er-Jahre konnten **Paul Costa und Robert McCrae** zeigen, dass es unabhängig von Fragebogen, Statistik, Stichprobe und Kulturraum **fünf robuste Grunddimensionen** gibt. Das ist das **Fünf-Faktoren-Modell, kurz Big Five**."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Entwicklung in die richtige Reihenfolge.",
+     "hinweis": "Von der Wörterliste zum Modell",
+     "absaetze": [
+      "Allport und Odbert sammeln etwa 18 000 Adjektive aus dem Wörterbuch.",
+      "Daraus werden 4 504 Begriffe für stabile Persönlichkeitszüge gefiltert.",
+      "Die Faktorenanalyse führt die Menge auf wenige Faktoren zurück.",
+      "Costa und McCrae zeigen Mitte der 1980er-Jahre fünf robuste Grunddimensionen: die Big Five."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Die fünf Dimensionen: OCEAN",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die Anfangsbuchstaben der englischen Begriffe ergeben das Wort **OCEAN**. Jede Dimension ist ein **Spektrum mit zwei Polen**, die meisten Menschen liegen irgendwo dazwischen."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Faktor seine Pole zu.",
      "paare": [
       [
-       "Jonas probiert jede Woche eine neue Sportart aus.",
-       "Openness"
+       "Openness",
+       "Offenheit – Verschlossenheit"
       ],
       [
-       "Sara führt einen Lernplan und gibt pünktlich ab.",
-       "Conscientiousness"
+       "Conscientiousness",
+       "Gewissenhaftigkeit – Nachlässigkeit"
       ],
       [
-       "Lena kommt mit jedem sofort ins Gespräch.",
-       "Extraversion"
+       "Extraversion",
+       "nach außen gewandt – nach innen gewandt"
       ],
       [
-       "Tim hilft beim Umzug und gibt im Streit meist nach.",
-       "Agreeableness"
+       "Agreeableness",
+       "Verträglichkeit – Unverträglichkeit"
       ],
       [
-       "Nele schläft vor jeder Klausur schlecht und zweifelt an sich.",
-       "Neuroticism"
-      ],
-      [
-       "Die vielen Adjektive werden statistisch zu fünf Grunddimensionen verdichtet.",
-       "Faktorenanalyse"
+       "Neuroticism",
+       "emotionale Stabilität – emotionale Labilität"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Das Fünf-Faktoren-Modell wird auch {{Big Five}} genannt. Es wurde von {{Costa}} und {{McCrae}} entwickelt und mithilfe der {{Faktorenanalyse}} gewonnen. Die Faktoren sind Offenheit, {{Gewissenhaftigkeit}}, Extraversion, {{Verträglichkeit}} und {{Neurotizismus}}. Das Modell {{beschreibt}} die Persönlichkeit, erklärt sie aber nicht.",
-     "woerter": [
-      "Big Five",
-      "Costa",
-      "McCrae",
-      "Faktorenanalyse",
-      "Gewissenhaftigkeit",
-      "Verträglichkeit",
-      "Neurotizismus",
-      "beschreibt",
-      "Freud",
-      "erklärt",
-      "Selbstkonzept"
+     "typ": "zuordnung",
+     "titel": "Ordne dem Alltagsbeispiel den Faktor (hohe Ausprägung) zu.",
+     "paare": [
+      [
+       "Jonas probiert jede Woche eine neue Sportart aus und schaut Dokus über fremde Kulturen.",
+       "Offenheit"
+      ],
+      [
+       "Sara führt einen Lernplan und gibt jede Aufgabe pünktlich ab.",
+       "Gewissenhaftigkeit"
+      ],
+      [
+       "Lena kommt mit jedem ins Gespräch und liebt große Feiern.",
+       "Extraversion"
+      ],
+      [
+       "Tim hilft beim Umzug und gibt bei Streit meist nach.",
+       "Verträglichkeit"
+      ],
+      [
+       "Vor jeder Klausur schläft Nele schlecht und zweifelt an sich.",
+       "Neurotizismus"
+      ]
      ]
+    },
+    {
+     "typ": "text",
+     "text": "**Hohe Ausprägung** zeigt sich bei Offenheit in vielfältigen Interessen, Neugier, Fantasie und kritischem Hinterfragen von Normen; bei Gewissenhaftigkeit in Selbstorganisation, Zielstrebigkeit, Ordentlichkeit, Zuverlässigkeit und Pflichtbewusstsein; bei Extraversion in Geselligkeit, Gesprächigkeit, Aktivität, Expressivität und Optimismus; bei Verträglichkeit in vertrauensvollem, wohlwollendem, hilfsbereitem Umgang und Nachgeben bei Konflikten; bei Neurotizismus in Empfindlichkeit, Nervosität und Selbstunsicherheit, unter Stress leichter aus dem Gleichgewicht."
+    },
+    {
+     "typ": "mc",
+     "frage": "Was ist mit „Neurotizismus“ gemeint?",
+     "optionen": [
+      "Empfindlichkeit, Nervosität, unter Stress leichter aus dem Gleichgewicht",
+      "Hohe Geselligkeit und Gesprächigkeit",
+      "Hilfsbereitschaft und Vertrauen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Neurotizismus beschreibt Empfindlichkeit, Nervosität und Selbstunsicherheit (Pol: emotionale Labilität)."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Niedrige Ausprägung und Grenzen des Modells",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Eine **niedrige Ausprägung ist kein Fehler**, sondern ein anderer Typ von Verhalten. Introvertierte Personen sind zum Beispiel zurückhaltend, distanziert und weniger lebhaft. Personen mit niedriger Verträglichkeit sind eher argwöhnisch, unkooperativ und streitsüchtig und vergleichen sich stärker mit anderen. Sehr hohe Gewissenhaftigkeit kann auch mit einer gewissen Zwanghaftigkeit bei Regeln einhergehen."
+    },
+    {
+     "typ": "merke",
+     "text": "Mit dem Big-Five-Modell lässt sich ein Persönlichkeitsprofil erstellen („Big-Five-Profiler“), etwa im Gesundheitsbereich oder bei der Diagnose von Persönlichkeitsstörungen. Faktorenanalytische Modelle haben aber einen Nachteil: Sie beschreiben die Persönlichkeit nur, sie erklären sie nicht.",
+     "label": "Für die Praxis"
+    },
+    {
+     "typ": "merke",
+     "text": "Big Five (OCEAN): Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit, Neurotizismus. Entstanden aus der Faktorenanalyse (Costa und McCrae). Das Modell beschreibt, es erklärt nicht.",
+     "label": "Merke"
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zu den Big Five treffen zu?",
+     "stamm": "Welche Aussagen zu den Big Five sind richtig?",
      "aussagen": [
       {
-       "text": "Es gibt fünf Grunddimensionen der Persönlichkeit.",
+       "text": "Jede Dimension ist ein Spektrum mit zwei Polen.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Die meisten Menschen liegen dazwischen."
       },
       {
-       "text": "Die Dimensionen sind nur zwei: Extraversion und Neurotizismus.",
+       "text": "Eine niedrige Ausprägung ist ein Fehler.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Sie ist ein anderer Typ von Verhalten."
       },
       {
-       "text": "Die Faktoren stammen aus statistischen Verfahren.",
+       "text": "Das Modell erklärt, wie Persönlichkeit entsteht.",
+       "richtig": false,
+       "erklaerung": "Es beschreibt nur, es erklärt nicht."
+      },
+      {
+       "text": "Die fünf Faktoren wurden unabhängig von Fragebogen und Kulturraum gefunden.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Die Big Five sind ein Test, aber kein Modell.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Das zeigten Costa und McCrae."
       }
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Anwenden: Fall Lena und Mia",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Lena kommt mit jedem ins Gespräch, ist aktiv und gesellig und plant ständig Treffen. Mia ist zurückhaltend, ordentlich und führt einen Lernplan, den sie pünktlich einhält. Beide sind bei Prüfungen gelassen.",
+     "label": "Fall"
     },
     {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Offenheit",
-       "items": [
-        "neugierig und einfallsreich",
-        "hinterfragt Normen",
-        "vielfältig interessiert"
-       ]
-      },
-      {
-       "name": "Gewissenhaftigkeit",
-       "items": [
-        "ordentlich und zuverlässig",
-        "zielstrebig und pflichtbewusst",
-        "organisiert sich selbst"
-       ]
-      },
-      {
-       "name": "Extraversion",
-       "items": [
-        "gesellig und gesprächig",
-        "aktiv und optimistisch",
-        "sucht Kontakt zu Menschen"
-       ]
-      }
+     "typ": "zuordnung",
+     "titel": "Ordne den Beobachtungen die Dimension und Ausprägung zu.",
+     "paare": [
+      [
+       "Lena kommt mit jedem ins Gespräch, ist gesellig.",
+       "Extraversion: hoch"
+      ],
+      [
+       "Mia ist zurückhaltend.",
+       "Extraversion: niedrig (introvertiert)"
+      ],
+      [
+       "Mia hält ihren Lernplan pünktlich ein.",
+       "Gewissenhaftigkeit: hoch"
+      ],
+      [
+       "Beide bleiben bei Prüfungen gelassen.",
+       "Neurotizismus: niedrig (emotional stabil)"
+      ]
      ]
     },
     {
      "typ": "frei",
-     "frage": "Emre (17) ist im Praktikum in der Kita beliebt: Er spricht mit allen Eltern, schlägt neue Spiele vor und liebt es, Projekte zu planen. Dass die Dienstpläne ordentlich sind, liegt an der Kollegin. Emre ist oft zu spät, vergisst Absprachen und ist vor Elterngesprächen sehr aufgeregt. Beschreibe Emre mit drei Big-Five-Faktoren (Faktor, Ausprägung, Beleg).",
-     "hinweis": "4–6 Sätze",
-     "muster": "Extraversion hoch (spricht mit allen, aktiv). Offenheit hoch (neue Spiele, Projekte). Neurotizismus hoch (aufgeregt vor Elterngesprächen).",
+     "frage": "Beschreibe Lena und Mia mit den Big Five in 5 bis 7 Sätzen. Nenne Dimension, Ausprägung und Beleg.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Lena: Extraversion hoch (kommt mit jedem ins Gespräch, gesellig, aktiv). Mia: Extraversion niedrig (zurückhaltend), Gewissenhaftigkeit hoch (Lernplan, pünktlich). Beide: Neurotizismus niedrig (gelassen vor Prüfungen). Niedrige Extraversion ist kein Fehler, sondern ein anderer Verhaltenstyp.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Dimensionen genannt",
+      "Ausprägung erklärt",
+      "mit Fall belegt"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **das Big-Five-Modell**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die fünf Faktoren des Big-Five-Modells.\n- Erklären Sie die Faktorenanalyse und die Entstehung des Modells.\n- Verdeutlichen Sie am Fall die Ausprägungen der Person."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Die Big Five sind Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit und Neurotizismus (OCEAN)."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Die Faktorenanalyse ist ein statistisches Verfahren, das eine große Anzahl von Wesenszügen auf wenige grundlegende Dimensionen zurückführt. Costa und McCrae zeigten, dass es fünf robuste Dimensionen gibt. Jede ist ein Spektrum mit zwei Polen."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 3) kommt Lena mit jedem ins Gespräch: hohe Extraversion. Mia hält ihren Lernplan ein (Z. 5): hohe Gewissenhaftigkeit. Das Modell beschreibt dies, erklärt aber nicht, wie es zu diesen Ausprägungen kommt."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Nenne Dimension, Ausprägung und Beleg mit Zeilenangabe. Ergänze, dass das Modell beschreibt, aber nicht erklärt.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Tom (17) liest gern Fantasy, probiert ständig Neues aus, vergisst aber Abgabetermine. Beschreibe Tom mit den Big Five und erkläre, was das Modell nicht leistet.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Tom zeigt hohe Offenheit (liest Fantasy, probiert Neues aus) und niedrige Gewissenhaftigkeit (vergisst Termine). Niedrige Gewissenhaftigkeit ist kein Fehler, sondern ein anderer Verhaltenstyp. Das Big-Five-Modell beschreibt Tom nur, es erklärt nicht, wie diese Ausprägungen entstanden sind. Dafür braucht man weitere Theorien.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Faktorenanalyse und Entstehung der Big Five erklären\n- die fünf Dimensionen mit Polen und Beispielen nennen\n- niedrige Ausprägungen verstehen\n- Grenzen des Modells benennen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

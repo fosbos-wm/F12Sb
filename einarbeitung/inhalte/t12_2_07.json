@@ -2,160 +2,279 @@
  "titel": "Aktualisierungstendenz und organismischer Bewertungsprozess: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Aktualisierungstendenz und organismischer Bewertungsprozess** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: Warum lernt ein Kind laufen?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Welche **eine Kraft** nach Rogers den Menschen antreibt\n- Wie der Organismus **Erfahrungen bewertet**\n- Wie du beides an **Fällen** anwendest"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Ein Kleinkind könnte krabbeln, das ist bequemer. Trotzdem will es laufen lernen, stürzt, steht wieder auf und strahlt. Was treibt es an?"
+     "text": "Ein Kleinkind könnte krabbeln, das ist bequemer. Trotzdem will es unbedingt laufen lernen, stürzt, steht wieder auf und strahlt.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Für Rogers gibt es nur **eine** angeborene Antriebskraft: das Streben nach **Selbsterhaltung und Selbstverwirklichung**. Er nennt sie **Aktualisierungstendenz**. Sie zeigt sich in **Erhaltung**, **Entfaltung** und **Autonomie**."
-    },
-    {
-     "typ": "text",
-     "text": "Der **organismische Bewertungsprozess** misst jede Erfahrung daran, ob sie die Aktualisierung fördert (positiv) oder einschränkt (negativ). Förderliches wird angestrebt, Hinderliches gemieden."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Aktualisierungstendenz = einzige angeborene Antriebskraft. Organismischer Bewertungsprozess = Erfahrung wird als förderlich oder hinderlich bewertet."
+     "typ": "frei",
+     "frage": "Was treibt das Kind an? Formuliere eine Erklärung in zwei Sätzen.",
+     "hinweis": "2 Sätze",
+     "muster": "Individuelle Antwort. Rogers nennt diese Kraft Aktualisierungstendenz: das angeborene Streben nach Selbsterhaltung und Selbstverwirklichung."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Die Aktualisierungstendenz",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Wie viele angeborene Antriebskräfte gibt es nach Rogers?",
-     "optionen": [
-      "Nur eine: die Aktualisierungstendenz",
-      "Drei: Es, Ich, Über-Ich",
-      "Zwei: Liebe und Hass"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Nur eine: die Aktualisierungstendenz"
+     "typ": "text",
+     "text": "Für Rogers gibt es nur **eine angeborene Antriebskraft**: das Streben nach Selbsterhaltung und Selbstverwirklichung. Mit **Organismus** meint er die psychische und physische Einheit des Menschen, nicht rein Biologisches, sondern die Verkörperung der Lebenskraft."
+    },
+    {
+     "typ": "merke",
+     "text": "Die Aktualisierungstendenz ist das grundlegende Motiv menschlichen Verhaltens und das angeborene und beständige Bestreben des Menschen, seine Entwicklungsmöglichkeiten zu erhalten, zu entfalten und zu verwirklichen sowie Unabhängigkeit und Selbstbestimmung zu erlangen.",
+     "label": "Definition: Aktualisierungstendenz"
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition.",
+     "text": "Die Aktualisierungstendenz ist das grundlegende {{Motiv}} menschlichen Verhaltens und das {{angeborene}} und beständige Bestreben, seine Entwicklungsmöglichkeiten zu erhalten, zu {{entfalten}} und zu verwirklichen sowie Unabhängigkeit und {{Selbstbestimmung}} zu erlangen.",
+     "woerter": [
+      "Motiv",
+      "angeborene",
+      "entfalten",
+      "Selbstbestimmung",
+      "erlernte",
+      "Gehorsam"
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Sie zeigt sich in **drei Richtungen**:"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne der Richtung ein Beispiel zu.",
      "paare": [
       [
-       "Ein Kind isst, weil es Hunger hat.",
-       "Selbsterhaltung"
+       "Erhaltung des Organismus",
+       "essen, wenn man Hunger hat; sich warm anziehen"
       ],
       [
-       "Ein Kind lernt sprechen, malen und Fahrrad fahren.",
-       "Entfaltung"
+       "Entfaltung und Wachstum",
+       "ein Kind lernt sprechen, malen, Fahrrad fahren"
       ],
       [
-       "Eine Jugendliche will ihre Entscheidungen selbst treffen.",
-       "Autonomie"
-      ],
-      [
-       "Das Kind reagiert auf Dauer-Handhalten mit Trotz.",
-       "negative Bewertung"
-      ],
-      [
-       "Die Eltern geben Hilfestellung, bis das Kind allein geht.",
-       "positive Bewertung"
-      ],
-      [
-       "Der Organismus prüft jede Erfahrung auf Wachstum.",
-       "organismischer Bewertungsprozess"
+       "Unabhängigkeit und Selbstbestimmung",
+       "die 16-Jährige will selbst entscheiden, was sie anzieht"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Die {{Aktualisierungstendenz}} ist das grundlegende {{Motiv}} menschlichen Verhaltens. Sie zeigt sich in der {{Erhaltung}}, der {{Entfaltung}} und im Streben nach {{Selbstbestimmung}}. Im organismischen {{Bewertungsprozess}} werden Erfahrungen {{positiv}} bewertet, wenn sie die Selbstverwirklichung fördern.",
-     "woerter": [
-      "Aktualisierungstendenz",
-      "Motiv",
-      "Erhaltung",
-      "Entfaltung",
-      "Selbstbestimmung",
-      "Bewertungsprozess",
-      "positiv",
-      "Trieb",
-      "negativ",
-      "Gewohnheit"
+     "typ": "text",
+     "text": "Dazu gehört die **Suche nach Spannung**: freudvolle Anstrengung, die Spaß macht, zum Beispiel mühsam gehen lernen, obwohl Krabbeln einfacher wäre."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Der organismische Bewertungsprozess",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Streben nach Aktualisierung geschieht immer in der Auseinandersetzung mit **Erfahrungen**. Jede Erfahrung wird ständig bewertet: Fördert sie mein Wachstum oder nicht? Förderliche Erfahrungen werden positiv bewertet und angestrebt, hinderliche negativ bewertet und gemieden."
+    },
+    {
+     "typ": "merke",
+     "text": "Organismischer Bewertungsprozess ist der Prozess des Organismus, Erfahrungen aufzunehmen und dahin gehend zu bewerten, inwieweit sie das Streben nach Selbstverwirklichung fördern bzw. einschränken.",
+     "label": "Definition: Organismischer Bewertungsprozess"
+    },
+    {
+     "typ": "situation",
+     "text": "**Gehenlernen:** Eltern, die ihr Kind zum Gehen anregen und Hilfestellung geben, bis es die ersten Schritte allein macht, fördern die Selbstverwirklichung. Das Kind bewertet das positiv. Nehmen sie es dagegen immer an die Hand und lassen es nie allein gehen, reagiert es mit Unbehagen und Trotz: negative Bewertung.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "situation",
+     "text": "**Jacke an?** Die Mutter fordert ihre 16-jährige Tochter auf, eine Jacke mitzunehmen. Die Tochter bewertet das negativ, weil sie unabhängig werden will. Sie verlässt zornig die Wohnung, ohne Jacke.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "mc",
+     "frage": "Warum bewertet die 16-Jährige die Aufforderung negativ?",
+     "optionen": [
+      "Weil sie Unabhängigkeit anstrebt und die Aufforderung ihre Selbstbestimmung einschränkt",
+      "Weil sie nicht friert",
+      "Weil sie ihre Mutter nicht kennt"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Erfahrung schränkt das Streben nach Unabhängigkeit ein und wird deshalb negativ bewertet."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Fälle bewerten",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Der dreijährige Ben will sein Brot selbst schmieren. Seine Mutter nimmt ihm das Messer ab: „Das geht schneller, ich mach das.“ Ben schreit und wirft das Brot auf den Boden. Seine Erzieherin im Kindergarten lässt ihn dagegen in Ruhe schmieren und hilft nur auf Nachfrage. Er strahlt.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Ben will selbst schmieren.",
+       "Aktualisierungstendenz: Streben nach Unabhängigkeit und Selbstbestimmung"
+      ],
+      [
+       "Ben reagiert mit Schreien auf das Abnehmen des Messers.",
+       "negative Bewertung: Erfahrung schränkt die Selbstverwirklichung ein"
+      ],
+      [
+       "Ben strahlt, als er allein schmieren darf.",
+       "positive Bewertung: Erfahrung fördert die Selbstverwirklichung"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur Aktualisierungstendenz treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Sie ist die einzige angeborene Antriebskraft.",
+       "text": "Die Aktualisierungstendenz ist nach Rogers die einzige angeborene Antriebskraft.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Selbsterhaltung und Selbstverwirklichung."
       },
       {
-       "text": "Sie entsteht erst durch Erziehung.",
+       "text": "Der Organismus bewertet nur Erfahrungen, die bewusst gemacht werden.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Der Bewertungsprozess läuft ständig, es wird jede Erfahrung bewertet."
       },
       {
-       "text": "Sie umfasst Erhaltung, Entfaltung und Selbstbestimmung.",
+       "text": "Förderliche Erfahrungen werden positiv bewertet und angestrebt.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Hinderliche werden negativ bewertet und gemieden."
       },
       {
-       "text": "Sie ist ein Trieb im Sinne Freuds.",
+       "text": "Die Aktualisierungstendenz umfasst nur körperliche Bedürfnisse.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Erhaltung",
-       "items": [
-        "essen und trinken",
-        "sich warm anziehen",
-        "Spannung abbauen"
-       ]
-      },
-      {
-       "name": "Entfaltung",
-       "items": [
-        "sprechen lernen",
-        "Fahrrad fahren lernen",
-        "neue Fähigkeiten entwickeln"
-       ]
-      },
-      {
-       "name": "Autonomie",
-       "items": [
-        "eigene Entscheidungen treffen",
-        "sich gegen Kontrolle wehren",
-        "selbst bestimmen, was man trägt"
-       ]
+       "erklaerung": "Sie umfasst Erhaltung, Entfaltung und Unabhängigkeit."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Mara (16) soll von ihrer Mutter eine Jacke mitnehmen. Sie sagt: „Ich bin doch kein Kind mehr!“ und geht ohne Jacke zur Bushaltestelle. Später friert sie, sagt es aber nicht. Erkläre Maras Verhalten mit der Aktualisierungstendenz.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Mara strebt nach Autonomie (Richtung der Aktualisierungstendenz) und will unabhängig werden.",
+     "frage": "Erkläre Bens Reaktionen mit Aktualisierungstendenz und organismischem Bewertungsprozess.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Ben strebt nach Unabhängigkeit und Entfaltung (Aktualisierungstendenz). Als die Mutter ihm das Messer abnimmt, schränkt das sein Streben ein: Der Organismus bewertet die Erfahrung negativ, Ben schreit und wirft das Brot. Im Kindergarten darf er selbst schmieren: Die Erfahrung fördert die Selbstverwirklichung, er bewertet sie positiv und strahlt.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Aktualisierungstendenz",
+      "Bewertungsprozess",
+      "am Fall belegt"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Aktualisierungstendenz und den organismischen Bewertungsprozess**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Richtungen der Aktualisierungstendenz.\n- Erklären Sie den organismischen Bewertungsprozess.\n- Verdeutlichen Sie am Fall, wie die Person eine Erfahrung bewertet."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Die Aktualisierungstendenz zeigt sich in der Erhaltung des Organismus, in Entfaltung und Wachstum sowie im Streben nach Unabhängigkeit und Selbstbestimmung."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Der organismische Bewertungsprozess ist der Prozess des Organismus, Erfahrungen aufzunehmen und dahin gehend zu bewerten, inwieweit sie das Streben nach Selbstverwirklichung fördern bzw. einschränken."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) nimmt die Mutter Ben das Messer ab. Das schränkt sein Streben nach Selbstbestimmung ein, er bewertet es negativ und reagiert mit Schreien."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Immer beides verbinden: Was will die Person (Aktualisierungstendenz) und wie bewertet sie die Erfahrung (fördernd oder einschränkend)?",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Vater hilft seiner fünfjährigen Tochter nie beim Schuhebinden, sondern ermutigt sie, es zu üben, bis es klappt. Erkläre mit Rogers.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das Kind strebt nach Entfaltung und Selbstbestimmung (Aktualisierungstendenz). Die Ermutigung des Vaters fördert dieses Streben, der Organismus bewertet die Erfahrung positiv. Die Tochter erlebt Stolz und will weitere Fähigkeiten entfalten.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Aktualisierungstendenz definieren und ihre Richtungen nennen\n- organismischen Bewertungsprozess definieren\n- Erfahrungen als fördernd oder einschränkend einordnen\n- beide Begriffe auf Fälle anwenden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

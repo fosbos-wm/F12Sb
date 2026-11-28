@@ -1,160 +1,324 @@
 {
- "titel": "Big Five – Vertiefung: Selbstlernkurs",
+ "titel": "Big Five: Vertiefung und Anwendung: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Big Five – Vertiefung** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Einstieg: Zwei Profile, fünf Balken",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie du ein **Big-Five-Profil liest** und im **Dreischritt** deutest\n- Was Ausprägungen für **Erleben und Verhalten** bedeuten\n- **Stärken und Grenzen** des Modells"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Im Teamgespräch sagt eine Kollegin: „Tom ist eben unorganisiert.“ Du hast sein Big-Five-Profil gesehen: Offenheit hoch, Gewissenhaftigkeit niedrig."
+     "text": "Zwei Profile, fünf Balken: Das eine zeigt hohe Offenheit und niedrige Gewissenhaftigkeit, das andere genau das Gegenteil. Wer von beiden passt besser in die Eventplanung, wer in die Buchhaltung?",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Ein **Profil** zeigt die **relative Ausprägung** der fünf Faktoren im Vergleich zu anderen Menschen. Es ist **Beschreibung, keine Bewertung**."
-    },
-    {
-     "typ": "text",
-     "text": "Beschreibe in drei Schritten: **nennen** (Faktor und Ausprägung), **erklären** (Bedeutung), **verdeutlichen** (Verhalten aus dem Fall)."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Profil lesen: nennen – erklären – verdeutlichen. Beschreiben, nicht bewerten."
+     "typ": "frei",
+     "frage": "Was vermutest du? Begründe, aber überlege auch, was dir zur Entscheidung noch fehlt.",
+     "hinweis": "3–5 Sätze",
+     "muster": "Vermutung: hohe Offenheit passt eher zur Eventplanung (neue Ideen), hohe Gewissenhaftigkeit zur Buchhaltung (Zuverlässigkeit). Aber: Werte sind relative Ausprägungen, die Situation spielt mit, ein Profil ist Beschreibung, keine Bewertung."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Ein Profil lesen: der Dreischritt",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was zeigt ein Big-Five-Profil?",
-     "optionen": [
-      "Die Ausprägung der fünf Faktoren",
-      "Nur die Intelligenz",
-      "Die Noten"
+     "typ": "text",
+     "text": "Ein Big-Five-Profil gibt für jeden der fünf Faktoren einen Wert zwischen niedrig und hoch an. Wichtig: Die Werte sind **relative Ausprägungen** im Vergleich zu anderen Menschen, **keine Schulnoten**. Beim Beschreiben einer Person gehst du immer in drei Schritten vor:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "1 Nennen",
+       "farbe": "pfirsich",
+       "text": "den Faktor benennen und seine Ausprägung festhalten, z. B. „Extraversion: hoch“"
+      },
+      {
+       "label": "2 Erklären",
+       "farbe": "blau",
+       "text": "sagen, was diese Ausprägung bedeutet, z. B. „hohe Geselligkeit, Gesprächigkeit, Aktivität“"
+      },
+      {
+       "label": "3 Verdeutlichen",
+       "farbe": "gruen",
+       "text": "mit Verhalten aus dem Fall belegen, z. B. „Er spricht in der Pause alle neuen Mitschüler an.“"
+      }
      ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Die Ausprägung der fünf Faktoren"
-    },
-    {
-     "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
-     "paare": [
-      [
-       "Extraversion: hoch",
-       "nennen"
-      ],
-      [
-       "Das heißt: hohe Geselligkeit, Gesprächigkeit, Aktivität",
-       "erklären"
-      ],
-      [
-       "Er spricht in der Pause alle neuen Mitschüler an.",
-       "verdeutlichen"
-      ],
-      [
-       "Vor Prüfungen ist sie sehr nervös.",
-       "Neurotizismus hoch"
-      ],
-      [
-       "Er hält jede Regel genau ein.",
-       "Gewissenhaftigkeit hoch"
-      ],
-      [
-       "Sie ist kritisch und hinterfragt Normen.",
-       "Offenheit hoch"
-      ]
-     ]
-    },
-    {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Ein Big-Five-Profil enthält für jeden {{Faktor}} eine {{Ausprägung}}. Die Werte sind {{relative}} Ausprägungen im Vergleich zu anderen. Beim Beschreiben geht man vor: {{nennen}}, erklären, {{verdeutlichen}}. Ein Profil ist eine {{Beschreibung}}, keine Bewertung.",
-     "woerter": [
-      "Faktor",
-      "Ausprägung",
-      "relative",
-      "nennen",
-      "verdeutlichen",
-      "Beschreibung",
-      "Note",
-      "Diagnose",
-      "Strafe"
-     ]
-    },
-    {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zum Lesen eines Profils treffen zu?",
-     "aussagen": [
+     "legende": [
       {
-       "text": "Die Werte sind relativ zu anderen Menschen.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "Nennen",
+       "farbe": "pfirsich"
       },
       {
-       "text": "Ein Profil ist eine Schulnote.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "name": "Erklären",
+       "farbe": "blau"
       },
       {
-       "text": "Ein Profil beschreibt Tendenzen.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Ein Profil sagt Verhalten in jeder Situation sicher voraus.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "name": "Verdeutlichen",
+       "farbe": "gruen"
       }
      ]
     },
     {
+     "typ": "situation",
+     "text": "Profil von Tom (17): Offenheit hoch (liest Fantasy, interessiert sich für Kunst) · Gewissenhaftigkeit niedrig (vergisst Abgabetermine, Zimmer chaotisch) · Extraversion mittel · Verträglichkeit hoch (hilft Mitschülern) · Neurotizismus niedrig (bleibt vor Prüfungen gelassen). Deutung: Tom ist kreativ und umgänglich, braucht aber Unterstützung bei Selbstorganisation.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Aussagen den Schritt des Dreischritts zu.",
+     "paare": [
+      [
+       "„Verträglichkeit: hoch“",
+       "Nennen"
+      ],
+      [
+       "„Das bedeutet kooperativ, hilfsbereit, wohlwollend im Umgang.“",
+       "Erklären"
+      ],
+      [
+       "„Tom hilft Mitschülern bei den Hausaufgaben.“",
+       "Verdeutlichen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Was Ausprägungen für Erleben und Verhalten bedeuten",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Persönlichkeitsmerkmale beeinflussen, wie jemand Situationen wahrnimmt und reagiert. Sie bestimmen das Verhalten aber **nicht zwingend**: Die Situation spielt immer mit."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Faktor die mögliche Wirkung im Alltag zu.",
+     "paare": [
+      [
+       "Offenheit",
+       "sucht neue Erfahrungen, hinterfragt Regeln, in Routineaufgaben schnell gelangweilt"
+      ],
+      [
+       "Gewissenhaftigkeit",
+       "verlässlich im Beruf und beim Lernen, bei sehr hohem Wert eventuell starr und überkorrekt"
+      ],
+      [
+       "Extraversion",
+       "findet leicht Anschluss, ist aktiv, braucht Menschen um sich, um aufzutanken"
+      ],
+      [
+       "Verträglichkeit",
+       "kooperativ, gibt nach, setzt eigene Interessen manchmal schwer durch"
+      ],
+      [
+       "Neurotizismus",
+       "reagiert empfindlich und angespannt, hat unter Stress weniger günstige Bewältigungsmöglichkeiten"
+      ]
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Ausprägungen werden in drei Schritten gedeutet: nennen, erklären, verdeutlichen (mit dem Fall). Big-Five-Werte sind relative Ausprägungen und beeinflussen, aber bestimmen das Verhalten nicht.",
+     "label": "Merke"
+    },
+    {
+     "typ": "mc",
+     "frage": "Eine Auszubildende hat sehr hohe Gewissenhaftigkeit. Welche Wirkung ist möglich?",
+     "optionen": [
+      "Verlässlichkeit, aber eventuell auch Starrheit und Überkorrektheit",
+      "Schnelle Langeweile bei Routineaufgaben",
+      "Schwierigkeiten, Anschluss zu finden"
+     ],
+     "richtig": 0,
+     "erklaerung": "Hohe Gewissenhaftigkeit: verlässlich, bei sehr hohem Wert eventuell starr und überkorrekt."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Stärken und Grenzen des Modells",
+   "bloecke": [
+    {
      "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
+     "titel": "Stärke oder Grenze des Big-Five-Modells?",
      "kategorien": [
       {
-       "name": "nennen",
+       "name": "Stärke",
        "items": [
-        "Offenheit: hoch",
-        "Gewissenhaftigkeit: niedrig",
-        "Neurotizismus: mittel"
+        "in verschiedenen Kulturen, Tests und Stichproben wiederholt gefunden",
+        "wenige Dimensionen: übersichtlich und vergleichbar",
+        "vielseitig einsetzbar (Beratung, Gesundheit, Forschung)"
        ]
       },
       {
-       "name": "erklären",
+       "name": "Grenze",
        "items": [
-        "Das heißt: vielfältige Interessen",
-        "Das bedeutet: wenig Selbstorganisation",
-        "Das heißt: leicht aus dem Gleichgewicht"
+        "beschreibt, erklärt aber nicht, wie Persönlichkeit entsteht",
+        "fünf Faktoren erfassen nicht jede Besonderheit eines Menschen",
+        "beruht meist auf Selbsteinschätzung per Fragebogen"
        ]
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Pädagogische Fachkräfte können Big-Five-Gedanken nutzen, um Kinder und Jugendliche differenziert zu beschreiben („Lea ist sehr offen, aber wenig gewissenhaft“) statt in Schubladen zu denken („Lea ist faul“). Ein Profil ist Beschreibung, keine Bewertung.",
+     "label": "Für die Praxis"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Anwenden: Profil deuten",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Aylin (16): Sie organisiert die Klassenfahrt, schreibt Listen und ist stets pünktlich. Sie ist sehr kontaktfreudig, übernimmt Moderationen, ärgert sich aber schnell, wenn andere nicht kooperieren, und macht sich vor Präsentationen große Sorgen.",
+     "label": "Fall"
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Deutungen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Gewissenhaftigkeit hoch: Sie organisiert, schreibt Listen und ist pünktlich.",
+       "richtig": true,
+       "erklaerung": "Das sind Belege für hohe Gewissenhaftigkeit."
       },
       {
-       "name": "verdeutlichen",
-       "items": [
-        "Tom liest Fantasy und besucht Museen.",
-        "Tom vergisst Abgabetermine.",
-        "Tom schläft vor Klausuren schlecht."
-       ]
+       "text": "Extraversion hoch: Sie ist kontaktfreudig und moderiert.",
+       "richtig": true,
+       "erklaerung": "Das zeigt Geselligkeit und Aktivität."
+      },
+      {
+       "text": "Neurotizismus niedrig, weil sie sich vor Präsentationen Sorgen macht.",
+       "richtig": false,
+       "erklaerung": "Sorgen und Anspannung deuten auf höhere Ausprägung von Neurotizismus."
+      },
+      {
+       "text": "Das Profil bestimmt zwingend, wie sie in jeder Situation reagiert.",
+       "richtig": false,
+       "erklaerung": "Merkmale beeinflussen, bestimmen das Verhalten aber nicht zwingend."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Aylin (16) ist die Erste, die in neuen Gruppen Kontakte knüpft. Sie hält Absprachen strikt ein, überprüft ihre Aufgaben dreimal und gerät schnell in Stress, wenn etwas nicht planmäßig läuft. Neue Ideen der Gruppe findet sie anstrengend; sie bevorzugt bewährte Wege. Nenne vier Faktoren mit Ausprägung (hoch/niedrig).",
-     "hinweis": "4–6 Sätze",
-     "muster": "Extraversion hoch, Gewissenhaftigkeit hoch, Neurotizismus hoch, Offenheit eher niedrig.",
+     "frage": "Beschreibe Aylin im Dreischritt für zwei Faktoren deiner Wahl. Nenne in einem Satz eine Grenze deiner Deutung.",
+     "hinweis": "6–8 Sätze",
+     "muster": "Beispiel: Gewissenhaftigkeit (hoch): Das bedeutet Selbstorganisation, Zuverlässigkeit, Pflichtbewusstsein. Aylin organisiert die Klassenfahrt und ist pünktlich. Extraversion (hoch): Das bedeutet Geselligkeit und Aktivität. Aylin übernimmt Moderationen. Grenze: Das Modell beschreibt nur und beruht auf Selbsteinschätzung, die Situation spielt für ihr Verhalten mit.",
      "kriterien": [
-      "Fachbegriffe genannt",
+      "Dreischritt",
       "Fallbezug",
-      "begründet"
+      "Grenze genannt"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Big-Five-Profile**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Beschreiben Sie die Persönlichkeit der Person im Fall mithilfe der Big Five.\n- Erklären Sie, was die Ausprägung eines Faktors für Erleben und Verhalten bedeutet.\n- Beurteilen Sie das Big-Five-Modell."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Aylin zeigt eine hohe Gewissenhaftigkeit."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Hohe Gewissenhaftigkeit bedeutet Selbstorganisation, Zielstrebigkeit, Ordentlichkeit, Zuverlässigkeit und Pflichtbewusstsein. Sie ist relativ zu anderen Menschen ausgeprägt und beeinflusst das Verhalten, bestimmt es aber nicht zwingend."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Aylin organisiert die Klassenfahrt und schreibt Listen (Z. 2). Das zeigt ihre Gewissenhaftigkeit. Bei sehr hohem Wert könnte sie auch starr oder überkorrekt wirken."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Für jeden genannten Faktor den Dreischritt vollständig durchlaufen. Das Modell beschreibt, erklärt aber nicht, und beruht meist auf Selbsteinschätzung.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Beschreibe Tom (hohe Offenheit, niedrige Gewissenhaftigkeit, niedriger Neurotizismus) und gib eine pädagogische Empfehlung.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Offenheit hoch: neugierig, vielfältige Interessen, kreativ. Gewissenhaftigkeit niedrig: Abgabetermine werden vergessen, Selbstorganisation fällt schwer. Neurotizismus niedrig: Er bleibt vor Prüfungen gelassen (emotional stabil). Empfehlung: Unterstützung bei Selbstorganisation (Wochenplan, Erinnerungen), Stärken nutzen. Ein Profil ist Beschreibung, keine Bewertung: nicht „Tom ist faul“.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- ein Profil im Dreischritt deuten\n- Wirkungen der Ausprägungen im Alltag benennen\n- Stärken und Grenzen des Modells beurteilen\n- Big-Five-Gedanken pädagogisch nutzen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

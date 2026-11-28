@@ -2,152 +2,319 @@
  "titel": "Selbstregulation als Persönlichkeitsmerkmal: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Selbstregulation als Persönlichkeitsmerkmal** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Bandura",
+   "titel": "Einstieg: Anja und der Lernplan",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Welche **kognitiven Fähigkeiten** die Selbstregulation braucht\n- Was **Selbstregulation**, **Selbstwirksamkeit** und **Selbstevaluation** bedeuten\n- Wie du die Begriffe an einem **Fall** anwendest"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Anja will in Mathe mindestens 9 Punkte. Sie überlegt, wie die Prüfung ablaufen wird, erstellt einen Lernplan und denkt: „Wenn ich übe, kann ich das.“ Nach der Klausur prüft sie, was gut lief."
+     "text": "Anja will die Fachabi-Prüfung bestehen. Sie legt einen Lernplan an, überlegt, wie sie in Mathe aufholt, und kontrolliert am Abend, ob sie ihr Tagesziel erreicht hat. Niemand zwingt sie dazu.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Selbstregulation** bezeichnet die Fähigkeit, sich selbst zu motivieren, sich Ziele zu setzen, Strategien zu entwerfen sowie das fortlaufende Verhalten zu bewerten und entsprechend zu ändern. Grundlage sind **symbolische Repräsentation**, **vorausschauendes Denken** und **Selbstreflexion**."
-    },
-    {
-     "typ": "text",
-     "text": "Zwei Mechanismen wirken: **Selbstwirksamkeit** (subjektive Überzeugung, anspruchsvolle Situationen zu bewältigen) und **Selbstevaluation** (Bewertung des eigenen Erlebens und Verhaltens)."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Selbstregulation = Ziele, Strategien, Bewerten. Selbstwirksamkeit = „Ich kann das.“ Selbstevaluation = „Wie gut war ich?“"
+     "typ": "frei",
+     "frage": "Was muss Anja können, damit ihr Plan funktioniert? Sammle drei Fähigkeiten.",
+     "hinweis": "3 Stichpunkte",
+     "muster": "Z. B. sich Zukünftiges vorstellen, Ziele setzen, sich selbst beurteilen und etwas ändern. Albert Bandura nennt das Selbstregulation."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Bandura",
+   "titel": "Voraussetzung: kognitive Fähigkeiten",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was ist Selbstregulation?",
-     "optionen": [
-      "Sich selbst motivieren, Ziele setzen, Strategien entwerfen, Verhalten bewerten und ändern",
-      "Ein Trieb",
-      "Eine Intelligenzstufe"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Sich selbst motivieren, Ziele setzen, Strategien entwerfen, Verhalten bewerten und ändern"
+     "typ": "text",
+     "text": "Albert Bandura betont in seiner **sozial-kognitiven Theorie** die zentrale Bedeutung kognitiver Prozesse für Erleben, Verhalten und Persönlichkeit. Drei Fähigkeiten bilden die Grundlage der Selbstregulation:"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne der Fähigkeit das Beispiel von Anja zu.",
      "paare": [
       [
-       "Anja erzählt der Freundin, wie die Klausur ablief.",
-       "symbolische Repräsentation"
+       "symbolische Repräsentation",
+       "Anja erzählt ihrer Freundin, wie die letzte Mathe-Klausur ablief."
       ],
       [
-       "Anja überlegt, wie die Prüfung nächste Woche ablaufen wird.",
-       "vorausschauendes Denken"
+       "vorausschauendes Denken",
+       "Anja überlegt, wie die Prüfung im Mai aussehen könnte."
       ],
       [
-       "„Ich will in Mathe mindestens 9 Punkte.“",
-       "Ziel setzen"
-      ],
-      [
-       "„Wenn ich übe, kann ich das.“",
-       "Kompetenzerwartung"
-      ],
-      [
-       "„Mit dem Lernplan stehen meine Chancen gut.“",
-       "Ergebniserwartung"
-      ],
-      [
-       "Anja bewertet nach der Klausur, was gut und schlecht lief.",
-       "Selbstevaluation"
+       "Selbstreflexion",
+       "Anja fragt sich: „Warum schiebe ich Lernen vor mir her?“"
       ]
      ]
     },
     {
+     "typ": "text",
+     "text": "Symbolische Repräsentation heißt: erlebte Ereignisse und Situationen vorstellen und mithilfe von Sprache darstellen. Vorausschauendes Denken heißt: zukünftige Situationen vorstellen und Vermutungen über sie anstellen. Selbstreflexion heißt: sich selbst und die eigenen Gedanken zum Gegenstand des Denkens machen."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Bandura",
+   "titel": "Was ist Selbstregulation?",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "Selbstregulation bzw. Selbstregulierung bezeichnet die Fähigkeit von Menschen, sich selbst zu motivieren, sich bestimmte Ziele zu setzen, Strategien zu entwerfen sowie das fortlaufende Verhalten zu bewerten und entsprechend zu ändern.",
+     "label": "Definition: Selbstregulation"
+    },
+    {
      "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Albert {{Bandura}} beschreibt in der {{sozial-kognitiven}} Theorie die Selbstregulation. Voraussetzungen sind {{symbolische Repräsentation}}, vorausschauendes Denken und {{Selbstreflexion}}. Zwei Mechanismen wirken: {{Selbstwirksamkeit}} und {{Selbstevaluation}}. Entscheidend ist, ob die Person {{glaubt}}, die Situation bewältigen zu können.",
+     "titel": "Ergänze die Definition.",
+     "text": "Selbstregulation bezeichnet die Fähigkeit, sich selbst zu {{motivieren}}, sich bestimmte {{Ziele}} zu setzen, {{Strategien}} zu entwerfen sowie das fortlaufende Verhalten zu {{bewerten}} und entsprechend zu ändern.",
      "woerter": [
-      "Bandura",
-      "sozial-kognitiven",
-      "symbolische Repräsentation",
-      "Selbstreflexion",
-      "Selbstwirksamkeit",
-      "Selbstevaluation",
-      "glaubt",
-      "Triebe",
-      "Es",
-      "objektive Lage"
+      "motivieren",
+      "Ziele",
+      "Strategien",
+      "bewerten",
+      "bestrafen",
+      "vergessen"
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Teilaspekte der Selbstregulation:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Teilaspekt das Beispiel zu.",
+     "paare": [
+      [
+       "Ziele setzen",
+       "„Ich will in Mathe mindestens 9 Punkte.“"
+      ],
+      [
+       "Kompetenzerwartung",
+       "„Wenn ich übe, kann ich das.“"
+      ],
+      [
+       "Ergebniserwartung",
+       "„Mit dem Plan wird es wohl klappen.“"
+      ],
+      [
+       "Strategien entwerfen",
+       "täglich 30 Minuten Aufgaben, Nachhilfe bei Brüchen"
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Die **Kompetenzerwartung** ist die Einschätzung der eigenen Fähigkeiten, das Ziel zu erreichen. Die **Ergebniserwartung** ist das Abwägen der Wahrscheinlichkeit von Erfolg oder Misserfolg."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Bandura",
+   "titel": "Selbstwirksamkeit und Selbstevaluation",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Im Rahmen der Selbstregulation arbeiten zwei Mechanismen:"
+    },
+    {
+     "typ": "merke",
+     "text": "Selbstwirksamkeit meint die subjektive Überzeugung einer Person, in der Zukunft liegende, anspruchsvolle Situationen bewältigen zu können.",
+     "label": "Definition: Selbstwirksamkeit"
+    },
+    {
+     "typ": "merke",
+     "text": "Selbstevaluation meint einen Vorgang, in dessen Verlauf ein Mensch sein eigenes Erleben und Verhalten bzw. seine eigenen Stärken und Schwächen bewertet. Dies geschieht in der Regel auf der Grundlage eigener Ziele, Bedürfnisse und Wertmaßstäbe.",
+     "label": "Definition: Selbstevaluation"
+    },
+    {
+     "typ": "mc",
+     "frage": "Wann liegt Selbstwirksamkeit vor?",
+     "optionen": [
+      "Wenn jemand überzeugt ist, anspruchsvolle künftige Situationen bewältigen zu können",
+      "Wenn jemand rückblickend sein Verhalten bewertet",
+      "Wenn jemand von anderen gelobt wird"
+     ],
+     "richtig": 0,
+     "erklaerung": "Selbstwirksamkeit ist die subjektive Überzeugung, künftige anspruchsvolle Situationen zu bewältigen. Das Bewerten des eigenen Verhaltens ist Selbstevaluation."
+    },
+    {
+     "typ": "text",
+     "text": "Dabei zählt weniger, wie eine Situation **objektiv** ist, sondern ob die Person **glaubt**, sie kontrollieren und kompetent bewältigen zu können. Menschen unterscheiden sich darin: Die Selbstregulation ist unterschiedlich stark ausgeprägt und inhaltlich verschieden, beeinflusst auch durch Modelllernen."
+    },
+    {
+     "typ": "merke",
+     "text": "Selbstregulation = sich motivieren, Ziele setzen, Strategien entwerfen, Verhalten bewerten und ändern. Dabei wirken Selbstwirksamkeit (Ich kann es schaffen) und Selbstevaluation (Wie gut war ich?). Voraussetzung sind symbolische Repräsentation, vorausschauendes Denken und Selbstreflexion.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Bandura",
+   "titel": "Anwenden: Der Fall Kai",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Kai (17) möchte den Führerschein bis zum Sommer machen. Er plant, jede Woche zwei Stunden Theorie zu lernen, und glaubt: „Wenn ich dranbleibe, schaffe ich das.“ Nach vier Wochen merkt er, dass er nur einmal gelernt hat. Er überlegt, warum, und legt feste Lernzeiten nach dem Training fest.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Textstellen den Begriff zu.",
+     "paare": [
+      [
+       "Er will den Führerschein bis zum Sommer.",
+       "Ziele setzen"
+      ],
+      [
+       "„Wenn ich dranbleibe, schaffe ich das.“",
+       "Selbstwirksamkeit (Kompetenzerwartung)"
+      ],
+      [
+       "Nach vier Wochen stellt er fest, dass er nur einmal gelernt hat.",
+       "Selbstevaluation"
+      ],
+      [
+       "Er legt feste Lernzeiten nach dem Training fest.",
+       "Strategie entwerfen, Verhalten ändern"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur Selbstregulation treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Sie umfasst Ziele setzen und Verhalten bewerten.",
+       "text": "Selbstregulation setzt Selbstreflexion voraus.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Kai fragt sich, warum er nicht gelernt hat."
       },
       {
-       "text": "Sie ist bei allen Menschen gleich stark.",
+       "text": "Für die Selbstwirksamkeit zählt nur die objektive Lage.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Es zählt, ob die Person glaubt, die Situation bewältigen zu können."
       },
       {
-       "text": "Sie wird durch Modelllernen beeinflusst.",
+       "text": "Selbstevaluation heißt, eigenes Verhalten anhand eigener Ziele zu bewerten.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Kai misst sein Lernen an seinem Plan."
       },
       {
-       "text": "Sie ist ein angeborener Trieb.",
+       "text": "Selbstregulation ist bei allen Menschen gleich stark ausgeprägt.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Selbstwirksamkeit",
-       "items": [
-        "„Ich schaffe das.“",
-        "Überzeugung, Anforderungen zu bewältigen",
-        "Wirkt vor der Handlung"
-       ]
-      },
-      {
-       "name": "Selbstevaluation",
-       "items": [
-        "„Das war gut/schlecht gelaufen.“",
-        "Bewertung der eigenen Stärken und Schwächen",
-        "Wirkt nach der Handlung"
-       ]
+       "erklaerung": "Sie ist unterschiedlich stark ausgeprägt."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Anja (17) schreibt in zwei Wochen Mathe. Sie will mindestens 9 Punkte. Sie erstellt einen Lernplan, sagt sich: „Wenn ich übe, kann ich das“ und rechnet täglich Aufgaben. Nach der Klausur schreibt sie auf, was gut und weniger gut lief. Erkläre drei Teilaspekte der Selbstregulation an Anja.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Ziel: 9 Punkte; Strategie: Lernplan, tägliche Aufgaben; Kompetenzerwartung: „Wenn ich übe, kann ich das“.",
+     "frage": "Erkläre Kais Vorgehen mit Selbstregulation, Selbstwirksamkeit und Selbstevaluation.",
+     "hinweis": "6–8 Sätze",
+     "muster": "Kai setzt sich ein Ziel und entwirft Strategien (Selbstregulation). Seine Überzeugung „Ich schaffe das, wenn ich dranbleibe“ ist Selbstwirksamkeit. Er bewertet nach vier Wochen sein Verhalten (Selbstevaluation), reflektiert den Grund und ändert sein Verhalten durch feste Lernzeiten.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Selbstregulation",
+      "Selbstwirksamkeit",
+      "Selbstevaluation"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Bandura",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Selbstregulation nach Bandura**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die kognitiven Voraussetzungen der Selbstregulation.\n- Erklären Sie Selbstregulation, Selbstwirksamkeit und Selbstevaluation.\n- Verdeutlichen Sie am Fall die Selbstregulation der Person."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Voraussetzungen sind symbolische Repräsentation, vorausschauendes Denken und Selbstreflexion."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Selbstregulation bezeichnet die Fähigkeit, sich selbst zu motivieren, Ziele zu setzen, Strategien zu entwerfen sowie das Verhalten zu bewerten und zu ändern. Selbstwirksamkeit ist die subjektive Überzeugung, anspruchsvolle künftige Situationen zu bewältigen, Selbstevaluation die Bewertung des eigenen Erlebens und Verhaltens."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 1) plant Kai zwei Lernstunden pro Woche (Ziele, Strategie) und glaubt an sein Gelingen (Selbstwirksamkeit). Er bemerkt nach vier Wochen, dass er kaum gelernt hat (Selbstevaluation), und ändert sein Verhalten."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Nenne alle drei Begriffe getrennt und belege jeden mit einer Fallstelle. Die Selbstregulation ist unterschiedlich stark ausgeprägt.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Schülerin glaubt, dass sie die Mathe-Prüfung nicht schaffen kann, und lernt kaum. Beurteile ihre Selbstregulation und gib einen Tipp.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Ihre Selbstwirksamkeit ist gering: Sie glaubt nicht, die Situation bewältigen zu können. Dadurch setzt sie sich kaum Ziele und entwirft keine Strategien, die Selbstregulation ist schwach ausgeprägt. Hilfreich sind kleine Ziele, ein Lernplan und Erfolgserlebnisse, außerdem die Selbstevaluation des Fortschritts.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Bandura",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- die kognitiven Voraussetzungen der Selbstregulation nennen\n- Selbstregulation, Selbstwirksamkeit und Selbstevaluation definieren\n- Teilaspekte der Selbstregulation unterscheiden\n- die Begriffe auf einen Fall anwenden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

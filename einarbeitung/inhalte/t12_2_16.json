@@ -2,159 +2,256 @@
  "titel": "Die Entstehung psychischer Störungen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Die Entstehung psychischer Störungen** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: Tamara spielt die Starke",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Warum **Inkongruenz** der Ausgangspunkt psychischer Störungen ist\n- Welche **Bausteine** zusammenkommen müssen\n- Was ein **Symptom** nach Rogers bedeutet"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Tamara sieht sich als vernünftig und stark. Ihr Erleben sagt: „Ich bin erschöpft.“ Als sich die Belastung zuspitzt, äußert sich der Konflikt in depressiven Verstimmungen."
+     "text": "Tamara spielt nach außen die Starke. Innen fühlt sie sich leer, kraftlos und wertlos. Jahrelang hat sie die Rolle der Vernünftigen gespielt und ihre eigenen Gefühle nicht wichtig genommen.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Ausgangspunkt psychischer Störungen ist die **Inkongruenz**. Ein **starres Selbstkonzept** nimmt Erfahrungen nicht auf."
-    },
-    {
-     "typ": "text",
-     "text": "Eine psychische Störung entsteht im Zusammenspiel von bestehender **Inkongruenz**, einem aktuellen **Lebensereignis** und einem **starren Selbstkonzept**. Der **innere Konflikt** äußert sich in einem **Symptom**, einem Bewältigungsversuch der Konfliktspannung."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Inkongruenz + starres Selbstkonzept + Lebensereignis → Konflikt → Symptom."
+     "typ": "frei",
+     "frage": "Warum reicht es nicht, Tamara einfach zu sagen: „Reiß dich zusammen“? Formuliere eine Vermutung.",
+     "hinweis": "2–4 Sätze",
+     "muster": "Hinter dem Verhalten steckt ein innerer Konflikt. Wer nur das Symptom wegnehmen will, übersieht die Ursache."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausgangspunkt: Inkongruenz",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "Ausgangspunkt psychischer Störungen ist nach Rogers die **Inkongruenz**. Aus der Unvereinbarkeit von organismischem Erleben und Selbstkonzept ergeben sich innerpsychische Spannungen, die als quälend erlebt werden. Der Mensch versucht, sie zu beseitigen, indem er seine Aktualisierungstendenzen nicht mehr wahrnimmt. Dann ist eine positive Weiterentwicklung nicht mehr möglich: Die **Selbstentfaltung stagniert**."
+    },
+    {
      "typ": "mc",
-     "frage": "Was ist der Ausgangspunkt psychischer Störungen nach Rogers?",
+     "frage": "Was geschieht, wenn Aktualisierungstendenzen nicht mehr wahrgenommen werden?",
      "optionen": [
-      "Inkongruenz",
-      "Triebstau",
-      "Vererbung"
+      "Die Selbstentfaltung stagniert",
+      "Die Person entwickelt sich besonders schnell",
+      "Die Inkongruenz verschwindet dauerhaft"
      ],
      "richtig": 0,
-     "erklaerung": "Richtig: Inkongruenz"
+     "erklaerung": "Ohne Wahrnehmung der Aktualisierungstendenzen ist eine positive Weiterentwicklung nicht möglich."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Wann wird es zur Störung?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Zu psychischen Störungen kommt es, wenn aufgrund von Erfahrungen die **Ausblendung der eigenen Aktualisierung nicht mehr aufrechterhalten** werden kann und das Selbstkonzept erschüttert wird. Dieses Erleben der drohenden Erschütterung geht mit **Angst** einher. Über ein **Symptom** lässt sich der Konflikt bewältigen: Das Nichtwahrnehmen der Inkongruenz gelingt, das Selbstkonzept ist geschützt, um den Preis des Leidens."
+    },
+    {
+     "typ": "merke",
+     "text": "Eine psychische Störung entsteht im Sinne der personenzentrierten Theorie in einem Zusammenspiel von bestehenden Inkongruenzen, einem aktuellen Lebensereignis und einem starren Selbstkonzept, was zu einem inneren Konflikt führt, welcher sich in einem Symptom äußert.",
+     "label": "Merksatz"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Baustein die Bedeutung zu.",
      "paare": [
       [
-       "Ein Sohn will selbstständig werden, bleibt aber „der brave Junge“.",
-       "bestehende Inkongruenz"
+       "bestehende Inkongruenz",
+       "Selbstkonzept und Erleben stimmen nicht überein."
       ],
       [
-       "„Ich darf keine Schwäche zeigen.“",
-       "starres Selbstkonzept"
+       "starres Selbstkonzept",
+       "Erfahrungen werden nicht integriert."
       ],
       [
-       "Der Sohn zieht für das Studium aus.",
-       "aktuelles Lebensereignis"
+       "aktuelles Lebensereignis",
+       "Ein Ereignis trifft auf die Inkongruenz."
       ],
       [
-       "Er bekommt Panikattacken.",
-       "Symptom"
-      ],
-      [
-       "Tamara fühlt sich erschöpft, will aber „die Starke“ sein.",
-       "innerer Konflikt"
-      ],
-      [
-       "Das Symptom erleichtert vorübergehend die Spannung.",
-       "Bewältigungsversuch"
+       "innerer Konflikt und Symptom",
+       "Die Spannung zeigt sich körperlich oder seelisch, zum Beispiel als massive Ängste."
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Eine psychische Störung entsteht im Zusammenspiel von bestehender {{Inkongruenz}}, einem aktuellen {{Lebensereignis}} und einem {{starren}} Selbstkonzept. Es kommt zu einem inneren {{Konflikt}}, der sich in einem {{Symptom}} äußert. Das Symptom ist ein {{Bewältigungsversuch}}.",
-     "woerter": [
-      "Inkongruenz",
-      "Lebensereignis",
-      "starren",
-      "Konflikt",
-      "Symptom",
-      "Bewältigungsversuch",
-      "Trieb",
-      "Vererbung",
-      "Zufall"
+     "typ": "situation",
+     "text": "**Sohn und Studium:** Selbstkonzept: Bedürfnis nach Sicherheit und Geborgenheit, „Ich bleibe der Junge, der zu Hause bleibt.“ Organismus: Streben nach Selbstständigkeit. Lebensereignis: Auszug wegen des Studiums an einem anderen Ort. Folge: innerer Konflikt, der sich in massiven Ängsten äußert.",
+     "label": "Beispiel"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Tamara und die Depression",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Tamara sieht sich als vernünftig und stark. Ihr Erleben sagt: „Ich bin erschöpft, ich hasse meine Eltern manchmal.“ Ihr Ideal-Selbst („die Starke“) und ihr Real-Selbst („Versagerin, weniger wert“) klaffen auseinander. Als die Belastung nach der Trennung ihrer Eltern zunimmt, äußert sich der Konflikt in depressiven Verstimmungen.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Textstellen die Bausteine zu.",
+     "paare": [
+      [
+       "„Ich bin erschöpft, ich hasse meine Eltern manchmal.“ ↔ „Ich bin vernünftig und stark.“",
+       "Inkongruenz zwischen Erleben und Selbstkonzept"
+      ],
+      [
+       "Das Selbstbild wird trotz Belastung beibehalten.",
+       "starres Selbstkonzept"
+      ],
+      [
+       "Die Belastung durch die Trennung der Eltern",
+       "aktuelles Lebensereignis"
+      ],
+      [
+       "depressive Verstimmungen",
+       "Symptom des inneren Konflikts"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur Entstehung von Störungen treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Inkongruenz ist der Ausgangspunkt.",
+       "text": "Ein Symptom ist ein Bewältigungsversuch der Konfliktspannung.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Das Selbstkonzept wird geschützt, um den Preis des Leidens."
       },
       {
-       "text": "Ein Lebensereignis ist unwichtig.",
+       "text": "Eine Störung entsteht allein durch ein aktuelles Lebensereignis.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Es müssen Inkongruenz und starres Selbstkonzept hinzukommen."
       },
       {
-       "text": "Ein starres Selbstkonzept begünstigt die Störung.",
+       "text": "Die drohende Erschütterung des Selbstkonzepts geht mit Angst einher.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Das ist der Auslöser für die Symptombildung."
       },
       {
-       "text": "Das Symptom ist ein Bewältigungsversuch.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Inkongruenz",
-       "items": [
-        "Erleben und Selbstbild passen nicht",
-        "Streben nach Selbstständigkeit vs. „braver Junge“",
-        "Ideal-Selbst und Real-Selbst klaffen auseinander"
-       ]
-      },
-      {
-       "name": "starres Selbstkonzept",
-       "items": [
-        "Erfahrungen werden nicht integriert",
-        "„Ich bleibe der Junge, der alles richtig macht.“",
-        "Abwehr"
-       ]
-      },
-      {
-       "name": "Symptom",
-       "items": [
-        "Panikattacken",
-        "depressive Verstimmung",
-        "Magenschmerzen ohne Befund"
-       ]
+       "text": "Wer das Symptom entfernt, hat damit die Ursache gelöst.",
+       "richtig": false,
+       "erklaerung": "Wer ein Symptom nur wegnehmen will, übersieht die Ursache."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Jonas (19) hat gelernt: „Ich bleibe der brave Junge, der bei den Eltern bleibt.“ Gleichzeitig will er selbstständig werden. Als er einen Studienplatz in einer anderen Stadt bekommt, bekommt er starke Magenschmerzen ohne körperliche Ursache. Ordne die Bausteine zu: Inkongruenz, starres Selbstkonzept, Lebensereignis, Symptom.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Inkongruenz: Sicherheit vs. Selbstständigkeit; starres Selbstkonzept: „Ich bleibe der brave Junge“; Lebensereignis: Studienplatz; Symptom: Magenschmerzen.",
+     "frage": "Erkläre Tamaras Depression mit allen Bausteinen und nenne eine hilfreiche pädagogische oder beraterische Haltung.",
+     "hinweis": "6–8 Sätze",
+     "muster": "Bestehende Inkongruenz: Erleben (erschöpft, Wut) und Selbstkonzept (stark) passen nicht zusammen. Starres Selbstkonzept: Sie integriert die Gefühle nicht. Lebensereignis: Trennung der Eltern. Innerer Konflikt, der sich in depressiven Verstimmungen (Symptom) zeigt. Hilfreich: den Konflikt verstehbar machen und neue Erfahrungen anbieten, in denen sie angenommen wird, zum Beispiel ein wertschätzendes Gespräch.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Bausteine",
+      "Symptom",
+      "Hilfe"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Entstehung psychischer Störungen**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Bausteine, aus denen eine psychische Störung entsteht.\n- Erklären Sie die Entstehung einer psychischen Störung nach Rogers.\n- Verdeutlichen Sie die Entstehung am Fall."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Bausteine sind bestehende Inkongruenz, starres Selbstkonzept, aktuelles Lebensereignis, innerer Konflikt und Symptom."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Eine psychische Störung entsteht im Zusammenspiel von bestehenden Inkongruenzen, einem aktuellen Lebensereignis und einem starren Selbstkonzept, was zu einem inneren Konflikt führt, der sich in einem Symptom äußert. Das Symptom ist ein Bewältigungsversuch der Konfliktspannung."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) klaffen Tamaras Erleben („erschöpft“) und Selbstkonzept („die Starke“) auseinander. Mit der Belastung (Z. 4) spitzt sich der Konflikt zu und zeigt sich in depressiven Verstimmungen."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Alle Bausteine einzeln mit Fallbeleg nennen. Das Symptom ist Bewältigungsversuch, nicht Ursache.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Schüler mit dem Selbstbild „Ich bin immer stark“ bekommt vor dem Abitur Panikattacken. Erkläre mit Rogers.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Inkongruenz: Er spürt Überforderung, sein Selbstkonzept lässt sie nicht zu. Das Selbstkonzept ist starr. Die Abiturphase ist das aktuelle Lebensereignis. Es entsteht ein innerer Konflikt, der sich als Symptom (Panikattacken) äußert. Hilfreich ist, den Konflikt verstehbar zu machen und Annahme zu erfahren.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Inkongruenz als Ausgangspunkt benennen\n- die Bausteine einer Störung nennen\n- das Symptom als Bewältigungsversuch erklären\n- das Modell auf einen Fall anwenden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

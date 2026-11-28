@@ -2,154 +2,340 @@
  "titel": "Kritische Würdigung der personenzentrierten Theorie: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Kritische Würdigung der personenzentrierten Theorie** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: Was überzeugt, wo bleiben Fragen?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Welche **Stärken** die Theorie hat\n- Welche **Schwächen** Forscher bemängeln\n- Wie du eine **kritische Würdigung** aufbaust"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Die personenzentrierte Theorie erlebte ihren Höhepunkt in den 1980er-Jahren. Ihre Anhänger sagen: „Endlich ein positives Menschenbild.“ Kritiker sagen: „Nicht genug empirisch belegt.“"
+     "text": "Eine Theorie kann hilfreich und trotzdem angreifbar sein. Rogers’ Ideen prägen bis heute Beratungsgespräche und Erziehung, doch Forscher bemängeln, dass vieles nicht überprüfbar ist.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Die Theorie wendet sich gegen die **mechanistische** Sicht von Psychoanalyse und Behaviorismus. Rogers entwickelte zuerst eine **Therapiemethode**, später die Theorie."
-    },
-    {
-     "typ": "text",
-     "text": "**Stärken:** positives Menschenbild, Bedeutung für Erziehung, Beratung/Therapie, Ganzheit. **Schwächen:** begrenzter Erklärungswert, nicht erschöpfend wissenschaftlich fundiert, unscharfe Begriffe, Umwelt vernachlässigt. Eine kritische Würdigung endet mit einem **abwägenden Fazit**."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Würdigung: nennen – erklären – verdeutlichen, dann abwägendes Fazit."
+     "typ": "frei",
+     "frage": "Was hältst du persönlich für überzeugend an Rogers’ Ideen, was für fragwürdig? Nenne je einen Punkt.",
+     "hinweis": "2–4 Sätze",
+     "muster": "Individuelle Antwort. Eine kritische Würdigung wägt Stärken und Schwächen mit Begründung gegeneinander ab."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Hintergrund",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Wogegen wendet sich die personenzentrierte Theorie?",
-     "optionen": [
-      "Gegen mechanistische Vorstellungen von Psychoanalyse und Behaviorismus",
-      "Gegen Therapie",
-      "Gegen die Erziehung"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Gegen mechanistische Vorstellungen von Psychoanalyse und Behaviorismus"
-    },
+     "typ": "text",
+     "text": "Die personenzentrierte Theorie erlebte ihren Höhepunkt in den 1980er-Jahren. Sie wendet sich gegen die **Psychoanalyse** und den **Behaviorismus**, die eine eher mechanistische Vorstellung vom Verhalten haben. Rogers entwickelte zunächst keine Theorie, sondern eine **Therapiemethode**; erst daraus ergab sich eine Persönlichkeitstheorie."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Stärken der Theorie",
+   "bloecke": [
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne der Stärke die Begründung zu.",
      "paare": [
       [
-       "Der Mensch gestaltet aktiv sein Leben.",
-       "Stärke: positives Menschenbild"
+       "äußerst positives Menschenbild",
+       "Alternative zum Menschen als „Marionette der Umwelt“ (Behaviorismus) und als triebgesteuertes Wesen (Psychoanalyse); der Mensch gestaltet aktiv und steuert sich selbst"
       ],
       [
-       "Haltungen sind in Familie, Partnerschaft und Beruf anwendbar.",
-       "Stärke: Bedeutung für den Alltag"
+       "große Bedeutung für Erziehung und sozialen Alltag",
+       "Akzeptieren von Gefühlen in Familie, Partnerschaft und Abhängigkeitsbeziehungen; Haltungen wie Wertschätzung, Verstehen, Echtheit"
       ],
       [
-       "Wahrnehmung, Denken und Sprache werden kaum erfasst.",
-       "Schwäche: begrenzter Erklärungswert"
+       "große Bedeutung in Beratung und Therapie",
+       "Beratungsgespräche aller Art (Erziehungsberatung, Telefonseelsorge) folgen Rogers’ Grundsätzen oder werden davon beeinflusst; Anstoß für die Therapieforschung"
       ],
       [
-       "Die „gute Natur“ des Menschen ist nicht belegt.",
-       "Schwäche: nicht erschöpfend fundiert"
+       "Mensch wird als Ganzheit angenommen",
+       "Rogers zerlegt den Menschen nicht in Elemente; Erleben und Verhalten sind ziel- und sinnorientiert"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Schwächen der Theorie",
+   "bloecke": [
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne der Schwäche die Begründung zu.",
+     "paare": [
+      [
+       "nur begrenzter Erklärungswert",
+       "beschränkt auf emotionale und motivationale Prozesse; Wahrnehmung, Denken, Sprache kaum erfasst; nicht jede seelische Fehlentwicklung geht auf Inkongruenz zurück"
       ],
       [
-       "Begriffe wie Aktualisierungstendenz sind schwer messbar.",
-       "Schwäche: unscharfe Begriffe"
+       "nicht erschöpfend wissenschaftlich fundiert",
+       "„gute Natur“ und Aktualisierungstendenz sind nicht beweisbar („Glaubenssache“); Konstrukte schwer messbar; zu wenig objektive Messung"
       ],
       [
-       "Gesellschaftliche Einflüsse werden kaum beachtet.",
-       "Schwäche: Umwelt vernachlässigt"
+       "Begriffe unscharf und zum Teil mehrdeutig",
+       "Selbst, Selbstkonzept, Erfahrung, Kongruenz werden uneinheitlich verwendet; leicht missverstanden, schwer für Forschung zu nutzen"
+      ],
+      [
+       "Vernachlässigung von Umwelt und gesellschaftlichen Prozessen",
+       "Der Einzelne wird für seine Lebensgeschichte voll verantwortlich gemacht; der Mensch ist aber ein primär soziales Wesen"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Die kritische Würdigung nennt {{Stärken}} und {{Schwächen}}. Stärke ist das positive {{Menschenbild}} und die Bedeutung für {{Erziehung}} und Beratung. Schwächen sind der begrenzte {{Erklärungswert}} und die nicht erschöpfende wissenschaftliche {{Fundierung}}. Zum Schluss steht ein abwägendes {{Fazit}}.",
-     "woerter": [
-      "Stärken",
-      "Schwächen",
-      "Menschenbild",
-      "Erziehung",
-      "Erklärungswert",
-      "Fundierung",
-      "Fazit",
-      "Trieb",
-      "Strafe",
-      "Test"
-     ]
-    },
-    {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zu den Stärken treffen zu?",
-     "aussagen": [
-      {
-       "text": "Das Menschenbild ist eine Alternative zu „Marionette“ und „Triebwesen“.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Die Theorie ist vollständig empirisch bewiesen.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Sie hat große Bedeutung für Erziehung und Beratung.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Sie erklärt Wahrnehmung und Denken umfassend.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
-    },
-    {
      "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
+     "titel": "Stärke oder Schwäche?",
      "kategorien": [
       {
        "name": "Stärke",
        "items": [
-        "positives Menschenbild",
-        "Bedeutung für Erziehung und Beratung",
-        "ganzheitliche Sicht",
-        "anwendbar in vielen Bereichen"
+        "Alternative zu Marionette der Umwelt und Triebwesen",
+        "Grundlage vieler Beratungsgespräche",
+        "Der Mensch wird als Ganzes gesehen"
        ]
       },
       {
        "name": "Schwäche",
        "items": [
-        "begrenzter Erklärungswert",
-        "nicht erschöpfend wissenschaftlich fundiert",
-        "unscharfe Begriffe",
-        "Umwelt und Gesellschaft vernachlässigt"
+        "Aktualisierungstendenz ist nicht beweisbar",
+        "Wahrnehmung, Denken und Sprache werden kaum erfasst",
+        "Gesellschaftliche Einflüsse werden vernachlässigt"
        ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "So schreibst du eine kritische Würdigung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Gehe wie beim Hauptteil im Fachaufsatz vor:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "eine Stärke oder Schwäche benennen"
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "die Begründung angeben"
+      },
+      {
+       "label": "Verdeutlichen",
+       "farbe": "gruen",
+       "text": "ein Beispiel ergänzen"
+      },
+      {
+       "label": "Fazit",
+       "farbe": "gelb",
+       "text": "abwägen: Die Theorie ist ein wertvoller Impuls für Haltung und Gesprächsführung, erklärt aber nicht alles und ist wissenschaftlich begrenzt überprüft."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen",
+       "farbe": "gruen"
+      },
+      {
+       "name": "Fazit",
+       "farbe": "gelb"
+      }
+     ]
+    },
+    {
+     "typ": "situation",
+     "text": "**Beispiel:** Eine Schwäche ist die unscharfe Begriffsverwendung. Selbst, Selbstkonzept und Kongruenz werden uneinheitlich verwendet. Dadurch ist die Theorie schwer für die Forschung zu nutzen: Zwei Studien können mit „Selbstkonzept“ unterschiedliche Dinge messen.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "merke",
+     "text": "Stärken: positives Menschenbild, Bedeutung für Erziehung, Beratung/Therapie, Ganzheit. Schwächen: begrenzter Erklärungswert, nicht erschöpfend wissenschaftlich fundiert, unscharfe Begriffe, Vernachlässigung von Umwelt und Gesellschaft.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Eine Würdigung bauen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "In einer Beratungsstelle arbeitet Frau Keller nach Rogers. Eine Mutter berichtet, ihr Sohn sei sehr ängstlich. Frau Keller hört aufmerksam zu, zeigt Verständnis und fragt nach den Gefühlen der Mutter. Eine Kollegin meint: „Das ist nett, aber die Familie lebt in einer schwierigen Wohnsituation. Das ändert sich dadurch nicht.“",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Frau Keller hört zu und zeigt Verständnis.",
+       "Stärke: Bedeutung für Beratung (Wertschätzung, Verstehen)"
+      ],
+      [
+       "Die Kollegin verweist auf die Wohnsituation.",
+       "Schwäche: Vernachlässigung von Umwelt und gesellschaftlichen Prozessen"
+      ],
+      [
+       "Ängstlichkeit des Sohnes wird mit Inkongruenz erklärt.",
+       "Schwäche: nicht jede Entwicklung geht auf Inkongruenz zurück"
+      ]
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Rogers entwickelte zuerst eine Therapiemethode, dann die Theorie.",
+       "richtig": true,
+       "erklaerung": "Daraus ergab sich die Persönlichkeitstheorie."
+      },
+      {
+       "text": "Die Aktualisierungstendenz ist wissenschaftlich bewiesen.",
+       "richtig": false,
+       "erklaerung": "Sie ist nicht beweisbar."
+      },
+      {
+       "text": "Eine kritische Würdigung endet mit einem abwägenden Fazit.",
+       "richtig": true,
+       "erklaerung": "Stärken und Schwächen werden gegeneinander abgewogen."
+      },
+      {
+       "text": "Die Theorie erklärt Wahrnehmung, Denken und Sprache umfassend.",
+       "richtig": false,
+       "erklaerung": "Sie beschränkt sich auf emotionale und motivationale Prozesse."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "In einer Fortbildung für Erzieherinnen stellt eine Referentin Rogers’ Theorie vor. Eine Teilnehmerin sagt: „Das hilft mir im Alltag, weil es zeigt, wie ich Kindern begegnen soll.“ Eine andere meint: „Aber wie soll man die Aktualisierungstendenz messen?“ Erkläre die Stärke, die die erste Teilnehmerin nennt.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Bedeutung für Erziehung: Haltungen (Wertschätzung, Verstehen, Echtheit) lassen sich im Alltag anwenden.",
+     "frage": "Schreibe eine kurze kritische Würdigung (eine Stärke und eine Schwäche mit Begründung und Fazit) am Fall von Frau Keller.",
+     "hinweis": "6–8 Sätze",
+     "muster": "Stärke: Die Theorie hat große Bedeutung für Beratung. Frau Keller zeigt Wertschätzung und Verstehen, wodurch sich die Mutter angenommen fühlen kann. Schwäche: Sie vernachlässigt Umwelt und gesellschaftliche Prozesse. Die Wohnsituation der Familie lässt sich durch Gespräch allein nicht ändern. Fazit: Die Theorie ist ein wertvoller Impuls für Haltung und Gesprächsführung, erklärt aber nicht alles.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Stärke",
+      "Schwäche",
+      "Fazit"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die kritische Würdigung der personenzentrierten Theorie**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie Stärken und Schwächen der personenzentrierten Theorie.\n- Erklären Sie diese mit Begründungen.\n- Würdigen Sie die Theorie am Fall kritisch."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Stärken sind das positive Menschenbild und die Bedeutung für Erziehung und Beratung, Schwächen sind der begrenzte Erklärungswert und die unscharfen, schwer messbaren Begriffe."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Die Aktualisierungstendenz ist nicht beweisbar und Konstrukte sind schwer messbar. Gesellschaftliche Einflüsse werden vernachlässigt. Stärken: große Bedeutung für Erziehung und Beratung durch Haltungen wie Wertschätzung, Verstehen, Echtheit."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) zeigt Frau Keller Verständnis (Stärke). Die Kollegin verweist auf die Wohnsituation (Z. 4): Umwelteinflüsse werden vernachlässigt (Schwäche)."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Nennen, erklären, verdeutlichen und am Ende ein abwägendes Fazit.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Würdige die personenzentrierte Theorie in Bezug auf Erziehung.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Stärke: Haltungen wie Wertschätzung, Verstehen und Echtheit fördern Selbstachtung und Kongruenz. Schwäche: Aktualisierungstendenz und „gute Natur“ sind nicht beweisbar, gesellschaftliche Einflüsse werden vernachlässigt. Fazit: Die Theorie ist ein wertvoller Impuls für die Haltung der Fachkraft, erklärt aber nicht alles.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Stärken und Schwächen der Theorie nennen und begründen\n- eine kritische Würdigung im Dreischritt aufbauen\n- mit einem abwägenden Fazit schließen\n- die Würdigung auf einen Fall beziehen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

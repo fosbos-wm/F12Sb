@@ -2,153 +2,283 @@
  "titel": "Das Selbstkonzept: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Das Selbstkonzept** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: Das Bild, das ich von mir habe",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie das **Selbstkonzept** entsteht und was es ausmacht\n- Was **Real-Selbst** und **Ideal-Selbst** bedeuten\n- Was eine **Diskrepanz** zwischen beiden bewirkt"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Wie würdest du dich selbst beschreiben: mutig oder furchtsam, still oder gesprächig, gewissenhaft oder nachlässig? Und woher weißt du das?"
+     "text": "Wie würdest du dich selbst beschreiben: mutig oder furchtsam, still oder gesprächig, gewissenhaft oder nachlässig? Und woher weißt du das eigentlich?",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Das **Selbstkonzept** ist die Gesamtheit aller Wahrnehmungen, Urteilsbildungen und Bewertungen über sich selbst. Es ist durch **Erfahrungen** gebildet, im Allgemeinen **bewusst**, relativ **zeitstabil** und **situationsübergreifend**, aber veränderbar."
-    },
-    {
-     "typ": "text",
-     "text": "Es besteht aus dem **Real-Selbst** (was ich bin) und dem **Ideal-Selbst** (was ich sein möchte). Ein geringer Abstand (**Diskrepanz**) führt zu Ausgeglichenheit, ein großer zu Spannung."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Selbstkonzept = Real-Selbst + Ideal-Selbst. Kleine Diskrepanz = ausgeglichen, große = Spannung."
+     "typ": "frei",
+     "frage": "Beschreibe dich mit drei Eigenschaften und sage, woher du sie kennst.",
+     "hinweis": "3 Sätze",
+     "muster": "Individuelle Antwort. Diese Selbstbeschreibung nennt Rogers das Selbstkonzept: Es entsteht aus Erfahrungen."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Wie entsteht ein Selbstkonzept?",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was ist das Selbstkonzept?",
-     "optionen": [
-      "Gesamtheit aller Wahrnehmungen, Urteilsbildungen und Bewertungen über sich selbst",
-      "Ein Teil des Es",
-      "Die Summe aller Noten"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Gesamtheit aller Wahrnehmungen, Urteilsbildungen und Bewertungen über sich selbst"
+     "typ": "text",
+     "text": "Rogers sieht den Menschen als bewusst handelndes Wesen, das von seinen Erfahrungen geleitet wird. Alle Erfahrungen verdichten sich zu einem **phänomenalen Feld**: Es ist das individuelle Bezugssystem eines Menschen, seine einzigartige Realität, die kein anderer ganz verstehen kann. Viele dieser Erfahrungen betreffen die eigene Person. Sie verdichten sich zu einer Gesamtheit von Sichtweisen auf sich selbst."
+    },
+    {
+     "typ": "merke",
+     "text": "Das Selbstkonzept ist die Gesamtheit aller Wahrnehmungen, Urteilsbildungen und Bewertungen über sich selbst.",
+     "label": "Definition: Selbstkonzept"
+    },
+    {
+     "typ": "text",
+     "text": "- Es ist durch **Erfahrungen** gebildet.\n- Es ist im Allgemeinen **bewusst**.\n- Es ist **relativ zeitstabil und situationsübergreifend**, aber nicht unveränderbar. Es ist eine Persönlichkeitsstruktur.\n- Rogers versteht das Selbst **nicht wie Freud als innere Instanz**, sondern als Objekt psychischer Prozesse wie Denken, Erinnern und Wahrnehmen."
+    },
+    {
+     "typ": "situation",
+     "text": "Hat eine Person mehrfach erlebt, dass es ihr leicht fällt, mit anderen in Kontakt zu treten, sieht sie sich bald als aufgeschlossen und kontaktfreudig. Sie geht auf andere zu, interessiert sich für deren Anliegen und plant gemeinsame Unternehmungen.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition.",
+     "text": "Das Selbstkonzept ist die {{Gesamtheit}} aller Wahrnehmungen, {{Urteilsbildungen}} und Bewertungen über {{sich selbst}}.",
+     "woerter": [
+      "Gesamtheit",
+      "Urteilsbildungen",
+      "sich selbst",
+      "andere",
+      "Teilmenge"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Real-Selbst und Ideal-Selbst",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Selbstkonzept besteht aus **zwei Teilen**:"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Teil die Bedeutung zu.",
      "paare": [
       [
-       "„Ich bin eher still und lerne gründlich.“",
-       "Real-Selbst"
+       "Real-Selbst (Selbstbild)",
+       "Das tatsächliche Bild einer Person über das, was sie ist und was sie kann."
       ],
       [
-       "„Ich möchte mutig sein.“",
-       "Ideal-Selbst"
-      ],
-      [
-       "„Ich muss immer Klassenbeste sein, damit meine Eltern stolz sind.“",
-       "Ideal-Selbst mit verinnerlichten Bewertungen"
-      ],
-      [
-       "Die Person erlebt sich als entspannt und ausgeglichen.",
-       "geringe Diskrepanz"
-      ],
-      [
-       "„Ich tauge zu nichts“ und „Ich müsste perfekt sein“",
-       "große Diskrepanz"
-      ],
-      [
-       "Die Person erlebt mehrfach, dass Kontakt ihr leichtfällt, und sieht sich bald als kontaktfreudig.",
-       "Bildung des Selbstkonzepts"
+       "Ideal-Selbst (Selbstideal)",
+       "Das Bild einer Person über das, was sie gern sein möchte, und wie andere sie haben möchten. Es enthält verinnerlichte Bewertungen anderer."
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Das {{Selbstkonzept}} ist die Gesamtheit aller {{Wahrnehmungen}}, Urteilsbildungen und {{Bewertungen}} über sich selbst. Es besteht aus dem {{Real-Selbst}} und dem {{Ideal-Selbst}}. Ist der Abstand, die {{Diskrepanz}}, gering, fühlt sich die Person {{ausgeglichen}}. Das Selbstkonzept ist relativ {{zeitstabil}}, aber nicht unveränderbar.",
-     "woerter": [
-      "Selbstkonzept",
-      "Wahrnehmungen",
-      "Bewertungen",
-      "Real-Selbst",
-      "Ideal-Selbst",
-      "Diskrepanz",
-      "ausgeglichen",
-      "zeitstabil",
-      "Es",
-      "Unbewusstes",
-      "Über-Ich"
-     ]
-    },
-    {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zum Selbstkonzept treffen zu?",
-     "aussagen": [
-      {
-       "text": "Es ist durch Erfahrungen gebildet.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Es ist unveränderbar.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Es ist im Allgemeinen bewusst.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Rogers sieht das Selbst als innere Instanz wie Freud.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
-    },
-    {
      "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
+     "titel": "Real-Selbst oder Ideal-Selbst?",
      "kategorien": [
       {
        "name": "Real-Selbst",
        "items": [
-        "„Ich bin ziemlich schüchtern.“",
-        "„Ich bin gut in Mathe.“",
-        "„Ich lerne gründlich.“"
+        "„Ich bin eher still und lerne gründlich.“",
+        "„Ich kann gut zeichnen.“"
        ]
       },
       {
        "name": "Ideal-Selbst",
        "items": [
-        "„Ich möchte selbstbewusst sein.“",
-        "„Ich müsste Everybody’s Darling sein.“",
-        "„Ich will perfekt aussehen.“"
+        "„Ich möchte mutig sein.“",
+        "„Ich muss in der Schule gute Leistungen bringen.“"
        ]
       }
      ]
     },
     {
-     "typ": "frei",
-     "frage": "Emre (17) sieht sich als „Chaot“, der nie rechtzeitig fertig wird. Er möchte aber „der Ordentliche“ sein, den die Eltern und die Lehrkraft schätzen. Vor Prüfungen ist er nervös und schläft schlecht. Nenne Emres Real-Selbst und sein Ideal-Selbst.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Real-Selbst: „Ich bin ein Chaot“; Ideal-Selbst: „der Ordentliche“.",
-     "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+     "typ": "text",
+     "text": "Menschen versuchen, den Abstand (die **Diskrepanz**) zwischen Real- und Ideal-Selbst gering zu halten. Sind beide weitgehend stimmig, erlebt die Person sich als **entspannt und ausgeglichen** und entwickelt sich seelisch gesund. Klaffen sie zu weit auseinander, zeigt sich das in **inneren Spannungen, Unruhe und Unausgeglichenheit**."
+    },
+    {
+     "typ": "situation",
+     "text": "**Depression nach Rogers:** Die personenzentrierte Theorie erklärt eine Depression unter anderem aus der Diskrepanz zwischen einem „negativen“ Real-Selbst („Ich tauge zu nichts“) und einem überhöhten, meist unrealistischen Ideal-Selbst.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "merke",
+     "text": "Selbstkonzept = Gesamtheit aller Wahrnehmungen, Urteilsbildungen und Bewertungen über sich selbst; erfahrungsbedingt, bewusst, relativ stabil. Es besteht aus Real-Selbst (was ich bin) und Ideal-Selbst (was ich sein möchte).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Jonas und die Eins",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Jonas (17) schreibt meist Noten um die Drei. Er sagt von sich: „Ich bin eben nur Durchschnitt.“ Seine Eltern erwarten aber eine Eins vor dem Fachabitur. Jonas ist seit Wochen unruhig, schläft schlecht und schaut kaum noch Freunde.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Aussagen den Teil des Selbstkonzepts zu.",
+     "paare": [
+      [
+       "„Ich bin eben nur Durchschnitt.“",
+       "Real-Selbst"
+      ],
+      [
+       "Die Eltern erwarten eine Eins.",
+       "Ideal-Selbst (verinnerlichte Erwartung anderer)"
+      ],
+      [
+       "Unruhe und Schlafprobleme",
+       "Folge der Diskrepanz zwischen Real- und Ideal-Selbst"
+      ]
      ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Das Ideal-Selbst enthält verinnerlichte Bewertungen anderer.",
+       "richtig": true,
+       "erklaerung": "Zum Beispiel Erwartungen der Eltern."
+      },
+      {
+       "text": "Das Selbstkonzept ist unveränderbar.",
+       "richtig": false,
+       "erklaerung": "Es ist relativ zeitstabil, aber nicht unveränderbar."
+      },
+      {
+       "text": "Eine große Diskrepanz zeigt sich in inneren Spannungen und Unruhe.",
+       "richtig": true,
+       "erklaerung": "Das erlebt Jonas."
+      },
+      {
+       "text": "Rogers versteht das Selbst als innere Instanz wie Freud.",
+       "richtig": false,
+       "erklaerung": "Er versteht es als Objekt psychischer Prozesse."
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Erkläre Jonas’ Unruhe mit Real-Selbst, Ideal-Selbst und Diskrepanz.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Jonas’ Real-Selbst lautet „Ich bin nur Durchschnitt“. Sein Ideal-Selbst enthält die verinnerlichte Erwartung der Eltern, eine Eins zu schaffen. Der Abstand (Diskrepanz) zwischen beiden ist groß. Das zeigt sich in inneren Spannungen, Unruhe und Schlafproblemen. Wären beide Teile stimmiger, wäre Jonas ausgeglichener.",
+     "kriterien": [
+      "Real-Selbst",
+      "Ideal-Selbst",
+      "Diskrepanz erklärt"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **das Selbstkonzept**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die beiden Teile des Selbstkonzepts.\n- Erklären Sie den Begriff Selbstkonzept und die Bedeutung der Diskrepanz.\n- Verdeutlichen Sie am Fall Real-Selbst und Ideal-Selbst."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Das Selbstkonzept besteht aus dem Real-Selbst und dem Ideal-Selbst."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Das Selbstkonzept ist die Gesamtheit aller Wahrnehmungen, Urteilsbildungen und Bewertungen über sich selbst. Ist die Diskrepanz zwischen Real- und Ideal-Selbst groß, zeigt sie sich in inneren Spannungen, Unruhe und Unausgeglichenheit."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) sagt Jonas „Ich bin eben nur Durchschnitt“: Real-Selbst. Die Eltern erwarten eine Eins: Ideal-Selbst. Die Diskrepanz zeigt sich in Unruhe."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Ordne jede Textstelle klar zu (Real oder Ideal) und erkläre die Wirkung der Diskrepanz.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Lea sieht sich als schüchtern („Ich bin schüchtern“), möchte aber unbedingt selbstbewusst auftreten. Erkläre ihre Situation mit Rogers.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "„Ich bin schüchtern“ ist Leas Real-Selbst, der Wunsch, selbstbewusst zu sein, ihr Ideal-Selbst. Je größer die Diskrepanz, desto stärker zeigen sich innere Spannung, Unruhe und Unausgeglichenheit. Sind beide stimmiger, erlebt sie sich entspannt und ausgeglichen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- das Selbstkonzept definieren und seine Merkmale nennen\n- Real-Selbst und Ideal-Selbst unterscheiden\n- Diskrepanz und ihre Wirkung erklären\n- das Konzept auf einen Fall anwenden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

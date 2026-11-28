@@ -2,159 +2,327 @@
  "titel": "Personenzentrierte Theorie und Psychoanalyse im Vergleich: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Personenzentrierte Theorie und Psychoanalyse im Vergleich** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: Zwei Therapeuten, zwei Klientinnen",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie sich **Psychoanalyse und personenzentrierte Theorie** unterscheiden\n- Was beide **gemeinsam** haben\n- Wann welche Theorie **hilfreich** ist"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Ein Kind schlägt seine Schwester. Zwei Fachkräfte reagieren unterschiedlich: Die eine fragt nach dem Trieb hinter dem Verhalten, die andere fragt: „Wie fühlst du dich gerade?“"
+     "text": "Zwei Therapeuten, zwei Klientinnen mit demselben Problem: Die eine sucht mit ihrem Therapeuten nach verdrängten Triebwünschen, die andere wird in ihrem Erleben verstanden und ermutigt, sich selbst zu vertrauen.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Freud:** Mensch triebbestimmt, Konflikt der Instanzen (Es, Ich, Über-Ich). **Rogers:** Mensch positiv, strebt nach Selbstverwirklichung; Störungen durch Inkongruenz."
-    },
-    {
-     "typ": "text",
-     "text": "**Gemeinsamkeiten:** angeborene Antriebskraft, Symptome als Ausdruck von Konflikten, Entwicklung aus der Therapie, auch zerstörerische Kräfte. In der Praxis **ergänzen** sich beide Blicke."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Freud: triebbestimmt. Rogers: positiv, Aktualisierung. Beide: Konflikt hinter Symptomen."
+     "typ": "frei",
+     "frage": "Welcher Ansatz spricht dich eher an? Begründe in zwei Sätzen.",
+     "hinweis": "2 Sätze",
+     "muster": "Individuelle Antwort. Beide Theorien haben Stärken und Grenzen, dazu später mehr."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Der Vergleich im Überblick",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Welche Antriebskraft nennt Freud?",
-     "optionen": [
-      "Triebe",
-      "Aktualisierungstendenz",
-      "Selbstwirksamkeit"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Triebe"
-    },
-    {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Aspekt die Aussage zur personenzentrierten Theorie zu.",
      "paare": [
       [
-       "Das Es drängt nach Triebbefriedigung, das Über-Ich verbietet.",
-       "Freud"
+       "Menschenbild",
+       "positiv, konstruktiv, sozial; aktiv und nicht hilflos"
       ],
       [
-       "Das Kind erlebt Wut, hat aber das Selbstbild „Ich bin lieb“.",
-       "Rogers: Inkongruenz"
+       "Antriebskraft",
+       "eine Kraft: Aktualisierungstendenz (Selbsterhaltung, Selbstverwirklichung)"
       ],
       [
-       "Der Mensch strebt nach Selbstverwirklichung.",
-       "Rogers"
+       "Persönlichkeitsstruktur",
+       "Organismus und Selbstkonzept (Real- und Ideal-Selbst); Selbst als Objekt, nicht als Instanz"
       ],
       [
-       "Unbewusste Konflikte wirken später nach.",
-       "Freud"
+       "Bedeutung des Unbewussten",
+       "gering; Selbstkonzept überwiegend bewusst"
       ],
       [
-       "Wertschätzung, Verstehen, Echtheit",
-       "Rogers"
+       "Angst",
+       "Reaktion des Organismus auf drohende Erschütterung des Selbstkonzepts"
       ],
       [
-       "Das Symptom ist der Ausdruck eines inneren Konflikts.",
-       "Gemeinsamkeit"
+       "Entstehung von Störungen",
+       "Inkongruenz + starres Selbstkonzept + aktuelles Lebensereignis"
+      ],
+      [
+       "Ziel",
+       "Selbstverwirklichung, Kongruenz"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Freud sieht den Menschen als {{triebbestimmt}}, Rogers als {{positiv}} und konstruktiv. Beide gehen von einer {{angeborenen}} Antriebskraft aus und sehen im Symptom den Ausdruck eines {{Konflikts}}. Beide Theorien entwickelten sich aus der {{Therapie}}. Rogers gibt klare {{Haltungen}} für die Erziehung vor.",
-     "woerter": [
-      "triebbestimmt",
-      "positiv",
-      "angeborenen",
-      "Konflikts",
-      "Therapie",
-      "Haltungen",
-      "Behaviorismus",
-      "Test",
-      "Strafe"
+     "typ": "zuordnung",
+     "titel": "Ordne dem Aspekt die Aussage zur Psychoanalyse (Freud) zu.",
+     "paare": [
+      [
+       "Menschenbild",
+       "eher negativ; von (teils unbewussten) Trieben beherrscht; Mensch im Konflikt zwischen Trieben und Abwehr"
+      ],
+      [
+       "Antriebskraft",
+       "Triebe (Sexualität/Aggression); Verhalten dient der Triebreduktion"
+      ],
+      [
+       "Persönlichkeitsstruktur",
+       "drei Instanzen: Es, Ich, Über-Ich; Bewusstseinsschichten"
+      ],
+      [
+       "Bedeutung des Unbewussten",
+       "zentral"
+      ],
+      [
+       "Angst",
+       "Realangst, neurotische Angst, Gewissensangst"
+      ],
+      [
+       "Entstehung von Störungen",
+       "Konflikt zwischen Es, Ich, Über-Ich"
+      ],
+      [
+       "Ziel",
+       "Triebe bändigen, Ich stärken"
+      ]
      ]
     },
     {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zu Gemeinsamkeiten treffen zu?",
-     "aussagen": [
+     "typ": "zuordnung",
+     "titel": "Ordne die Abwehr zu.",
+     "paare": [
+      [
+       "Verdrängung, Projektion",
+       "Psychoanalyse: Abwehrmechanismen"
+      ],
+      [
+       "Wahrnehmungsverleugnung, Wahrnehmungsverzerrung",
+       "personenzentrierte Theorie: Abwehrreaktionen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Gemeinsamkeiten",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "- Beide sehen, dass im Menschen **zerstörerische Kräfte** wirken können.\n- Beide gehen von einer **angeborenen Antriebskraft** aus.\n- Beide nehmen an, dass **Symptome einen Konflikt zum Ausdruck bringen** (anders als der Behaviorismus).\n- Beide entwickelten sich **aus der Therapie**."
+    },
+    {
+     "typ": "mc",
+     "frage": "Was haben Psychoanalyse und personenzentrierte Theorie gemeinsam?",
+     "optionen": [
+      "Symptome bringen einen Konflikt zum Ausdruck",
+      "Beide sehen den Menschen als grundsätzlich gut",
+      "Beide betonen die zentrale Rolle des Unbewussten"
+     ],
+     "richtig": 0,
+     "erklaerung": "Beide verstehen Symptome als Ausdruck eines Konflikts. Menschenbild und Rolle des Unbewussten unterscheiden sich."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Beurteilen: Wann passt welche Theorie?",
+   "bloecke": [
+    {
+     "typ": "sortieren",
+     "titel": "Zu welcher Theorie passt die Aussage?",
+     "kategorien": [
       {
-       "text": "Beide nehmen eine angeborene Antriebskraft an.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "Psychoanalyse",
+       "items": [
+        "erklärt, warum frühe Erfahrungen und unbewusste Konflikte später nachwirken",
+        "schwer empirisch überprüfbar",
+        "gibt wenig Handlungsanleitung für den pädagogischen Alltag"
+       ]
       },
       {
-       "text": "Beide sehen den Menschen als rein positiv.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Beide sehen Symptome als Ausdruck von Konflikten.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Beide entstanden aus der Therapie.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "Personenzentrierte Theorie",
+       "items": [
+        "gibt klare Haltungen für Erziehung und Beratung vor (Wertschätzung, Verstehen, Echtheit)",
+        "hat schwer messbare Begriffe wie Aktualisierungstendenz",
+        "vernachlässigt gesellschaftliche Einflüsse"
+       ]
       }
      ]
     },
     {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
+     "typ": "merke",
+     "text": "In der pädagogischen Arbeit ergänzen sich beide Blicke: Die Psychoanalyse erinnert daran, dass hinter Verhalten Konflikte stecken können. Die personenzentrierte Theorie zeigt, wie man Kindern begegnet, damit sich solche Konflikte lösen lassen.",
+     "label": "Für die Praxis"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Ein Kind schlägt seine Schwester",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Mara (6) schlägt ihre kleine Schwester. Ihre Eltern reagieren mit Liebesentzug: „So ein böses Mädchen mag niemand.“ Mara hält sich selbst für ein liebes Kind.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Erklärung der Theorie zu.",
+     "paare": [
+      [
+       "Das Es drängt nach aggressiver Triebbefriedigung, das Über-Ich verbietet sie, das Ich vermittelt. Verdrängte Wut kann sich später im Symptom zeigen.",
+       "Psychoanalyse"
+      ],
+      [
+       "Mara erlebt Wut (Organismus), hat aber das Selbstbild „Ich bin lieb“. Bei Liebesentzug nimmt sie die Wut nicht mehr wahr (Verleugnung): Inkongruenz.",
+       "personenzentrierte Theorie"
+      ]
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
       {
-       "name": "Freud",
-       "items": [
-        "Triebe als Antrieb",
-        "Es, Ich, Über-Ich",
-        "Abwehrmechanismen"
-       ]
+       "text": "Beide Theorien nehmen eine angeborene Antriebskraft an.",
+       "richtig": true,
+       "erklaerung": "Triebe bzw. Aktualisierungstendenz."
       },
       {
-       "name": "Rogers",
-       "items": [
-        "Aktualisierungstendenz",
-        "Selbstkonzept",
-        "Kongruenz"
-       ]
+       "text": "Rogers sieht die Persönlichkeit als Gefüge aus Es, Ich und Über-Ich.",
+       "richtig": false,
+       "erklaerung": "Das ist Freuds Strukturmodell."
       },
       {
-       "name": "beide",
-       "items": [
-        "Symptom als Konflikt",
-        "angeborene Antriebskraft",
-        "Entstehung aus Therapie"
-       ]
+       "text": "Freud sieht den Menschen eher negativ, Rogers eher positiv.",
+       "richtig": true,
+       "erklaerung": "Das ist ein zentraler Unterschied."
+      },
+      {
+       "text": "Für Rogers spielt das Unbewusste die zentrale Rolle.",
+       "richtig": false,
+       "erklaerung": "Bei Rogers ist es gering, bei Freud zentral."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Der siebenjährige Leon schlägt im Hort seinen Freund. Später sagt er: „Ich bin ein böser Junge.“ Zu Hause hat er gelernt, dass „liebe Jungs“ nicht wütend sein dürfen. Erkläre das Verhalten psychoanalytisch.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Das Es drängt nach aggressiver Triebbefriedigung, das Über-Ich verbietet sie (Schuldgefühle), das Ich vermittelt. Verdrängte Wut kann sich im Symptom zeigen.",
+     "frage": "Vergleiche in 6 bis 8 Sätzen die Erklärung des Falls nach Freud und nach Rogers und beurteile, was für die pädagogische Praxis hilfreich ist.",
+     "hinweis": "6–8 Sätze",
+     "muster": "Freud: Konflikt zwischen Es (aggressive Triebe), Über-Ich (Verbot) und Ich, Verdrängung der Wut möglich. Rogers: Wut ist organismisches Erleben, das nicht zum Selbstbild „lieb“ passt, bei Liebesentzug Verleugnung und Inkongruenz. Beide sehen einen Konflikt hinter dem Verhalten. Für die Praxis gibt Rogers klare Haltungen vor (Wertschätzung, Verstehen), Freud erinnert an dahinterliegende Konflikte. Beide Blicke ergänzen sich.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Freud",
+      "Rogers",
+      "Beurteilung"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **den Vergleich von Psychoanalyse und personenzentrierter Theorie**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie Gemeinsamkeiten beider Theorien.\n- Erklären Sie Unterschiede beider Theorien in drei Aspekten.\n- Beurteilen Sie am Fall, welche Theorie in der Praxis hilfreicher ist."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Gemeinsam sind angeborene Antriebskraft, zerstörerische Kräfte, Symptome als Konfliktausdruck und der Ursprung aus der Therapie."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Menschenbild: Freud eher negativ, triebbestimmt, Rogers positiv. Antriebskraft: Triebe versus Aktualisierungstendenz. Entstehung von Störungen: Konflikt von Es, Ich, Über-Ich versus Inkongruenz, starres Selbstkonzept und Lebensereignis."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) hält Mara sich für lieb, erlebt aber Wut. Personenzentriert: Inkongruenz. Psychoanalytisch: Konflikt zwischen Es und Über-Ich. Für die Praxis gibt Rogers klare Haltungen vor, Freud erinnert an Konflikte hinter dem Verhalten."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Vergleiche immer nach Kriterien (Menschenbild, Antriebskraft, Störung) und schließe mit einem Urteil: Die Blicke ergänzen sich.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Vergleiche die Antriebskraft in beiden Theorien und beurteile die Aussagekraft.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Freud: Triebe (Sexualität, Aggression), Verhalten dient der Triebreduktion. Rogers: eine Kraft, die Aktualisierungstendenz (Selbsterhaltung und Selbstverwirklichung). Beide Annahmen sind angeboren und schwer empirisch überprüfbar. Freuds Ansatz erklärt Nachwirkung früher Konflikte, Rogers’ Ansatz liefert Haltungen für die Praxis.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- beide Theorien nach Kriterien vergleichen\n- Gemeinsamkeiten benennen\n- Stärken und Grenzen beurteilen\n- einen Fall nach beiden Theorien erklären"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

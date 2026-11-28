@@ -2,153 +2,259 @@
  "titel": "Carl Rogers und die personenzentrierte Theorie: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Carl Rogers und die personenzentrierte Theorie** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: Ein Psychologe, der dem Menschen vertraut",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wer **Carl Rogers** war und wofür er stand\n- Was die **humanistische Psychologie** („dritte Kraft“) ausmacht\n- Welche **Fragen und Schlüsselbegriffe** die personenzentrierte Theorie behandelt"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Ein Kind malt den Himmel grün. Die Erzieherin korrigiert nicht, sondern fragt: „Erzähl mir, wie du das gemeint hast.“"
+     "text": "„Menschen sind genauso wundervoll wie ein Sonnenuntergang, wenn ich sie sein lassen kann.“ So beschreibt Carl Rogers eines seiner befriedigendsten Gefühle. Er will einen Menschen nicht formen, kontrollieren oder verbessern, er will ihn verstehen.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Carl Rogers** (1902 in Oak Park, USA geboren) begründete die **personenzentrierte Theorie**. Er studierte Agrarwissenschaft, Theologie und Psychologie und entwickelte die **klientenzentrierte Therapie**."
-    },
-    {
-     "typ": "text",
-     "text": "Er gehört zur **humanistischen Psychologie**, der „dritten Kraft“ neben Psychoanalyse und Behaviorismus. Sie verbindet ein **positives Menschenbild**, kein einheitliches Theoriegebäude. Rogers will die **subjektive Erfahrung** eines Menschen verstehen."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Rogers: personenzentriert, humanistisch („dritte Kraft“), positives Menschenbild, subjektive Erfahrung verstehen."
+     "typ": "frei",
+     "frage": "Was bedeutet es, einen Menschen „sein zu lassen“? Wie würde sich ein Erzieher mit dieser Haltung verhalten?",
+     "hinweis": "3–4 Sätze",
+     "muster": "Individuelle Antwort. Die Haltung: Vertrauen in die Möglichkeiten des Menschen, nicht belehren oder korrigieren, sondern verstehen, zuhören und Raum geben."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Wer war Carl Rogers?",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Wer begründete die personenzentrierte Theorie?",
-     "optionen": [
-      "Carl Rogers",
-      "Sigmund Freud",
-      "Albert Bandura"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Carl Rogers"
-    },
-    {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne den Lebensabschnitten die Stationen zu.",
      "paare": [
       [
-       "Eine Erzieherin fragt: „Erzähl mir, wie du das gemeint hast.“",
-       "Verstehen der subjektiven Erfahrung"
+       "Herkunft",
+       "geboren am 8. Januar 1902 in Oak Park (USA); Eltern betrieben Landwirtschaft; streng religiöse Erziehung"
       ],
       [
-       "Die Therapeutin lenkt nicht, sondern vertraut auf den Klienten.",
-       "klientenzentriert"
+       "Studium",
+       "zuerst Agrarwissenschaft, dann Theologie, schließlich Psychologie"
       ],
       [
-       "Neben Psychoanalyse und Behaviorismus eine eigene Richtung",
-       "dritte Kraft"
+       "Beruf",
+       "Erziehungsberatung und klinische Psychologie; Techniken, die er zur klientenzentrierten Therapie zusammenfasste"
       ],
       [
-       "Ein Kind wird als grundsätzlich konstruktiv gesehen.",
-       "positives Menschenbild"
+       "Theorie",
+       "aus Therapieerfahrung entwickelte er später die personenzentrierte Theorie der Persönlichkeit"
       ],
       [
-       "Alle Erfahrungen werden aus Sicht der Person betrachtet.",
-       "subjektive Erfahrung"
-      ],
-      [
-       "Rogers studierte zuerst Agrarwissenschaft, dann Theologie.",
-       "Rogers Herkunft und Studium"
+       "Haltung",
+       "kritisierte eine Psychologie, die zu abstrakt und vom Menschen entfremdet ist; gestorben am 4. Februar 1987 mit 85 Jahren"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Carl {{Rogers}} begründete die {{personenzentrierte}} Theorie. Er gehört zur {{humanistischen}} Psychologie, die als {{dritte Kraft}} neben Psychoanalyse und Behaviorismus gilt. Sie beruht auf einem {{positiven}} Menschenbild. Rogers will die {{subjektive}} Erfahrung eines Menschen verstehen.",
-     "woerter": [
-      "Rogers",
-      "personenzentrierte",
-      "humanistischen",
-      "dritte Kraft",
-      "positiven",
-      "subjektive",
-      "negativen",
-      "Triebe",
-      "objektive"
+     "typ": "mc",
+     "frage": "In welchem Beruf entwickelte Rogers seine Techniken?",
+     "optionen": [
+      "In der Erziehungsberatung und klinischen Psychologie",
+      "In der Landwirtschaft",
+      "Als Theologe in einer Gemeinde"
+     ],
+     "richtig": 0,
+     "erklaerung": "Aus der Beratung und Therapie entstand die klientenzentrierte Therapie und später die personenzentrierte Theorie."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Humanistische Psychologie: die „dritte Kraft“",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Rogers gehört zur **humanistischen Psychologie**. Sie gilt neben der **Psychoanalyse** und dem **Behaviorismus** als **„dritte Kraft“** der Psychologie. Die humanistische Richtung wird nicht durch eine einheitliche Theorie zusammengehalten, sondern durch ein gleichartiges **Menschenbild**: Der Mensch ist grundsätzlich positiv und konstruktiv und verdient Respekt."
+    },
+    {
+     "typ": "text",
+     "text": "Die personenzentrierte Theorie beantwortet vor allem diese Fragen. Sie sind der rote Faden des ganzen Lernbereichs:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne der Frage den Schlüsselbegriff zu.",
+     "paare": [
+      [
+       "Was treibt den Menschen an?",
+       "Aktualisierungstendenz"
+      ],
+      [
+       "Wie bewertet der Mensch, was er erlebt?",
+       "organismischer Bewertungsprozess und Bewertungsbedingungen"
+      ],
+      [
+       "Wie sieht der Mensch sich selbst?",
+       "Selbstkonzept: Real-Selbst und Ideal-Selbst"
+      ],
+      [
+       "Wann ist ein Mensch seelisch gesund, wann nicht?",
+       "Kongruenz und Inkongruenz"
+      ],
+      [
+       "Was braucht ein Mensch zum Wachsen?",
+       "bedingungslose positive Beachtung"
+      ]
      ]
+    },
+    {
+     "typ": "merke",
+     "text": "Carl Rogers begründete die personenzentrierte Theorie (humanistische Psychologie, „dritte Kraft“). Ihr Fundament ist ein positives Menschenbild und das Bemühen, die subjektive Erfahrung eines Menschen zu verstehen.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Rogers im Alltag",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Eine Erzieherin sieht, dass ein Kind beim Basteln die Farben „falsch“ wählt. Statt zu korrigieren, fragt sie: „Erzähl mir, wie du das gemeint hast.“ Sie vertraut darauf, dass das Kind seine eigenen Möglichkeiten entfalten will.",
+     "label": "Fall"
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur humanistischen Psychologie treffen zu?",
+     "stamm": "Welche Aussagen zur Erzieherin passen zur personenzentrierten Theorie?",
      "aussagen": [
       {
-       "text": "Sie gilt als dritte Kraft neben Psychoanalyse und Behaviorismus.",
+       "text": "Sie versucht, die subjektive Erfahrung des Kindes zu verstehen.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Das ist das Fundament der Theorie."
       },
       {
-       "text": "Sie ist durch eine einheitliche Theorie verbunden.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Sie hat ein gleichartiges positives Menschenbild.",
+       "text": "Sie vertraut darauf, dass das Kind seine Möglichkeiten entfalten will.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Das entspricht dem positiven Menschenbild und der Aktualisierungstendenz."
       },
       {
-       "text": "Sie sieht den Menschen als grundsätzlich triebgesteuert.",
+       "text": "Sie korrigiert das Kind sofort, damit es nichts Falsches lernt.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Rogers",
-       "items": [
-        "Mensch ist grundsätzlich positiv und konstruktiv",
-        "klientenzentrierte Therapie",
-        "humanistische Psychologie",
-        "Subjektive Erfahrung verstehen"
-       ]
+       "erklaerung": "Rogers will nicht formen, kontrollieren oder verbessern."
       },
       {
-       "name": "Freud",
-       "items": [
-        "Psychoanalyse",
-        "Triebe stehen im Mittelpunkt",
-        "Unbewusstes wird gedeutet",
-        "Mensch im Konflikt mit seinen Trieben"
-       ]
+       "text": "Ihre Haltung gehört zur Psychoanalyse.",
+       "richtig": false,
+       "erklaerung": "Sie gehört zur humanistischen Psychologie, der „dritten Kraft“."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Eine Sozialpädagogin begegnet dem 15-jährigen Jonas, der Streit mit seinen Eltern hat. Sie gibt ihm keine Ratschläge, hört zu, fragt nach seiner Sicht und sagt: „Ich glaube, du findest eine Lösung, die zu dir passt.“ Erkläre, warum die Sozialpädagogin personenzentriert handelt.",
+     "frage": "Erkläre das Verhalten der Erzieherin mit dem Menschenbild der humanistischen Psychologie.",
      "hinweis": "4–6 Sätze",
-     "muster": "Sie hört zu, fragt nach Jonas’ subjektiver Sicht und vertraut auf seine Entfaltungsmöglichkeiten: Merkmale der personenzentrierten Haltung.",
+     "muster": "Die humanistische Psychologie sieht den Menschen als grundsätzlich positiv und konstruktiv und verdient Respekt. Die Erzieherin vertraut deshalb dem Kind, korrigiert nicht und fragt nach, um seine subjektive Sicht zu verstehen. Damit zeigt sie die Haltung der personenzentrierten Theorie.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Menschenbild genannt",
+      "Verhalten erklärt",
+      "am Fall belegt"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Carl Rogers und die personenzentrierte Theorie**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die drei Kräfte der Psychologie.\n- Erklären Sie das Menschenbild der humanistischen Psychologie.\n- Verdeutlichen Sie am Fall die Haltung nach Rogers."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Rogers gehört zur humanistischen Psychologie, der „dritten Kraft“ neben Psychoanalyse und Behaviorismus."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Die humanistische Psychologie wird durch ein gleichartiges Menschenbild zusammengehalten: Der Mensch ist grundsätzlich positiv und konstruktiv und verdient Respekt. Rogers will die subjektive Erfahrung eines Menschen verstehen."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) fragt die Erzieherin „Erzähl mir, wie du das gemeint hast“, statt zu korrigieren. Sie vertraut darauf, dass das Kind sich entfalten will."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Rogers will Menschen nicht formen, kontrollieren oder verbessern, sondern verstehen. Nutze diese Formulierung und belege mit dem Fall.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Erzieher greift ein, wenn ein Kind beim Bauen „etwas falsch macht“, und zeigt sofort die richtige Lösung. Beurteile sein Verhalten aus Sicht von Rogers.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Aus Sicht von Rogers ist das Verhalten ungünstig: Er will Menschen nicht formen, kontrollieren oder verbessern, sondern verstehen. Der Erzieher geht nicht von einem positiven, konstruktiven Menschenbild aus und lässt dem Kind keinen Raum für eigene Möglichkeiten. Besser wäre, nachzufragen („Erzähl mir, wie du das gemeint hast“) und Vertrauen in die Entfaltung des Kindes zu zeigen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Carl Rogers einordnen\n- die „dritte Kraft“ und ihr Menschenbild beschreiben\n- die Fragen und Schlüsselbegriffe der Theorie nennen\n- Rogers‘ Haltung auf pädagogische Situationen anwenden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

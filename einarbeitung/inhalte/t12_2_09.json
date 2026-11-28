@@ -2,154 +2,281 @@
  "titel": "Bildung und Wirkung des Selbstkonzepts: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Bildung und Wirkung des Selbstkonzepts** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: „Aus dir wird sowieso nichts!“",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Welche **drei Einflüsse** das Selbstkonzept bilden\n- Wie das Selbstkonzept **Wahrnehmung und Verhalten** lenkt\n- Was **pädagogische Fachkräfte** daraus ableiten"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Zwei Schülerinnen bekommen im Praktikum dieselbe Aufgabe: Eine denkt „Ich bin kontaktfreudig“ und geht auf alle zu, die andere denkt „Ich bin kontaktscheu“ und bleibt in der Ecke."
+     "text": "„Aus dir wird sowieso nichts!“ Wer als Kind so etwas oft hört, glaubt es irgendwann. Und wer es glaubt, probiert weniger aus.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Das Selbstkonzept entsteht durch drei Einflüsse: **persönliche Erfahrungen**, **Forderungen und Wünsche der Bezugspersonen** und **Beziehungsbotschaften**. Um **positive Beachtung** zu erhalten, werden Forderungen **verinnerlicht**."
-    },
-    {
-     "typ": "text",
-     "text": "Das Selbstkonzept lenkt **Wahrnehmung, Erleben und Verhalten**. Menschen streben nach **Selbst-Konsistenz** und machen Erfahrungen, die ihr Selbstbild **bestätigen**."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Erfahrungen + Forderungen + Beziehungsbotschaften → Selbstkonzept → Wahrnehmung und Verhalten → Bestätigung."
+     "typ": "frei",
+     "frage": "Warum kann so ein Satz langfristige Folgen haben? Formuliere eine Vermutung.",
+     "hinweis": "2–4 Sätze",
+     "muster": "Der Satz wird verinnerlicht und zum Teil des Selbstkonzepts. Das Kind meidet dann Herausforderungen und sammelt wenig Erfolgserfahrungen. Genau diesen Kreislauf beschreibt die personenzentrierte Theorie."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Woher kommt das Selbstkonzept?",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Welche Einflüsse bestimmen das Selbstkonzept?",
-     "optionen": [
-      "Persönliche Erfahrungen, Forderungen der Bezugspersonen, Beziehungsbotschaften",
-      "Nur die Gene",
-      "Nur Noten"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Persönliche Erfahrungen, Forderungen der Bezugspersonen, Beziehungsbotschaften"
+     "typ": "text",
+     "text": "Neben dem Bedürfnis nach Aktualisierung hat jeder Mensch das **Bedürfnis nach positiver Beachtung und Anerkennung**. Um Zuwendung zu erhalten, übernimmt das Kind die Forderungen seiner Eltern und anderer Bezugspersonen: Es „verinnerlicht“ sie, und sie zeigen sich im Selbstkonzept. **Drei Einflüsse** bestimmen es:"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Einfluss das Beispiel zu.",
      "paare": [
       [
-       "„Ich muss lieb und nett sein und darf nicht wütend werden.“",
-       "Forderung der Bezugspersonen"
+       "persönliche Erfahrungen",
+       "Das Kind schafft eine Aufgabe allein: „Ich kann das.“"
       ],
       [
-       "Das Kind schafft eine Aufgabe allein: „Ich kann das.“",
-       "persönliche Erfahrung"
+       "Forderungen und Wünsche der Bezugspersonen",
+       "„Ich muss lieb und nett sein und darf nicht wütend werden.“"
       ],
       [
-       "„Du bist dumm.“",
-       "Du-Botschaft"
-      ],
-      [
-       "„Diese Aufgabe ist dir nicht gelungen.“",
-       "Rückmeldung zum Verhalten"
-      ],
-      [
-       "Moritz meidet Situationen, die Eifersucht auslösen könnten.",
-       "Selbst-Konsistenz"
-      ],
-      [
-       "Eine Schülerin vermeidet Kontakte und fühlt sich bestätigt.",
-       "Bestätigung des negativen Selbstbildes"
+       "Beziehungsbotschaften und Zuschreibungen",
+       "„Du kannst sehr gut malen!“ oder „Aus dir wird sowieso nichts, du Dummkopf!“"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Das Selbstkonzept bildet sich durch persönliche {{Erfahrungen}}, {{Forderungen}} der Bezugspersonen und {{Beziehungsbotschaften}}. Um positive {{Beachtung}} zu erhalten, werden Forderungen {{verinnerlicht}}. Menschen streben nach {{Selbst-Konsistenz}} und verhalten sich so, wie es ihrem Selbstkonzept {{entspricht}}.",
-     "woerter": [
-      "Erfahrungen",
-      "Forderungen",
-      "Beziehungsbotschaften",
-      "Beachtung",
-      "verinnerlicht",
-      "Selbst-Konsistenz",
-      "entspricht",
-      "Triebe",
-      "verdrängen",
-      "Zufall"
+     "typ": "text",
+     "text": "Beziehungsbotschaften wirken schon **vor dem Sprechen** („Du bist erwünscht“ oder „Du bist unerwünscht“). Besonders prägend sind **Du-Botschaften** von wichtigen Bezugspersonen, wenn sie die **ganze Person** beurteilen („Du bist dumm“) und nicht nur ein Verhalten („Diese Aufgabe ist dir nicht gelungen“)."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Aussage beurteilt die ganze Person und prägt deshalb besonders?",
+     "optionen": [
+      "„Du bist einfach dumm.“",
+      "„Diese Aufgabe ist dir nicht gelungen.“",
+      "„Lass uns die Aufgabe nochmal anschauen.“"
+     ],
+     "richtig": 0,
+     "erklaerung": "Du-Botschaften über die ganze Person prägen das Selbstkonzept stark, Aussagen über ein Verhalten weniger."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Wie wirkt das Selbstkonzept?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Selbstkonzept beeinflusst **Wahrnehmung, Erleben und Verhalten**. Reize, die zum Selbstkonzept passen, werden eher wahrgenommen und als bedeutsam eingeschätzt. Menschen verhalten sich so, wie es ihrem Selbstkonzept entspricht. Sie streben nach **Selbst-Konsistenz**, also nach Übereinstimmung mit ihrem Selbstbild. Die Folge: Sie machen immer wieder „passende“ Erfahrungen, die ihr Selbstkonzept **bestätigen**."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe den Kreislauf eines negativen Selbstkonzepts in die richtige Reihenfolge.",
+     "hinweis": "Kreislauf",
+     "absaetze": [
+      "Selbstkonzept: „Ich bin kontaktscheu.“",
+      "Kontakte werden vermieden.",
+      "Es kommt zu Misserfolg und Kontakthemmung, es fehlt an Erfahrung und Übung.",
+      "Das Selbstbild wird bestätigt."
+     ]
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Selbstkonzept den Verlauf zu.",
+     "paare": [
+      [
+       "Positiv: „Ich bin kontaktfreudig.“",
+       "Kontakte aufsuchen, Erfolgserlebnis, viel Erfahrung, Bestätigung des Selbstbildes"
+      ],
+      [
+       "Negativ: „Ich bin kontaktscheu.“",
+       "Kontakte vermeiden, Misserfolg und Kontakthemmung, mangelnde Erfahrung, Bestätigung des Selbstbildes"
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "text": "**Moritz** sieht sich als einen Menschen, der nicht eifersüchtig ist. Erfahrungen, die Eifersucht auslösen könnten, meidet er oder will sie nicht wahrnehmen. Sein Selbstbild bleibt unangetastet.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "merke",
+     "text": "Geringe Schulleistungen führen zu ungünstigem Selbstkonzept, und ein ungünstiges Selbstkonzept kann geringe Leistungen mit bedingen. Fachkräfte sollten deshalb Verhalten kritisieren, nicht die Person, und Erfolgserlebnisse ermöglichen.",
+     "label": "Für die Praxis"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Der Fall Emre",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Emre (8) hört von seinem Vater oft: „Du bist einfach unbegabt in Mathe.“ Emre denkt: „Ich kann Mathe nicht.“ Er meldet sich nie, hat vor Mathe Angst und übt kaum. Nach der Klassenarbeit sagt er: „Hab ich ja gewusst.“",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Textstellen die Begriffe zu.",
+     "paare": [
+      [
+       "„Du bist einfach unbegabt in Mathe.“",
+       "Du-Botschaft/Zuschreibung, die die ganze Person beurteilt"
+      ],
+      [
+       "„Ich kann Mathe nicht.“",
+       "negatives Selbstkonzept (verinnerlichte Zuschreibung)"
+      ],
+      [
+       "Er meldet sich nie und übt kaum.",
+       "Verhalten passend zum Selbstkonzept (Selbst-Konsistenz)"
+      ],
+      [
+       "„Hab ich ja gewusst.“",
+       "Bestätigung des Selbstbildes"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur Bildung des Selbstkonzepts treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Forderungen der Bezugspersonen werden verinnerlicht.",
+       "text": "Das Selbstkonzept lenkt Wahrnehmung, Erleben und Verhalten.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Es führt zu Erfahrungen, die es bestätigen."
       },
       {
-       "text": "Beziehungsbotschaften haben keinen Einfluss.",
+       "text": "Fachkräfte sollten die ganze Person kritisieren, damit sie sich ändert.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Sie sollten Verhalten kritisieren, nicht die Person."
       },
       {
-       "text": "Persönliche Erfahrungen prägen das Selbstkonzept.",
+       "text": "Erfolgserlebnisse können ein ungünstiges Selbstkonzept verändern.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Neue Erfahrungen sind einer der drei Einflüsse."
       },
       {
-       "text": "Es ist von Geburt an festgelegt.",
+       "text": "Ein Selbstkonzept entsteht nur durch eigene Erfahrungen.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "positives Selbstkonzept",
-       "items": [
-        "„Ich bin kontaktfreudig.“",
-        "Kontakte aufsuchen",
-        "Erfolgserlebnis, Kontaktsicherheit",
-        "viel Erfahrung und Übung"
-       ]
-      },
-      {
-       "name": "negatives Selbstkonzept",
-       "items": [
-        "„Ich bin kontaktscheu.“",
-        "Kontakte vermeiden",
-        "Misserfolg, Kontakthemmung",
-        "mangelnde Erfahrung und Übung"
-       ]
+       "erklaerung": "Auch Forderungen und Beziehungsbotschaften der Bezugspersonen prägen es."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Mats (10) bekommt eine schlechte Arbeit zurück. Der Vater sagt: „Du bist faul.“ Mats denkt: „Ich bin nicht gut in der Schule.“ Er lernt kaum noch, weil „es sowieso nichts bringt“, und schreibt die nächste Arbeit wieder schlecht. Erkläre, wie Mats’ Selbstkonzept entstanden ist.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Beziehungsbotschaft/Du-Botschaft des Vaters („Du bist faul“) plus persönliche Misserfolge werden verinnerlicht.",
+     "frage": "Erkläre in 5 bis 7 Sätzen, wie Emres Selbstkonzept entstanden ist und wie es wirkt. Gib eine Empfehlung für die Lehrkraft.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Entstehung: Die Zuschreibung des Vaters („unbegabt“) und Misserfolge haben Emres Selbstkonzept „Ich kann Mathe nicht“ geprägt. Wirkung: Er meldet sich nicht und übt kaum, macht so weniger Erfahrungen und wird bestätigt (Selbst-Konsistenz). Empfehlung: Verhalten statt Person kritisieren, kleine Erfolgserlebnisse ermöglichen.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Entstehung",
+      "Wirkung",
+      "Empfehlung"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Bildung und Wirkung des Selbstkonzepts**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Einflüsse auf die Bildung des Selbstkonzepts.\n- Erklären Sie, wie das Selbstkonzept das Verhalten beeinflusst.\n- Verdeutlichen Sie am Fall und leiten Sie ein pädagogisches Handeln ab."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Das Selbstkonzept wird durch persönliche Erfahrungen, Forderungen der Bezugspersonen und Beziehungsbotschaften gebildet."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Das Selbstkonzept beeinflusst Wahrnehmung, Erleben und Verhalten. Menschen streben nach Selbst-Konsistenz und machen Erfahrungen, die ihr Selbstbild bestätigen."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 1) sagt der Vater „Du bist unbegabt in Mathe“. Emre übernimmt das, meidet Mathe und fühlt sich bestätigt (Z. 3)."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Beschreibe den Kreislauf Selbstbild, Verhalten, Erfahrung, Bestätigung. Pädagogisch: Verhalten kritisieren, nicht die Person.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Lehrkraft sagt zu einer Schülerin: „Du bist einfach faul.“ Erkläre die mögliche Wirkung und mache einen Gegenvorschlag.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Die Du-Botschaft beurteilt die ganze Person und kann in das Selbstkonzept übernommen werden („Ich bin faul“). Die Schülerin verhält sich dann passend dazu und erlebt Bestätigung. Besser: das Verhalten ansprechen („Die Hausaufgabe fehlt heute“) und Erfolgserlebnisse ermöglichen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- die drei Einflüsse auf das Selbstkonzept nennen\n- Selbst-Konsistenz und Bestätigung erklären\n- Du-Botschaften einordnen\n- pädagogische Folgerungen ableiten"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

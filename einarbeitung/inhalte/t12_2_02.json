@@ -2,151 +2,270 @@
  "titel": "Testverfahren und Persönlichkeitsinventare: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Testverfahren und Persönlichkeitsinventare** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Einstieg: Welche Serienfigur bist du?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was ein **Persönlichkeitsinventar** ist\n- Wie **Fragen** aufgebaut sind und welche **Inventare** es gibt (B5T, FPI)\n- **Stärken und Grenzen** von Tests"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Auf einer Plattform kannst du testen, welche Serienfigur du bist. Du beantwortest 10 Aussagen und bekommst ein Ergebnis. Ist das Psychologie?"
+     "text": "„Welche Figur aus deiner Lieblingsserie bist du?“ Solche Online-Tests sind beliebt. Aber auch ernst gemeinte Fragebögen arbeiten mit Aussagen wie „Ich bin gern unter Menschen“.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Ein **Persönlichkeitsinventar** ist ein Fragebogen, der ein oder mehrere ausgewählte Persönlichkeitsmerkmale und deren Ausprägungsgrad erfasst und messbar macht."
-    },
-    {
-     "typ": "text",
-     "text": "Fragen können **geschlossen** (Ja/Nein, Skala) oder **offen** sein. Bekannt sind der **B5T** (50 Aufgaben) und das **FPI** (138 Ja/Nein-Aussagen). Grenzen: Selbsteinschätzung, nur einzelne Merkmale, Momentaufnahme."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Inventar = Fragebogen zur Selbstbeschreibung, der ausgewählte Merkmale messbar macht. Er ist hilfreich, aber nicht der ganze Mensch."
+     "typ": "frei",
+     "frage": "Was unterscheidet deiner Meinung nach einen seriösen Persönlichkeitstest von einem Online-Spaßtest? Nenne zwei Punkte.",
+     "hinweis": "2–4 Sätze",
+     "muster": "Mögliche Punkte: wissenschaftliche Entwicklung, einheitlicher Aufbau, messbare Ausprägungen, Vergleichbarkeit. Aber auch seriöse Inventare erfassen nur einzelne Merkmale und beruhen auf Selbsteinschätzung."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Begriffe klären: Wege der Persönlichkeitserforschung",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was misst ein Persönlichkeitsinventar?",
-     "optionen": [
-      "Ausgewählte Merkmale und deren Ausprägungsgrad",
-      "Die gesamte Persönlichkeit",
-      "Die Intelligenz aller Menschen"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Ausgewählte Merkmale und deren Ausprägungsgrad"
+     "typ": "text",
+     "text": "Versuche, die Persönlichkeit eines Menschen zu erfassen, sind so alt wie die Menschheit. Die Persönlichkeitspsychologie nutzt mehrere Methoden: **Beobachtung, Laborstudien und Experimente, Fallstudien und Persönlichkeitsinventare**. Eine besonders wichtige Methode sind die Persönlichkeitsinventare, auch Persönlichkeitsfragebögen genannt."
     },
     {
+     "typ": "merke",
+     "text": "Ein Persönlichkeitsinventar ist ein Fragebogen, der ein oder mehrere ausgewählte Persönlichkeitsmerkmale und deren Ausprägungsgrad erfasst und messbar macht.",
+     "label": "Definition: Persönlichkeitsinventar"
+    },
+    {
+     "typ": "text",
+     "text": "Die Person beschreibt sich dabei selbst (**Selbstbeschreibung bzw. Selbstbeurteilung**). Ein Inventar erfasst in der Regel nicht die gesamte Persönlichkeit, sondern nur einzelne Merkmale, zum Beispiel Ängstlichkeit, Aggression, Intelligenz, Kreativität oder das Selbstkonzept, und deren Ausprägungsgrad."
+    },
+    {
+     "typ": "mc",
+     "frage": "Was erfasst ein Persönlichkeitsinventar?",
+     "optionen": [
+      "Ausgewählte Merkmale und deren Ausprägungsgrad",
+      "Die gesamte Persönlichkeit eines Menschen",
+      "Nur das beobachtbare Verhalten im Labor"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ein Inventar erfasst in der Regel nur einzelne Merkmale und macht ihren Ausprägungsgrad messbar."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Theorie: Fragen, Inventare, Stärken und Grenzen",
+   "bloecke": [
+    {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Fragetyp die Beschreibung zu.",
      "paare": [
       [
-       "„Ich bin gern unter Menschen.“ – Antwort von 1 bis 4",
-       "geschlossene Frage"
+       "geschlossene Frage",
+       "Es gibt feste Antworten (Ja/Nein, mehrstufige Skala oder Auswahl), z. B. „Treiben Sie täglich Sport?“."
       ],
       [
-       "„Was schätzen Sie an sich am meisten?“",
-       "offene Frage"
-      ],
-      [
-       "Ein Test mit 50 Aufgaben pro Faktor 10",
-       "B5T"
-      ],
-      [
-       "Ein Test mit 138 Aussagen, Antwort ja/nein",
-       "FPI"
-      ],
-      [
-       "Die Person beschreibt sich selbst",
-       "Selbstbeschreibung"
-      ],
-      [
-       "Wie stark ist ‚Ängstlichkeit‘ bei mir ausgeprägt?",
-       "Ausprägungsgrad"
+       "offene Frage",
+       "Die Person antwortet frei in eigenen Worten, z. B. „Was schätzen Sie an sich am meisten, was am wenigsten?“."
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Ein {{Persönlichkeitsinventar}} ist ein {{Fragebogen}}, der ausgewählte Persönlichkeitsmerkmale und deren {{Ausprägungsgrad}} messbar macht. Die Person beantwortet die Fragen selbst, es handelt sich also um eine {{Selbstbeschreibung}}. Der {{B5T}} hat 50 Aufgaben, das {{FPI}} 138 Ja/Nein-Aussagen.",
-     "woerter": [
-      "Persönlichkeitsinventar",
-      "Fragebogen",
-      "Ausprägungsgrad",
-      "Selbstbeschreibung",
-      "B5T",
-      "FPI",
-      "Beobachtung",
-      "Experiment",
-      "Fallstudie"
+     "typ": "text",
+     "text": "Geschlossene Fragen lassen sich leicht auswerten und vergleichen. Offene Fragen liefern persönlichere Antworten, sind aber schwerer auszuwerten."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Inventar den Aufbau zu.",
+     "paare": [
+      [
+       "Big-Five-Persönlichkeitstest (B5T)",
+       "50 Aufgaben, je Faktor 10; Skala „trifft gar nicht zu“ bis „trifft genau zu“; erfasst die fünf Faktoren der Big Five und Grundmotive wie Leistung, Sicherheit oder Macht"
+      ],
+      [
+       "Freiburger Persönlichkeitsinventar (FPI)",
+       "138 Aussagen, die mit „ja“ oder „nein“ beantwortet werden; erfasst z. B. Lebenszufriedenheit, Gehemmtheit, Aggressivität, außerdem Extraversion und Neurotizismus"
+      ]
      ]
     },
     {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zu Persönlichkeitsinventaren treffen zu?",
-     "aussagen": [
-      {
-       "text": "Sie erfassen in der Regel nur einzelne Merkmale.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Sie messen die gesamte Persönlichkeit vollständig.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Sie beruhen auf Selbstbeschreibung.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Es gibt nur offene Fragen.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
+     "typ": "text",
+     "text": "Ein Inventar ist ein **Hilfsmittel, kein Urteil** über den ganzen Menschen. Beim Bewerten eines Tests lohnt sich der kritische Blick:"
     },
     {
      "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
+     "titel": "Stärke oder Grenze?",
      "kategorien": [
       {
        "name": "Stärke",
        "items": [
-        "Ergebnisse sind vergleichbar",
-        "Auswertung ist schnell",
-        "Ausprägung wird messbar"
+        "Alle Befragten bekommen dieselben Fragen, die Ergebnisse sind vergleichbar.",
+        "Der Ausprägungsgrad wird messbar (Zahlenwerte, Profil).",
+        "Die Auswertung ist schnell und für viele Personen möglich."
        ]
       },
       {
        "name": "Grenze",
        "items": [
-        "Man kann sich besser darstellen",
-        "Nur einzelne Merkmale werden erfasst",
-        "Ergebnis ist nur eine Momentaufnahme"
+        "Es beruht auf Selbsteinschätzung: Man kann sich besser darstellen oder sich selbst falsch einschätzen.",
+        "Es erfasst nur einzelne Merkmale, nie die ganze Persönlichkeit.",
+        "Das Ergebnis ist eine Momentaufnahme, die Tagesform kann es verändern."
        ]
       }
      ]
     },
     {
-     "typ": "frei",
-     "frage": "Jana (17) macht im Internet einen Test „Welcher Persönlichkeitstyp bist du?“. Sie beantwortet 12 Aussagen mit „trifft zu / trifft nicht zu“. Das Ergebnis: „Du bist ein Kommunikationstyp.“ Sie schickt es ihren Freundinnen und meint: „Jetzt weiß ich, wer ich bin.“ Erkläre, warum es sich um ein Persönlichkeitsinventar handelt (zwei Merkmale).",
-     "hinweis": "4–6 Sätze",
-     "muster": "Es ist ein Fragebogen, Jana beschreibt sich selbst (Selbstbeschreibung) und ein Merkmal (Kommunikation) wird ausgewählt und gemessen.",
-     "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+     "typ": "merke",
+     "text": "Ein Persönlichkeitsinventar ist ein Fragebogen zur Selbstbeschreibung, der ausgewählte Merkmale und ihren Ausprägungsgrad messbar macht. Bekannt sind der B5T (Big Five, 50 Aufgaben) und das FPI (138 Ja/Nein-Aussagen).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Anwenden: Tests beurteilen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Ein Betrieb möchte Bewerber:innen mit einem Persönlichkeitsfragebogen testen. Jan will unbedingt eingestellt werden und kreuzt bei jeder Aussage das an, was gut klingt. Er hatte am Testtag zudem eine schlechte Nacht.",
+     "label": "Fall"
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen zu Jans Test treffen zu?",
+     "aussagen": [
+      {
+       "text": "Das Ergebnis kann verzerrt sein, weil er sich besser darstellt.",
+       "richtig": true,
+       "erklaerung": "Inventare beruhen auf Selbsteinschätzung."
+      },
+      {
+       "text": "Das Ergebnis ist eine Momentaufnahme und kann von der Tagesform beeinflusst sein.",
+       "richtig": true,
+       "erklaerung": "Eine schlechte Nacht kann das Ergebnis verändern."
+      },
+      {
+       "text": "Der Test erfasst Jans gesamte Persönlichkeit zuverlässig.",
+       "richtig": false,
+       "erklaerung": "Ein Inventar erfasst nur ausgewählte Merkmale."
+      },
+      {
+       "text": "Der Vorteil ist, dass alle Bewerber:innen dieselben Fragen bekommen.",
+       "richtig": true,
+       "erklaerung": "Die Ergebnisse sind vergleichbar."
+      }
      ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Beurteile in 4 bis 6 Sätzen, ob ein Betrieb allein auf einen Persönlichkeitstest vertrauen sollte.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Stärken: vergleichbar, messbar, schnell auswertbar. Grenzen: Selbsteinschätzung (Beschönigung oder Fehleinschätzung), nur einzelne Merkmale, Momentaufnahme. Ein Inventar ist ein Hilfsmittel, kein Urteil über den ganzen Menschen. Der Betrieb sollte ihn mit anderen Methoden wie Gespräch und Beobachtung kombinieren.",
+     "kriterien": [
+      "Stärken",
+      "Grenzen",
+      "begründetes Urteil"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Persönlichkeitsinventare**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie zwei Persönlichkeitsinventare.\n- Erklären Sie, was ein Persönlichkeitsinventar ist.\n- Beurteilen Sie Stärken und Grenzen am Beispiel eines Bewerbungstests."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Bekannte Persönlichkeitsinventare sind der B5T und das FPI."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Ein Persönlichkeitsinventar ist ein Fragebogen, der ein oder mehrere ausgewählte Persönlichkeitsmerkmale und deren Ausprägungsgrad erfasst und messbar macht. Die Person beschreibt sich selbst."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) beantwortet Jan den Fragebogen so, wie es gut klingt: Die Selbsteinschätzung kann verzerrt sein. Der Test ist eine Momentaufnahme und erfasst nur einzelne Merkmale."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Beurteilen heißt: Stärke und Grenze nennen und zu einem Urteil kommen. Stelle klar: Ein Inventar ist ein Hilfsmittel, kein Urteil über den ganzen Menschen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Schule möchte mit einem Online-Persönlichkeitstest die Berufswahl der Schüler:innen entscheiden. Beurteile das Vorgehen.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Stärken: Alle bekommen dieselben Fragen, die Ausprägung wird messbar und die Auswertung ist schnell. Grenzen: Der Test beruht auf Selbsteinschätzung, erfasst nur einzelne Merkmale und ist eine Momentaufnahme. Deshalb sollte das Ergebnis nur ein Hilfsmittel sein, die Berufswahl aber zusätzlich auf Gesprächen, Beobachtung und Praktika beruhen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Persönlichkeitsinventar definieren\n- geschlossene und offene Fragen unterscheiden\n- B5T und FPI beschreiben\n- Stärken und Grenzen von Tests beurteilen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

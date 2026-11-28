@@ -2,160 +2,296 @@
  "titel": "Begriff Persönlichkeit: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Begriff Persönlichkeit** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Einstieg: „Mia ist halt so“",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie sich **Charakter, Temperament und Persönlichkeit** unterscheiden\n- Die **Merkmale** des Persönlichkeitsbegriffs\n- Warum Persönlichkeit ein **gedankliches Konstrukt** ist"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Lena spricht im Bus jede Mitfahrerin an. Mia schaut aus dem Fenster und hört Musik. Am Abend sagt Lena: „Mia ist halt so.“"
+     "text": "Zwei Freundinnen sitzen im Bus. Lena spricht jede Mitfahrerin an und plant schon das Wochenende. Mia schaut aus dem Fenster, hört Musik und ist am liebsten allein. Am Abend sagt Lena: „Mia ist halt so.“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Die **Persönlichkeit** ist die einzigartige und nicht beobachtbare Struktur von relativ konstanten und doch sich verändernden Merkmalen einer Person, sogenannten Persönlichkeitsmerkmalen, die ein beständiges Verhaltens- und Erlebensmuster zur Folge hat."
-    },
-    {
-     "typ": "text",
-     "text": "Persönlichkeitsmerkmale sind **relativ zeitstabil** und **situationsübergreifend**, bei jedem Menschen **unterschiedlich stark ausgeprägt** und **veränderbar**. Man erschließt sie aus dem Verhalten."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Persönlichkeit = einzigartige Struktur relativ stabiler, aber veränderbarer Merkmale, erschlossen aus dem Verhalten."
+     "typ": "frei",
+     "frage": "Was heißt „so sein“ eigentlich? Woran erkennst du, wie jemand „ist“? Beschreibe Lena und Mia in je zwei Sätzen.",
+     "hinweis": "4 Sätze",
+     "muster": "Individuelle Antwort. Man sieht nur das Verhalten (Gespräche beginnen, still sein) und schließt daraus auf Merkmale wie kontaktfreudig oder zurückhaltend. Genau darum geht es im Begriff Persönlichkeit."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Begriffe klären: Charakter, Temperament, Persönlichkeit",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "Früher sprach man vom **Charakter** eines Menschen. Der Begriff betont aber zu sehr das Unveränderbare und wird im Alltag stark bewertet („guter“ oder „schlechter“ Charakter). Für die Wissenschaft ist er deshalb nicht mehr brauchbar. Auch das **Temperament** stammt aus der Antike: Man erklärte Erleben und Verhalten mit der Mischung von Körperflüssigkeiten. Heute gilt Temperament als ein Persönlichkeitsmerkmal, das durch Lebhaftigkeit, Schwung und Aktivität gekennzeichnet ist. Der neutrale Oberbegriff der Psychologie heißt **Persönlichkeit**."
+    },
+    {
+     "typ": "merke",
+     "text": "Die Persönlichkeit ist die einzigartige und nicht beobachtbare Struktur von relativ konstanten und doch sich verändernden Merkmalen einer Person, sogenannten Persönlichkeitsmerkmalen, die ein beständiges Verhaltens- und Erlebensmuster zur Folge hat.",
+     "label": "Definition: Persönlichkeit"
+    },
+    {
+     "typ": "merke",
+     "text": "Die Persönlichkeitspsychologie beschäftigt sich mit der wissenschaftlichen Erforschung des Aufbaus und der Entwicklung der Persönlichkeit eines Menschen.",
+     "label": "Definition: Persönlichkeitspsychologie"
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition.",
+     "text": "Die Persönlichkeit ist die {{einzigartige}} und nicht {{beobachtbare}} Struktur von relativ {{konstanten}} und doch sich {{verändernden}} Merkmalen einer Person, die ein beständiges Verhaltens- und {{Erlebensmuster}} zur Folge hat.",
+     "woerter": [
+      "einzigartige",
+      "beobachtbare",
+      "konstanten",
+      "verändernden",
+      "Erlebensmuster",
+      "angeborenen",
+      "sichtbare"
+     ]
+    },
+    {
      "typ": "mc",
-     "frage": "Was bedeutet „zeitstabil“?",
+     "frage": "Warum ist der Begriff „Charakter“ für die Wissenschaft nicht mehr brauchbar?",
      "optionen": [
-      "Das Merkmal bleibt über längere Zeit relativ gleich.",
-      "Das Merkmal ändert sich täglich.",
-      "Das Merkmal zeigt sich nur einmal."
+      "Er betont zu sehr das Unveränderbare und wird im Alltag stark bewertet.",
+      "Er ist zu neu und wissenschaftlich nicht geklärt.",
+      "Er beschreibt nur Kinder."
      ],
      "richtig": 0,
-     "erklaerung": "Richtig: Das Merkmal bleibt über längere Zeit relativ gleich."
+     "erklaerung": "Charakter betont das Unveränderbare und wird bewertet. Der neutrale Oberbegriff heißt Persönlichkeit."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Theorie: Die Merkmale des Persönlichkeitsbegriffs",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "In der Psychologie gibt es **keine einheitliche Begriffsbestimmung**, weil jede Persönlichkeitstheorie etwas andere Grundannahmen macht. Die meisten neueren Definitionen enthalten aber dieselben Bausteine:"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne jedem Merkmal die Bedeutung zu.",
      "paare": [
       [
-       "Lena spricht in jeder Gruppe zuerst Fremde an – im Bus, im Verein und in der Schule.",
-       "situationsübergreifend"
+       "Persönlichkeitsmerkmale",
+       "Eine Persönlichkeit besteht aus vielen Wesenszügen, Eigenschaften und Verhaltensbereitschaften."
       ],
       [
-       "Mia war schon als Kind zurückhaltend und ist es heute noch.",
-       "zeitstabil"
+       "relativ zeitstabil und situationsübergreifend",
+       "Die Merkmale bleiben über längere Zeit und in verschiedenen Situationen ähnlich."
       ],
       [
-       "Nach dem Theaterkurs traut sich Mia mehr zu.",
+       "veränderbar",
+       "Die Merkmale sind nicht starr, sondern können sich durch Erfahrungen und Lernen verändern."
+      ],
+      [
+       "unterschiedlich stark ausgeprägt",
+       "Jeder Mensch hat jedes Merkmal in einem anderen Ausmaß (Merkmalsausprägung)."
+      ],
+      [
+       "Struktur",
+       "Die Merkmale stehen in einer bestimmten Anordnung zueinander."
+      ],
+      [
+       "Einzigartigkeit",
+       "Ausprägung und Zusammenspiel der Merkmale machen jeden Menschen unverwechselbar."
+      ],
+      [
+       "nicht direkt beobachtbar",
+       "Man sieht nur das Verhalten und schließt daraus auf die Persönlichkeit."
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "text": "Wird ein ängstlicher Mensch angegriffen, reagiert er mit großer Wahrscheinlichkeit zuerst mit Angst und Flucht, nicht mit Auseinandersetzung. Weil sein Merkmal „Ängstlichkeit“ zeitstabil und situationsübergreifend ist, kann man sein Verhalten ein Stück weit vorhersagen. Das ist der Nutzen des Persönlichkeitsbegriffs.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "text",
+     "text": "**Ein gedankliches Konstrukt:** Weil man Persönlichkeit nicht sehen kann, ist sie ein gedanklich konstruiertes Gefüge. Verschiedene Forscher stellen darüber unterschiedliche wissenschaftliche Grundannahmen auf. Deshalb gibt es mehrere Persönlichkeitstheorien: das **Big-Five-Modell** (beschreibt Merkmale), die **personenzentrierte Theorie nach Rogers** und die **sozial-kognitive Theorie nach Bandura** (erklären, wie sich Persönlichkeit entwickelt)."
+    },
+    {
+     "typ": "merke",
+     "text": "Persönlichkeit = einzigartige, nicht direkt beobachtbare Struktur aus relativ stabilen, aber veränderbaren Persönlichkeitsmerkmalen. Sie zeigt sich im beständigen Verhaltens- und Erlebensmuster. Erforscht wird sie von der Persönlichkeitspsychologie.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Anwenden: Merkmale im Fall erkennen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Mia ist im Unterricht und im Verein zurückhaltend. In der Theatergruppe wird sie nach und nach mutiger und übernimmt eine Hauptrolle. Ihre Freundin Lena ist überall gesellig. Beide sind etwas ängstlich, Mia aber deutlich stärker als Lena.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Beobachtungen das Merkmal des Persönlichkeitsbegriffs zu.",
+     "paare": [
+      [
+       "Mia ist in Schule und Verein zurückhaltend.",
+       "relativ zeitstabil und situationsübergreifend"
+      ],
+      [
+       "Mia wird in der Theatergruppe mutiger.",
        "veränderbar"
       ],
       [
-       "Beide sind etwas ängstlich, Mia aber deutlich stärker.",
-       "Merkmalsausprägung"
+       "Beide sind ängstlich, Mia stärker als Lena.",
+       "unterschiedlich stark ausgeprägt"
       ],
       [
-       "Auch Zwillinge unterscheiden sich in ihrem Erleben und Verhalten.",
-       "Einzigartigkeit"
-      ],
-      [
-       "Man sieht, dass Tim oft Streit sucht, und schließt auf „aggressiv“.",
+       "Man schließt aus Gesprächsbeginn auf „kontaktfreudig“.",
        "nicht direkt beobachtbar"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Die {{Persönlichkeit}} besteht aus verschiedenen {{Persönlichkeitsmerkmalen}}. Diese sind relativ {{zeitstabil}} und {{situationsübergreifend}}, aber nicht starr, sondern {{veränderbar}}. Weil man Persönlichkeit nicht sehen kann, schließt man aus dem {{Verhalten}} auf sie. Jeder Mensch ist {{einzigartig}}.",
-     "woerter": [
-      "Persönlichkeit",
-      "Persönlichkeitsmerkmalen",
-      "zeitstabil",
-      "situationsübergreifend",
-      "veränderbar",
-      "Verhalten",
-      "einzigartig",
-      "Charakter",
-      "unveränderlich",
-      "Triebe"
-     ]
-    },
-    {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zum Persönlichkeitsbegriff treffen zu?",
+     "stamm": "Welche Aussagen treffen zu?",
      "aussagen": [
       {
-       "text": "Persönlichkeit besteht aus verschiedenen Persönlichkeitsmerkmalen.",
+       "text": "Die Persönlichkeit lässt sich nicht direkt sehen, sondern nur aus dem Verhalten erschließen.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Sie ist ein gedankliches Konstrukt."
       },
       {
-       "text": "Persönlichkeitsmerkmale sind völlig unveränderlich.",
+       "text": "Dass Mia mutiger wird, widerspricht dem Persönlichkeitsbegriff.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Persönlichkeitsmerkmale sind relativ stabil, aber veränderbar."
       },
       {
-       "text": "Persönlichkeit ist ein gedanklich konstruiertes Gefüge.",
+       "text": "Mias Verhalten ist durch ihre Merkmale ein Stück weit vorhersagbar.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Das ist der Nutzen des Persönlichkeitsbegriffs."
       },
       {
-       "text": "Die Persönlichkeit lässt sich direkt beobachten.",
+       "text": "Zwei Menschen mit denselben Merkmalen haben automatisch dieselbe Persönlichkeit.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "zeitstabil",
-       "items": [
-        "Jonas ist seit der Grundschule pünktlich",
-        "Sara hat schon immer Humor",
-        "Merkmal bleibt über Jahre erkennbar"
-       ]
-      },
-      {
-       "name": "veränderbar",
-       "items": [
-        "Nach einem Training wird Eva selbstsicherer",
-        "Erfahrungen verändern ein Merkmal",
-        "Durch Therapie wird jemand gelassener"
-       ]
-      },
-      {
-       "name": "einzigartig",
-       "items": [
-        "Keine zwei Menschen haben dieselbe Kombination",
-        "Auch eineiige Zwillinge unterscheiden sich",
-        "Ausprägung und Zusammenspiel sind unverwechselbar"
-       ]
+       "erklaerung": "Ausprägung und Zusammenspiel machen jeden Menschen einzigartig."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Nele (16) ist seit der Grundschule gesellig, organisiert im Verein jede Feier und ist auch in der Berufsschule die Erste, die neue Leute anspricht. Ihr Bruder Ben (17) war als Kind sehr schüchtern. Nach einem Auslandsjahr spricht er heute auch Fremde an, bleibt aber insgesamt ruhiger als Nele. Erkläre an Nele die Merkmale zeitstabil und situationsübergreifend.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Zeitstabil: Nele ist seit der Grundschule gesellig. Situationsübergreifend: Sie zeigt es im Verein und in der Berufsschule.",
+     "frage": "Erkläre am Fall von Mia, was „relativ zeitstabil und doch veränderbar“ bedeutet.",
+     "hinweis": "4–5 Sätze",
+     "muster": "Mias Zurückhaltung zeigt sich über längere Zeit und in verschiedenen Situationen ähnlich (zeitstabil und situationsübergreifend). Sie ist aber nicht starr: In der Theatergruppe wird Mia durch Erfahrung nach und nach mutiger (veränderbar). Persönlichkeitsmerkmale sind also relativ konstant und doch veränderbar.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "zeitstabil erklärt",
+      "veränderbar erklärt",
+      "am Fall belegt"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **den Begriff Persönlichkeit**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie Merkmale des Persönlichkeitsbegriffs.\n- Erklären Sie den Begriff Persönlichkeit.\n- Verdeutlichen Sie am Fall, wie sich die Persönlichkeit im Verhalten zeigt."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Persönlichkeit besteht aus Persönlichkeitsmerkmalen, die relativ zeitstabil, veränderbar und unterschiedlich stark ausgeprägt sind."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Die Persönlichkeit ist die einzigartige und nicht beobachtbare Struktur von relativ konstanten und doch sich verändernden Merkmalen einer Person, die ein beständiges Verhaltens- und Erlebensmuster zur Folge hat."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) ist Mia in Schule und Verein zurückhaltend (situationsübergreifend). In der Theatergruppe wird sie mutiger (veränderbar). Man sieht nur ihr Verhalten und schließt auf ihre Persönlichkeit."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Zitiere die Definition vollständig und belege jedes Merkmal mit einer Stelle aus dem Fall. Schreibe nie, Persönlichkeit sei unveränderbar.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Kevin (16) ist im Unterricht und im Fußballverein sehr gesprächig. Nach einer Trennung der Eltern wird er für einige Monate ruhiger. Erkläre mit dem Persönlichkeitsbegriff, was an Kevin stabil ist und was sich verändert.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Kevins Gesprächigkeit zeigt sich in Unterricht und Verein: Das Merkmal ist relativ zeitstabil und situationsübergreifend. Dass er nach der Trennung ruhiger wird, zeigt, dass Merkmale veränderbar sind und durch Erfahrungen beeinflusst werden. Persönlichkeit ist eine Struktur aus relativ konstanten und doch sich verändernden Merkmalen, die man nur aus dem Verhalten erschließen kann.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Persönlichkeit und Persönlichkeitspsychologie definieren\n- Charakter, Temperament und Persönlichkeit abgrenzen\n- sieben Merkmale des Persönlichkeitsbegriffs erklären\n- Persönlichkeit als Konstrukt einordnen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

@@ -2,154 +2,288 @@
  "titel": "Flexibilität des Selbstkonzepts und Abwehr: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Flexibilität des Selbstkonzepts und Abwehr** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: „Das war gar nicht ich“",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wann ein Selbstkonzept **flexibel** und wann **starr** ist\n- Was **Wahrnehmungsverleugnung** und **Wahrnehmungsverzerrung** sind\n- Wie variabel das Selbstkonzept in **Rollen** sein darf"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Eine Person ist überzeugt, hoch intelligent zu sein. Im Studium macht sie andere Erfahrungen. Sie hält ihr Selbstbild aufrecht, ignoriert die Erfahrungen oder deutet sie um."
+     "text": "Du hältst dich für einen ruhigen Menschen. Dann brüllst du im Streit herum. Entweder du denkst: „Offenbar kann ich auch laut werden.“ Oder du redest dir ein: „Das war gar nicht ich.“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Ob ein Selbstkonzept **flexibel** oder **starr** ist, hängt von der **Selbstachtung** ab und diese von der **bedingungslosen positiven Beachtung**, die ein Mensch erfahren hat."
-    },
-    {
-     "typ": "text",
-     "text": "Bei einem starren Selbstkonzept werden bedrohliche Erfahrungen abgewehrt: **Wahrnehmungsverleugnung** (negiert, vom Bewusstsein ausgeschlossen) oder **Wahrnehmungsverzerrung** (Bedeutung entstellt)."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Hohe Selbstachtung → flexibel → Integration. Geringe Selbstachtung → starr → Abwehr."
+     "typ": "frei",
+     "frage": "Welche Reaktion erlebst du bei dir oder anderen häufiger? Was könnte dahinterstecken?",
+     "hinweis": "3–4 Sätze",
+     "muster": "Individuelle Antwort. Es hängt nach Rogers von der Selbstachtung ab, wie flexibel ein Selbstkonzept ist."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Flexibles und starres Selbstkonzept",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Wovon hängt die Flexibilität des Selbstkonzepts ab?",
-     "optionen": [
-      "Von der Selbstachtung",
-      "Vom Alter",
-      "Von der Körpergröße"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Von der Selbstachtung"
+     "typ": "text",
+     "text": "Menschen erleben ständig Dinge, die zu ihrem Selbstbild passen oder nicht. Entscheidend ist, wie das Selbstkonzept damit umgeht. Das hängt nach Rogers von der **Selbstachtung** ab, und diese wieder davon, wie viel **bedingungslose positive Beachtung** ein Mensch von seinen Bezugspersonen erfahren hat."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Selbstkonzept die Merkmale zu.",
      "paare": [
       [
-       "Eine Frau spürt ihren Ärger auf den Mann nicht, weil „liebevolle Ehefrauen keinen Ärger haben dürfen“.",
-       "Wahrnehmungsverleugnung"
+       "flexibles Selbstkonzept",
+       "bedingungslose positive Beachtung, hohe Selbstachtung, aktuelle Erfahrungen können integriert werden, das Selbstkonzept wird erweitert"
       ],
       [
-       "Ein schlechtes Zeugnis wird mit „Die Lehrer mögen mich nicht“ erklärt.",
-       "Wahrnehmungsverzerrung"
-      ],
-      [
-       "Ein Kind wird geliebt, auch wenn es Fehler macht.",
-       "bedingungslose positive Beachtung"
-      ],
-      [
-       "Eine Person nimmt Kritik an und ändert ihr Selbstbild.",
-       "flexibles Selbstkonzept"
-      ],
-      [
-       "Eine Person hält trotz schlechter Erfahrungen fest an „Ich bin hochintelligent“.",
-       "starres Selbstkonzept"
-      ],
-      [
-       "Eine Person verhält sich in jeder Rolle völlig anders.",
-       "fehlendes Kern-Selbst"
+       "starres Selbstkonzept",
+       "wenig oder keine bedingungslose positive Beachtung, geringe Selbstachtung, Erfahrungen können nicht integriert werden, Abwehr"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Ein {{flexibles}} Selbstkonzept entsteht bei hoher {{Selbstachtung}} und bedingungsloser positiver {{Beachtung}}. Bei einem {{starren}} Selbstkonzept werden bedrohliche Erfahrungen abgewehrt: durch {{Wahrnehmungsverleugnung}} oder {{Wahrnehmungsverzerrung}}. Ein sehr variables Selbstbild über Rollen kann auf ein fehlendes {{Kern-Selbst}} hinweisen.",
-     "woerter": [
-      "flexibles",
-      "Selbstachtung",
-      "Beachtung",
-      "starren",
-      "Wahrnehmungsverleugnung",
-      "Wahrnehmungsverzerrung",
-      "Kern-Selbst",
-      "Verdrängung",
-      "Projektion",
-      "Trieb"
+     "typ": "situation",
+     "text": "Flexibel: „Als liebevolle Ehefrau darf ich auch wütend sein.“ Das Selbstkonzept wird um die Erfahrung erweitert.",
+     "label": "Beispiel"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abwehr: Verleugnung und Verzerrung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Erfahrungen, die im Widerspruch zu einem starren Selbstkonzept stehen, **bedrohen** es. Ein Mensch mit geringer Selbstachtung wehrt sie deshalb ab:"
+    },
+    {
+     "typ": "merke",
+     "text": "Wahrnehmungsverleugnung ist in der personenzentrierten Theorie eine Abwehrreaktion, die bedrohliche Erfahrungen negiert und so vom Bewusstsein ausschließt.",
+     "label": "Definition: Wahrnehmungsverleugnung"
+    },
+    {
+     "typ": "merke",
+     "text": "Wahrnehmungsverzerrung ist eine Abwehrreaktion, bei der die Bedeutung der Erfahrung so verändert und entstellt wird, dass sie mit dem Selbstkonzept wieder übereinstimmt.",
+     "label": "Definition: Wahrnehmungsverzerrung"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Beispiel die Abwehrreaktion zu.",
+     "paare": [
+      [
+       "Eine Frau mit dem Selbstbild „Eine liebevolle Ehefrau darf keine negativen Gefühle haben“ spürt ihren Ärger auf den Mann nicht.",
+       "Wahrnehmungsverleugnung"
+      ],
+      [
+       "Moritz hält sich für nicht eifersüchtig. Als seine Freundin mit anderen lacht, sagt er: „Mir ist das völlig egal, ich bin nur müde.“",
+       "Wahrnehmungsverzerrung"
+      ]
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Worin unterscheiden sich Verleugnung und Verzerrung?",
+     "optionen": [
+      "Bei der Verleugnung wird die Erfahrung nicht wahrgenommen, bei der Verzerrung wird ihre Bedeutung entstellt",
+      "Bei der Verleugnung wird die Erfahrung ins Selbstkonzept integriert, bei der Verzerrung nicht",
+      "Es gibt keinen Unterschied"
+     ],
+     "richtig": 0,
+     "erklaerung": "Verleugnung: gar nicht wahrnehmen oder ignorieren. Verzerrung: Bedeutung verändern, damit sie passt."
+    },
+    {
+     "typ": "situation",
+     "text": "**Starr bleiben:** Eine Person ist überzeugt, hoch intelligent zu sein, obwohl sie im Studium oder Beruf andere Erfahrungen macht. Normalerweise ändert sich das Selbstkonzept mit den Erfahrungen. Sie hält es starr aufrecht, ignoriert Erfahrungen oder entstellt sie in der Bedeutung.",
+     "label": "Beispiel"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Variables Selbstkonzept in verschiedenen Rollen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Wir spielen im Alltag viele Rollen (Tochter, Freundin, Schülerin) und haben für jede ein Selbstbild. Rogers vermutete: Ein sehr variables Selbstbild über die Rollen hinweg weist auf ein fehlendes **„Kern“-Selbst** hin und ist ungünstig für die seelische Gesundheit. Untersuchungen von **Donahue** u. a. sprachen dafür: Personen mit sehr unterschiedlichen Rollenidentitäten waren häufiger ängstlich und niedergeschlagen und hatten ein geringeres Selbstwertgefühl."
+    },
+    {
+     "typ": "merke",
+     "text": "Eine hohe Variabilität ist aber nicht automatisch ein Zeichen für Probleme. Wichtig ist, dass man sich mit dem eigenen Stil wohlfühlt.",
+     "label": "Wichtig"
+    },
+    {
+     "typ": "merke",
+     "text": "Hohe Selbstachtung führt zu einem flexiblen Selbstkonzept, in dem Erfahrungen integriert werden. Geringe Selbstachtung führt zu einem starren Selbstkonzept und zu Abwehr durch Wahrnehmungsverleugnung oder -verzerrung.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Lena und die schlechte Note",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Lena sieht sich als „gute Schülerin“. Sie schreibt eine Fünf. Ihre Freundin fragt, wie es lief. Lena sagt: „Die Arbeit habe ich gar nicht mitgeschrieben, ich weiß nicht, wovon du redest.“ Später sagt sie: „Die Lehrerin hat einfach unfair korrigiert, die Note ist nichts wert.“",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "„Die Arbeit habe ich gar nicht mitgeschrieben.“",
+       "Wahrnehmungsverleugnung"
+      ],
+      [
+       "„Die Lehrerin hat unfair korrigiert, die Note ist nichts wert.“",
+       "Wahrnehmungsverzerrung"
+      ],
+      [
+       "„Offenbar kann ich auch mal eine Fünf schreiben und trotzdem eine gute Schülerin sein.“",
+       "Erweiterung des Selbstkonzepts (flexibel)"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur Abwehr nach Rogers treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Abwehr schützt ein starres Selbstkonzept vor Bedrohung.",
+       "text": "Ein flexibles Selbstkonzept geht mit hoher Selbstachtung einher.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Erfahrungen können integriert werden."
       },
       {
-       "text": "Abwehr tritt vor allem bei hoher Selbstachtung auf.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Wahrnehmungsverleugnung schließt Erfahrungen vom Bewusstsein aus.",
+       "text": "Abwehr dient dazu, das Selbstkonzept zu schützen.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Die Erfahrung bedroht das starre Selbstbild."
       },
       {
-       "text": "Wahrnehmungsverzerrung ändert das Selbstkonzept sofort.",
+       "text": "Ein variables Selbstbild über Rollen hinweg ist immer ein Problem.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "flexibel",
-       "items": [
-        "hohe Selbstachtung",
-        "Erfahrungen werden integriert",
-        "bedingungslose positive Beachtung erlebt",
-        "Selbstkonzept verändert sich mit Erfahrungen"
-       ]
+       "erklaerung": "Es ist nicht automatisch ein Zeichen für Probleme."
       },
       {
-       "name": "starr",
-       "items": [
-        "geringe Selbstachtung",
-        "Erfahrungen werden abgewehrt",
-        "wenig positive Beachtung",
-        "Wahrnehmungsverleugnung oder -verzerrung"
-       ]
+       "text": "Bei starrem Selbstkonzept werden Erfahrungen problemlos integriert.",
+       "richtig": false,
+       "erklaerung": "Sie können nicht integriert werden, es kommt zur Abwehr."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Aylin (16) sieht sich als Klassenbeste. Bei einer 4 in Mathe sagt sie: „Das lag nur an der unfairen Aufgabe.“ Ihre Eltern haben ihr als Kind nur bei guten Noten Zuwendung gegeben. Ihre Freundin sagt: „Du bist mir auch mit einer 4 wichtig.“ Erkläre Aylins Reaktion mit der passenden Abwehrform.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Wahrnehmungsverzerrung: Die Bedeutung der Note wird umgedeutet („unfaire Aufgabe“).",
+     "frage": "Erkläre Lenas Verhalten mit dem starren Selbstkonzept und beschreibe, wie ein flexibles Selbstkonzept reagieren würde.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Lenas Selbstkonzept „gute Schülerin“ ist starr: Die Fünf bedroht es. Sie wehrt ab, indem sie die Erfahrung leugnet (Wahrnehmungsverleugnung) und ihre Bedeutung entstellt (Verzerrung: unfaire Korrektur). Ein flexibles Selbstkonzept würde die Erfahrung integrieren und erweitern: „Auch eine gute Schülerin kann mal scheitern.“",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Starr",
+      "Abwehr benannt",
+      "Flexibel"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Flexibilität des Selbstkonzepts und Abwehr**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Abwehrreaktionen der personenzentrierten Theorie.\n- Erklären Sie, warum ein starres Selbstkonzept zu Abwehr führt.\n- Verdeutlichen Sie am Fall die Abwehrreaktion der Person."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Abwehrreaktionen sind die Wahrnehmungsverleugnung und die Wahrnehmungsverzerrung."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Bei geringer Selbstachtung ist das Selbstkonzept starr. Erfahrungen, die ihm widersprechen, bedrohen es und werden durch Wahrnehmungsverleugnung (negiert, vom Bewusstsein ausgeschlossen) oder Wahrnehmungsverzerrung (Bedeutung so entstellt, dass sie zum Selbstkonzept passt) abgewehrt."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) sagt Lena: „Die Arbeit habe ich gar nicht mitgeschrieben“: Sie negiert die Erfahrung. Später deutet sie die Note als unfair um: Die Bedeutung wird verzerrt."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Beide Abwehrformen mit Definition nennen. Flexibel heißt: Erfahrung wird integriert und das Selbstkonzept erweitert.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Mitarbeiter hält sich für sehr kompetent. Nach Kritik sagt er, der Chef habe keine Ahnung. Ordne ein und erkläre.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das Selbstkonzept „kompetent“ ist starr, die Kritik bedroht es. Der Mitarbeiter verzerrt die Bedeutung der Erfahrung (Chef hat keine Ahnung), statt sie zu integrieren. Bei einem flexiblen Selbstkonzept würde er sich erweitern: „Ich bin kompetent und kann trotzdem Fehler machen.“",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- flexibles und starres Selbstkonzept unterscheiden\n- Wahrnehmungsverleugnung und -verzerrung definieren\n- Abwehr in Fällen erkennen\n- Rollenvariabilität einordnen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

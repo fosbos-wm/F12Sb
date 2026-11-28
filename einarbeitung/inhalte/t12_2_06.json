@@ -2,154 +2,294 @@
  "titel": "Das Menschenbild der personenzentrierten Theorie: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du erarbeitest das Thema **Das Menschenbild der personenzentrierten Theorie** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Einstieg: Ist der Mensch von Natur aus gut?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie Rogers die **menschliche Natur** sieht\n- Welches **Klima** Menschen zum Wachsen brauchen\n- Wie sich **Rogers und Freud** unterscheiden"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Sieh dir spielende Kleinkinder an: Sie teilen, trösten, streiten und versöhnen sich. Ist der Mensch von Natur aus gut – oder muss man ihn zähmen?"
+     "text": "Eine Gruppe Kleinkinder spielt: Sie teilen, trösten, streiten und versöhnen sich. Ist der Mensch also von Natur aus gut oder muss man ihn erst „zähmen“?",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Rogers hält die menschliche Natur für grundsätzlich **positiv und konstruktiv**. Der Mensch strebt nach **Selbsterhaltung und Selbstverwirklichung** und kann sich **selbst regulierend** entwickeln. Wird der „gute“ Kern unterdrückt, wird er psychisch krank."
-    },
-    {
-     "typ": "text",
-     "text": "Wichtig ist das **Klima**: **Angstfreiheit**, **einfühlendes Verständnis**, **Wertschätzung und Akzeptierung** und **Aufrichtigkeit**. Freud sieht den Menschen dagegen als **triebbestimmt**."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Rogers: positiv, konstruktiv, sozial; Klima entscheidet. Freud: triebbestimmt, im Konflikt."
+     "typ": "frei",
+     "frage": "Wie würdest du diese Frage beantworten? Begründe mit einer eigenen Beobachtung.",
+     "hinweis": "3–4 Sätze",
+     "muster": "Individuelle Antwort. Freud und Rogers beantworten die Frage sehr unterschiedlich, das ist der Kern dieses Kurses."
     }
    ]
   },
   {
-   "kicker": "LB 12.2",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Rogers’ Menschenbild",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "Rogers hält die menschliche Natur für **grundsätzlich positiv und konstruktiv**. Der Mensch strebt in seinem Kern danach, sich selbst zu erhalten und sich zu einer gesunden, selbstbestimmten Persönlichkeit zu entwickeln. Die Annahme, dass die menschliche Natur mit der Fähigkeit ausgestattet ist, sich selbst regulierend in Richtung zunehmender Reife und Selbstverwirklichung zu entwickeln, ist die Grundlage seiner Persönlichkeitstheorie."
+    },
+    {
+     "typ": "text",
+     "text": "- Kann der Mensch seinem Wesen gemäß handeln, ist er ein **positives und soziales Wesen**, dem man vertrauen kann.\n- Wird dieser „gute“ Kern unterdrückt, wird der Mensch **psychisch krank**.\n- Rogers sieht auch irrationale und zerstörerische Kräfte. **Destruktives Verhalten entsteht aus Angst und Abwehr.**\n- Der Mensch **verdient Respekt**."
+    },
+    {
+     "typ": "merke",
+     "text": "Rogers hält nicht den Menschen als solchen für gut, sondern glaubt, dass er sich in einem entsprechenden Klima positiv entwickelt.",
+     "label": "Wichtig"
+    },
+    {
      "typ": "mc",
-     "frage": "Wie sieht Rogers die menschliche Natur?",
+     "frage": "Woraus entsteht nach Rogers destruktives Verhalten?",
      "optionen": [
-      "Grundsätzlich positiv und konstruktiv",
-      "Grundsätzlich triebgesteuert",
-      "Grundsätzlich böse"
+      "Aus Angst und Abwehr",
+      "Aus einem angeborenen Trieb zur Zerstörung",
+      "Aus mangelnder Intelligenz"
      ],
      "richtig": 0,
-     "erklaerung": "Richtig: Grundsätzlich positiv und konstruktiv"
+     "erklaerung": "Destruktives Verhalten entsteht aus Angst und Abwehr, nicht aus der Natur des Menschen."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Das Klima, in dem Menschen wachsen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Eine wesentliche Bedingung für die Entfaltung von Potenzial und Kreativität sieht Rogers im **zwischenmenschlichen Klima**. Es sollte von Anfang an gekennzeichnet sein durch:"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Merkmal ein Beispiel zu.",
      "paare": [
       [
-       "Eine Betreuerin nimmt ein Kind an, auch wenn es schlechte Noten hat.",
-       "Wertschätzung"
+       "Angstfreiheit und Abwesenheit von Bedrohung",
+       "Ein Kind darf Fehler machen, ohne Strafen zu fürchten."
       ],
       [
-       "Ein Lehrer ist ehrlich über seine Gefühle.",
-       "Aufrichtigkeit"
+       "einfühlendes Verständnis",
+       "Die Erzieherin fragt nach und versucht zu verstehen, wie das Kind die Situation erlebt."
       ],
       [
-       "Eine Erzieherin versteht, warum ein Kind traurig ist.",
-       "einfühlendes Verständnis"
+       "Wertschätzung und Akzeptierung der Person",
+       "Das Kind wird angenommen, unabhängig von Leistung oder Wohlverhalten."
       ],
       [
-       "In der Gruppe muss niemand Angst vor Spott haben.",
-       "Angstfreiheit"
-      ],
-      [
-       "Ein Kind löst Konflikte meist von selbst.",
-       "selbst regulierend"
-      ],
-      [
-       "Freud: Verhalten geht auf Triebe zurück.",
-       "triebbestimmt"
+       "Aufrichtigkeit",
+       "Die Fachkraft zeigt echte Gefühle und spielt nichts vor."
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Rogers hält die menschliche Natur für grundsätzlich {{positiv}} und {{konstruktiv}}. Der Mensch kann sich {{selbst regulierend}} entwickeln. Entscheidend ist das zwischenmenschliche {{Klima}} mit Angstfreiheit, einfühlendem {{Verständnis}}, {{Wertschätzung}} und Aufrichtigkeit. Freud sieht den Menschen dagegen als {{triebbestimmt}}.",
-     "woerter": [
-      "positiv",
-      "konstruktiv",
-      "selbst regulierend",
-      "Klima",
-      "Verständnis",
-      "Wertschätzung",
-      "triebbestimmt",
-      "bösartig",
-      "Strafe",
-      "Belohnung"
-     ]
+     "typ": "situation",
+     "text": "Eine Erzieherin sagt zu einem wütenden Kind: „Du bist gerade sehr zornig. Das darf sein. Magst du erzählen, was passiert ist?“ Sie nimmt das Gefühl ernst (einfühlendes Verständnis), droht nicht (Angstfreiheit) und bewertet nicht die Person (Wertschätzung).",
+     "label": "Beispiel"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Freud und Rogers im Vergleich",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Beide Theoretiker nehmen an, dass die Antriebskraft **angeboren** ist und dass im Menschen auch zerstörerische Kräfte wirken können. Sie unterscheiden sich aber deutlich:"
     },
     {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zum Klima treffen zu?",
-     "aussagen": [
+     "typ": "sortieren",
+     "titel": "Wem gehört die Aussage?",
+     "kategorien": [
       {
-       "text": "Angstfreiheit gehört zum förderlichen Klima.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "Freud (Psychoanalyse)",
+       "items": [
+        "Der Mensch steht im Konflikt zwischen Trieben und abwehrenden Teilen der Persönlichkeit.",
+        "Verhalten dient der Triebreduktion.",
+        "Der Mensch ist eher negativ, von teils unbewussten Trieben beherrscht."
+       ]
       },
       {
-       "text": "Wertschätzung hängt von der Leistung ab.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Einfühlendes Verständnis gehört dazu.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Aufrichtigkeit ist nicht nötig.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "name": "Rogers (personenzentriert)",
+       "items": [
+        "Die Grundtendenz ist, das individuelle Potenzial zu entwickeln.",
+        "Verhalten dient Selbstverwirklichung und Kongruenz.",
+        "Der Mensch ist positiv, aktiv und nicht hilflos."
+       ]
       }
      ]
     },
     {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
+     "typ": "merke",
+     "text": "Rogers: Der Mensch ist positiv, konstruktiv, sozial, strebt nach Selbsterhaltung und Selbstverwirklichung, kann aber aus Angst und Abwehr destruktiv handeln. Freud: Der Mensch ist triebbestimmt und liegt im Konflikt.",
+     "label": "Merke"
+    },
+    {
+     "typ": "merke",
+     "text": "Das Menschenbild bestimmt das Handeln: Wer Kindern von Grund auf vertraut, begleitet und ermutigt. Wer ihr Verhalten vor allem als Trieb sieht, setzt eher auf Grenzen und Lenkung. Beide Sichtweisen sind Modelle, keine Beweise.",
+     "label": "Für die Praxis"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Anwenden: Zwei Erzieher, zwei Menschenbilder",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Zwei Erzieher beobachten, wie ein Kind einem anderen das Spielzeug wegnimmt. Erzieher A sagt: „Kinder wollen von Natur aus alles haben, da muss man früh Grenzen setzen.“ Erzieher B sagt: „Das Kind braucht Sicherheit und Verständnis, dann lernt es zu teilen.“",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Aussagen dem Menschenbild zu.",
+     "paare": [
+      [
+       "Erzieher A: Man muss früh Grenzen setzen.",
+       "Eher Freud: Verhalten als Trieb, der gelenkt werden muss"
+      ],
+      [
+       "Erzieher B: Mit Sicherheit und Verständnis lernt das Kind zu teilen.",
+       "Eher Rogers: der Mensch entwickelt sich im passenden Klima positiv"
+      ]
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
       {
-       "name": "Rogers",
-       "items": [
-        "Mensch grundsätzlich konstruktiv",
-        "Ziel: Selbstverwirklichung",
-        "Verhalten durch Aktualisierungstendenz",
-        "Vertrauen und Begleiten"
-       ]
+       "text": "Nach Rogers entsteht destruktives Verhalten aus Angst und Abwehr.",
+       "richtig": true,
+       "erklaerung": "Das ist der Kern seines Menschenbildes."
       },
       {
-       "name": "Freud",
-       "items": [
-        "Mensch im Triebkonflikt",
-        "Ziel: Triebe bändigen",
-        "Verhalten durch Triebenergie",
-        "Lenkung und Grenzen"
-       ]
+       "text": "Rogers hält den Menschen unter allen Umständen für gut.",
+       "richtig": false,
+       "erklaerung": "Er glaubt, dass sich der Mensch in einem entsprechenden Klima positiv entwickelt."
+      },
+      {
+       "text": "Freud sieht den Menschen eher negativ, von teils unbewussten Trieben beherrscht.",
+       "richtig": true,
+       "erklaerung": "Freud: Konflikt zwischen Trieben und Abwehr."
+      },
+      {
+       "text": "Beide Menschenbilder sind bewiesene Tatsachen.",
+       "richtig": false,
+       "erklaerung": "Es sind Modelle, keine Beweise."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Der fünfjährige Tim wirft im Hort einen Bagger und schreit. Erzieherin A kniet sich hin: „Du bist wütend, weil du nicht weiterspielen darfst.“ Erzieherin B sagt: „So ein Verhalten dulde ich nicht. Geh auf deinen Platz.“ Ordne das Verhalten beider Erzieherinnen je einem Menschenbild zu und begründe.",
+     "frage": "Erkläre, wie Erzieher B nach Rogers handelt, und nenne zwei Merkmale des Klimas, das er schafft.",
      "hinweis": "4–6 Sätze",
-     "muster": "A: Rogers (vertraut, versteht). B: eher triebtheoretisch/lenkend (Grenzen, Bändigen).",
+     "muster": "Erzieher B geht vom positiven, konstruktiven Menschenbild aus und vertraut, dass das Kind sich in einem passenden Klima entwickelt. Er schafft Angstfreiheit (keine Drohung) und einfühlendes Verständnis (er fragt nach den Bedürfnissen des Kindes) und bewertet nicht die Person.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Menschenbild",
+      "zwei Klima-Merkmale",
+      "am Fall belegt"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **das Menschenbild der personenzentrierten Theorie**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie Merkmale des Menschenbildes von Rogers.\n- Erklären Sie, in welchem Klima sich Menschen nach Rogers positiv entwickeln.\n- Verdeutlichen Sie am Fall das Handeln der Fachkraft."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Der Mensch ist nach Rogers positiv, konstruktiv und sozial und verdient Respekt."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Rogers sieht die Bedingung für Entfaltung im zwischenmenschlichen Klima: Angstfreiheit, einfühlendes Verständnis, Wertschätzung unabhängig von Leistung und Aufrichtigkeit. Destruktives Verhalten entsteht aus Angst und Abwehr."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 3) fragt Erzieher B nach den Bedürfnissen des Kindes und bewertet nicht die Person. Damit schafft er ein Klima der Wertschätzung und des einfühlenden Verständnisses."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Rogers hält nicht den Menschen als solchen für gut, sondern erwartet positive Entwicklung im richtigen Klima. Freud-Vergleich nur nutzen, wenn danach gefragt wird.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Vergleiche das Menschenbild von Rogers mit dem von Freud in drei Punkten.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Grundkonflikt: Freud sieht den Konflikt zwischen Trieben und Abwehr, Rogers die Grundtendenz, das Potenzial zu entwickeln. Motivation: Bei Freud dient Verhalten der Triebreduktion, bei Rogers der Selbstverwirklichung und Kongruenz. Natur des Menschen: Freud eher negativ, triebbeherrscht, Rogers positiv, aktiv und nicht hilflos. Gemeinsam ist, dass die Antriebskraft angeboren ist.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- das Menschenbild von Rogers beschreiben\n- vier Merkmale des Wachstumsklimas nennen\n- Rogers und Freud vergleichen\n- das Menschenbild auf Erziehungshandeln übertragen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }
