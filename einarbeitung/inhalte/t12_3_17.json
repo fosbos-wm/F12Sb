@@ -2,156 +2,285 @@
  "titel": "Thiersch: Struktur- und Handlungsmaximen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Thiersch: Struktur- und Handlungsmaximen** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Einstieg: Mit der Thermoskanne im Park",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Die **sechs Maximen** nach Thiersch\n- Was sie **fordern** und wie sie sich zeigen\n- Wie du **Maßnahmen zuordnest**"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Im Stadtteil gibt es Streit zwischen Jugendlichen und Anwohnern. Die Sozialarbeiterin lädt nicht ins Amt ein, sondern setzt sich mit einer Thermoskanne in den Park. „Hier sind die Leute – dann gehe ich dorthin.“"
+     "text": "Im Stadtteil gibt es Streit zwischen Jugendlichen und Anwohnern. Die Sozialarbeiterin lädt nicht ins Amt ein, sondern setzt sich mit einer Thermoskanne in den Park. „Hier sind die Leute, dann gehe ich dorthin.“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Die **Struktur- und Handlungsmaximen** nach Thiersch geben vor, wie Soziale Arbeit organisiert und gestaltet sein soll: **Prävention** (vorbeugen), **Alltagsnähe** (am Alltag orientiert), **Regionalisierung/Dezentralisierung** (wohnortnah), **Integration** (Ausgrenzung vermeiden), **Partizipation** (Beteiligung der Betroffenen), **Vernetzung** (Zusammenarbeit der Hilfen)."
-    },
-    {
-     "typ": "text",
-     "text": "Sie dienen dem Ziel der **Hilfe zur Selbsthilfe**: Menschen sollen befähigt werden, ihren Alltag in ihrer Lebenswelt selbst zu bewältigen."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Maximen: Prävention, Alltagsnähe, Regionalisierung/Dezentralisierung, Integration, Partizipation, Vernetzung."
+     "typ": "frei",
+     "frage": "Welche Haltung zeigt die Sozialarbeiterin? Was macht sie anders als eine Beratung im Amt?",
+     "hinweis": "2–4 Sätze",
+     "muster": "Sie geht zu den Menschen, ist wohnortnah und nah am Alltag. Das ist Alltagsnähe und Regionalisierung."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Die sechs Maximen",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was bedeutet Prävention?",
-     "optionen": [
-      "Vorbeugen, bevor Probleme entstehen",
-      "Bestrafen",
-      "Verwalten"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Vorbeugen, bevor Probleme entstehen"
+     "typ": "text",
+     "text": "Zu dieser Stunde liegt kein Lehrtext vor, die Inhalte folgen dem LehrplanPLUS. Die **Struktur- und Handlungsmaximen** nach Thiersch geben vor, wie Soziale Arbeit organisiert und gestaltet sein soll. Sie dienen dem Ziel der **Hilfe zur Selbsthilfe**."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne der Maxime die Bedeutung zu.",
      "paare": [
       [
-       "Ein Jugendtreff bietet Sport an, bevor Gewalt entsteht.",
+       "Prävention",
+       "Probleme vorbeugen, bevor sie entstehen"
+      ],
+      [
+       "Alltagsnähe",
+       "Hilfe orientiert sich am Alltag der Menschen"
+      ],
+      [
+       "Regionalisierung / Dezentralisierung",
+       "Hilfen wohnortnah im Stadtteil"
+      ],
+      [
+       "Integration",
+       "Menschen nicht ausgrenzen, Zugehörigkeit ermöglichen"
+      ],
+      [
+       "Partizipation",
+       "Betroffene werden beteiligt"
+      ],
+      [
+       "Vernetzung",
+       "Zusammenarbeit der Hilfen und Einrichtungen"
+      ]
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Maxime verlangt, dass Betroffene an Entscheidungen beteiligt werden?",
+     "optionen": [
+      "Partizipation",
+      "Prävention",
+      "Integration"
+     ],
+     "richtig": 0,
+     "erklaerung": "Partizipation heißt Beteiligung der Betroffenen."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Maximen an Beispielen",
+   "bloecke": [
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Beispiel die Maxime zu.",
+     "paare": [
+      [
+       "Elternabend zu Medienerziehung, bevor es Probleme gibt",
        "Prävention"
       ],
       [
-       "Die Beratung findet im Treffpunkt des Viertels statt, nicht im fernen Amt.",
-       "Regionalisierung/Dezentralisierung"
-      ],
-      [
-       "Die Fachkraft besucht die Familie zu Hause und spricht ihre Sprache.",
+       "Sprechstunde im Park statt im Amt",
        "Alltagsnähe"
       ],
       [
-       "Menschen mit Behinderung nehmen am normalen Vereinsleben teil.",
+       "Beratungsstelle im Stadtteil statt in der Kreisstadt",
+       "Regionalisierung"
+      ],
+      [
+       "Inklusive Ferienfreizeit für alle Kinder",
        "Integration"
       ],
       [
-       "Eltern und Jugendliche entscheiden bei der Hilfeplanung mit.",
+       "Jugendbeirat, der mitentscheidet",
        "Partizipation"
       ],
       [
-       "Schule, Jugendamt und Verein stimmen ihre Hilfen ab.",
+       "Absprache zwischen Schule, Verein und Jugendamt",
        "Vernetzung"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Die Struktur- und Handlungsmaximen nach Thiersch sind {{Prävention}}, {{Alltagsnähe}}, Regionalisierung bzw. {{Dezentralisierung}}, {{Integration}}, Partizipation und {{Vernetzung}}. Sie beschreiben, wie Soziale Arbeit organisiert sein soll, damit Hilfe zur {{Selbsthilfe}} gelingt.",
-     "woerter": [
-      "Prävention",
-      "Alltagsnähe",
-      "Dezentralisierung",
-      "Integration",
-      "Vernetzung",
-      "Selbsthilfe",
-      "Kontrolle",
-      "Strafe",
-      "Verwaltung"
+     "typ": "merke",
+     "text": "Maximen: Prävention, Alltagsnähe, Regionalisierung/Dezentralisierung, Integration, Partizipation, Vernetzung.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Anwenden: Der Stadtteil",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "In einem Stadtteil gründet die Sozialarbeiterin Frau Dorn eine Sprechstunde im Park, einen Elterntreff im Mehrgenerationenhaus und einen Jugendbeirat. Sie stimmt sich mit Schule, Verein und Jugendamt ab.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Maßnahme der Maxime zu.",
+     "paare": [
+      [
+       "Sprechstunde im Park",
+       "Alltagsnähe"
+      ],
+      [
+       "Elterntreff im Mehrgenerationenhaus (im Stadtteil)",
+       "Regionalisierung und Prävention"
+      ],
+      [
+       "Jugendbeirat",
+       "Partizipation"
+      ],
+      [
+       "Abstimmung mit Schule, Verein und Jugendamt",
+       "Vernetzung"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zu den Maximen treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Prävention soll Probleme vermeiden.",
+       "text": "Integration heißt, Ausgrenzung zu vermeiden.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Zugehörigkeit soll ermöglicht werden."
       },
       {
-       "text": "Partizipation heißt, Betroffene zu beteiligen.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Dezentralisierung bedeutet zentrale Verwaltung.",
+       "text": "Regionalisierung heißt, alle Hilfen zentral an einem Ort zu bündeln.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Hilfen sollen wohnortnah sein."
       },
       {
-       "text": "Vernetzung bedeutet Zusammenarbeit.",
+       "text": "Partizipation bedeutet die Beteiligung der Betroffenen.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Prävention",
-       "items": [
-        "Aufklärung vor Sucht",
-        "Frühe Hilfen für Familien"
-       ]
+       "erklaerung": "Zum Beispiel im Jugendbeirat."
       },
       {
-       "name": "Alltagsnähe",
-       "items": [
-        "Hausbesuch statt Amtsweg",
-        "Beratung im Stadtteil"
-       ]
-      },
-      {
-       "name": "Partizipation",
-       "items": [
-        "Jugendparlament",
-        "Mitentscheiden im Hilfeplan"
-       ]
+       "text": "Die Maximen dienen der Selbsthilfe der Menschen.",
+       "richtig": true,
+       "erklaerung": "Ziel ist, den Alltag in der Lebenswelt selbst zu bewältigen."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "In einem Stadtteil gründet die Sozialarbeiterin Frau Dorn eine Sprechstunde im Park, einen Elterntreff im Mehrgenerationenhaus und einen Jugendbeirat. Sie stimmt sich mit Schule, Verein und Jugendamt ab. Ordne die Maßnahmen den Maximen zu.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Sprechstunde im Park: Alltagsnähe/Dezentralisierung; Elterntreff: Prävention/Integration; Jugendbeirat: Partizipation; Abstimmung: Vernetzung.",
+     "frage": "Erkläre in 6 bis 8 Sätzen, wie Frau Dorn mindestens drei Maximen umsetzt, und beurteile, ob das Hilfe zur Selbsthilfe fördert.",
+     "hinweis": "6–8 Sätze",
+     "muster": "Alltagsnähe: Sprechstunde im Park. Partizipation: Jugendbeirat. Vernetzung: Abstimmung mit Schule, Verein und Jugendamt. Das fördert Hilfe zur Selbsthilfe, weil Menschen in ihrem Alltag erreicht, beteiligt und unterstützt werden und Probleme früh bearbeitet werden (Prävention). Voraussetzung ist, dass die Angebote dauerhaft finanziert sind.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "drei Maximen",
+      "Fallbeleg",
+      "Beurteilung"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Struktur- und Handlungsmaximen nach Thiersch**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Maximen der lebensweltorientierten Sozialen Arbeit.\n- Erklären Sie zwei Maximen.\n- Verdeutlichen Sie am Fall die Umsetzung der Maximen."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Prävention, Alltagsnähe, Regionalisierung/Dezentralisierung, Integration, Partizipation, Vernetzung."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Alltagsnähe heißt, dass Hilfe sich am Alltag der Menschen orientiert. Partizipation heißt, dass Betroffene beteiligt werden. Alle Maximen dienen der Hilfe zur Selbsthilfe."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 1) richtet Frau Dorn eine Sprechstunde im Park ein (Alltagsnähe) und gründet einen Jugendbeirat (Partizipation)."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Maxime nennen, erklären und jeweils mit einer Fallstelle belegen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Dorf möchte Jugendlichen helfen und plant ein Zentrum in der Kreisstadt. Beurteile mit den Maximen.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das widerspricht der Regionalisierung (Hilfen wohnortnah) und der Alltagsnähe. Besser: Angebote im Dorf, Jugendliche beteiligen (Partizipation) und Einrichtungen vernetzen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- die sechs Maximen nennen und erklären\n- Maßnahmen den Maximen zuordnen\n- Maximen auf Fälle anwenden\n- den Bezug zur Hilfe zur Selbsthilfe herstellen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

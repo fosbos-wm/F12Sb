@@ -2,157 +2,267 @@
  "titel": "Life Model: Ökologie und Transaktion: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Life Model: Ökologie und Transaktion** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Einstieg: Alles hängt zusammen",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was das **Life Model** ist\n- Was **Ökologie** und **Transaktion** bedeuten\n- Warum Soziale Arbeit eine **Doppelverpflichtung** hat"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Eine Kleinstadt baut ein neues Gewerbegebiet und eine breite Umgehungsstraße. Zuerst freuen sich viele über Arbeitsplätze, dann klagen Anwohner über Lärm und ziehen weg. „Alles hängt irgendwie zusammen“, sagt eine Sozialarbeiterin."
+     "text": "Eine Kleinstadt baut ein neues Gewerbegebiet und eine breite Umgehungsstraße. Zuerst freuen sich viele über Arbeitsplätze, dann klagen Anwohner über Lärm und ziehen weg. „Alles hängt irgendwie zusammen“, sagt eine Sozialarbeiterin.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Das **Life Model** (Lebensvollzugsmodell) wurde 1980 von **Carel Germain** und **Alex Gitterman** als ökologisches Denkmodell der Sozialen Arbeit entwickelt. **Ökologie** ist die Lehre von den Beziehungen zwischen Organismen und Umwelten. Probleme entstehen als Folge einer fehlgelaufenen Beziehung zwischen Person und Umwelt."
-    },
-    {
-     "typ": "text",
-     "text": "**Transaktion** ist die ständige gegenseitige Beeinflussung von Individuum und Umwelt im Sinne von Wirkung und Rückwirkung, wobei sich beide durch diese Austauschprozesse selbst im Verlauf der Zeit formen und verändern. Daraus folgt die **Doppelverpflichtung** der Sozialen Arbeit: Hilfe für die Person und Gestaltung der Umwelt."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Life Model: Person-in-Umwelt. Transaktion = Wirkung und Rückwirkung. Soziale Arbeit hilft der Person und gestaltet die Umwelt."
+     "typ": "frei",
+     "frage": "Beschreibe zwei Wirkungen, die vom Gewerbegebiet auf die Menschen ausgehen, und eine Rückwirkung der Menschen.",
+     "hinweis": "3–5 Sätze",
+     "muster": "Wirkung: Arbeitsplätze, Lärm. Rückwirkung: Anwohner beschweren sich oder ziehen weg, was die Stadt verändert. Genau diese gegenseitige Beeinflussung heißt Transaktion."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Begriffe klären",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Wer entwickelte das Life Model?",
-     "optionen": [
-      "Carel Germain und Alex Gitterman",
-      "Sigmund Freud und Carl Rogers",
-      "Hobmair und Thiersch"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Carel Germain und Alex Gitterman"
+     "typ": "text",
+     "text": "Das **Life Model** (Lebensvollzugsmodell) wurde 1980 von **Carel Germain und Alex Gitterman** als ökologisches Denkmodell der Sozialen Arbeit entwickelt. Probleme entstehen als Folge einer **fehlgelaufenen Beziehung zwischen Person und Umwelt**."
     },
     {
-     "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
-     "paare": [
-      [
-       "Menschen bauen Häuser dem Klima angepasst; die gebauten Häuser verändern ihre Lebensverhältnisse.",
-       "Transaktion"
-      ],
-      [
-       "Eine Schule bietet zu wenig Räume; Schüler weichen auf Flure aus.",
-       "Person-Umwelt-Beziehung"
-      ],
-      [
-       "Die Sozialarbeiterin berät die Familie und verbessert die Wohnsituation.",
-       "Doppelverpflichtung"
-      ],
-      [
-       "Ein Straßennetz wird ausgebaut, Lärm und Abgase belasten Anwohner.",
-       "Rückwirkung der Umwelt"
-      ],
-      [
-       "Das Problem wird nur im Inneren der Person gesehen.",
-       "einseitige Sicht"
-      ],
-      [
-       "Soziale Arbeit schaut auf Person und Umwelt zugleich.",
-       "ökologische Sichtweise"
-      ]
-     ]
+     "typ": "merke",
+     "text": "Ökologie ist die Lehre von den Beziehungen zwischen Organismen und Umwelten.",
+     "label": "Definition: Ökologie"
+    },
+    {
+     "typ": "merke",
+     "text": "Transaktion ist die ständige gegenseitige Beeinflussung von Individuum und Umwelt im Sinne von Wirkung und Rückwirkung, wobei sich beide durch diese Austauschprozesse selbst im Verlauf der Zeit formen und verändern.",
+     "label": "Definition: Transaktion"
     },
     {
      "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Das {{Life Model}} wurde 1980 von Carel Germain und Alex {{Gitterman}} als {{ökologisches}} Denkmodell entwickelt. {{Ökologie}} ist die Lehre von den Beziehungen zwischen Organismen und {{Umwelten}}. Probleme entstehen als Folge einer fehlgelaufenen Beziehung zwischen {{Person}} und Umwelt. Die ständige gegenseitige Beeinflussung heißt {{Transaktion}}.",
+     "titel": "Ergänze die Definition.",
+     "text": "Transaktion ist die ständige gegenseitige {{Beeinflussung}} von Individuum und Umwelt im Sinne von {{Wirkung}} und {{Rückwirkung}}, wobei sich beide im Verlauf der Zeit {{formen}} und verändern.",
      "woerter": [
-      "Life Model",
-      "Gitterman",
-      "ökologisches",
-      "Ökologie",
-      "Umwelten",
-      "Person",
-      "Transaktion",
-      "Interaktion",
-      "Kommunikation",
-      "Konditionierung"
+      "Beeinflussung",
+      "Wirkung",
+      "Rückwirkung",
+      "formen",
+      "Trennung",
+      "Strafe"
      ]
     },
     {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zum Life Model treffen zu?",
-     "aussagen": [
+     "typ": "mc",
+     "frage": "Was bedeutet „Person-in-Umwelt“?",
+     "optionen": [
+      "Verhalten wird im Zusammenhang mit Umweltsituationen gesehen",
+      "Die Person wird von der Umwelt getrennt betrachtet",
+      "Die Umwelt ist unwichtig"
+     ],
+     "richtig": 0,
+     "erklaerung": "Das Life Model sieht Verhalten immer im Zusammenhang mit der Umwelt."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Die Doppelverpflichtung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Weil Person und Umwelt sich gegenseitig beeinflussen, genügt es nicht, nur die Person zu verändern. Daraus folgt die **Doppelverpflichtung der Sozialen Arbeit**: **Hilfe für die Person und Gestaltung der Umwelt**."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Welche Seite der Doppelverpflichtung?",
+     "kategorien": [
       {
-       "text": "Es verbindet die ökologische Sicht mit einer Methode für die Praxis.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "Hilfe für die Person",
+       "items": [
+        "Beratungsgespräch mit einer überforderten Mutter",
+        "Training sozialer Kompetenzen für ein Kind"
+       ]
       },
       {
-       "text": "Es sieht Probleme nur im Inneren der Person.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Person und Umwelt beeinflussen sich wechselseitig.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Es wurde in den USA entwickelt.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "Gestaltung der Umwelt",
+       "items": [
+        "Ein Jugendtreff wird im Stadtteil eingerichtet.",
+        "Gespräch mit der Stadt über sichere Spielflächen"
+       ]
       }
      ]
     },
     {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
+     "typ": "merke",
+     "text": "Life Model: Person-in-Umwelt. Transaktion = Wirkung und Rückwirkung. Soziale Arbeit hilft der Person und gestaltet die Umwelt.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Anwenden: Der Schulhof",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Eine Schule hat nur einen kleinen Hof. Die Jugendlichen stehen in Gruppen an der Straße, Anwohner beschweren sich über Lärm, die Schule verbietet das Verlassen des Geländes. Die Jugendlichen verlagern ihre Treffen auf den Park.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Stelle im Fall zu.",
+     "paare": [
+      [
+       "Kleiner Hof, Jugendliche stehen an der Straße",
+       "Wirkung der Umwelt auf die Person"
+      ],
+      [
+       "Anwohner beschweren sich, Schule verbietet Verlassen",
+       "Rückwirkung der Umwelt / Veränderung der Umwelt"
+      ],
+      [
+       "Jugendliche verlagern ihre Treffen in den Park",
+       "Wirkung der Person auf die Umwelt (Veränderung)"
+      ]
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
       {
-       "name": "Person",
-       "items": [
-        "Bedürfnisse, Rechte, Ziele",
-        "Anpassungsfähigkeit"
-       ]
+       "text": "Transaktion ist eine einseitige Beeinflussung der Person durch die Umwelt.",
+       "richtig": false,
+       "erklaerung": "Sie ist gegenseitig: Wirkung und Rückwirkung."
       },
       {
-       "name": "Umwelt",
-       "items": [
-        "natürliche, kulturelle, soziale, ökonomische Bereiche",
-        "Anforderungen und Möglichkeiten"
-       ]
+       "text": "Das Life Model versteht Probleme als Ergebnis einer fehlgelaufenen Beziehung zwischen Person und Umwelt.",
+       "richtig": true,
+       "erklaerung": "Das ist der Grundgedanke."
       },
       {
-       "name": "Transaktion",
-       "items": [
-        "Wirkung und Rückwirkung",
-        "endlose Spirale wechselseitiger Beeinflussung"
-       ]
+       "text": "Soziale Arbeit hilft nur der Person.",
+       "richtig": false,
+       "erklaerung": "Sie hat eine Doppelverpflichtung."
+      },
+      {
+       "text": "Ökologie ist die Lehre von den Beziehungen zwischen Organismen und Umwelten.",
+       "richtig": true,
+       "erklaerung": "So lautet die Definition."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Eine Schule hat nur einen kleinen Hof. Die Jugendlichen stehen in Gruppen an der Straße, Anwohner beschweren sich über Lärm, die Schule verbietet das Verlassen des Geländes. Die Jugendlichen verlagern ihre Treffen auf den Park. Erkläre den Wirkkreislauf in vier Schritten.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Umwelt (kleiner Hof) wirkt auf Person; Personen verändern Verhalten (stehen an Straße); Umwelt reagiert (Beschwerden, Verbot); Personen wirken erneut (Park).",
+     "frage": "Erkläre am Schulhof die Transaktion und beschreibe eine Maßnahme der Doppelverpflichtung.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Der kleine Hof wirkt auf die Jugendlichen (stehen an der Straße), deren Lärm wirkt zurück auf die Anwohner, die sich beschweren und eine Reaktion der Schule auslösen. Die Jugendlichen verlagern den Treffpunkt in den Park: Beide verändern sich. Maßnahme: Hilfe für die Person (Gespräch mit den Jugendlichen) und Gestaltung der Umwelt (Aufenthaltsfläche, Absprachen mit der Stadt).",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Transaktion",
+      "Doppelverpflichtung"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **das Life Model: Ökologie und Transaktion**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Grundbegriffe des Life Models.\n- Erklären Sie Transaktion und die Doppelverpflichtung der Sozialen Arbeit.\n- Verdeutlichen Sie am Fall die Transaktion zwischen Person und Umwelt."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Grundbegriffe sind Ökologie, Person-in-Umwelt, Transaktion und Doppelverpflichtung."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Transaktion ist die ständige gegenseitige Beeinflussung von Individuum und Umwelt im Sinne von Wirkung und Rückwirkung. Daraus folgt die Doppelverpflichtung: Hilfe für die Person und Gestaltung der Umwelt."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) beschweren sich Anwohner über Lärm (Rückwirkung), die Schule verbietet das Verlassen des Geländes. Die Jugendlichen verlagern ihre Treffen in den Park."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Immer beide Richtungen nennen: Person wirkt auf Umwelt und Umwelt wirkt zurück.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Stadtteil hat keinen Treffpunkt für Jugendliche, sie hängen an der Haltestelle. Erkläre mit dem Life Model und nenne zwei Maßnahmen.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Die Umwelt (fehlender Treffpunkt) wirkt auf die Jugendlichen, deren Verhalten wirkt auf Anwohner zurück: Transaktion, ein Missverhältnis. Maßnahmen: Hilfe für die Person (Gespräch, Beratung) und Gestaltung der Umwelt (Jugendtreff, Gespräch mit der Stadt).",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- das Life Model einordnen\n- Ökologie und Transaktion definieren\n- Wirkung und Rückwirkung erklären\n- die Doppelverpflichtung anwenden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

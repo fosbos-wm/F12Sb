@@ -2,158 +2,276 @@
  "titel": "Fallbearbeitung Frau Müller: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Fallbearbeitung Frau Müller** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Einstieg: „Alle sagen, ich bin schuld“",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Die **Schritte** einer Fallbearbeitung mit dem Life Model\n- Wie du die **Begriffe aus LB 12.3** am Fall anwendest\n- Wie du **Ziele** ableitest"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Frau Müller (35) hat vier Kinder von drei Männern, der Sohn Sebastian (10) ist in der Schule kaum tragbar und lebt jetzt im Wohnheim. In der Beratung sagt sie: „Ich kann nicht mehr. Alle sagen, ich bin schuld.“"
+     "text": "Frau Müller (35) hat vier Kinder von drei Männern, der Sohn Sebastian (10) ist in der Schule kaum tragbar und lebt jetzt im Wohnheim. In der Beratung sagt sie: „Ich kann nicht mehr. Alle sagen, ich bin schuld.“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Bei der **Fallbearbeitung** mit dem Life Model beschreibt man Person und Umwelten, prüft die **Transaktionen** (anpassungsfördernd/-feindlich), analysiert **Habitat und Nische**, **Lebens-Stress**, **Coping** und **Ressourcen**. Daraus werden Ziele für die Person und für die Umwelt abgeleitet."
-    },
-    {
-     "typ": "text",
-     "text": "Im Fall Müller/Sebastian zeigt sich: Probleme sind selten nur „im Kind“ oder nur „in der Mutter“ verortet, sondern im Zusammenspiel von Person, Familie, Schule und Gesellschaft."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Fallbearbeitung: Person – Umwelten – Transaktionen – Habitat/Nische – Stress/Coping/Ressourcen – Ziele."
+     "typ": "frei",
+     "frage": "Wo liegt das Problem: im Kind, in der Mutter oder woanders? Begründe.",
+     "hinweis": "3–4 Sätze",
+     "muster": "Im Life Model liegen Probleme selten nur im Kind oder in der Mutter, sondern im Zusammenspiel von Person, Familie, Schule und Gesellschaft."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Die Schritte der Fallbearbeitung",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Womit beginnt die Fallbearbeitung nach dem Life Model?",
-     "optionen": [
-      "Mit der Beschreibung von Person und Umwelt",
-      "Mit einem Urteil",
-      "Mit einer Strafe"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Mit der Beschreibung von Person und Umwelt"
+     "typ": "text",
+     "text": "Bei der Fallbearbeitung mit dem Life Model gehst du in dieser Reihenfolge vor. Die Definitionen stammen aus den Kursen zu Ökologie, Anpassung, Habitat, Nische, Lebens-Stress, Coping und Ressourcen."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Schritte in die richtige Reihenfolge.",
+     "hinweis": "Fallbearbeitung",
+     "absaetze": [
+      "Person und Umwelten beschreiben",
+      "Transaktionen prüfen: anpassungsfördernd oder -feindlich",
+      "Habitat und Nische analysieren",
+      "Lebens-Stress, Coping und Ressourcen analysieren",
+      "Ziele für Person und Umwelt ableiten"
+     ]
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Begriff die Bedeutung zu.",
      "paare": [
       [
-       "Frau Müller ist überfordert und lässt die Kinder oft allein.",
-       "anpassungsfeindliche Transaktion"
+       "Transaktion",
+       "gegenseitige Beeinflussung von Person und Umwelt"
       ],
       [
-       "Eine Familienhelferin unterstützt Frau Müller im Alltag.",
+       "anpassungsfördernd",
+       "führt zu Übereinstimmung von Person und Umwelt"
+      ],
+      [
+       "anpassungsfeindlich",
+       "führt zu Missverhältnis"
+      ],
+      [
+       "Nische",
+       "Handlungsfeld und Einfluss einer Person"
+      ],
+      [
+       "Habitat",
+       "unmittelbarer Lebensraum"
+      ],
+      [
+       "Ressource",
+       "Kraft zur Bewältigung"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Der Fall",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Frau Müller ist alleinerziehend, sie hat vier Kinder von drei Vätern, zu denen kaum Kontakt besteht. Sie ist überfordert; die Kinder waren oft sich selbst überlassen. Sebastian (10) zeigt aggressives Verhalten, wurde von der Schule an eine Schule zur Erziehungshilfe verwiesen und lebt im Wohnheim, wo er Fortschritte macht. Eine Familienhelferin unterstützt die Mutter.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Textstelle dem Begriff zu.",
+     "paare": [
+      [
+       "Alleinerziehend, überfordert, Kinder sich selbst überlassen",
+       "anpassungsfeindliche Transaktion, Lebens-Stress"
+      ],
+      [
+       "Sebastian wird von der Schule verwiesen.",
+       "schlechte Nische in der Schule"
+      ],
+      [
+       "Sebastian macht im Wohnheim Fortschritte.",
+       "gutes Habitat / gute Nische, anpassungsfördernd"
+      ],
+      [
+       "Eine Familienhelferin unterstützt die Mutter.",
        "soziale Ressource"
       ],
       [
-       "Sebastian lebt im Wohnheim der Schule und macht Fortschritte im Sozialverhalten.",
-       "anpassungsfördernde Transaktion"
-      ],
-      [
-       "In der Schule hat Sebastian kaum Einflussmöglichkeiten.",
-       "schlechte Nische"
-      ],
-      [
-       "Die Familie lebt in einer kleinen Wohnung mit vier Kindern.",
-       "Habitat"
-      ],
-      [
-       "Frau Müller möchte die Erziehung wieder selbst schaffen.",
-       "Selbstbestimmung"
+       "Kaum Kontakt zu den Vätern",
+       "Schwäche der sozialen Umwelt"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Bei der Fallbearbeitung nach dem Life Model beschreibe ich zuerst die {{Person}} und ihre {{Umwelten}}, dann die {{Transaktionen}}, die anpassungsfördernd oder {{anpassungsfeindlich}} sein können. Danach prüfe ich {{Habitat}} und {{Nische}}, Lebens-Stress, {{Coping}} und Ressourcen und leite Ziele für Person und {{Umwelt}} ab.",
-     "woerter": [
-      "Person",
-      "Umwelten",
-      "Transaktionen",
-      "anpassungsfeindlich",
-      "Habitat",
-      "Nische",
-      "Coping",
-      "Umwelt",
-      "Strafe",
-      "Gutachten",
-      "Testung"
-     ]
-    },
-    {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur Fallbearbeitung treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Man analysiert Person und Umwelt zugleich.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Man sucht nur nach Schuld der Mutter.",
+       "text": "Das Life Model sucht die Ursache vor allem im Kind.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Es sieht das Zusammenspiel von Person, Familie, Schule und Gesellschaft."
       },
       {
-       "text": "Ressourcen werden erfasst.",
+       "text": "Im Wohnheim entsteht eine anpassungsfördernde Transaktion.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Sebastian macht Fortschritte."
       },
       {
-       "text": "Ziele betreffen Person und Umwelt.",
+       "text": "Die Familienhelferin ist eine soziale Ressource.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Sie unterstützt die Mutter."
+      },
+      {
+       "text": "Frau Müller trägt allein die Schuld an Sebastians Verhalten.",
+       "richtig": false,
+       "erklaerung": "Das widerspricht dem ökologischen Denken."
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Ziele ableiten",
+   "bloecke": [
     {
      "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
+     "titel": "Ziel für Person oder Umwelt?",
      "kategorien": [
       {
-       "name": "Person",
+       "name": "Ziel für die Person",
        "items": [
-        "Frau Müller ist alleinerziehend",
-        "Sebastian zeigt aggressives Verhalten"
+        "Frau Müller entlasten und ihre Erziehungskompetenz stärken",
+        "Sebastian bei der Verhaltensregulation unterstützen"
        ]
       },
       {
-       "name": "Umwelt",
+       "name": "Ziel für die Umwelt",
        "items": [
-        "Schule und Wohnheim",
-        "Jugendamt und Familienhilfe"
-       ]
-      },
-      {
-       "name": "Transaktion",
-       "items": [
-        "Schulverweis als Folge",
-        "Fortschritte im Wohnheim"
+        "Familienhilfe und Beratungsangebote vernetzen",
+        "Schule und Wohnheim abstimmen, Wohnumfeld und Betreuungsangebote verbessern"
        ]
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Frau Müller ist alleinerziehend, sie hat vier Kinder von drei Vätern, zu denen kaum Kontakt besteht. Sie ist überfordert; die Kinder waren oft sich selbst überlassen. Sebastian (10) zeigt aggressives Verhalten, wurde von der Schule an eine Schule zur Erziehungshilfe verwiesen und lebt im Wohnheim, wo er Fortschritte macht. Eine Familienhelferin unterstützt die Mutter. Beschreibe zwei anpassungsfeindliche und zwei anpassungsfördernde Transaktionen.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Feindlich: Überforderung und Alleinsein, Schulausschluss. Fördernd: Wohnheim, Familienhilfe.",
+     "frage": "Führe eine Fallbearbeitung durch: Transaktionen, Nische/Habitat, Lebens-Stress/Coping/Ressourcen, je ein Ziel für Person und Umwelt.",
+     "hinweis": "8–10 Sätze",
+     "muster": "Transaktionen: Überforderung der Mutter und Vernachlässigung wirken anpassungsfeindlich, das Wohnheim anpassungsfördernd. Nische: Sebastian in der Schule schlecht (Verweis), im Wohnheim besser. Lebens-Stress: Frau Müller überfordert („Ich kann nicht mehr“), Coping bisher unzureichend. Ressourcen: Familienhelferin, Sebastians Fortschritte. Ziel Person: Mutter entlasten und stärken. Ziel Umwelt: Hilfen vernetzen, Schule und Wohnheim abstimmen.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Transaktion",
+      "Nische/Habitat",
+      "Stress/Coping/Ressourcen",
+      "zwei Ziele"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Fallbearbeitung mit dem Life Model**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Analyseschritte einer Fallbearbeitung mit dem Life Model.\n- Erklären Sie die Begriffe Transaktion, Nische und Ressource.\n- Verdeutlichen Sie am Fall die Ziele für Person und Umwelt."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Person und Umwelten, Transaktionen, Habitat und Nische, Lebens-Stress, Coping und Ressourcen, Ziele."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Transaktion ist die gegenseitige Beeinflussung von Person und Umwelt. Die Nische ist das Handlungsfeld und der Einfluss einer Person. Ressourcen sind Kräfte zur Bewältigung."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 3) lebt Sebastian im Wohnheim und macht Fortschritte (anpassungsfördernde Transaktion). Die Familienhelferin (Z. 4) ist eine Ressource. Ziele: Mutter stärken, Hilfen vernetzen."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Alle Analyseschritte abarbeiten und am Ende Ziele für Person und Umwelt formulieren. Keine Schuldzuweisung.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Beschreibe, warum die Aussage „Frau Müller ist schuld“ aus Sicht des Life Models zu kurz greift.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das Life Model sieht Probleme im Zusammenspiel von Person, Familie, Schule und Gesellschaft. Frau Müllers Überforderung, fehlende Unterstützung und Sebastians Schulsituation wirken wechselseitig (Transaktion). Hilfe braucht Person und Umwelt: Mutter entlasten, Hilfen vernetzen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- das Life Model Schritt für Schritt auf einen Fall anwenden\n- Begriffe aus LB 12.3 verknüpfen\n- Ziele für Person und Umwelt ableiten\n- Schuldzuweisungen vermeiden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

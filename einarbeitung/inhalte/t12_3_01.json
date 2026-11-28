@@ -2,152 +2,281 @@
  "titel": "Begriff Soziale Arbeit: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Begriff Soziale Arbeit** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Einstieg: Nettes Helfen oder Soziale Arbeit?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **Soziale Arbeit** ist und woraus sie besteht\n- Wie **Sozialarbeit** und **Sozialpädagogik** zusammenhängen\n- Wer die **Träger** sind"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Lena (17) möchte nach dem Abitur etwas „Soziales“ machen. Ihr Onkel sagt: „Das mache ich ja auch, wenn ich Nachbarn helfe.“ Lena ist sich nicht sicher, was Soziale Arbeit von nettem Helfen unterscheidet."
+     "text": "Lena (17) möchte nach dem Abitur etwas „Soziales“ machen. Ihr Onkel sagt: „Das mache ich ja auch, wenn ich Nachbarn helfe.“ Lena ist sich nicht sicher, was Soziale Arbeit von nettem Helfen unterscheidet.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Soziale Arbeit** fasst die beiden Bereiche der Sozialarbeit und Sozialpädagogik zusammen und umfasst die berufsmäßige, wissenschaftlich fundierte Hilfeleistung an Menschen aller Altersgruppen zur Verhinderung und Bewältigung von unterschiedlichen Problem- und Notsituationen individueller und sozialer Art."
-    },
-    {
-     "typ": "text",
-     "text": "**Sozialarbeit** meint Einrichtungen und Maßnahmen zur Bewältigung und Verhinderung von Notsituationen. **Sozialpädagogik** betont den pädagogischen Auftrag und ist ein Teilbereich der Sozialen Arbeit. Beschäftigt sind Fachkräfte bei **öffentlichen** (z. B. Jugendamt) und **freien Trägern** (z. B. Wohlfahrtsverbände)."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Soziale Arbeit = berufsmäßige, wissenschaftlich fundierte Hilfe für Menschen aller Altersgruppen; Sozialarbeit + Sozialpädagogik; Träger öffentlich oder frei."
+     "typ": "frei",
+     "frage": "Was unterscheidet deiner Meinung nach berufliche Soziale Arbeit von nachbarschaftlichem Helfen? Nenne zwei Punkte.",
+     "hinweis": "2–4 Sätze",
+     "muster": "Mögliche Punkte: berufsmäßig, wissenschaftlich fundiert, geplantes Vorgehen, Träger/Einrichtung, für alle Altersgruppen und Problemlagen."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Begriffe klären",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Wodurch unterscheidet sich Soziale Arbeit von privater Hilfe?",
-     "optionen": [
-      "Sie ist berufsmäßig und wissenschaftlich fundiert.",
-      "Sie ist immer kostenlos.",
-      "Sie richtet sich nur an Kinder."
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Sie ist berufsmäßig und wissenschaftlich fundiert."
+     "typ": "merke",
+     "text": "Soziale Arbeit fasst die beiden Bereiche der Sozialarbeit und Sozialpädagogik zusammen und umfasst die berufsmäßige, wissenschaftlich fundierte Hilfeleistung an Menschen aller Altersgruppen zur Verhinderung und Bewältigung von unterschiedlichen Problem- und Notsituationen individueller und sozialer Art.",
+     "label": "Definition: Soziale Arbeit"
     },
     {
-     "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
-     "paare": [
-      [
-       "Ein Jugendamt berät eine Familie.",
-       "öffentlicher Träger"
-      ],
-      [
-       "Die Caritas betreibt eine Wohnungslosenhilfe.",
-       "freier Träger"
-      ],
-      [
-       "Eine Schulsozialarbeiterin begleitet Jugendliche in der Berufsorientierung.",
-       "Praxisfeld"
-      ],
-      [
-       "Eine Erzieherin im Jugendhaus fördert gezielt die Entwicklung der Jugendlichen.",
-       "Sozialpädagogik"
-      ],
-      [
-       "Nachbarn kochen einer kranken Frau spontan Suppe.",
-       "private Hilfe"
-      ],
-      [
-       "Hilfen werden von ausgebildeten Fachkräften nach wissenschaftlichen Erkenntnissen geleistet.",
-       "Soziale Arbeit"
-      ]
-     ]
+     "typ": "merke",
+     "text": "Bei der Sozialarbeit handelt es sich um die berufsmäßige, wissenschaftlich fundierte Hilfeleistung an Menschen aller Altersgruppen, um individuelle und soziale Notsituationen zu bewältigen bzw. zu verhindern.",
+     "label": "Definition: Sozialarbeit"
+    },
+    {
+     "typ": "merke",
+     "text": "Der Begriff „Sozialpädagogik“ bezieht sich dagegen vorwiegend auf die Erziehung junger Menschen außerhalb von Familie, Schule und Berufsausbildung, hier wird stärker der pädagogische Auftrag herausgestellt. Damit ist sie ein Teilbereich der Sozialen Arbeit.",
+     "label": "Definition: Sozialpädagogik"
     },
     {
      "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Die {{Soziale Arbeit}} fasst {{Sozialarbeit}} und {{Sozialpädagogik}} zusammen. Sie ist eine {{berufsmäßige}} und {{wissenschaftlich}} fundierte Hilfe bei Problem- und {{Notsituationen}} individueller und sozialer Art. Damit grenzt sie sich von {{privater}} Hilfe ab.",
+     "titel": "Ergänze die Definition.",
+     "text": "Soziale Arbeit fasst die beiden Bereiche der {{Sozialarbeit}} und {{Sozialpädagogik}} zusammen und umfasst die {{berufsmäßige}}, wissenschaftlich fundierte {{Hilfeleistung}} an Menschen aller Altersgruppen.",
      "woerter": [
-      "Soziale Arbeit",
       "Sozialarbeit",
       "Sozialpädagogik",
       "berufsmäßige",
-      "wissenschaftlich",
-      "Notsituationen",
-      "privater",
-      "ehrenamtlicher",
-      "zufälliger",
-      "Politik"
+      "Hilfeleistung",
+      "ehrenamtliche",
+      "Therapie"
      ]
     },
     {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zum Begriff Soziale Arbeit treffen zu?",
-     "aussagen": [
+     "typ": "mc",
+     "frage": "Was betont die Sozialpädagogik besonders?",
+     "optionen": [
+      "Den pädagogischen Auftrag, vor allem die Erziehung junger Menschen außerhalb von Familie, Schule und Berufsausbildung",
+      "Ausschließlich finanzielle Hilfen",
+      "Die Pflege alter Menschen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Sozialpädagogik stellt den pädagogischen Auftrag heraus und ist ein Teilbereich der Sozialen Arbeit."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Träger und Berufsfelder",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "Arbeits- und Berufsfeld bezeichnet einen Tätigkeitsbereich, ein Feld der beruflichen Arbeit in der Praxis.",
+     "label": "Definition: Arbeits- und Berufsfeld"
+    },
+    {
+     "typ": "merke",
+     "text": "Öffentliche Träger sind Einrichtungen, die in der Verantwortung des Staates – der Kommunen, Länder oder des Bundes – arbeiten.",
+     "label": "Definition: Öffentliche Träger"
+    },
+    {
+     "typ": "merke",
+     "text": "Freie Träger sind private und meist gemeinnützige Organisationen.",
+     "label": "Definition: Freie Träger"
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Öffentlicher oder freier Träger?",
+     "kategorien": [
       {
-       "text": "Soziale Arbeit ist berufsmäßige und wissenschaftlich fundierte Hilfe.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "öffentlicher Träger",
+       "items": [
+        "Jugendamt",
+        "Sozialamt der Stadt",
+        "Einrichtung des Landkreises"
+       ]
       },
       {
-       "text": "Soziale Arbeit hilft nur Kindern.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Sie soll Probleme bewältigen oder verhindern.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Sie braucht keine rechtliche Grundlage.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "name": "freier Träger",
+       "items": [
+        "Caritas",
+        "Diakonie",
+        "Arbeiterwohlfahrt (AWO)"
+       ]
       }
      ]
     },
     {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
+     "typ": "zuordnung",
+     "titel": "Ordne dem Begriff die Bedeutung zu.",
+     "paare": [
+      [
+       "Soziale Arbeit",
+       "berufsmäßige, wissenschaftlich fundierte Hilfe bei Problem- und Notsituationen"
+      ],
+      [
+       "Sozialarbeit",
+       "Maßnahmen und Einrichtungen zur Bewältigung und Verhinderung von Notsituationen"
+      ],
+      [
+       "Sozialpädagogik",
+       "Teilbereich der Sozialen Arbeit mit erzieherischer Absicht"
+      ],
+      [
+       "Praxisfeld",
+       "Tätigkeitsbereich der Sozialen Arbeit, z. B. Schulsozialarbeit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Anwenden: Zwei Arten zu helfen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Tim (17) hilft seiner Nachbarin Frau Roth seit Jahren beim Einkaufen. Als Frau Roth stürzt und länger Hilfe braucht, kommt Frau Berger vom Sozialdienst der Caritas. Sie klärt mit Frau Roth die Pflege, beantragt Leistungen und vermittelt einen Mittagstisch.",
+     "label": "Fall"
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
       {
-       "name": "Sozialarbeit",
-       "items": [
-        "Beratung bei Schulden",
-        "Hilfe in einer Notunterkunft",
-        "Unterstützung bei Behördengängen"
-       ]
+       "text": "Frau Berger arbeitet bei einem freien Träger.",
+       "richtig": true,
+       "erklaerung": "Die Caritas ist eine private, gemeinnützige Organisation."
       },
       {
-       "name": "Sozialpädagogik",
-       "items": [
-        "Freizeitpädagogik im Jugendzentrum",
-        "Erziehung außerhalb von Familie und Schule",
-        "Gruppenarbeit mit erzieherischer Absicht"
-       ]
+       "text": "Tims Hilfe ist berufsmäßige Soziale Arbeit.",
+       "richtig": false,
+       "erklaerung": "Er hilft privat, nicht berufsmäßig und nicht wissenschaftlich fundiert."
+      },
+      {
+       "text": "Frau Bergers Tätigkeit dient der Bewältigung einer Notsituation.",
+       "richtig": true,
+       "erklaerung": "Sie klärt Pflege, Leistungen und Mittagstisch."
+      },
+      {
+       "text": "Sozialpädagogik und Sozialarbeit sind zwei völlig getrennte Berufe ohne Zusammenhang.",
+       "richtig": false,
+       "erklaerung": "Beide gehören zur Sozialen Arbeit."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Tim (17) hilft seiner Nachbarin Frau Roth seit Jahren beim Einkaufen. Als Frau Roth stürzt und länger Hilfe braucht, kommt Frau Berger vom Sozialdienst der Caritas. Sie klärt mit Frau Roth die Pflege, beantragt Leistungen und vermittelt einen Mittagstisch. Erkläre, woran man erkennt, dass Frau Bergers Tätigkeit Soziale Arbeit ist.",
+     "frage": "Erkläre in 4 bis 6 Sätzen, warum Frau Bergers Tätigkeit Soziale Arbeit ist, Tims Hilfe aber nicht.",
      "hinweis": "4–6 Sätze",
-     "muster": "Sie ist berufsmäßig (Sozialdienst der Caritas), wissenschaftlich fundiert und professionell, sie hilft bei einer Notsituation (Sturz, Pflegebedarf) und vermittelt Hilfen.",
+     "muster": "Frau Berger handelt berufsmäßig und wissenschaftlich fundiert (Träger Caritas), um eine Notsituation von Frau Roth zu bewältigen: Pflege klären, Leistungen beantragen, Mittagstisch vermitteln. Tim hilft aus Nachbarschaft, nicht beruflich und ohne fachliche Grundlage. Seine Hilfe ist wertvoll, aber keine Soziale Arbeit.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "berufsmäßig",
+      "wissenschaftlich fundiert",
+      "Notsituation"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **den Begriff Soziale Arbeit**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die zwei Bereiche der Sozialen Arbeit.\n- Erklären Sie den Begriff Soziale Arbeit.\n- Verdeutlichen Sie am Fall, woran man Soziale Arbeit erkennt."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Soziale Arbeit umfasst Sozialarbeit und Sozialpädagogik."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Soziale Arbeit fasst die beiden Bereiche der Sozialarbeit und Sozialpädagogik zusammen und umfasst die berufsmäßige, wissenschaftlich fundierte Hilfeleistung an Menschen aller Altersgruppen zur Verhinderung und Bewältigung von Problem- und Notsituationen. Träger sind öffentlich oder frei."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) kommt Frau Berger vom Sozialdienst der Caritas (freier Träger) und klärt Pflege und Leistungen: berufsmäßige Hilfe in einer Notsituation."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Immer berufsmäßig, wissenschaftlich fundiert und Notsituation nennen und am Fall belegen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Erkläre, was eine Praktikantin im Jugendamt von einer ehrenamtlichen Helferin im Sportverein unterscheidet.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das Jugendamt ist ein öffentlicher Träger, dort arbeiten Fachkräfte berufsmäßig und wissenschaftlich fundiert an der Bewältigung und Verhinderung von Problem- und Notsituationen: Soziale Arbeit. Die Helferin im Verein hilft ehrenamtlich ohne diesen fachlichen Auftrag.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Soziale Arbeit, Sozialarbeit und Sozialpädagogik definieren\n- öffentliche und freie Träger unterscheiden\n- Arbeits- und Berufsfeld erklären\n- Soziale Arbeit von privatem Helfen abgrenzen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

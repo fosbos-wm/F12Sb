@@ -2,159 +2,308 @@
  "titel": "Handlungskonzepte: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Handlungskonzepte** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Einstieg: Dasselbe Konzept?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was ein **Handlungskonzept** ist\n- Die drei **Methoden**: Einzelhilfe, Gruppenarbeit, Gemeinwesenarbeit\n- Die **vier Handlungsschritte** und die **Anwendungsprinzipien**"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Eine Studentin der Sozialen Arbeit erzählt: „Heute berate ich Frau K., morgen leite ich eine Elterngruppe, und am Wochenende plane ich ein Stadtteilfest.“ Jonas fragt: „Und das ist alles dasselbe Konzept?“"
+     "text": "Eine Studentin der Sozialen Arbeit erzählt: „Heute berate ich Frau K., morgen leite ich eine Elterngruppe, und am Wochenende plane ich ein Stadtteilfest.“ Jonas fragt: „Und das ist alles dasselbe Konzept?“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Ein **Handlungskonzept** ist ein Entwurf zum beruflichen Umgang mit sozialen Problemen, in dem das Ziel und die Methoden zu diesem Ziel gedanklich vorweggenommen werden und der wissenschaftlich und auf Berufserfahrung begründet ist. Man unterscheidet die **soziale Einzelhilfe**, die **soziale Gruppenarbeit** und die **soziale Gemeinwesenarbeit**."
-    },
-    {
-     "typ": "text",
-     "text": "In der Einzelhilfe geht man meist in vier Handlungsschritten vor: **Analyse**, **Planung**, **Handlung** (Intervention) und **Bewertung**. Wichtige Anwendungsprinzipien sind Akzeptieren, Individualisieren, Selbstbestimmung, keine wertende Haltung, Vertraulichkeit und Selbstkontrolle."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Handlungskonzept = Ziel + Methoden, wissenschaftlich begründet. Methoden: Einzelhilfe, Gruppenarbeit, Gemeinwesenarbeit. Schritte: Analyse, Planung, Handlung, Bewertung."
+     "typ": "frei",
+     "frage": "Was meinst du: Arbeitet die Studentin am Montag, Dienstag und Wochenende mit derselben Methode? Begründe.",
+     "hinweis": "2–4 Sätze",
+     "muster": "Nein: Einzelberatung (Einzelhilfe), Elterngruppe (Gruppenarbeit), Stadtteilfest (Gemeinwesenarbeit)."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Begriffe klären",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Welche Methoden gehören zu den klassischen Methoden der Sozialen Arbeit?",
-     "optionen": [
-      "Einzelhilfe, Gruppenarbeit, Gemeinwesenarbeit",
-      "Verhaltenstherapie, Psychoanalyse, Gesprächstherapie",
-      "Beratung, Erziehung, Strafe"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Einzelhilfe, Gruppenarbeit, Gemeinwesenarbeit"
+     "typ": "merke",
+     "text": "Ein Handlungskonzept ist ein Entwurf zum beruflichen Umgang mit sozialen Problemen, in dem das Ziel und die Methoden zu diesem Ziel gedanklich vorweggenommen werden und der wissenschaftlich und auf Berufserfahrung begründet ist.",
+     "label": "Definition: Handlungskonzept"
     },
     {
+     "typ": "merke",
+     "text": "Bei der sozialen Einzelhilfe handelt es sich um eine Betreuung, Beratung oder Therapie, in der das Individuum mit seinem Problem und seiner außergewöhnlichen Belastung im Mittelpunkt steht.",
+     "label": "Definition: Soziale Einzelhilfe"
+    },
+    {
+     "typ": "merke",
+     "text": "Gemeinwesen bezeichnet eine bestimmte räumliche Einheit wie zum Beispiel einen Stadtteil, eine Wohnsiedlung, eine Gemeinde oder eine ganz Stadt.",
+     "label": "Definition: Gemeinwesen"
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition.",
+     "text": "Ein Handlungskonzept ist ein {{Entwurf}} zum beruflichen Umgang mit sozialen Problemen, in dem das {{Ziel}} und die {{Methoden}} zu diesem Ziel gedanklich vorweggenommen werden.",
+     "woerter": [
+      "Entwurf",
+      "Ziel",
+      "Methoden",
+      "Gesetz",
+      "Zufall"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Drei Methoden",
+   "bloecke": [
+    {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne der Methode die Bedeutung zu.",
      "paare": [
       [
-       "Eine Fachkraft berät Frau K. allein zu ihren Schulden.",
-       "soziale Einzelhilfe"
+       "soziale Einzelhilfe",
+       "Arbeit mit Einzelnen, Familien oder Paaren (Casework)"
       ],
       [
-       "Die Anonymen Alkoholiker treffen sich wöchentlich.",
-       "soziale Gruppenarbeit"
+       "soziale Gruppenarbeit",
+       "Hilfe durch sinnvolle Gruppenerlebnisse"
       ],
       [
-       "Bewohner eines Stadtteils gründen mit Hilfe einer Fachkraft einen Jugendtreff.",
-       "soziale Gemeinwesenarbeit"
-      ],
-      [
-       "Die Sozialpädagogin beschreibt zuerst genau das Problem und baut Vertrauen auf.",
-       "Analyse"
-      ],
-      [
-       "Klient und Sozialarbeiter vereinbaren Ziele und Termine.",
-       "Planung"
-      ],
-      [
-       "Am Ende wird geprüft, ob die Ziele erreicht wurden.",
-       "Bewertung"
+       "soziale Gemeinwesenarbeit",
+       "Verbesserung für Menschen in einer räumlichen Einheit"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Ein {{Handlungskonzept}} ist ein Entwurf zum beruflichen Umgang mit {{sozialen Problemen}}, in dem das {{Ziel}} und die {{Methoden}} gedanklich vorweggenommen werden. Klassische Methoden sind {{Einzelhilfe}}, {{Gruppenarbeit}} und {{Gemeinwesenarbeit}}. In der Einzelhilfe geht man in vier Schritten vor: Analyse, {{Planung}}, Handlung und {{Bewertung}}.",
-     "woerter": [
-      "Handlungskonzept",
-      "sozialen Problemen",
-      "Ziel",
-      "Methoden",
-      "Einzelhilfe",
-      "Gruppenarbeit",
-      "Gemeinwesenarbeit",
-      "Planung",
-      "Bewertung",
-      "Strafe",
-      "Therapie",
-      "Verwaltung"
+     "typ": "zuordnung",
+     "titel": "Ordne dem Beispiel die Methode zu.",
+     "paare": [
+      [
+       "Beratung von Frau K. zur Schuldenregulierung",
+       "Einzelhilfe"
+      ],
+      [
+       "Elterngruppe für Eltern von Pubertierenden",
+       "Gruppenarbeit"
+      ],
+      [
+       "Stadtteilfest zur Vernetzung von Nachbarn",
+       "Gemeinwesenarbeit"
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Ziel ist die **Hilfe zur Selbsthilfe**: Der Klient wird befähigt, sein Problem selbst zu lösen. Zu Beginn wird ein **Arbeitsbündnis** geschlossen, eine Vereinbarung über Zeit, Ort und vorläufige Dauer der Treffen."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Handlungsschritte und Anwendungsprinzipien",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "In der Einzelhilfe geht man meist in vier Handlungsschritten vor:"
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Handlungsschritte in die richtige Reihenfolge.",
+     "hinweis": "Vier Schritte",
+     "absaetze": [
+      "Analyse: Problem und Situation genau erfassen",
+      "Planung: Ziele und Maßnahmen festlegen",
+      "Handlung (Intervention): Maßnahmen durchführen",
+      "Bewertung: Wirkung überprüfen"
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Wichtige **Anwendungsprinzipien**: Akzeptieren, Individualisieren, Selbstbestimmung, keine wertende Haltung, Vertraulichkeit und Selbstkontrolle."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welches Prinzip beschreibt, dass die Fachkraft den Klienten nicht verurteilt?",
+     "optionen": [
+      "keine wertende Haltung",
+      "Vertraulichkeit",
+      "Individualisieren"
+     ],
+     "richtig": 0,
+     "erklaerung": "Keine wertende Haltung heißt, nicht zu verurteilen. Vertraulichkeit bedeutet Schweigepflicht, Individualisieren die Beachtung der Besonderheit des Einzelfalls."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Anwenden: Beratung bei Jonas",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Jonas (17) hat Streit mit seinen Eltern und schwänzt. Die Sozialpädagogin Frau Weiß hört ihm zu, wertet nicht, und sie vereinbaren zwei Ziele und wöchentliche Termine. Nach sechs Wochen sprechen sie darüber, was sich verändert hat.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Stelle im Fall zu.",
+     "paare": [
+      [
+       "Frau Weiß hört zu und wertet nicht.",
+       "Anwendungsprinzip: keine wertende Haltung"
+      ],
+      [
+       "Sie vereinbaren zwei Ziele und wöchentliche Termine.",
+       "Arbeitsbündnis und Planung"
+      ],
+      [
+       "Nach sechs Wochen sprechen sie über die Veränderung.",
+       "Bewertung"
+      ],
+      [
+       "Die Arbeit mit Jonas allein",
+       "Methode: soziale Einzelhilfe"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zu Handlungskonzepten treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Handlungskonzepte beruhen auf wissenschaftlichen Grundlagen.",
+       "text": "Ein Handlungskonzept ist wissenschaftlich und auf Berufserfahrung begründet.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "So steht es in der Definition."
       },
       {
-       "text": "Ziel und Methoden hängen voneinander ab.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Sie schreiben jeden Schritt starr vor, ohne Anpassung.",
+       "text": "Gemeinwesenarbeit richtet sich immer nur an eine einzelne Person.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Sie richtet sich an Menschen in einer räumlichen Einheit."
       },
       {
-       "text": "Sie sollen professionelles Handeln ermöglichen.",
+       "text": "Hilfe zur Selbsthilfe heißt, dass der Klient befähigt wird, sein Problem selbst zu lösen.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Einzelhilfe",
-       "items": [
-        "Akzeptieren, Individualisieren",
-        "Vertraulichkeit"
-       ]
+       "erklaerung": "Das ist Ziel der Einzelhilfe."
       },
       {
-       "name": "Gruppenarbeit",
-       "items": [
-        "Dort anfangen, wo die Gruppe steht",
-        "Sich als Gruppenleiter entbehrlich machen"
-       ]
-      },
-      {
-       "name": "Gemeinwesenarbeit",
-       "items": [
-        "Vernetzung der sozialen Dienste",
-        "Aktivierung der Bewohner"
-       ]
+       "text": "Die Bewertung ist der erste Schritt.",
+       "richtig": false,
+       "erklaerung": "Der erste Schritt ist die Analyse."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Jonas (17) hat Streit mit seinen Eltern und schwänzt. Die Sozialpädagogin Frau Weiß hört ihm zu, wertet nicht, und sie vereinbaren zwei Ziele und wöchentliche Termine. Nach sechs Wochen sprechen sie darüber, was sich verändert hat. Ordne die Beobachtungen im Fall den vier Handlungsschritten zu.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Zuhören/Informationen sammeln: Analyse; Ziele und Termine vereinbaren: Planung; die Beratungstermine: Handlung; Rückblick nach sechs Wochen: Bewertung.",
+     "frage": "Beschreibe in 5 bis 7 Sätzen Frau Weiß’ Vorgehen mit den vier Handlungsschritten und zwei Anwendungsprinzipien.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Analyse: Sie erfasst Jonas’ Streit und das Schwänzen. Planung: Sie vereinbaren zwei Ziele und wöchentliche Termine (Arbeitsbündnis). Handlung: die Gespräche. Bewertung: nach sechs Wochen wird die Veränderung besprochen. Prinzipien: keine wertende Haltung (sie wertet nicht) und Selbstbestimmung (Jonas vereinbart Ziele mit).",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "vier Schritte",
+      "zwei Prinzipien",
+      "Fallbezug"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Handlungskonzepte der Sozialen Arbeit**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die drei Methoden und die vier Handlungsschritte.\n- Erklären Sie den Begriff Handlungskonzept.\n- Verdeutlichen Sie am Fall das Vorgehen der Fachkraft."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Methoden: Einzelhilfe, Gruppenarbeit, Gemeinwesenarbeit. Schritte: Analyse, Planung, Handlung, Bewertung."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Ein Handlungskonzept ist ein Entwurf zum beruflichen Umgang mit sozialen Problemen, in dem Ziel und Methoden gedanklich vorweggenommen werden und der wissenschaftlich und auf Berufserfahrung begründet ist."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) vereinbaren Frau Weiß und Jonas zwei Ziele und wöchentliche Termine: Planung und Arbeitsbündnis. Nach sechs Wochen folgt die Bewertung."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Schritte in der richtigen Reihenfolge nennen und jeden mit Fallstelle belegen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Sozialarbeiterin organisiert eine Nachbarschaftsgruppe in einer Wohnsiedlung. Ordne die Methode zu und begründe.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Gemeinwesenarbeit, weil sie für Menschen in einer räumlichen Einheit (Wohnsiedlung) die Lebensbedingungen verbessert. Das Gemeinwesen bezeichnet eine räumliche Einheit wie Stadtteil oder Siedlung.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Handlungskonzept, Einzelhilfe und Gemeinwesen definieren\n- die drei Methoden unterscheiden\n- die vier Handlungsschritte nennen\n- Anwendungsprinzipien am Fall erkennen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

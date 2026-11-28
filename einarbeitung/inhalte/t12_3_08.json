@@ -2,159 +2,294 @@
  "titel": "Übung Fachaufsatz: Vorgehen nach dem verhaltensorientierten Konzept: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Übung Fachaufsatz: Vorgehen nach dem verhaltensorientierten Konzept** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Einstieg: Wie fange ich an?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Den **Aufbau** eines Fachaufsatzes\n- Die **Hauptteil-Schritte** Nennen, Erklären, Verdeutlichen (Transfer)\n- Wie du das **Vorgehen am Fall** konkretisierst"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "An der Tafel steht: „Erläutern Sie ein Vorgehen nach dem verhaltensorientierten Konzept am Beispiel von Anne.“ Daneben Annes Steckbrief. Die Klasse überlegt: Wie fange ich an, und wie baue ich den Aufsatz auf?"
+     "text": "An der Tafel steht: „Erläutern Sie ein Vorgehen nach dem verhaltensorientierten Konzept am Beispiel von Anne.“ Daneben Annes Steckbrief. Die Klasse überlegt: Wie fange ich an, und wie baue ich den Aufsatz auf?",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Ein **Fachaufsatz** besteht aus **Einleitung** (allgemeiner Einstieg, Eingrenzung in den Lernbereich, Überleitung mit Fallbezug), **Hauptteil** und **Schluss** (passender Gedanke oder Ausblick). Der Hauptteil folgt den Schritten **Nennen, Erklären, Verdeutlichen (Transfer)**."
-    },
-    {
-     "typ": "text",
-     "text": "Beim verhaltensorientierten Konzept sind die Schritte **Analyse, Planung, Handlung, Bewertung**. Am Fall **Anne** (17 Jahre: Angst vor der Schule, trifft keine Freunde mehr, Magenprobleme) wird jeder Schritt konkretisiert."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Fachaufsatz: Einleitung – Hauptteil (Nennen, Erklären, Verdeutlichen) – Schluss. Theorie immer am Fall zeigen."
+     "typ": "frei",
+     "frage": "Was bedeutet der Operator „Erläutern“? Wie gehst du vor?",
+     "hinweis": "2–3 Sätze",
+     "muster": "Erläutern heißt, einen Sachverhalt mit Beispielen verständlich machen. Man nennt die Theorie, erklärt sie und zeigt sie am Fall."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Aufbau des Fachaufsatzes",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Wie ist ein Fachaufsatz aufgebaut?",
-     "optionen": [
-      "Einleitung, Hauptteil, Schluss",
-      "Nur Hauptteil",
-      "Frage, Antwort"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Einleitung, Hauptteil, Schluss"
-    },
-    {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Teil den Inhalt zu.",
      "paare": [
       [
-       "„Soziale Arbeit begleitet Menschen in Krisen.“ (erster Satz)",
-       "allgemeiner Einstieg"
+       "Einleitung",
+       "allgemeiner Einstiegssatz ins Thema ohne Fallbezug, dann Eingrenzung in den Lernbereich, dann Überleitung mit Fallbezug und Ausblick auf den Hauptteil"
       ],
       [
-       "Der Lernbereich Soziale Arbeit wird durch Pädagogik und Psychologie eingegrenzt.",
-       "Eingrenzung in den Lernbereich"
+       "Hauptteil",
+       "Theorie nennen, erklären, am Fall verdeutlichen (Transfer)"
       ],
       [
-       "„Bei Anne beginnt die Analyse mit der genauen Beschreibung ihrer Schulangst.“",
-       "Verdeutlichen (Transfer)"
-      ],
-      [
-       "Die Analyse ist die genaue Erfassung des Problemverhaltens und seiner Bedingungen.",
-       "Erklären"
-      ],
-      [
-       "Die vier Schritte werden aufgezählt.",
-       "Nennen"
-      ],
-      [
-       "„Wie wichtig es ist, Menschen nicht allein zu lassen, zeigt auch Annes Weg.“",
-       "Schlussgedanke"
+       "Schluss",
+       "ein zum Thema passender abschließender Gedanke oder Ausblick"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Ein Fachaufsatz besteht aus {{Einleitung}}, {{Hauptteil}} und {{Schluss}}. Im Hauptteil geht man in den Schritten {{Nennen}}, {{Erklären}} und {{Verdeutlichen}} (Transfer) vor. Beim verhaltensorientierten Konzept sind das die vier Schritte Analyse, {{Planung}}, Handlung und {{Bewertung}}, die man am {{Fall}} zeigt.",
-     "woerter": [
-      "Einleitung",
-      "Hauptteil",
-      "Schluss",
-      "Nennen",
-      "Erklären",
-      "Verdeutlichen",
-      "Planung",
-      "Bewertung",
-      "Fall",
-      "Zusammenfassung",
-      "Tagebuch",
-      "Brief"
+     "typ": "text",
+     "text": "Beim verhaltensorientierten Konzept sind die Schritte des Vorgehens **Analyse, Planung, Handlung, Bewertung**. Jeder Schritt wird im Hauptteil genannt, erklärt und am Fall verdeutlicht."
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Schritt benennen: „Der erste Schritt ist die Analyse.“"
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Theorie erläutern: „Dabei wird das Problemverhalten auf drei Ebenen erfasst und werden Bedingungen geklärt.“"
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "am Fall zeigen: „Bei Anne zeigt sich Schulangst: Magenprobleme, Gedanken, Vermeiden.“"
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen",
+       "farbe": "gruen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Der Fall Anne",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Anne (17) hat Angst, zur Schule zu gehen, trifft keine Freunde mehr und hat Magenprobleme. Seit Wochen bleibt sie oft zu Hause. Ihre Mutter ist besorgt und erlaubt es, wenn sie über Bauchweh klagt.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Textstelle dem Analysebestandteil zu.",
+     "paare": [
+      [
+       "Angst, zur Schule zu gehen; Rückzug von Freunden",
+       "Problemverhalten (Verhaltensebene)"
+      ],
+      [
+       "Magenprobleme",
+       "physiologische Ebene"
+      ],
+      [
+       "Die Mutter erlaubt Zuhausebleiben bei Bauchweh.",
+       "aufrechterhaltende Bedingung"
+      ],
+      [
+       "Schule",
+       "auslösende Situation"
+      ]
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Technik passt zu Annes Schulangst?",
+     "optionen": [
+      "systematische Desensibilisierung mit schrittweiser Annäherung an die Schule",
+      "Aversionstherapie",
+      "Reizüberflutung ohne Vorbereitung"
+     ],
+     "richtig": 0,
+     "erklaerung": "Schrittweise, entspannt, mit Angsthierarchie. Zugleich wird die aufrechterhaltende Bedingung (Zuhausebleiben) verändert."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Vorgehen am Fall konkretisieren",
+   "bloecke": [
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Schritt die Konkretisierung zu.",
+     "paare": [
+      [
+       "Analyse",
+       "Annes Verhalten, Gedanken und Körperreaktionen erfassen; Auslöser Schule; aufrechterhaltend: Erlaubnis zum Zuhausebleiben; Ziel festlegen"
+      ],
+      [
+       "Planung",
+       "Ziele (z. B. regelmäßiger Schulbesuch) und Technik (Desensibilisierung) festlegen; Mutter einbeziehen"
+      ],
+      [
+       "Handlung",
+       "Entspannungstraining, Angsthierarchie, schrittweise Annäherung an die Schule; Zuhausebleiben nicht mehr verstärken"
+      ],
+      [
+       "Bewertung",
+       "prüfen, ob Fehlzeiten und Angst sinken; bei Stagnation Vorgehen ändern"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zum Aufbau treffen zu?",
+     "stamm": "Welche Aussagen zum Fachaufsatz sind richtig?",
      "aussagen": [
       {
-       "text": "Die Einleitung beginnt mit einem allgemeinen Einstiegssatz.",
+       "text": "Die Einleitung beginnt mit einem allgemeinen Einstiegssatz ohne Fallbezug.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Erst später folgt die Überleitung mit Fallbezug."
       },
       {
-       "text": "Der Hauptteil besteht aus Nennen, Erklären und Verdeutlichen.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Der Schluss wiederholt die gesamte Analyse.",
+       "text": "Im Hauptteil reicht es, die Theorie zu nennen.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Sie muss erklärt und am Fall verdeutlicht werden."
       },
       {
-       "text": "Die Überleitung enthält den Fallbezug.",
+       "text": "Der Schluss bietet einen passenden Gedanken oder Ausblick.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Einleitung",
-       "items": [
-        "allgemeiner Einstieg",
-        "Überleitung mit Fallbezug"
-       ]
+       "erklaerung": "Er fasst nicht nur zusammen."
       },
       {
-       "name": "Hauptteil",
-       "items": [
-        "Analyse erklären",
-        "Verhaltensmodifikation am Fall",
-        "Bewertung des Erfolgs"
-       ]
-      },
-      {
-       "name": "Schluss",
-       "items": [
-        "Ausblick"
-       ]
+       "text": "Der Operator „Erläutern“ heißt, nur Stichpunkte aufzuzählen.",
+       "richtig": false,
+       "erklaerung": "Man macht einen Sachverhalt mit Beispielen verständlich."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Anne (17) hat Angst, zur Schule zu gehen, trifft keine Freunde mehr und hat Magenprobleme. Seit Wochen bleibt sie oft zu Hause. Ihre Mutter ist besorgt und erlaubt es, wenn sie über Bauchweh klagt. Beschreibe Annes Problemverhalten auf den drei Ebenen.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Verhaltensebene: Schulbesuch vermeiden, Freunde nicht treffen; kognitive Ebene: Angst, Befürchtungen; physiologische Ebene: Magenprobleme.",
+     "frage": "Schreibe den Teil „Analyse“ für den Hauptteil: nennen, erklären, verdeutlichen.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Der erste Schritt ist die Analyse. Dabei wird das Problemverhalten präzise auf der Verhaltens-, kognitiven und körperlichen Ebene erfasst, außerdem werden auslösende und aufrechterhaltende Bedingungen geklärt. Bei Anne zeigt sich Schulangst mit Magenproblemen, sie bleibt zu Hause. Die Erlaubnis der Mutter hält das Verhalten aufrecht. Als Ziel wird regelmäßiger Schulbesuch ohne Angst festgelegt.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Nennen",
+      "Erklären",
+      "Verdeutlichen mit Fall"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **das Vorgehen nach dem verhaltensorientierten Konzept**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Schritte des verhaltensorientierten Konzepts.\n- Erklären Sie die Schritte.\n- Verdeutlichen Sie jeden Schritt am Fall Anne."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Die Schritte sind Analyse, Planung, Handlung und Bewertung."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Analyse: Problemverhalten und Bedingungen erfassen. Planung: Ziele und Technik festlegen. Handlung: Intervention durchführen. Bewertung: Zielerreichung prüfen und ggf. das Vorgehen ändern."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Bei Anne (Z. 1) zeigen sich Schulangst und Magenprobleme (Analyse). Mit schrittweiser Annäherung an die Schule und ohne Verstärkung des Zuhausebleibens (Handlung) soll die Angst abgebaut werden."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Jeder Schritt braucht einen Fallbezug. Einleitung mit allgemeinem Einstieg, Schluss mit Ausblick.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Schreibe eine Einleitung zum Fachaufsatz über Anne (nur Struktur beschreiben).",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Erst ein allgemeiner Einstiegssatz ins Thema (z. B. zu Angst bei Jugendlichen), dann Eingrenzung in den Lernbereich Soziale Arbeit, dann Überleitung mit Fallbezug zu Anne und ein Ausblick auf den Hauptteil mit den vier Schritten.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- den Aufbau eines Fachaufsatzes sicher kennen\n- Nennen, Erklären, Verdeutlichen anwenden\n- jeden Schritt am Fall konkretisieren\n- Operator „Erläutern“ einordnen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

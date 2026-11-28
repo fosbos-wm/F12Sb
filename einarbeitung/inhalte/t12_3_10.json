@@ -2,150 +2,288 @@
  "titel": "Life Model: Anpassung: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Life Model: Anpassung** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Einstieg: Beides verändert unsere Lebensumwelt",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **Anpassung** im Life Model bedeutet\n- **Anpassungsfördernde** und **-feindliche** Transaktionen\n- Die **vier Umwelten**"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Auf einem Gemeindegrundstück soll ein Baggersee entstehen, weil es keine Bademöglichkeit gibt. Gleichzeitig soll eine Wiese für eine Straße geopfert werden. „Beides verändert unsere Lebensumwelt“, sagt die Gemeinderätin."
+     "text": "Auf einem Gemeindegrundstück soll ein Baggersee entstehen, weil es keine Bademöglichkeit gibt. Gleichzeitig soll eine Wiese für eine Straße geopfert werden. „Beides verändert unsere Lebensumwelt“, sagt die Gemeinderätin.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Anpassung** bezeichnet den Prozess, durch den eine Übereinstimmung zwischen dem Individuum mit seinen Bedürfnissen, Rechten und Zielen und den Anforderungen bzw. Möglichkeiten seiner Umwelt hergestellt wird. Sie kann durch Veränderung der Person **und** der Umwelt geschehen und meint nicht Einordnung in bestehende Verhältnisse."
-    },
-    {
-     "typ": "text",
-     "text": "**Anpassungsfördernde Transaktionen** führen zu einer Übereinstimmung und damit zu einem positiven Person-Umwelt-Verhältnis. **Anpassungsfeindliche Transaktionen** führen zu Missverhältnissen und beeinträchtigen die Entwicklung. Man unterscheidet natürliche, kulturelle, soziale und ökonomische Umwelt."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Anpassung = Übereinstimmung von Person und Umwelt. Fördernd → positives Verhältnis, feindlich → Missverhältnis."
+     "typ": "frei",
+     "frage": "Wem nützt der See, wem schadet die Straße? Wie müsste die Gemeinde vorgehen, damit Menschen und Umwelt zusammenpassen?",
+     "hinweis": "3–5 Sätze",
+     "muster": "Individuell. Das Life Model fragt, ob Bedürfnisse der Menschen und Möglichkeiten der Umwelt übereinstimmen."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Anpassung",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was bedeutet Anpassung im Life Model?",
-     "optionen": [
-      "Herstellen einer Übereinstimmung zwischen Person und Umwelt",
-      "Sich in bestehende Verhältnisse einordnen",
-      "Sich der Gruppe unterordnen"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Herstellen einer Übereinstimmung zwischen Person und Umwelt"
+     "typ": "merke",
+     "text": "Anpassung bezeichnet den Prozess, durch den eine Übereinstimmung zwischen dem Individuum mit seinen Bedürfnissen, Rechten und Zielen und den Anforderungen bzw. Möglichkeiten seiner Umwelt hergestellt wird.",
+     "label": "Definition: Anpassung"
     },
     {
-     "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
-     "paare": [
-      [
-       "Eine Gemeinde plant einen Baggersee als Treffpunkt und Naherholungsgebiet.",
-       "anpassungsfördernde Transaktion"
-      ],
-      [
-       "Ein Wald wird für eine Autobahn gerodet, Anwohner leiden unter Lärm.",
-       "anpassungsfeindliche Transaktion"
-      ],
-      [
-       "Ein Zugezogener lernt die Sprache und findet Freunde im Verein.",
-       "Anpassung der Person"
-      ],
-      [
-       "Ein Betrieb baut eine Rampe für Rollstuhlfahrer.",
-       "Anpassung der Umwelt"
-      ],
-      [
-       "Mieten steigen stark, die Familie muss das Viertel verlassen.",
-       "ökonomische Umwelt"
-      ],
-      [
-       "Klassenregeln werden gemeinsam mit den Schülern erarbeitet.",
-       "soziale Umwelt"
-      ]
-     ]
+     "typ": "text",
+     "text": "Anpassung kann durch Veränderung der **Person und der Umwelt** geschehen und meint **nicht Einordnung in bestehende Verhältnisse**."
     },
     {
      "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "{{Anpassung}} bezeichnet den Prozess, durch den eine Übereinstimmung zwischen dem Individuum mit seinen Bedürfnissen, Rechten und Zielen und den {{Anforderungen}} und Möglichkeiten seiner Umwelt hergestellt wird. Sie bedeutet nicht {{Einordnung}}, sondern einen aktiven, dynamischen Prozess. {{Anpassungsfördernde}} Transaktionen führen zu Übereinstimmung, {{anpassungsfeindliche}} zu einem Missverhältnis.",
+     "titel": "Ergänze die Definition.",
+     "text": "Anpassung bezeichnet den Prozess, durch den eine {{Übereinstimmung}} zwischen dem Individuum mit seinen {{Bedürfnissen}}, Rechten und Zielen und den Anforderungen bzw. Möglichkeiten seiner {{Umwelt}} hergestellt wird.",
      "woerter": [
-      "Anpassung",
-      "Anforderungen",
-      "Einordnung",
-      "Anpassungsfördernde",
-      "anpassungsfeindliche",
-      "Gleichschaltung",
-      "Unterwerfung",
-      "Rückzug"
-     ]
-    },
-    {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zur Anpassung treffen zu?",
-     "aussagen": [
-      {
-       "text": "Anpassung ist ein aktiver und dynamischer Prozess.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Anpassung meint Einordnung in bestehende Verhältnisse.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Sie kann auch durch Veränderung der Umwelt erfolgen.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Ziel ist ein optimales Person-Umwelt-Verhältnis.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
+      "Übereinstimmung",
+      "Bedürfnissen",
+      "Umwelt",
+      "Unterordnung",
+      "Pflichten"
      ]
     },
     {
      "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
+     "titel": "Fördernd oder feindlich?",
      "kategorien": [
       {
-       "name": "anpassungsfördernd",
+       "name": "anpassungsfördernd (positives Person-Umwelt-Verhältnis)",
        "items": [
-        "Baggersee als Treffpunkt",
-        "Rampe für Rollstuhl",
-        "Beratungsstelle im Stadtteil"
+        "Ein Jugendzentrum bietet Raum für Treffen.",
+        "Ein Betrieb passt Arbeitszeiten an die Pflege eines Angehörigen an."
        ]
       },
       {
-       "name": "anpassungsfeindlich",
+       "name": "anpassungsfeindlich (Missverhältnis, beeinträchtigt Entwicklung)",
        "items": [
-        "Autobahn durch Erholungsgebiet",
-        "Kürzung von Jugendtreffs",
-        "Wohnung zu klein für Familie"
+        "Ein Jugendzentrum schließt, ohne dass es Alternativen gibt.",
+        "Eine Familie muss in eine Wohnung ziehen, die zu klein ist."
        ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Die vier Umwelten",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "Mit natürlicher Umwelt bezeichnet man die belebte und unbelebte Natur, in der der Mensch lebt, wie z. B. die Art der Landschaft, das Klima, die Ernährung, Flora und Fauna, tages- und jahreszeitliche Rhythmen, etc.",
+     "label": "Definition: Natürliche Umwelt"
+    },
+    {
+     "typ": "merke",
+     "text": "Mit kultureller Umwelt bezeichnet man die vom Menschen geschaffene, bzw. veränderte Welt.",
+     "label": "Definition: Kulturelle Umwelt"
+    },
+    {
+     "typ": "merke",
+     "text": "Die soziale Umwelt umfasst den Menschen in seinen verschiedenen Organisationsformen und Beziehungen: in der Familie, im Bekannten- und Freundeskreis, in bestimmten Einrichtungen (z. B. Schule oder Verein), im Stadtteil, in der Gesellschaft, etc.",
+     "label": "Definition: Soziale Umwelt"
+    },
+    {
+     "typ": "merke",
+     "text": "Mit ökonomischer Umwelt bezeichnet man die wirtschaftlichen Gegebenheiten, wie z. B. Wohnverhältnisse und Einkommens- und Vermögensverhältnisse, in welchen sich das Individuum bewegt, etc.",
+     "label": "Definition: Ökonomische Umwelt"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Beispiel die Umwelt zu.",
+     "paare": [
+      [
+       "Klima und Landschaft einer Region",
+       "natürliche Umwelt"
+      ],
+      [
+       "Sprache, Normen und Medien",
+       "kulturelle Umwelt"
+      ],
+      [
+       "Familie, Freundeskreis, Schule, Verein",
+       "soziale Umwelt"
+      ],
+      [
+       "Einkommen und Wohnverhältnisse",
+       "ökonomische Umwelt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Anwenden: Das Jugendzentrum",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "In einem Stadtteil schließt das Jugendzentrum aus Spargründen. Die Jugendlichen treffen sich nun an einer Tankstelle, Anwohner beschweren sich, die Polizei kontrolliert. Eine Sozialarbeiterin spricht mit den Jugendlichen und mit der Stadt.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Schließung des Jugendzentrums aus Spargründen",
+       "ökonomische Umwelt; anpassungsfeindliche Transaktion"
+      ],
+      [
+       "Treffen an der Tankstelle, Beschwerden, Polizeikontrollen",
+       "soziale Umwelt; Missverhältnis"
+      ],
+      [
+       "Gespräch der Sozialarbeiterin mit den Jugendlichen",
+       "Hilfe für die Person"
+      ],
+      [
+       "Gespräch der Sozialarbeiterin mit der Stadt",
+       "Gestaltung der Umwelt"
+      ]
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Anpassung heißt, sich in bestehende Verhältnisse einzuordnen.",
+       "richtig": false,
+       "erklaerung": "Auch die Umwelt kann verändert werden."
+      },
+      {
+       "text": "Anpassungsfeindliche Transaktionen führen zu Missverhältnissen.",
+       "richtig": true,
+       "erklaerung": "Sie beeinträchtigen die Entwicklung."
+      },
+      {
+       "text": "Die Schließung des Jugendzentrums verschlechtert das Person-Umwelt-Verhältnis.",
+       "richtig": true,
+       "erklaerung": "Der Treffpunkt fehlt."
+      },
+      {
+       "text": "Die soziale Umwelt umfasst nur die Familie.",
+       "richtig": false,
+       "erklaerung": "Auch Freundeskreis, Einrichtungen, Stadtteil und Gesellschaft."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "In einem Stadtteil schließt das Jugendzentrum aus Spargründen. Die Jugendlichen treffen sich nun an einer Tankstelle, Anwohner beschweren sich, die Polizei kontrolliert. Eine Sozialarbeiterin spricht mit den Jugendlichen und mit der Stadt. Beschreibe eine anpassungsfeindliche Transaktion in vier Schritten.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Umwelt: Zentrum schließt; Person: Jugendliche weichen aus; Umwelt: Beschwerden, Kontrolle; Person: Frust, Rückzug.",
+     "frage": "Erkläre in 5 bis 7 Sätzen, warum die Transaktion im Fall anpassungsfeindlich ist und wie die Sozialarbeiterin die Anpassung fördern kann.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Die Schließung (ökonomische Umwelt) nimmt den Jugendlichen den Treffpunkt: Ihre Bedürfnisse passen nicht mehr zu den Möglichkeiten der Umwelt, ein Missverhältnis entsteht, Konflikte mit Anwohnern und Polizei folgen. Die Sozialarbeiterin kann mit den Jugendlichen sprechen (Person) und mit der Stadt über einen Treffpunkt verhandeln (Umwelt). So wird eine Übereinstimmung hergestellt.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "anpassungsfeindlich",
+      "Person",
+      "Umwelt"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Anpassung im Life Model**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die vier Umwelten im Life Model.\n- Erklären Sie Anpassung sowie anpassungsfördernde und -feindliche Transaktionen.\n- Verdeutlichen Sie am Fall eine anpassungsfeindliche Transaktion."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Natürliche, kulturelle, soziale und ökonomische Umwelt."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Anpassung bezeichnet den Prozess, durch den eine Übereinstimmung zwischen dem Individuum mit seinen Bedürfnissen, Rechten und Zielen und den Anforderungen bzw. Möglichkeiten seiner Umwelt hergestellt wird. Anpassungsfördernde Transaktionen führen zu einem positiven Person-Umwelt-Verhältnis, anpassungsfeindliche zu Missverhältnissen."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 1) schließt das Jugendzentrum aus Spargründen (ökonomische Umwelt). Die Jugendlichen treffen sich an der Tankstelle, es gibt Konflikte (Z. 2): ein Missverhältnis."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Anpassung ist keine Unterordnung. Beide Seiten (Person und Umwelt) können verändert werden.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Dorf hat keinen Bus mehr. Ordne der Umwelt zu und erkläre die Wirkung auf Jugendliche.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das betrifft die ökonomisch-kulturelle und soziale Umwelt (Infrastruktur, Erreichbarkeit). Jugendliche kommen nicht mehr zu Schule, Verein oder Freunden. Die Transaktion ist anpassungsfeindlich und führt zu einem Missverhältnis. Hilfe: Person unterstützen und Umwelt (Verkehr) gestalten.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Anpassung definieren\n- fördernde und feindliche Transaktionen unterscheiden\n- die vier Umwelten zuordnen\n- die Doppelverpflichtung am Fall anwenden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

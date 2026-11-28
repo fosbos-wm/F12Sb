@@ -2,155 +2,273 @@
  "titel": "Verhaltensmodifikation II: operantes Konditionieren: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Verhaltensmodifikation II: operantes Konditionieren** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Einstieg: Fritz, der Klassenclown",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie man mit **Konsequenzen** Verhalten abbaut oder aufbaut\n- **Differentielle Verstärkung** und **Verhaltensformung**\n- Welche **Voraussetzungen** nötig sind"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Fritz ist der Klassenclown. Jedes Mal, wenn er stört, lachen die anderen und der Lehrer wendet sich ihm zu. Die Sozialpädagogin sagt: „Wir ändern nicht Fritz, wir ändern, was nach dem Stören passiert.“"
+     "text": "Fritz ist der Klassenclown. Jedes Mal, wenn er stört, lachen die anderen und der Lehrer wendet sich ihm zu. Die Sozialpädagogin sagt: „Wir ändern nicht Fritz, wir ändern, was nach dem Stören passiert.“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Auf der Grundlage des **operanten Konditionierens** wird entweder unerwünschtes Verhalten abgebaut oder erwünschtes aufgebaut. **Differentielle Verstärkung** meint das Ignorieren unerwünschten Verhaltens bei gleichzeitigem Verstärken von erwünschten Verhaltensweisen. Voraussetzung ist die **Bereitschaft** des Klienten (Thorndikes Gesetz der Bereitschaft); die Fachkraft schafft Motivation, z. B. durch Anknüpfen an Bedürfnisse oder in Aussicht gestellte Belohnung."
-    },
-    {
-     "typ": "text",
-     "text": "**Verhaltensformung (Shaping)** meint den schrittweisen Aufbau eines Verhaltens, indem man bereits kleine Schritte in Richtung des Endverhaltens systematisch verstärkt. Zuerst wird jedes ähnliche Verhalten verstärkt, dann nur noch Schritte näher am Ziel, schließlich das Endverhalten, dann unregelmäßig, bis die Verstärkung überflüssig wird."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Operant: Differentielle Verstärkung = ignorieren + verstärken. Shaping = kleine Schritte zum Ziel verstärken."
+     "typ": "frei",
+     "frage": "Was ist die Konsequenz, die Fritz’ Stören aufrechterhält? Was würdest du ändern?",
+     "hinweis": "3–4 Sätze",
+     "muster": "Aufmerksamkeit von Mitschülern (Lachen) und Lehrer verstärkt das Stören. Änderung: Stören nicht mehr beachten, erwünschtes Verhalten beachten und verstärken."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Begriffe klären",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was ist differentielle Verstärkung?",
-     "optionen": [
-      "Unerwünschtes Verhalten ignorieren und erwünschtes sofort verstärken",
-      "Jedes Verhalten bestrafen",
-      "Nur belohnen, ohne zu ignorieren"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Unerwünschtes Verhalten ignorieren und erwünschtes sofort verstärken"
+     "typ": "text",
+     "text": "Auf der Grundlage des **operanten Konditionierens** wird entweder unerwünschtes Verhalten abgebaut oder erwünschtes aufgebaut."
+    },
+    {
+     "typ": "merke",
+     "text": "Unter differentieller Verstärkung versteht man das Ignorieren unerwünschten Verhaltens bei gleichzeitigem Verstärken von erwünschten Verhaltensweisen.",
+     "label": "Definition: Differentielle Verstärkung"
+    },
+    {
+     "typ": "merke",
+     "text": "Verhaltensformung (shaping) meint den schrittweisen Aufbau eines Verhaltens, indem man bereits kleine Schritte in Richtung des Endverhaltens systematisch verstärkt.",
+     "label": "Definition: Verhaltensformung (Shaping)"
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition.",
+     "text": "Unter differentieller Verstärkung versteht man das {{Ignorieren}} unerwünschten Verhaltens bei gleichzeitigem {{Verstärken}} von {{erwünschten}} Verhaltensweisen.",
+     "woerter": [
+      "Ignorieren",
+      "Verstärken",
+      "erwünschten",
+      "Bestrafen",
+      "unerwünschten"
+     ]
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Begriff die Bedeutung zu.",
      "paare": [
       [
-       "Fritz stört den Unterricht: Lehrer und Klasse schauen weg. Arbeitet er mit, bekommt er Lob.",
+       "Nicht-Verstärkung",
+       "unerwünschtes Verhalten wird nicht mehr beachtet"
+      ],
+      [
+       "Endverhalten",
+       "das gewünschte Zielverhalten"
+      ],
+      [
+       "sekundärer Verstärker",
+       "gelernter Verstärker, z. B. ein Klickton"
+      ],
+      [
+       "Gesetz der Bereitschaft (Thorndike)",
+       "Lernen setzt voraus, dass ein angenehmer Zustand herbeigeführt oder ein unangenehmer beseitigt wird"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Voraussetzung und Ablauf",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Voraussetzung ist die **Bereitschaft des Klienten** (Thorndikes Gesetz der Bereitschaft). Die Fachkraft schafft **Motivation**, zum Beispiel durch Anknüpfen an Bedürfnisse oder in Aussicht gestellte Belohnung."
+    },
+    {
+     "typ": "text",
+     "text": "Bei der **Verhaltensformung** läuft es in Stufen ab:"
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Schritte des Shaping in die richtige Reihenfolge.",
+     "hinweis": "Shaping",
+     "absaetze": [
+      "Zuerst wird jedes ähnliche Verhalten verstärkt.",
+      "Dann werden nur noch Schritte verstärkt, die näher am Ziel liegen.",
+      "Schließlich wird das Endverhalten verstärkt.",
+      "Zuletzt wird unregelmäßig verstärkt, bis die Verstärkung überflüssig wird."
+     ]
+    },
+    {
+     "typ": "situation",
+     "text": "Ein sehr stilles Kind soll in der Gruppe sprechen: Zuerst wird jedes Hinschauen beachtet, dann ein Wort, dann ein Satz, schließlich ein Beitrag in der Gruppe (Endverhalten).",
+     "label": "Beispiel"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Anwenden: Fritz und Tom",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Fritz stört im Unterricht, indem er laut Witze macht. Mitschüler lachen, der Lehrer ermahnt ihn. Wenn Fritz einmal ruhig arbeitet, wird er nicht beachtet. Tom (9) sagt kaum ein Wort in der Gruppe.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Lachen und Ermahnen nach dem Stören",
+       "aufrechterhaltende Bedingung (Aufmerksamkeit)"
+      ],
+      [
+       "Stören nicht mehr beachten, ruhiges Arbeiten sofort loben",
        "differentielle Verstärkung"
       ],
       [
-       "Ein Kind spricht nicht. Schon ein einzelner Laut wird belohnt, später Nachahmung.",
+       "Toms erstes leises Wort loben, später Sätze, dann Beiträge",
        "Verhaltensformung (Shaping)"
-      ],
-      [
-       "Der Lehrer wendet sich Fritz beim Stören nicht mehr zu.",
-       "Nicht-Verstärkung"
-      ],
-      [
-       "Der Betreuer knüpft an das Bedürfnis des Klienten nach Anerkennung an.",
-       "Schaffen von Motivation"
-      ],
-      [
-       "Das Kind trägt die Brille, nachdem erst das Aufnehmen des Gestells verstärkt wurde.",
-       "Teilschritt zum Endverhalten"
-      ],
-      [
-       "Ein Klickton kündigt Süßigkeiten an und wirkt dann selbst verstärkend.",
-       "sekundärer Verstärker"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Auf der Grundlage des operanten Konditionierens ist die {{differentielle Verstärkung}} das Ignorieren unerwünschten Verhaltens bei gleichzeitigem {{Verstärken}} erwünschten Verhaltens. Bei der {{Verhaltensformung}} (shaping) werden bereits kleine Schritte in Richtung des {{Endverhaltens}} verstärkt. Voraussetzung ist die {{Bereitschaft}} des Klienten, die durch Motivation geschaffen wird.",
-     "woerter": [
-      "differentielle Verstärkung",
-      "Verstärken",
-      "Verhaltensformung",
-      "Endverhaltens",
-      "Bereitschaft",
-      "Gegenkonditionierung",
-      "Flooding",
-      "Entspannung"
-     ]
-    },
-    {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur differentiellen Verstärkung treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Unerwünschtes Verhalten wird nicht verstärkt.",
+       "text": "Bei differentieller Verstärkung wird das unerwünschte Verhalten ignoriert.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Gleichzeitig wird erwünschtes Verhalten verstärkt."
       },
       {
-       "text": "Erwünschtes Verhalten wird sofort verstärkt.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Man bestraft das unerwünschte Verhalten laut.",
+       "text": "Beim Shaping wird nur das Endverhalten verstärkt.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Auch kleine Schritte in Richtung des Endverhaltens werden verstärkt."
       },
       {
-       "text": "Wegnahme verstärkender Bedingungen ist Teil des Vorgehens.",
+       "text": "Ohne Bereitschaft und Motivation des Klienten ist die Modifikation schwierig.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "differentielle Verstärkung",
-       "items": [
-        "Stören ignorieren",
-        "Mitarbeit sofort loben"
-       ]
+       "erklaerung": "Das ist die Voraussetzung nach Thorndike."
       },
       {
-       "name": "Shaping",
-       "items": [
-        "Teilschritte in Richtung Ziel verstärken",
-        "Verstärkung allmählich ausschleichen"
-       ]
-      },
-      {
-       "name": "Motivation schaffen",
-       "items": [
-        "Belohnung in Aussicht stellen",
-        "an Bedürfnisse anknüpfen"
-       ]
+       "text": "Ermahnen ist eine Form der Nicht-Verstärkung.",
+       "richtig": false,
+       "erklaerung": "Es ist Aufmerksamkeit und kann das Stören verstärken."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Fritz stört im Unterricht, indem er laut Witze macht. Mitschüler lachen, der Lehrer ermahnt ihn. Wenn Fritz einmal ruhig arbeitet, wird er nicht beachtet. Erkläre, welche Bedingungen das Stören aufrechterhalten.",
+     "frage": "Plane für Fritz eine differentielle Verstärkung (in 4 bis 6 Sätzen) und erkläre, warum die Ermahnung kontraproduktiv ist.",
      "hinweis": "4–6 Sätze",
-     "muster": "Aufmerksamkeit durch Lachen und Ermahnen wirkt als Verstärkung; ruhige Mitarbeit wird nicht beachtet.",
+     "muster": "Das Stören wird konsequent nicht beachtet (Nicht-Verstärkung). Wenn Fritz ruhig arbeitet, bekommt er sofort Beachtung und Lob (Verstärkung des erwünschten Verhaltens). Die Ermahnung gibt ihm Aufmerksamkeit und kann sein Stören verstärken. Mitschüler sollten nicht lachen.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Ignorieren",
+      "Verstärken",
+      "Begründung"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Verhaltensmodifikation auf Grundlage des operanten Konditionierens**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie Techniken der Verhaltensmodifikation nach dem operanten Konditionieren.\n- Erklären Sie die differentielle Verstärkung.\n- Verdeutlichen Sie am Fall ein Vorgehen."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Differentielle Verstärkung und Verhaltensformung (Shaping)."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Unter differentieller Verstärkung versteht man das Ignorieren unerwünschten Verhaltens bei gleichzeitigem Verstärken erwünschter Verhaltensweisen. Voraussetzung ist die Bereitschaft des Klienten, die Fachkraft schafft Motivation."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) beachtet der Lehrer Fritz nur beim Stören. Differentielle Verstärkung würde das Stören ignorieren und ruhiges Arbeiten sofort verstärken."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Erkläre immer die Konsequenzen: Welches Verhalten wird verstärkt, welches nicht?",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Mädchen traut sich nicht, vor der Klasse zu sprechen. Entwickle ein Vorgehen mit Verhaltensformung.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Endverhalten: ein Kurzvortrag. Zuerst wird jede Äußerung in Kleingruppen verstärkt, dann Beiträge vor der Klasse, später längere Beiträge, zuletzt unregelmäßig. Immer nur Schritte nahe am Ziel werden verstärkt.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- differentielle Verstärkung und Shaping definieren\n- Voraussetzungen der Modifikation nennen\n- Konsequenzen am Fall analysieren\n- ein Vorgehen planen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

@@ -2,164 +2,276 @@
  "titel": "Aufgabenbereiche der Sozialen Arbeit: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Aufgabenbereiche der Sozialen Arbeit** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Einstieg: Wo gehört das eigentlich hin?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Die **vier Aufgabenbereiche** der Sozialen Arbeit\n- Typische **Praxisfelder** je Bereich\n- Wie sich Bereiche **überschneiden**"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Jonas macht ein Praktikum im Sozialamt. Am Montag berät er einen Mann ohne Wohnung, am Dienstag begleitet er eine Mitarbeiterin ins Seniorenheim. „Wo gehört das eigentlich hin?“, fragt er sich."
+     "text": "Jonas macht ein Praktikum im Sozialamt. Am Montag berät er einen Mann ohne Wohnung, am Dienstag begleitet er eine Mitarbeiterin ins Seniorenheim. „Wo gehört das eigentlich hin?“, fragt er sich.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Die Soziale Arbeit gliedert sich in vier Aufgabenbereiche: **Kinder- und Jugendhilfe** (SGB VIII, fördert junge Menschen, wirkt sozialen Benachteiligungen entgegen), **Sozialhilfe** (Hilfe zum Lebensunterhalt, damit ein Leben möglich ist, das der Würde des Menschen entspricht), **Gesundheitshilfe** (Förderung, Erhaltung, Schutz und Wiederherstellung der Gesundheit) und **Altenhilfe** (altersbedingte Schwierigkeiten verhüten, überwinden oder mildern und Teilhabe am Leben in der Gemeinschaft ermöglichen)."
-    },
-    {
-     "typ": "text",
-     "text": "Jeder Bereich hat typische Praxisfelder, z. B. Jugendarbeit, Wohnungslosenhilfe, Sozialdienst im Krankenhaus oder Seniorentreff. In der Praxis überschneiden sich die Bereiche häufig."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Vier Aufgabenbereiche: Kinder- und Jugendhilfe, Sozialhilfe, Gesundheitshilfe, Altenhilfe."
+     "typ": "frei",
+     "frage": "Wie würdest du die Aufgaben von Jonas’ Praktikum in Gruppen ordnen? Schreibe deine Gruppen auf.",
+     "hinweis": "Stichpunkte",
+     "muster": "Individuelle Antwort. Die Soziale Arbeit ordnet sich in vier Aufgabenbereiche."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Die vier Aufgabenbereiche",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Welches Gesetzbuch regelt die Kinder- und Jugendhilfe?",
-     "optionen": [
-      "SGB VIII",
-      "SGB XII",
-      "Grundgesetz allein"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: SGB VIII"
+     "typ": "text",
+     "text": "Für die vier Aufgabenbereiche liegt kein wörtlicher Lehrtext vor; die Erläuterungen folgen dem LehrplanPLUS."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Aufgabenbereich die Aufgabe zu.",
      "paare": [
       [
-       "Ein Jugendtreff bietet offene Angebote für 14-Jährige.",
-       "Kinder- und Jugendhilfe"
+       "Kinder- und Jugendhilfe (SGB VIII)",
+       "fördert junge Menschen in ihrer Entwicklung und wirkt sozialen Benachteiligungen entgegen"
       ],
       [
-       "Ein Mann ohne Wohnung erhält Beratung und Notunterkunft.",
-       "Sozialhilfe"
+       "Sozialhilfe",
+       "Hilfe zum Lebensunterhalt, damit ein Leben möglich ist, das der Würde des Menschen entspricht"
       ],
       [
-       "Eine Sozialarbeiterin berät im Krankenhaus bei der Entlassung.",
-       "Gesundheitshilfe"
+       "Gesundheitshilfe",
+       "Förderung, Erhaltung, Schutz und Wiederherstellung der Gesundheit"
       ],
       [
-       "Ein Seniorentreff lädt zum Kaffee ein.",
-       "Altenhilfe"
-      ],
-      [
-       "Eine Beratungsstelle bietet Suchtprävention an Schulen an.",
-       "Gesundheitshilfe (Prävention)"
-      ],
-      [
-       "Ein Familienhelfer unterstützt Eltern bei der Erziehung.",
-       "Hilfen zur Erziehung"
+       "Altenhilfe",
+       "altersbedingte Schwierigkeiten verhüten, überwinden oder mildern und Teilhabe am Leben in der Gemeinschaft ermöglichen"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Die {{Kinder- und Jugendhilfe}} will junge Menschen in ihrer {{Entwicklung}} fördern und {{Benachteiligungen}} entgegenwirken. Die {{Sozialhilfe}} sichert den {{Lebensunterhalt}} in Not. Die {{Gesundheitshilfe}} schützt und stellt Gesundheit wieder her. Die {{Altenhilfe}} ermöglicht Teilhabe am Leben in der Gemeinschaft.",
-     "woerter": [
-      "Kinder- und Jugendhilfe",
-      "Entwicklung",
-      "Benachteiligungen",
+     "typ": "mc",
+     "frage": "Zu welchem Bereich gehört die Hilfe zum Lebensunterhalt?",
+     "optionen": [
       "Sozialhilfe",
-      "Lebensunterhalt",
       "Gesundheitshilfe",
-      "Altenhilfe",
-      "Rentenversicherung",
-      "Strafvollzug",
-      "Schulrecht"
-     ]
-    },
-    {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zu den Aufgabenbereichen treffen zu?",
-     "aussagen": [
-      {
-       "text": "Die Kinder- und Jugendhilfe ist im SGB VIII geregelt.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Die Sozialhilfe hilft zum Lebensunterhalt.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Die Gesundheitshilfe kümmert sich nur um alte Menschen.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Die Altenhilfe will Teilhabe am Leben in der Gemeinschaft ermöglichen.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
+      "Altenhilfe"
+     ],
+     "richtig": 0,
+     "erklaerung": "Sozialhilfe ermöglicht ein Leben, das der Würde des Menschen entspricht."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Typische Praxisfelder",
+   "bloecke": [
     {
      "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
+     "titel": "Zu welchem Aufgabenbereich gehört das Praxisfeld?",
      "kategorien": [
       {
        "name": "Kinder- und Jugendhilfe",
        "items": [
-        "Hilfen zur Erziehung",
-        "Jugendarbeit"
+        "Jugendarbeit",
+        "Schulsozialarbeit"
        ]
       },
       {
        "name": "Sozialhilfe",
        "items": [
         "Wohnungslosenhilfe",
-        "Hilfe zur Pflege"
+        "Schuldnerberatung"
        ]
       },
       {
        "name": "Gesundheitshilfe",
        "items": [
         "Sozialdienst im Krankenhaus",
-        "Suchtprävention"
+        "Suchtberatung"
        ]
       },
       {
        "name": "Altenhilfe",
        "items": [
-        "Seniorentreff",
-        "Demenzberatung"
+        "Seniorentreff (offene Altenarbeit)",
+        "Beratung zu Pflege im Alter"
        ]
       }
      ]
     },
     {
-     "typ": "frei",
-     "frage": "Frau Demir arbeitet in der Beratungsstelle einer Stadt. Heute berät sie einen 16-Jährigen mit Schulangst, vermittelt einer 85-Jährigen einen Pflegedienst und hilft einem Mann ohne Wohnung bei einem Antrag auf Leistungen. Ordne die drei Fälle je einem Aufgabenbereich zu.",
-     "hinweis": "4–6 Sätze",
-     "muster": "16-Jähriger: Kinder- und Jugendhilfe; 85-Jährige: Altenhilfe (Pflege); Mann ohne Wohnung: Sozialhilfe.",
-     "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+     "typ": "merke",
+     "text": "In der Praxis überschneiden sich die Bereiche häufig: Ein Mensch kann gleichzeitig Hilfe zum Lebensunterhalt, Gesundheitshilfe und Altenhilfe brauchen. Fachkräfte arbeiten deshalb oft zusammen und vermitteln weiter.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Anwenden: Ein Tag in der Beratungsstelle",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Frau Demir arbeitet in der Beratungsstelle einer Stadt. Heute berät sie einen 16-Jährigen mit Schulangst, vermittelt einer 85-Jährigen einen Pflegedienst und hilft einem Mann ohne Wohnung bei einem Antrag auf Leistungen.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Tätigkeit dem Bereich zu.",
+     "paare": [
+      [
+       "Beratung eines 16-Jährigen mit Schulangst",
+       "Kinder- und Jugendhilfe"
+      ],
+      [
+       "Pflegedienst für eine 85-Jährige",
+       "Altenhilfe"
+      ],
+      [
+       "Antrag auf Leistungen für einen Mann ohne Wohnung",
+       "Sozialhilfe (Wohnungslosenhilfe)"
+      ]
      ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Die Kinder- und Jugendhilfe stützt sich auf das SGB VIII.",
+       "richtig": true,
+       "erklaerung": "Sie fördert junge Menschen."
+      },
+      {
+       "text": "Die Bereiche sind in der Praxis streng getrennt.",
+       "richtig": false,
+       "erklaerung": "Sie überschneiden sich häufig."
+      },
+      {
+       "text": "Die Wohnungslosenhilfe ist ein Praxisfeld der Sozialhilfe.",
+       "richtig": true,
+       "erklaerung": "Sie sichert ein Leben in Würde."
+      },
+      {
+       "text": "Der Seniorentreff gehört zur Kinder- und Jugendhilfe.",
+       "richtig": false,
+       "erklaerung": "Er gehört zur Altenhilfe."
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Ordne in 4 bis 6 Sätzen Frau Demirs drei Tätigkeiten den Aufgabenbereichen zu und erkläre, warum Soziale Arbeit viele Bereiche abdeckt.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Schulangst: Kinder- und Jugendhilfe. Pflegedienst: Altenhilfe. Antrag auf Leistungen für Wohnungslose: Sozialhilfe. Soziale Arbeit hilft Menschen aller Altersgruppen bei unterschiedlichen Problem- und Notsituationen, deshalb sind mehrere Aufgabenbereiche nötig, die sich auch überschneiden.",
+     "kriterien": [
+      "drei Zuordnungen",
+      "Begründung"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Aufgabenbereiche der Sozialen Arbeit**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die vier Aufgabenbereiche der Sozialen Arbeit.\n- Erklären Sie zwei Aufgabenbereiche.\n- Ordnen Sie die Tätigkeiten im Fall den Aufgabenbereichen zu."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Kinder- und Jugendhilfe, Sozialhilfe, Gesundheitshilfe und Altenhilfe."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Die Kinder- und Jugendhilfe (SGB VIII) fördert junge Menschen und wirkt Benachteiligungen entgegen. Die Sozialhilfe sichert den Lebensunterhalt, sodass ein Leben in Würde möglich ist."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) berät Frau Demir einen 16-Jährigen mit Schulangst: Kinder- und Jugendhilfe. Sie vermittelt einen Pflegedienst für eine 85-Jährige: Altenhilfe."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Alle vier Bereiche mit Kurzerklärung kennen. Zuordnungen immer mit Fallstelle belegen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Sozialpädagogin im Krankenhaus hilft einer Patientin bei Antrag auf Reha und Kontakt zu einem Seniorentreff. Ordne zu.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Der Sozialdienst im Krankenhaus gehört zur Gesundheitshilfe (Wiederherstellung der Gesundheit), der Seniorentreff zur Altenhilfe (Teilhabe am Leben in der Gemeinschaft). Hier überschneiden sich zwei Bereiche.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- die vier Aufgabenbereiche nennen und erklären\n- typische Praxisfelder zuordnen\n- Überschneidungen benennen\n- Tätigkeiten in Fällen zuordnen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

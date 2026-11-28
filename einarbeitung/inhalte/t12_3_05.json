@@ -2,159 +2,283 @@
  "titel": "Verhaltensmodifikation I: klassisches Konditionieren: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Verhaltensmodifikation I: klassisches Konditionieren** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Einstieg: Peter und das Kaninchen",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **Verhaltensmodifikation** ist\n- Die vier **Techniken** auf Basis des klassischen Konditionierens\n- Wie du eine Technik **am Fall** auswählst"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Peter (3) fürchtet pelzige Dinge. Seine Betreuerin setzt ihn auf einen hohen Stuhl, gibt ihm Süßigkeiten und rückt dabei ein Pelzkaninchen immer ein Stück näher. Am Ende sitzt das Kaninchen auf seinem Schoß."
+     "text": "Peter (3) fürchtet pelzige Dinge. Seine Betreuerin setzt ihn auf einen hohen Stuhl, gibt ihm Süßigkeiten und rückt dabei ein Pelzkaninchen immer ein Stück näher. Am Ende sitzt das Kaninchen auf seinem Schoß.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Die **Verhaltensmodifikation** ist die Handlungsphase; je nach Lerntheorie ergeben sich verschiedene Techniken. Auf der Grundlage des **klassischen Konditionierens** stehen: **Gegenkonditionierung** (Kopplung des unangenehmen Reizes mit einem unvereinbaren, angenehmen Reiz), **systematische Desensibilisierung** (schrittweise Annäherung an den Angstreiz bei Entspannung), **Reizüberflutung** (sofortige Konfrontation mit starken Reizen) und **Aversionstherapie** (Kopplung eines anziehenden Reizes mit einem unangenehmen Reiz)."
-    },
-    {
-     "typ": "text",
-     "text": "Die Desensibilisierung folgt drei Grundsätzen: **Entspannungstraining, Angsthierarchie, Konfrontation** (real oder in der Vorstellung). Sie wurde von Joseph **Wolpe** entwickelt, weil Angst und Entspannung nicht gleichzeitig vorhanden sein können."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Klassisch: Gegenkonditionierung, Desensibilisierung (Entspannung – Hierarchie – Konfrontation), Flooding, Aversionstherapie."
+     "typ": "frei",
+     "frage": "Warum funktioniert das? Was passiert mit Peters Angst, wenn Süßigkeit und Kaninchen zusammenkommen?",
+     "hinweis": "3–4 Sätze",
+     "muster": "Süßigkeiten lösen angenehme Gefühle aus, die mit Angst unvereinbar sind. Das Kaninchen wird mit dem angenehmen Reiz gekoppelt und löst allmählich keine Angst mehr aus. Das ist die Grundidee der Gegenkonditionierung."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Begriffe klären",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was ist das Ziel der Gegenkonditionierung?",
-     "optionen": [
-      "Eine schon erworbene Reiz-Reaktions-Verbindung abbauen",
-      "Neue Wörter lehren",
-      "Gedanken deuten"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Eine schon erworbene Reiz-Reaktions-Verbindung abbauen"
+     "typ": "text",
+     "text": "Die **Verhaltensmodifikation** ist die Veränderung (Abänderung) des Verhaltens in der **Handlungsphase**. Je nach Lerntheorie ergeben sich verschiedene Techniken. Auf der Grundlage des klassischen Konditionierens stehen vier zur Verfügung."
     },
     {
+     "typ": "merke",
+     "text": "Von einer Gegenkonditionierung spricht man, indem man mehrmals zeitlich und räumlich gleichzeitig den Reiz, der eine unangenehme bzw. nicht erwünschte emotionale Reaktion zur Folge hat, mit einem Reiz koppelt, dessen Reaktion mit dieser unangenehmen bzw. nicht erwünschten Verhaltensweise unvereinbar ist.",
+     "label": "Definition: Gegenkonditionierung"
+    },
+    {
+     "typ": "merke",
+     "text": "Systematische Desensibilisierung bezeichnet die schrittweise Annäherung eines Reizes, der das unangenehme bzw. nicht erwünschte Verhalten zur Folge hat, an den Reiz, dessen Reaktion mit dem unangenehmen bzw. unerwünschten Verhalten unvereinbar ist.",
+     "label": "Definition: Systematische Desensibilisierung"
+    },
+    {
+     "typ": "merke",
+     "text": "Mit Aversionstherapie bezeichnet man die Koppelung eines unangenehm wirkenden Reizes mit einem anderen Reiz, nach dem Schema des klassischen Konditionierens.",
+     "label": "Definition: Aversionstherapie"
+    },
+    {
+     "typ": "mc",
+     "frage": "Was ist bei der Gegenkonditionierung entscheidend?",
+     "optionen": [
+      "Der Angstreiz wird mehrmals mit einem unvereinbaren, angenehmen Reiz gekoppelt",
+      "Der Klient wird sofort mit dem stärksten Reiz konfrontiert",
+      "Das Verhalten wird bestraft"
+     ],
+     "richtig": 0,
+     "erklaerung": "Gegenkonditionierung koppelt den Angstreiz mit einem unvereinbaren Reiz. Sofortige Konfrontation wäre Reizüberflutung."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Die vier Techniken im Detail",
+   "bloecke": [
+    {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne der Technik die Beschreibung zu.",
      "paare": [
       [
-       "Peter bekommt Süßigkeiten, während ihm ein Pelzkaninchen allmählich näher gebracht wird.",
-       "Gegenkonditionierung"
+       "Gegenkonditionierung",
+       "Kopplung des unangenehmen Reizes mit einem unvereinbaren, angenehmen Reiz"
       ],
       [
-       "Ein Klient lernt progressive Muskelentspannung und konfrontiert sich Schritt für Schritt mit der Spinne.",
-       "systematische Desensibilisierung"
+       "systematische Desensibilisierung",
+       "schrittweise Annäherung an den Angstreiz bei Entspannung"
       ],
       [
-       "Frau M. geht gleich zu Beginn mit der Therapeutin auf die belebte Straße, trotz Panik.",
-       "Reizüberflutung (Flooding)"
+       "Reizüberflutung (Flooding)",
+       "sofortige Konfrontation mit stark angstauslösenden Reizen"
       ],
       [
-       "Einem Alkoholiker wird Alkohol mit einem Mittel gegeben, das Übelkeit auslöst.",
-       "Aversionstherapie"
-      ],
-      [
-       "Der Klient ordnet seine Ängste von leicht bis stark.",
-       "Angsthierarchie"
-      ],
-      [
-       "Ein Klient stellt sich die gefürchtete Situation nur im Kopf vor.",
-       "Konfrontation in der Vorstellung"
+       "Aversionstherapie",
+       "Kopplung eines anziehenden Reizes mit einem unangenehmen Reiz"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Auf der Grundlage des klassischen Konditionierens gibt es die {{Gegenkonditionierung}}, die systematische {{Desensibilisierung}}, die {{Reizüberflutung}} und die {{Aversionstherapie}}. Bei der Desensibilisierung folgt die Annäherung drei Grundsätzen: Entspannungstraining, {{Angsthierarchie}} und {{Konfrontation}}. Die Technik wurde von Joseph {{Wolpe}} entwickelt.",
-     "woerter": [
-      "Gegenkonditionierung",
-      "Desensibilisierung",
+     "typ": "text",
+     "text": "Die **Desensibilisierung** wurde von **Joseph Wolpe** entwickelt, weil Angst und Entspannung nicht gleichzeitig vorhanden sein können. Sie folgt drei Grundsätzen:"
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Grundsätze der Desensibilisierung in die sinnvolle Reihenfolge.",
+     "hinweis": "Drei Grundsätze",
+     "absaetze": [
+      "Entspannungstraining: Der Klient lernt, sich zu entspannen.",
+      "Angsthierarchie: nach Schweregrad geordnete Liste angstauslösender Situationen",
+      "Konfrontation: schrittweise, real oder in der Vorstellung, bei gleichzeitiger Entspannung"
+     ]
+    },
+    {
+     "typ": "situation",
+     "text": "**Aversionstherapie:** Bei starkem Alkoholkonsum wird das Getränk mit einem Mittel gekoppelt, das Übelkeit auslöst. Der anziehende Reiz (Alkohol) wird so mit einem unangenehmen Reiz verbunden. Sie wird nur eingesetzt, wenn andere Therapien nicht gewirkt haben.",
+     "label": "Beispiel"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Anwenden: Technik wählen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Frau M. leidet unter Agoraphobie. Sie befürchtet, auf der belebten Straße, im Kaufhaus oder im Aufzug ohnmächtig zu werden. Die Therapeutin geht mit ihr gleich vor die Praxistür auf die belebte Straße und fordert sie auf weiterzugehen, auch wenn Herzklopfen auftritt. Die Angst klingt nach einiger Zeit ab.",
+     "label": "Fall"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Technik wendet die Therapeutin an?",
+     "optionen": [
       "Reizüberflutung",
-      "Aversionstherapie",
-      "Angsthierarchie",
-      "Konfrontation",
-      "Wolpe",
-      "Shaping",
-      "Münzsystem",
-      "Löschung"
+      "systematische Desensibilisierung",
+      "Aversionstherapie"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Konfrontation erfolgt sofort mit dem stark angstauslösenden Reiz, nicht schrittweise."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Fall die Technik zu.",
+     "paare": [
+      [
+       "Ein Kind wird beim Spielen mit einem Hund durch Süßigkeiten abgelenkt, Hund rückt näher.",
+       "Gegenkonditionierung"
+      ],
+      [
+       "Ein Klient erlernt Entspannung und steigt eine Angsthierarchie bis zum Fliegen hinauf.",
+       "systematische Desensibilisierung"
+      ],
+      [
+       "Frau M. wird sofort auf die belebte Straße geführt.",
+       "Reizüberflutung"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur systematischen Desensibilisierung treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Sie verbindet Angstreize mit Entspannung.",
+       "text": "Bei der Desensibilisierung wird in kleinen Schritten bei Entspannung an den Angstreiz herangeführt.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Entspannung und Angst sind unvereinbar."
       },
       {
-       "text": "Sie beginnt mit dem stärksten Angstreiz.",
+       "text": "Reizüberflutung beginnt mit dem leichtesten Reiz der Angsthierarchie.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Sie beginnt sofort mit starken Reizen."
       },
       {
-       "text": "Der nächste Punkt der Hierarchie wird erst nach entspanntem Durchleben des vorigen bearbeitet.",
+       "text": "Die Verhaltensmodifikation ist die Handlungsphase.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Sie folgt auf Analyse und Planung."
       },
       {
-       "text": "Sie ist nach Wolpe entwickelt.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Gegenkonditionierung / Desensibilisierung",
-       "items": [
-        "schrittweise Annäherung",
-        "Entspannung statt Angst",
-        "Angsthierarchie"
-       ]
-      },
-      {
-       "name": "Reizüberflutung",
-       "items": [
-        "sofort starke Reize",
-        "Erfahrung: Befürchtungen treten nicht ein",
-        "kaum Abstufung"
-       ]
-      },
-      {
-       "name": "Aversionstherapie",
-       "items": [
-        "Alkohol + Übelkeit",
-        "Reiz verliert Anziehung"
-       ]
+       "text": "Aversionstherapie koppelt einen anziehenden mit einem angenehmen Reiz.",
+       "richtig": false,
+       "erklaerung": "Sie koppelt ihn mit einem unangenehmen Reiz."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Frau M. leidet unter Agoraphobie. Sie befürchtet, auf der belebten Straße, im Kaufhaus oder im Aufzug ohnmächtig zu werden. Die Therapeutin geht mit ihr gleich vor die Praxistür auf die belebte Straße und fordert sie auf weiterzugehen, auch wenn Herzklopfen auftritt. Die Angst klingt nach einiger Zeit ab. Benenne die angewandte Technik und begründe.",
+     "frage": "Erkläre in 4 bis 6 Sätzen, warum bei Frau M. Reizüberflutung vorliegt, und nenne einen Unterschied zur Desensibilisierung.",
      "hinweis": "4–6 Sätze",
-     "muster": "Reizüberflutung (Flooding): Sofortige Konfrontation mit stark angstauslösenden Reizen, ohne Abstufung; Frau M. erfährt, dass die Befürchtung nicht eintritt.",
+     "muster": "Die Therapeutin konfrontiert Frau M. sofort mit der belebten Straße, also dem stark angstauslösenden Reiz. Das ist Reizüberflutung (Flooding). Bei der Desensibilisierung würde man dagegen schrittweise mit Entspannung und Angsthierarchie vorgehen. Die Angst klingt ab, weil die befürchtete Folge ausbleibt.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Technik benannt",
+      "Begründung",
+      "Unterschied"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Verhaltensmodifikation auf Grundlage des klassischen Konditionierens**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie Techniken der Verhaltensmodifikation nach dem klassischen Konditionieren.\n- Erklären Sie die systematische Desensibilisierung.\n- Verdeutlichen Sie am Fall, welche Technik angewendet wird."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Gegenkonditionierung, systematische Desensibilisierung, Reizüberflutung und Aversionstherapie."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Die systematische Desensibilisierung bezeichnet die schrittweise Annäherung eines Reizes, der das unerwünschte Verhalten zur Folge hat, an den Reiz, dessen Reaktion damit unvereinbar ist. Grundsätze: Entspannungstraining, Angsthierarchie, Konfrontation."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) geht die Therapeutin sofort mit Frau M. auf die belebte Straße: Reizüberflutung, weil sofort mit dem starken Reiz konfrontiert wird."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Technik nennen, Definition ergänzen, am Fall belegen und gegebenenfalls begründen, warum eine andere Technik nicht vorliegt.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Kind fürchtet Wasser. Schlage ein Vorgehen mit systematischer Desensibilisierung vor.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Zuerst wird Entspannung erlernt. Dann wird eine Angsthierarchie erstellt (Wasser anschauen, Füße eintauchen, bis zum Bauch gehen, schwimmen). Schrittweise nähert sich das Kind dem Angstreiz bei Entspannung, real oder in der Vorstellung.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Verhaltensmodifikation einordnen\n- die drei Definitionen sicher wiedergeben\n- Desensibilisierung und Reizüberflutung unterscheiden\n- eine Technik am Fall wählen und begründen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

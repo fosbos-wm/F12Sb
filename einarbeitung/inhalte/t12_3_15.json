@@ -2,156 +2,273 @@
  "titel": "Kritische Würdigung des Life Models: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Kritische Würdigung des Life Models** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Einstieg: Manchmal liegt das Problem tiefer",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Den **Erklärungswert** des Life Models\n- Seine **Grenzen** und die **Kritik**\n- Wie du eine **kritische Würdigung** aufbaust"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Eine Sozialarbeiterin sagt über ihre Arbeit: „Ich schaue auf Familie, Schule und Viertel. Aber manchmal liegt das Problem tiefer, und manchmal ändern Politiker einfach nichts.“"
+     "text": "Eine Sozialarbeiterin sagt über ihre Arbeit: „Ich schaue auf Familie, Schule und Viertel. Aber manchmal liegt das Problem tiefer, und manchmal ändern Politiker einfach nichts.“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Erklärungswert:** Menschliches Verhalten lässt sich aus dem Grad der Übereinstimmung zwischen den Bedürfnissen des Menschen und den Umweltgegebenheiten erklären; Probleme werden im sozialen Kontext gesehen, Umwelthilfen erschlossen und koordiniert."
-    },
-    {
-     "typ": "text",
-     "text": "**Grenzen:** Manche Probleme liegen im Inneren der Person; frühere Person-Umwelt-Beziehungen lassen sich nicht ungeschehen machen; Menschen sind nicht immer zum Engagement bereit; die gegenwärtige Umwelt lässt sich oft nicht ändern. **Kritik:** Begriffe (Transaktion, Nische, Stress) sind zum Teil unpräzise und werden nicht korrekt verwendet."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Würdigung: Erklärungswert (Person-Umwelt), Grenzen (Inneres, Vergangenheit, Bereitschaft, Umwelt starr), Kritik (Begriffe)."
+     "typ": "frei",
+     "frage": "Was ist an dieser Sichtweise hilfreich, wo stößt sie an Grenzen? Nenne je einen Punkt.",
+     "hinweis": "2–4 Sätze",
+     "muster": "Hilfreich: Der Blick auf Person und Umwelt. Grenzen: Probleme im Inneren der Person und starre Umwelten."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärungswert",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Worin liegt der Erklärungswert des Life Models?",
-     "optionen": [
-      "Verhalten wird aus der Übereinstimmung von Bedürfnissen und Umwelt erklärt.",
-      "Verhalten ist angeboren.",
-      "Verhalten ist zufällig."
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Verhalten wird aus der Übereinstimmung von Bedürfnissen und Umwelt erklärt."
+     "typ": "merke",
+     "text": "Ökologische Modelle in der sozialen Arbeit haben einen relativ großen Erklärungswert: Menschliches Verhalten lässt sich erklären aus dem Grad der Übereinstimmung zwischen den Bedürfnissen des Menschen und den Umweltgegebenheiten.",
+     "label": "Definition: Erklärungswert"
     },
     {
+     "typ": "text",
+     "text": "- Probleme werden im **sozialen Kontext** gesehen.\n- **Umwelthilfen** werden erschlossen und koordiniert.\n- Verhalten wird aus der **Person-Umwelt-Übereinstimmung** erklärt (ökologische Sicht)."
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition.",
+     "text": "Menschliches Verhalten lässt sich erklären aus dem Grad der {{Übereinstimmung}} zwischen den {{Bedürfnissen}} des Menschen und den {{Umweltgegebenheiten}}.",
+     "woerter": [
+      "Übereinstimmung",
+      "Bedürfnissen",
+      "Umweltgegebenheiten",
+      "Vererbung",
+      "Zufall"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Grenzen und Kritik",
+   "bloecke": [
+    {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne der Grenze oder Kritik die Erläuterung zu.",
      "paare": [
       [
-       "Eine Fachkraft erklärt Verhalten aus der Wohnsituation und der Schule.",
-       "Erklärungswert"
+       "Individuumsorientierung",
+       "Manche Probleme liegen im Inneren der Person."
       ],
       [
-       "Ein Klient hat Probleme, die aus seinem Inneren stammen.",
-       "Grenze: Problem im Inneren"
+       "frühere Beziehungen",
+       "Frühere Person-Umwelt-Beziehungen lassen sich nicht ungeschehen machen."
       ],
       [
-       "Die Stadt hat kein Geld für den geplanten Jugendtreff.",
-       "Grenze: Umwelt nicht änderbar"
+       "Engagement",
+       "Menschen sind nicht immer zum Engagement bereit."
       ],
       [
-       "Ein Jugendlicher sagt: „Das bringt doch alles nichts.“",
-       "Grenze: fehlende Bereitschaft"
+       "starre Umwelt",
+       "Die gegenwärtige Umwelt lässt sich oft nicht ändern."
       ],
       [
-       "Ein Fachbegriff wird anders verwendet als in der Wirtschaft.",
-       "Kritik: Begrifflichkeiten"
-      ],
-      [
-       "Die Kindheitserfahrung prägt das Verhalten.",
-       "Grenze: Vergangenheit"
+       "Begriffsunschärfe",
+       "Begriffe wie Transaktion, Nische oder Stress sind zum Teil unpräzise und werden nicht korrekt verwendet."
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Das Life Model hat einen großen {{Erklärungswert}}: Verhalten lässt sich aus dem Grad der {{Übereinstimmung}} zwischen den Bedürfnissen des Menschen und den {{Umweltgegebenheiten}} erklären. Seine {{Grenzen}} liegen darin, dass viele Probleme im {{Inneren}} der Person begründet sind. Außerdem sind die {{Begrifflichkeiten}} zum Teil unpräzise.",
-     "woerter": [
-      "Erklärungswert",
-      "Übereinstimmung",
-      "Umweltgegebenheiten",
-      "Grenzen",
-      "Inneren",
-      "Begrifflichkeiten",
-      "Theoriefreiheit",
-      "Schuld",
-      "Zwang"
-     ]
-    },
-    {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zum Erklärungswert treffen zu?",
-     "aussagen": [
+     "typ": "sortieren",
+     "titel": "Stärke oder Grenze/Kritik?",
+     "kategorien": [
       {
-       "text": "Das Problem wird im sozialen Kontext gesehen.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "Stärke (Erklärungswert)",
+       "items": [
+        "Probleme im sozialen Kontext sehen",
+        "Umwelthilfen erschließen und koordinieren"
+       ]
       },
       {
-       "text": "Der Klient wird allein verantwortlich gemacht.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Umwelthilfen werden erschlossen und koordiniert.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Störungen entstehen aus Nichtübereinstimmung von Mensch und Umwelt.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "Grenze oder Kritik",
+       "items": [
+        "Probleme im Inneren der Person werden nicht erfasst",
+        "Begriffe sind unscharf"
+       ]
       }
      ]
     },
     {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
+     "typ": "merke",
+     "text": "Würdigung: Erklärungswert (Person-Umwelt), Grenzen (Inneres, Vergangenheit, Bereitschaft, Umwelt starr), Kritik (Begriffe).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Anwenden: Der Jugendtreff",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "In einem Stadtteil möchte eine Sozialarbeiterin einen Jugendtreff gründen. Der Gemeinderat lehnt ab, weil das Geld fehlt. Die Jugendlichen sagen: „Das hat sowieso keinen Sinn.“ Nur wenige engagieren sich.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Der Gemeinderat lehnt wegen fehlenden Geldes ab.",
+       "Grenze: Die Umwelt lässt sich nicht ändern."
+      ],
+      [
+       "„Das hat sowieso keinen Sinn.“ Nur wenige engagieren sich.",
+       "Grenze: Menschen sind nicht immer zum Engagement bereit."
+      ],
+      [
+       "Der Blick der Sozialarbeiterin auf den Stadtteil",
+       "Erklärungswert: Probleme im sozialen Kontext"
+      ]
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
       {
-       "name": "Erklärungswert",
-       "items": [
-        "Verhalten aus Person-Umwelt-Beziehung",
-        "Umwelthilfen werden koordiniert"
-       ]
+       "text": "Das Life Model erklärt Verhalten aus der Übereinstimmung von Bedürfnissen und Umwelt.",
+       "richtig": true,
+       "erklaerung": "Das ist der Erklärungswert."
       },
       {
-       "name": "Grenzen",
-       "items": [
-        "Probleme im Inneren der Person",
-        "Umwelt nicht immer änderbar"
-       ]
+       "text": "Das Life Model erfasst Probleme im Inneren der Person vollständig.",
+       "richtig": false,
+       "erklaerung": "Das ist eine Grenze."
       },
       {
-       "name": "Kritik",
-       "items": [
-        "Unpräzise Begriffe",
-        "Altes Wissen mit neuen Wörtern"
-       ]
+       "text": "Die unpräzise Begriffsverwendung ist ein Kritikpunkt.",
+       "richtig": true,
+       "erklaerung": "Transaktion, Nische und Stress werden nicht immer korrekt verwendet."
+      },
+      {
+       "text": "Die Umwelt lässt sich nach dem Life Model immer verändern.",
+       "richtig": false,
+       "erklaerung": "Oft nicht, das ist eine Grenze."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "In einem Stadtteil möchte eine Sozialarbeiterin einen Jugendtreff gründen. Der Gemeinderat lehnt ab, weil das Geld fehlt. Die Jugendlichen sagen: „Das hat sowieso keinen Sinn.“ Nur wenige engagieren sich. Erkläre zwei Grenzen des ökologischen Ansatzes am Fall.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Umweltbedingungen nicht änderbar (Geld, Politik); mangelnde Bereitschaft der Jugendlichen.",
+     "frage": "Schreibe eine kurze kritische Würdigung (Stärke, Grenze, Fazit) am Fall des Jugendtreffs.",
+     "hinweis": "6–8 Sätze",
+     "muster": "Stärke: Das Life Model sieht das Problem im sozialen Kontext und erschließt Umwelthilfen (Jugendtreff, Gemeinderat). Grenze: Die Umwelt lässt sich nicht ändern (fehlende Mittel), und die Jugendlichen sind kaum zum Engagement bereit. Fazit: Das Modell erklärt viel über Person-Umwelt-Beziehungen, stößt aber an Grenzen, wenn Umwelt oder Motivation fehlen.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Stärke",
+      "Grenze",
+      "Fazit"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die kritische Würdigung des Life Models**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie Erklärungswert und Grenzen des Life Models.\n- Erklären Sie diese mit Begründung.\n- Würdigen Sie das Life Model am Fall kritisch."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Erklärungswert: Person-Umwelt-Übereinstimmung. Grenzen: Inneres der Person, Vergangenheit, Engagement, starre Umwelt. Kritik: unpräzise Begriffe."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Das Life Model erklärt Verhalten aus der Übereinstimmung von Bedürfnissen und Umweltgegebenheiten und sieht Probleme im sozialen Kontext. Seine Grenzen: manche Probleme liegen im Inneren, die Umwelt lässt sich oft nicht ändern, Menschen sind nicht immer zum Engagement bereit."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2) lehnt der Gemeinderat ab, weil das Geld fehlt (Umwelt starr), und die Jugendlichen engagieren sich kaum (Z. 3)."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Nennen, erklären, verdeutlichen, dann Fazit.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Würdige das Life Model für die Arbeit mit einer überforderten Familie.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Stärke: Es berücksichtigt Familie, Schule und Umfeld und erschließt Hilfen. Grenze: Innere Probleme und frühere Erfahrungen werden kaum erfasst, die Umwelt lässt sich oft nicht ändern. Fazit: wertvoll für den sozialen Kontext, aber ergänzungsbedürftig.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- den Erklärungswert des Life Models erklären\n- Grenzen und Kritik nennen\n- eine Würdigung mit Fazit schreiben\n- die Würdigung am Fall anwenden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

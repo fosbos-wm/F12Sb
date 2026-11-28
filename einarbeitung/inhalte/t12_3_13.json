@@ -2,151 +2,271 @@
  "titel": "Life Model: eine Methode für die Praxis: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Life Model: eine Methode für die Praxis** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Einstieg: Herr Krüger geht in Rente",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie **Störungen im Passungsgefüge** entstehen\n- Die **zwei Ziele** der ökologischen Sozialarbeit\n- Wie du das Life Model **als Methode** einsetzt"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Herr Krüger geht bald in Rente. Er lebt allein, kennt kaum Nachbarn, fühlt sich leer. Beim Beratungsgespräch sagt die Sozialarbeiterin: „Wir schauen zwei Dinge an: was Sie brauchen – und was Ihre Umgebung dazu beitragen kann.“"
+     "text": "Herr Krüger geht bald in Rente. Er lebt allein, kennt kaum Nachbarn, fühlt sich leer. Beim Beratungsgespräch sagt die Sozialarbeiterin: „Wir schauen zwei Dinge an: was Sie brauchen, und was Ihre Umgebung dazu beitragen kann.“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Störungen im **Passungsgefüge** von Person und Umwelt entstehen durch anpassungsfeindliche Transaktionen, z. B. durch **kritische Lebensereignisse**, **belastende Umweltbedingungen** und **Kommunikations-/Beziehungsprobleme**. Sie führen zu **negativem Lebens-Stress**."
-    },
-    {
-     "typ": "text",
-     "text": "Daraus ergeben sich zwei **Ziele der Sozialen Arbeit**: Stärkung des **Anpassungspotenzials der Person** und **Beeinflussung und Gestaltung der Umwelt**. Ökologische Sozialarbeit regt Menschen in ungünstigem Habitat und negativer Nische zu Coping an, damit Lebens-Stress bewältigt wird und sich Selbstbestimmung und Sinngewissheit einstellen."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Praxismethode: Problembereiche erkennen, Person stärken, Umwelt gestalten – Ziel: Lebens-Stress bewältigen, Selbstbestimmung."
+     "typ": "frei",
+     "frage": "Welche zwei Seiten meint die Sozialarbeiterin? Nenne je ein Beispiel für Herrn Krüger.",
+     "hinweis": "3–4 Sätze",
+     "muster": "Person: Bedürfnisse nach Kontakt und Sinn. Umwelt: Nachbarschaft, Treffpunkte, Wohnverhältnisse. Das sind die zwei Ziele des Life Models."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Störungen im Passungsgefüge",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Wodurch entstehen Störungen im Passungsgefüge?",
-     "optionen": [
-      "Durch anpassungsfeindliche Transaktionen",
-      "Durch zu viel Freizeit",
-      "Durch Erbanlagen allein"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Durch anpassungsfeindliche Transaktionen"
+     "typ": "text",
+     "text": "Das **Passungsgefüge** ist das Verhältnis von Person und Umwelt. Störungen entstehen durch **anpassungsfeindliche Transaktionen**. Sie führen zu **negativem Lebens-Stress**."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne der Ursache das Beispiel zu.",
      "paare": [
       [
-       "Ein Mann kurz vor der Rente fühlt sich leer und einsam.",
-       "kritisches Lebensereignis (Statuswechsel)"
+       "kritisches Lebensereignis",
+       "Pubertät, Arbeitslosigkeit, Krise, Eintritt in die Rente"
       ],
       [
-       "Eine Familie hat eine zu kleine, laute Wohnung.",
-       "belastende Umweltbedingung"
+       "belastende Umweltbedingung",
+       "Wohnverhältnisse oder Beziehungssysteme"
       ],
       [
-       "Ein Ehepaar streitet ständig und spricht nicht mehr miteinander.",
-       "Kommunikations-/Beziehungsproblem"
-      ],
-      [
-       "Die Sozialarbeiterin unterstützt den Mann bei der Freizeitgestaltung.",
-       "Stärkung der Person"
-      ],
-      [
-       "Sie setzt sich für Begegnungsstätten im Viertel ein.",
-       "Gestaltung der Umwelt"
-      ],
-      [
-       "Der Klient entscheidet selbst und fühlt sich sicher.",
-       "Selbstbestimmung"
+       "Kommunikations- und Beziehungsproblem",
+       "in Ehe, Familie, Freundesgruppe"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Störungen im {{Passungsgefüge}} von Person und Umwelt entstehen durch {{anpassungsfeindliche}} Transaktionen, z. B. durch kritische {{Lebensereignisse}}, belastende Umweltbedingungen und {{Kommunikationsprobleme}}. Sie führen zu negativem Lebens-Stress. Die Soziale Arbeit hat zwei Ziele: Stärkung des {{Anpassungspotenzials}} der Person und Beeinflussung und {{Gestaltung}} der Umwelt.",
-     "woerter": [
-      "Passungsgefüge",
-      "anpassungsfeindliche",
-      "Lebensereignisse",
-      "Kommunikationsprobleme",
-      "Anpassungspotenzials",
-      "Gestaltung",
-      "Bestrafung",
-      "Verwaltung",
-      "Kontrolle"
+     "typ": "mc",
+     "frage": "Was führt zu Störungen im Passungsgefüge?",
+     "optionen": [
+      "Anpassungsfeindliche Transaktionen",
+      "Anpassungsfördernde Transaktionen",
+      "Ein unveränderliches Temperament"
+     ],
+     "richtig": 0,
+     "erklaerung": "Anpassungsfeindliche Transaktionen verursachen Störungen und führen zu negativem Lebens-Stress."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Aufgabe und Ziele",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "„Die Aufgabe der Praxis des Life Models besteht darin, das Niveau des Anpassungsgleichgewichts zwischen Menschen und ihrer Umwelt aufzuheben, insbesondere zwischen menschlichen Bedürfnissen und Umweltressourcen.“ (Germain/Gitterman 1999)",
+     "label": "Definition: Aufgabe der Praxis des Life Models"
+    },
+    {
+     "typ": "text",
+     "text": "Daraus ergeben sich **zwei Ziele** der Sozialen Arbeit:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Ziel die Maßnahme zu.",
+     "paare": [
+      [
+       "Stärkung des Anpassungspotenzials der Person",
+       "Beratung, Förderung von Coping und Ressourcen"
+      ],
+      [
+       "Beeinflussung und Gestaltung der Umwelt",
+       "Treffpunkte schaffen, Vernetzung, Gespräche mit Institutionen"
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Ökologische Sozialarbeit** regt Menschen in ungünstigem Habitat und negativer Nische zu Coping an, damit Lebens-Stress bewältigt wird und sich **Selbstbestimmung und Sinngewissheit** einstellen."
+    },
+    {
+     "typ": "merke",
+     "text": "Praxismethode: Problembereiche erkennen, Person stärken, Umwelt gestalten. Ziel: Lebens-Stress bewältigen, Selbstbestimmung.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Anwenden: Herr Krüger",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Herr Krüger (63) steht kurz vor der Pensionierung. Er lebt allein in einer wenig ansprechenden Wohnung, kennt kaum Nachbarn und fühlt sich depressiv. Er sucht eine Familienberatungsstelle auf.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Pensionierung",
+       "kritisches Lebensereignis"
+      ],
+      [
+       "wenig ansprechende Wohnung",
+       "belastende Umweltbedingung"
+      ],
+      [
+       "kaum Kontakt zu Nachbarn",
+       "soziale Umwelt / Beziehungsproblem"
+      ],
+      [
+       "Aufsuchen der Beratungsstelle",
+       "Coping, soziale Ressource nutzen"
+      ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zum Life Model als Praxismethode treffen zu?",
+     "stamm": "Welche Aussagen sind richtig?",
      "aussagen": [
       {
-       "text": "Es nennt zwei Ziele: Person stärken und Umwelt gestalten.",
+       "text": "Das Life Model setzt bei Person und Umwelt an.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
+       "erklaerung": "Zwei Ziele: Person stärken, Umwelt gestalten."
       },
       {
-       "text": "Es berücksichtigt den Lebenslauf der Klienten.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Es vermeidet Ressourcen.",
+       "text": "Es genügt, wenn Herr Krüger sich anders verhält.",
        "richtig": false,
-       "erklaerung": "Das stimmt nicht."
+       "erklaerung": "Auch die Umwelt muss mitgestaltet werden."
       },
       {
-       "text": "Es will persönliche und soziale Ressourcen mobilisieren.",
+       "text": "Sinngewissheit und Selbstbestimmung sind Ziele der ökologischen Sozialarbeit.",
        "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
-    {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
-      {
-       "name": "Hilfe für die Person",
-       "items": [
-        "Selbstvertrauen stärken",
-        "Bewältigungsstrategien üben",
-        "Kontakte vermitteln"
-       ]
+       "erklaerung": "Der Lebens-Stress soll bewältigt werden."
       },
       {
-       "name": "Gestaltung der Umwelt",
-       "items": [
-        "Begegnungsstätte schaffen",
-        "Wohnsituation verbessern",
-        "Gesellschaftliche Bedingungen verändern"
-       ]
+       "text": "Kritische Lebensereignisse sind für das Life Model unwichtig.",
+       "richtig": false,
+       "erklaerung": "Sie können Störungen im Passungsgefüge auslösen."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Herr Krüger (63) steht kurz vor der Pensionierung. Er lebt allein in einer wenig ansprechenden Wohnung, kennt kaum Nachbarn und fühlt sich depressiv. Er sucht eine Familienberatungsstelle auf. Erkläre, welche Problembereiche vorliegen.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Kritisches Lebensereignis (Rolle/Status Arbeitnehmer → Rentner), belastende Umwelt (Wohnung, wenig Kontakte), Gefühl der Einsamkeit.",
+     "frage": "Beschreibe in 6 bis 8 Sätzen ein Vorgehen für Herrn Krüger nach dem Life Model (Person und Umwelt).",
+     "hinweis": "6–8 Sätze",
+     "muster": "Analyse: Pensionierung als Lebensereignis, belastende Wohnung, kaum soziale Kontakte, negativer Lebens-Stress. Person stärken: Gespräche, Ressourcen finden, Coping fördern, Interessen aktivieren. Umwelt gestalten: Seniorentreff, Nachbarschaftshilfe, Vernetzung, evtl. Wohnberatung. Ziel: Selbstbestimmung und Sinngewissheit.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Analyse",
+      "Person",
+      "Umwelt",
+      "Ziel"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **das Life Model als Methode für die Praxis**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Ziele der ökologischen Sozialarbeit.\n- Erklären Sie, wie Störungen im Passungsgefüge entstehen.\n- Verdeutlichen Sie am Fall das Vorgehen nach dem Life Model."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Ziele: Stärkung des Anpassungspotenzials der Person und Beeinflussung und Gestaltung der Umwelt."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Anpassungsfeindliche Transaktionen, zum Beispiel durch kritische Lebensereignisse, belastende Umweltbedingungen und Kommunikations- und Beziehungsprobleme, stören das Passungsgefüge und führen zu negativem Lebens-Stress."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 1) steht Herr Krüger vor der Pensionierung (kritisches Lebensereignis), lebt allein in einer unattraktiven Wohnung (belastende Umwelt) und fühlt sich depressiv (Lebens-Stress)."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Beide Ziele nennen und jeweils mit Fallbezug konkretisieren.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Jugendliche zieht in eine neue Stadt und hat keine Freunde. Beschreibe ein Vorgehen nach dem Life Model.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Kritisches Lebensereignis: Umzug, Lebens-Stress. Person stärken: Gespräch, Ressourcen (Hobby), Coping fördern. Umwelt gestalten: Vereine, Jugendtreff, Kontakte in der Schule vermitteln. Ziel: Selbstbestimmung und Sinngewissheit.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Ursachen von Störungen im Passungsgefüge nennen\n- die zwei Ziele der Sozialen Arbeit erklären\n- die Aufgabe des Life Models wiedergeben\n- das Life Model am Fall anwenden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

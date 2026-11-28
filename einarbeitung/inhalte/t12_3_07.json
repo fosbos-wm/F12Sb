@@ -2,125 +2,69 @@
  "titel": "Übungen zu den Interventionen der Verhaltensmodifikation: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Übungen zu den Interventionen der Verhaltensmodifikation** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Einstieg: Vier Karten, vier Probleme",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie du die **Technik aus der Analyse** ableitest\n- Wie du **klassische und operante** Techniken auseinanderhältst\n- Was **nach der Intervention** passiert"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Vier Klienten, vier Probleme: Zahnarztangst, Zocken bis nachts, ein stiller Schüler und ein ständiger Störenfried. Die Sozialpädagogin legt vier Karten mit Techniken auf den Tisch und fragt: „Welche passt wozu – und warum?“"
+     "text": "Vier Klienten, vier Probleme: Zahnarztangst, Zocken bis nachts, ein stiller Schüler und ein ständiger Störenfried. Die Sozialpädagogin legt vier Karten mit Techniken auf den Tisch und fragt: „Welche passt wozu, und warum?“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Die Technik wird nach der **Verhaltensanalyse** und der Lerntheorie gewählt. **Klassisch:** Gegenkonditionierung, systematische Desensibilisierung, Reizüberflutung, Aversionstherapie. **Operant:** differentielle Verstärkung, Verhaltensformung, Wegnahme aufrechterhaltender Bedingungen, Schaffen von Motivation."
-    },
-    {
-     "typ": "text",
-     "text": "Nach der **Intervention** wird in der **Bewertung** geprüft, ob die Ziele erreicht wurden; bei Stagnation oder Rückschritten ändert man das Vorgehen."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Technik aus der Analyse ableiten: Ängste → klassisch (Desensibilisierung), Aufbau/Abbau durch Konsequenzen → operant."
+     "typ": "frei",
+     "frage": "Ordne die vier Probleme spontan jeweils einer Technik zu, die du kennst, und begründe kurz.",
+     "hinweis": "4 Zuordnungen",
+     "muster": "Individuell. Prüfe am Ende dieses Kurses, ob deine Zuordnung stimmt."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Technik aus der Analyse ableiten",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Welche Technik gehört zum operanten Konditionieren?",
-     "optionen": [
-      "Verhaltensformung (Shaping)",
-      "Reizüberflutung",
-      "Aversionstherapie"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Verhaltensformung (Shaping)"
+     "typ": "text",
+     "text": "Die Technik wird nach der **Verhaltensanalyse** und der **Lerntheorie** gewählt. Die Definitionen der Techniken stehen in den Kursen zu klassischem und operantem Konditionieren."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne der Technik die Beschreibung zu.",
      "paare": [
       [
-       "Ein Kind mit Zahnarztangst lernt Entspannung und nähert sich dem Behandlungsstuhl in Stufen.",
-       "systematische Desensibilisierung"
+       "Gegenkonditionierung",
+       "Angstreiz mit unvereinbarem angenehmem Reiz koppeln"
       ],
       [
-       "Ein Schüler, der laut dazwischenruft, wird ignoriert; meldet er sich, wird er sofort aufgerufen.",
-       "differentielle Verstärkung"
+       "Reizüberflutung",
+       "sofortige Konfrontation mit starken Reizen"
       ],
       [
-       "Ein Jugendlicher, der nie in der Gruppe spricht, wird für jeden Schritt zum Sprechen belohnt.",
-       "Verhaltensformung"
+       "Verhaltensformung",
+       "kleine Schritte zum Endverhalten verstärken"
       ],
       [
-       "Eine Klientin wird gleich zu Beginn mit der gefürchteten Fahrt im Aufzug konfrontiert.",
-       "Reizüberflutung"
-      ],
-      [
-       "Ein Raucher erhält ein Mittel, das beim Rauchen Übelkeit auslöst.",
-       "Aversionstherapie"
-      ],
-      [
-       "Ein Kind bekommt beim Anblick des Hundes etwas Leckeres.",
-       "Gegenkonditionierung"
+       "differentielle Verstärkung",
+       "unerwünschtes Verhalten ignorieren, erwünschtes verstärken"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Je nachdem, welche {{Lerntheorie}} zugrunde liegt, wählt man verschiedene Techniken. Zum {{klassischen}} Konditionieren zählen Gegenkonditionierung, {{Desensibilisierung}}, Reizüberflutung und Aversionstherapie. Zum {{operanten}} Konditionieren zählen {{differentielle}} Verstärkung und Verhaltensformung. Die Technik muss zum {{Problem}} und zum Klienten passen.",
-     "woerter": [
-      "Lerntheorie",
-      "klassischen",
-      "Desensibilisierung",
-      "operanten",
-      "differentielle",
-      "Problem",
-      "Gesprächstherapie",
-      "Traumdeutung",
-      "Strafe"
-     ]
-    },
-    {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zur Wahl der Technik treffen zu?",
-     "aussagen": [
-      {
-       "text": "Die Technik richtet sich nach der Verhaltensanalyse.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Es gibt für jedes Problem nur eine richtige Technik.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Verstärkende Konsequenzen sprechen oft für operante Techniken.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Bei Ängsten kommen häufig klassische Techniken in Frage.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
-    {
      "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
+     "titel": "Klassisch oder operant?",
      "kategorien": [
       {
-       "name": "klassisches Konditionieren",
+       "name": "klassisches Konditionieren (Kopplung von Reizen)",
        "items": [
         "Gegenkonditionierung",
         "systematische Desensibilisierung",
@@ -129,26 +73,226 @@
        ]
       },
       {
-       "name": "operantes Konditionieren",
+       "name": "operantes Konditionieren (Konsequenzen)",
        "items": [
         "differentielle Verstärkung",
         "Verhaltensformung",
         "Wegnahme aufrechterhaltender Bedingungen",
-        "Motivation durch Belohnung"
+        "Schaffen von Motivation"
        ]
       }
      ]
     },
     {
-     "typ": "frei",
-     "frage": "(A) Max (12) schreit im Unterricht, um Aufmerksamkeit zu bekommen. (B) Frau S. hat Angst vor Aufzügen. (C) Tom (9) sagt kaum ein Wort in der Gruppe. (D) Herr K. trinkt täglich viel Alkohol, andere Therapien haben nicht gewirkt. Ordne den Fällen A bis D je eine Technik zu.",
-     "hinweis": "4–6 Sätze",
-     "muster": "A: differentielle Verstärkung; B: systematische Desensibilisierung (oder Flooding); C: Verhaltensformung; D: Aversionstherapie (umstritten).",
-     "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+     "typ": "merke",
+     "text": "Technik aus der Analyse ableiten: Ängste führen zu klassischen Techniken (Desensibilisierung), Aufbau oder Abbau durch Konsequenzen führt zu operanten Techniken.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Fälle zuordnen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "(A) Max (12) schreit im Unterricht, um Aufmerksamkeit zu bekommen. (B) Frau S. hat Angst vor Aufzügen. (C) Tom (9) sagt kaum ein Wort in der Gruppe. (D) Herr K. trinkt täglich viel Alkohol, andere Therapien haben nicht gewirkt.",
+     "label": "Vier Karten"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Fall die passende Technik zu.",
+     "paare": [
+      [
+       "(A) Max schreit, um Aufmerksamkeit zu bekommen.",
+       "differentielle Verstärkung: Schreien ignorieren, ruhiges Verhalten verstärken"
+      ],
+      [
+       "(B) Frau S. hat Angst vor Aufzügen.",
+       "systematische Desensibilisierung mit Entspannung und Angsthierarchie"
+      ],
+      [
+       "(C) Tom sagt kaum ein Wort in der Gruppe.",
+       "Verhaltensformung (Shaping): kleine Schritte zum Sprechen verstärken"
+      ],
+      [
+       "(D) Herr K. trinkt viel Alkohol, andere Therapien wirkten nicht.",
+       "Aversionstherapie: anziehenden Reiz mit unangenehmem koppeln"
+      ]
      ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Warum eignet sich für Max die differentielle Verstärkung?",
+     "optionen": [
+      "Sein Schreien wird durch Aufmerksamkeit aufrechterhalten, die man entziehen kann",
+      "Er hat eine Angst, die abgebaut werden muss",
+      "Er hat ein Verhalten noch nie gelernt"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die aufrechterhaltende Bedingung ist die Aufmerksamkeit. Sie wird beim Schreien entzogen und beim ruhigen Verhalten gegeben."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Nach der Intervention: Bewertung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Nach der Intervention wird in der **Bewertung** geprüft, ob die Ziele erreicht wurden. Bei **Stagnation oder Rückschritten** ändert man das Vorgehen."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Phasen in die richtige Reihenfolge.",
+     "hinweis": "Vorgehen",
+     "absaetze": [
+      "Analyse des Problemverhaltens",
+      "Planung: Ziel und Technik wählen",
+      "Intervention (Handlung) durchführen",
+      "Bewertung: Ziele prüfen, ggf. Vorgehen ändern"
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Die Technik wird nach Verhaltensanalyse und Lerntheorie gewählt.",
+       "richtig": true,
+       "erklaerung": "Erst analysieren, dann Technik wählen."
+      },
+      {
+       "text": "Eine Technik gilt für alle Probleme gleichermaßen.",
+       "richtig": false,
+       "erklaerung": "Sie muss zur Analyse passen."
+      },
+      {
+       "text": "Bei Stagnation ändert man das Vorgehen.",
+       "richtig": true,
+       "erklaerung": "Das geschieht in der Bewertung."
+      },
+      {
+       "text": "Die Aversionstherapie ist die erste Wahl bei jedem Problem.",
+       "richtig": false,
+       "erklaerung": "Sie kommt nur in Betracht, wenn andere Therapien nicht wirken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Anwenden: Begründen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Lisa (14) hat große Angst vor Hunden und weicht ihnen aus. Ihre Mutter nimmt sie daraufhin immer sofort auf den Arm und tröstet sie, wenn ein Hund auftaucht.",
+     "label": "Fall"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wähle eine Technik, begründe sie aus der Analyse und nenne eine mögliche aufrechterhaltende Bedingung.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Technik: systematische Desensibilisierung (Entspannung, Angsthierarchie, schrittweise Konfrontation). Analyse: Angst vor Hunden, Vermeidung; aufrechterhaltend: Trost und Auf-den-Arm-Nehmen durch die Mutter. Begründung: Angst ist klassisch konditioniert, Entspannung und Angst sind unvereinbar. In der Bewertung wird geprüft, ob Lisa Hunden angstfrei begegnen kann.",
+     "kriterien": [
+      "Technik",
+      "Analysebezug",
+      "aufrechterhaltende Bedingung"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die Wahl der Technik der Verhaltensmodifikation**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie Techniken der Verhaltensmodifikation.\n- Erklären Sie, wie die Technik aus der Analyse abgeleitet wird.\n- Verdeutlichen Sie am Fall die Wahl einer Technik."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Klassisch: Gegenkonditionierung, Desensibilisierung, Reizüberflutung, Aversionstherapie. Operant: differentielle Verstärkung, Verhaltensformung."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Die Technik wird nach Verhaltensanalyse und Lerntheorie gewählt: Ängste führen zu klassischen Techniken, Aufbau und Abbau über Konsequenzen zu operanten Techniken."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 1) hat Lisa Angst vor Hunden und wird durch die Mutter getröstet. Passend ist die systematische Desensibilisierung."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Analyse benennen, Lerntheorie nennen, Technik ableiten und begründen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Junge sagt im Sportverein nie etwas. Welche Technik passt?",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Verhaltensformung (operant): Zuerst werden kleine Schritte wie Blickkontakt verstärkt, später einzelne Wörter, schließlich Beiträge in der Gruppe als Endverhalten.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Techniken klassisch und operant zuordnen\n- die Wahl aus der Analyse begründen\n- Fälle zuordnen\n- die Bewertung als Prüfschritt verstehen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

@@ -2,156 +2,263 @@
  "titel": "Life Model: Habitat und Nische: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Life Model: Habitat und Nische** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Einstieg: Wo kannst du etwas bewirken?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **Habitat** ist\n- Was **Nische** ist\n- Wie sich **gute und schlechte Nische** unterscheiden"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Jonas wohnt in einem Hochhausviertel ohne Treffpunkte. In der Klasse lachen ihn andere aus, mitentscheiden darf er nie. Die Sozialpädagogin fragt: „Wo kannst du etwas bewirken – und wo nicht?“"
+     "text": "Jonas wohnt in einem Hochhausviertel ohne Treffpunkte. In der Klasse lachen ihn andere aus, mitentscheiden darf er nie. Die Sozialpädagogin fragt: „Wo kannst du etwas bewirken, und wo nicht?“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Das **Habitat** ist der unmittelbare Lebensraum, der das Erleben und Verhalten eines Menschen beeinflusst; er umfasst die baulichen, kulturellen und sozialen Gegebenheiten, in denen man lebt. Ein unpassendes Habitat führt zu Desorientierung und Verstimmung."
-    },
-    {
-     "typ": "text",
-     "text": "Die **Nische** ist die Bezeichnung für das „Wirkungsfeld einer Person“ und stellt das ihr gesellschaftlich zugestandene Handlungsfeld – die Einflussmöglichkeiten, die ein Mensch an einem Platz hat – dar. Man unterscheidet **gute Nische** (große Einflussmöglichkeiten, Wertschätzung) und **schlechte Nische** (geringe Einflussmöglichkeiten, Geringschätzung, Diskriminierung)."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Habitat = Lebensraum (baulich, sozial, kulturell). Nische = Wirkungsfeld und Einflussmöglichkeit; gut oder schlecht."
+     "typ": "frei",
+     "frage": "Wo hat Jonas nach deiner Einschätzung viel, wo wenig Einfluss? Woran erkennst du das?",
+     "hinweis": "3–4 Sätze",
+     "muster": "Im Viertel und in der Klasse hat er wenig Einfluss (ausgelacht, nicht mitentscheiden). Genau das beschreibt die schlechte Nische."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Habitat und Nische",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was ist ein Habitat?",
-     "optionen": [
-      "Der verhaltensbeeinflussende Lebensraum eines Menschen",
-      "Das Wirkungsfeld einer Person",
-      "Ein Rückzugswinkel"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Der verhaltensbeeinflussende Lebensraum eines Menschen"
+     "typ": "merke",
+     "text": "Habitat ist der unmittelbare Lebensraum, der das Erleben und Verhalten eines Menschen beeinflusst; er umfasst die baulichen, kulturellen und sozialen Gegebenheiten, in denen man lebt.",
+     "label": "Definition: Habitat"
     },
     {
-     "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
-     "paare": [
-      [
-       "Eine Familie wohnt an einer Hauptstraße ohne Spielplatz in der Nähe.",
-       "Habitat"
-      ],
-      [
-       "Der Klassenclown hat sein Publikum in der Klasse.",
-       "Nische"
-      ],
-      [
-       "Ein Schüler darf über Lerninhalte mitentscheiden.",
-       "gute Nische"
-      ],
-      [
-       "Ein Jugendlicher hat keinerlei Einfluss auf das Schulleben.",
-       "schlechte Nische"
-      ],
-      [
-       "Ein Stadtteil hat Bürgerhaus, Theater und Bücherei.",
-       "kulturelle Gegebenheiten"
-      ],
-      [
-       "Ein Verein vergibt Posten an seine Mitglieder.",
-       "Nische"
-      ]
-     ]
+     "typ": "merke",
+     "text": "Nische ist die Bezeichnung für das „Wirkungsfeld einer Person“ und stellt das ihr gesellschaftlich zugestandene Handlungsfeld – die Einflussmöglichkeiten, die ein Mensch an einem Platz hat – dar.",
+     "label": "Definition: Nische"
     },
     {
      "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Das {{Habitat}} ist der unmittelbare {{Lebensraum}}, der das Erleben und Verhalten eines Menschen beeinflusst. Er umfasst {{bauliche}}, kulturelle und soziale Gegebenheiten. Die {{Nische}} ist das Wirkungsfeld einer Person, ihr gesellschaftlich zugestandenes {{Handlungsfeld}}. Bei einer guten Nische hat sie große {{Einflussmöglichkeiten}}.",
+     "titel": "Ergänze die Definition.",
+     "text": "Habitat ist der {{unmittelbare}} Lebensraum, der das Erleben und {{Verhalten}} eines Menschen beeinflusst; er umfasst die baulichen, {{kulturellen}} und sozialen Gegebenheiten.",
      "woerter": [
-      "Habitat",
-      "Lebensraum",
-      "bauliche",
-      "Nische",
-      "Handlungsfeld",
-      "Einflussmöglichkeiten",
-      "Rückzugswinkel",
-      "Wohnung allein",
-      "Freizeit"
+      "unmittelbare",
+      "Verhalten",
+      "kulturellen",
+      "fremde",
+      "politischen"
      ]
     },
     {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zur Nische treffen zu?",
-     "aussagen": [
-      {
-       "text": "Nische ist das gesellschaftlich zugestandene Handlungsfeld.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Nische bedeutet Rückzugswinkel.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Wertschätzung kann ein Merkmal einer guten Nische sein.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Eine schlechte Nische bedeutet geringe Einflussmöglichkeiten.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      }
-     ]
-    },
+     "typ": "text",
+     "text": "Ein **unpassendes Habitat** führt zu Desorientierung und Verstimmung."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Gute und schlechte Nische",
+   "bloecke": [
     {
      "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
+     "titel": "Gute oder schlechte Nische?",
      "kategorien": [
-      {
-       "name": "Habitat",
-       "items": [
-        "Wohnhaus, Verkehrsanbindung",
-        "Bürgerhaus und Museum"
-       ]
-      },
       {
        "name": "gute Nische",
        "items": [
-        "Mitentscheiden im Verein",
-        "Anerkennung in der Gruppe"
+        "große Einflussmöglichkeiten",
+        "Wertschätzung"
        ]
       },
       {
        "name": "schlechte Nische",
        "items": [
-        "Keine Einflussmöglichkeit",
-        "Diskriminierung"
+        "geringe Einflussmöglichkeiten",
+        "Geringschätzung, Diskriminierung, Ohnmacht"
        ]
       }
      ]
     },
     {
-     "typ": "frei",
-     "frage": "Jonas (15) wohnt in einem Viertel mit vielen Hochhäusern, wenig Grün, ohne Jugendtreff. In der Klasse wird er ausgelacht, bei Entscheidungen übergangen. Im Boxverein dagegen ist er geachtet und leitet das Aufwärmen. Beschreibe sein Habitat.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Hochhäuser, wenig Grün, kein Jugendtreff, schlechte Spielmöglichkeiten.",
-     "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+     "typ": "mc",
+     "frage": "Woran erkennt man eine gute Nische?",
+     "optionen": [
+      "Die Person hat große Einflussmöglichkeiten und erfährt Wertschätzung",
+      "Die Person wird übergangen",
+      "Die Person lebt in einem großen Haus"
+     ],
+     "richtig": 0,
+     "erklaerung": "Gute Nische: große Einflussmöglichkeiten und Wertschätzung."
+    },
+    {
+     "typ": "merke",
+     "text": "Habitat = Lebensraum (baulich, sozial, kulturell). Nische = Wirkungsfeld und Einflussmöglichkeit; gut oder schlecht.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Anwenden: Jonas im Hochhausviertel",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Jonas (15) wohnt in einem Viertel mit vielen Hochhäusern, wenig Grün, ohne Jugendtreff. In der Klasse wird er ausgelacht, bei Entscheidungen übergangen. Im Boxverein dagegen ist er geachtet und leitet das Aufwärmen.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Hochhäuser, wenig Grün, kein Jugendtreff",
+       "Habitat (bauliche und soziale Gegebenheiten)"
+      ],
+      [
+       "In der Klasse ausgelacht und übergangen",
+       "schlechte Nische"
+      ],
+      [
+       "Im Boxverein geachtet, leitet das Aufwärmen",
+       "gute Nische"
+      ]
      ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Die Nische beschreibt die Einflussmöglichkeiten, die jemand an einem Platz hat.",
+       "richtig": true,
+       "erklaerung": "Das gesellschaftlich zugestandene Handlungsfeld."
+      },
+      {
+       "text": "Ein Mensch kann nur eine einzige Nische haben.",
+       "richtig": false,
+       "erklaerung": "Jonas hat in Klasse und Verein verschiedene."
+      },
+      {
+       "text": "Ein unpassendes Habitat kann zu Desorientierung und Verstimmung führen.",
+       "richtig": true,
+       "erklaerung": "So lautet die Aussage im Lehrtext."
+      },
+      {
+       "text": "Das Habitat umfasst nur den Wohnraum.",
+       "richtig": false,
+       "erklaerung": "Es umfasst bauliche, kulturelle und soziale Gegebenheiten."
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Erkläre in 5 bis 7 Sätzen Jonas’ Habitat und beide Nischen und nenne eine Maßnahme der Sozialpädagogin.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Habitat: Hochhausviertel ohne Grün und Jugendtreff. Schlechte Nische in der Klasse (Auslachen, Übergehen: geringe Einflussmöglichkeiten, Geringschätzung). Gute Nische im Boxverein (Achtung, Verantwortung). Maßnahme: Jonas’ Stärken aus der guten Nische in die Klasse übertragen, in der Klasse Mitbestimmung ermöglichen, einen Jugendtreff im Viertel anregen.",
+     "kriterien": [
+      "Habitat",
+      "zwei Nischen",
+      "Maßnahme"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Habitat und Nische im Life Model**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Merkmale von guter und schlechter Nische.\n- Erklären Sie Habitat und Nische.\n- Verdeutlichen Sie am Fall Habitat und Nische der Person."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Gute Nische: große Einflussmöglichkeiten, Wertschätzung. Schlechte Nische: geringe Einflussmöglichkeiten, Geringschätzung, Diskriminierung."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Das Habitat ist der unmittelbare Lebensraum, der das Erleben und Verhalten beeinflusst, mit baulichen, kulturellen und sozialen Gegebenheiten. Die Nische ist das gesellschaftlich zugestandene Handlungsfeld, also die Einflussmöglichkeiten an einem Platz."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 1) wohnt Jonas im Hochhausviertel ohne Jugendtreff (Habitat). In der Klasse wird er übergangen (schlechte Nische), im Boxverein geachtet (gute Nische)."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Habitat und Nische nie verwechseln: Raum versus Wirkungsfeld.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Schülerin wird in der Klasse gemobbt, ist aber im Orchester beliebt. Ordne mit dem Life Model ein.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "In der Klasse hat sie eine schlechte Nische (Geringschätzung, wenig Einfluss), im Orchester eine gute (Wertschätzung, Einfluss). Das Habitat umfasst Schule und Freizeitorte mit ihren sozialen Gegebenheiten. Soziale Arbeit kann die gute Nische als Ressource nutzen und die Klassensituation verändern.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Habitat und Nische definieren\n- gute und schlechte Nische unterscheiden\n- beides am Fall erkennen\n- Ansatzpunkte für Hilfe ableiten"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }

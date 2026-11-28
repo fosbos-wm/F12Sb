@@ -2,156 +2,284 @@
  "titel": "Life Model: Lebens-Stress, Coping und Ressourcen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du erarbeitest das Thema **Life Model: Lebens-Stress, Coping und Ressourcen** und wendest es auf Beispiele und einen Fall an. Etwa 25 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Einstieg: Annas Verlust",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **Lebens-Stress** ist\n- Was **Ressourcen** und **Coping** sind\n- Was **Selbststeuerung** bedeutet"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Anna (17) verliert ihre Mutter. Sie schweigt, zieht sich zurück, die Noten sinken. Ihre Tante meldet sich täglich. Die Schulsozialarbeiterin fragt: „Was hilft dir gerade – und woher könnte noch Unterstützung kommen?“"
+     "text": "Anna (17) verliert ihre Mutter. Sie schweigt, zieht sich zurück, die Noten sinken. Ihre Tante meldet sich täglich. Die Schulsozialarbeiterin fragt: „Was hilft dir gerade, und woher könnte noch Unterstützung kommen?“",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Lebens-Stress** ist ein Belastungs- und Spannungszustand, der durch eine Störung der Abgestimmtheit von Person und Umwelt ausgelöst wird. Er kann **positiv** (Herausforderung) oder **negativ** (Bedrohung) sein. **Ressourcen** sind die Kräfte, die einem Individuum zur Bewältigung einer Situation zur Verfügung stehen – **personal** (z. B. Motivation, Problemlösefähigkeit) oder **sozial** (z. B. Freunde, Beratungsstellen)."
-    },
-    {
-     "typ": "text",
-     "text": "**Coping** ist jeder Versuch, stressreiche Situationen zu bewältigen. **Positives Coping** baut den Stress ab, **negatives Coping** lässt ihn bestehen oder verstärkt ihn. Erfolgreiche Bewältigung fördert Kompetenzgefühl und Selbstwert; wichtig ist auch die **Selbststeuerung**."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Lebens-Stress positiv/negativ; Coping positiv/negativ; Ressourcen personal/sozial."
+     "typ": "frei",
+     "frage": "Was hilft Anna bereits, was nicht? Welche Unterstützung wäre noch möglich?",
+     "hinweis": "3–5 Sätze",
+     "muster": "Tante und Lehrerin sind Unterstützung, Anna blockt ab. Weitere Ressourcen: Freunde, Beratungsstelle, eigene Stärken."
     }
    ]
   },
   {
-   "kicker": "LB 12.3",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Lebens-Stress und Ressourcen",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was ist Lebens-Stress?",
-     "optionen": [
-      "Belastungs- und Spannungszustand durch Störung der Person-Umwelt-Abstimmung",
-      "Nur negative Anspannung",
-      "Ein Gefühl der Langeweile"
-     ],
-     "richtig": 0,
-     "erklaerung": "Richtig: Belastungs- und Spannungszustand durch Störung der Person-Umwelt-Abstimmung"
+     "typ": "merke",
+     "text": "Lebens-Stress ist ein Belastungs- und Spannungszustand, der durch eine Störung der Abgestimmtheit von Person und Umwelt ausgelöst wird.",
+     "label": "Definition: Lebens-Stress"
+    },
+    {
+     "typ": "text",
+     "text": "Lebens-Stress kann **positiv** (Herausforderung) oder **negativ** (Bedrohung) sein."
+    },
+    {
+     "typ": "merke",
+     "text": "Ressourcen meint die Kräfte, die einem Individuum zur Bewältigung einer bestimmten Situation zur Verfügung stehen.",
+     "label": "Definition: Ressourcen"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Beispielen den passenden Begriff zu.",
+     "titel": "Ordne dem Beispiel die Art der Ressource zu.",
      "paare": [
       [
-       "Nach der Kündigung fühlt sich Herr B. bedroht und hilflos.",
-       "negativer Lebens-Stress"
-      ],
-      [
-       "Lena sieht die Aufnahmeprüfung als Chance und lernt gezielt.",
-       "positiver Lebens-Stress"
-      ],
-      [
-       "Er holt sich Hilfe beim Schuldnerberater und löst das Problem.",
-       "positives Coping"
-      ],
-      [
-       "Sie trinkt mehr Alkohol, die Probleme wachsen.",
-       "negatives Coping"
-      ],
-      [
-       "Die Freundin hilft beim Umzug.",
-       "soziale Ressource"
-      ],
-      [
-       "Marie vertraut auf ihre Fähigkeit, Probleme zu lösen.",
+       "Motivation, Problemlösefähigkeit",
        "personale Ressource"
+      ],
+      [
+       "Freunde, Beratungsstellen, Tante",
+       "soziale Ressource"
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "{{Lebens-Stress}} ist ein Belastungs- und Spannungszustand, der durch eine Störung der {{Abgestimmtheit}} von Person und Umwelt ausgelöst wird. {{Coping}} ist jeder Versuch, stressreiche Situationen zu {{bewältigen}}. {{Ressourcen}} sind die Kräfte, die einem Individuum zur Bewältigung zur Verfügung stehen. Man unterscheidet {{personale}} und soziale Ressourcen.",
-     "woerter": [
-      "Lebens-Stress",
-      "Abgestimmtheit",
-      "Coping",
-      "bewältigen",
-      "Ressourcen",
-      "personale",
-      "Burnout",
-      "Therapie",
-      "Verstärker"
-     ]
+     "typ": "mc",
+     "frage": "Was ist Lebens-Stress?",
+     "optionen": [
+      "Ein Belastungs- und Spannungszustand durch Störung der Abgestimmtheit von Person und Umwelt",
+      "Ein Zustand der völligen Ruhe",
+      "Eine Persönlichkeitseigenschaft"
+     ],
+     "richtig": 0,
+     "erklaerung": "Lebens-Stress entsteht, wenn Person und Umwelt nicht mehr zusammenpassen."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Coping und Selbststeuerung",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "Coping ist jeder Versuch, stressreiche Situationen zu bewältigen.",
+     "label": "Definition: Coping"
     },
     {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zum Lebens-Stress treffen zu?",
-     "aussagen": [
+     "typ": "merke",
+     "text": "Selbststeuerung bezeichnet das Gefühl in gewissem Ausmaß Kontrolle über das eigene Leben zu haben und imstande zu sein, für die eigenen Entscheidungen und Handlungen Verantwortung zu tragen unter gleichzeitiger Berücksichtigung der Rechte und Bedürfnisse anderer.",
+     "label": "Definition: Selbststeuerung"
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Positives oder negatives Coping?",
+     "kategorien": [
       {
-       "text": "Er kann positiv oder negativ sein.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "positives Coping (Bewältigung gelingt, Stress sinkt)",
+       "items": [
+        "Mit einer Vertrauensperson über den Verlust sprechen",
+        "Hilfe einer Beratungsstelle annehmen"
+       ]
       },
       {
-       "text": "Er entsteht immer aus Faulheit.",
-       "richtig": false,
-       "erklaerung": "Das stimmt nicht."
-      },
-      {
-       "text": "Positiver Lebens-Stress entsteht bei Herausforderung mit vorhandenen Kräften.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
-      },
-      {
-       "text": "Negativer Lebens-Stress geht oft mit Hilflosigkeit einher.",
-       "richtig": true,
-       "erklaerung": "Das stimmt."
+       "name": "negatives Coping (Stress bleibt oder steigt)",
+       "items": [
+        "Rückzug und Abblocken von Hilfe",
+        "Lernen und Treffen komplett einstellen"
+       ]
       }
      ]
     },
     {
-     "typ": "sortieren",
-     "titel": "Sortiere die Aussagen.",
-     "kategorien": [
+     "typ": "text",
+     "text": "Erfolgreiche Bewältigung fördert **Kompetenzgefühl und Selbstwert**. Wichtig ist auch die Selbststeuerung."
+    },
+    {
+     "typ": "merke",
+     "text": "Lebens-Stress positiv oder negativ; Coping positiv oder negativ; Ressourcen personal oder sozial.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Anwenden: Annas Verlust",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Nach dem Tod ihrer Mutter fühlt sich Anna (17) überfordert. Sie sagt Treffen ab, ihre Noten sinken. Ihre Tante meldet sich täglich, ihre Lehrerin bietet ein Gespräch an. Anna blockt ab.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne der Textstelle den Begriff zu.",
+     "paare": [
+      [
+       "Überforderung nach dem Tod der Mutter",
+       "negativer Lebens-Stress"
+      ],
+      [
+       "Treffen absagen, Hilfe abblocken",
+       "negatives Coping"
+      ],
+      [
+       "Tante und Lehrerin",
+       "soziale Ressourcen"
+      ],
+      [
+       "Annas Fähigkeit, sich zu äußern, wenn sie bereit ist",
+       "mögliche personale Ressource"
+      ]
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
       {
-       "name": "Lebens-Stress",
-       "items": [
-        "Kündigung",
-        "Verlust einer nahestehenden Person"
-       ]
+       "text": "Positives Coping baut den Stress ab.",
+       "richtig": true,
+       "erklaerung": "Die Bewältigung gelingt."
       },
       {
-       "name": "Coping",
-       "items": [
-        "Beratung aufsuchen",
-        "Plan machen"
-       ]
+       "text": "Ressourcen sind nur personale Kräfte.",
+       "richtig": false,
+       "erklaerung": "Es gibt auch soziale Ressourcen."
       },
       {
-       "name": "Ressource",
-       "items": [
-        "Freundin als Unterstützung",
-        "Problemlösefähigkeit"
-       ]
+       "text": "Anna zeigt negatives Coping, weil sie abblockt.",
+       "richtig": true,
+       "erklaerung": "Der Stress bleibt bestehen."
+      },
+      {
+       "text": "Selbststeuerung heißt, nie auf die Bedürfnisse anderer zu achten.",
+       "richtig": false,
+       "erklaerung": "Sie schließt die Rechte und Bedürfnisse anderer ein."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Nach dem Tod ihrer Mutter fühlt sich Anna (17) überfordert. Sie sagt Treffen ab, ihre Noten sinken. Ihre Tante meldet sich täglich, ihre Lehrerin bietet ein Gespräch an. Anna blockt ab. Zeige, warum hier negativer Lebens-Stress vorliegt.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Die Anforderung (Verlust) übersteigt ihre Bewältigungsfähigkeit; Gefühle von Überforderung und Hilflosigkeit.",
+     "frage": "Beschreibe in 6 bis 8 Sätzen Annas Lebens-Stress, ihr Coping und mögliche Ressourcen und nenne einen Ansatz der Schulsozialarbeiterin.",
+     "hinweis": "6–8 Sätze",
+     "muster": "Anna erlebt negativen Lebens-Stress: Der Verlust stört die Abgestimmtheit von Person und Umwelt. Ihr Coping ist negativ (Rückzug, Abblocken). Soziale Ressourcen: Tante, Lehrerin, Beratungsangebote. Die Schulsozialarbeiterin kann niedrigschwellig Gespräche anbieten, Anna nicht drängen, Ressourcen sichtbar machen und ihre Selbststeuerung stärken, zum Beispiel bei der Wahl von Hilfe.",
      "kriterien": [
-      "Fachbegriffe genannt",
-      "Fallbezug",
-      "begründet"
+      "Stress",
+      "Coping",
+      "Ressourcen",
+      "Ansatz"
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Lebens-Stress, Coping und Ressourcen im Life Model**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie Arten von Ressourcen und Coping.\n- Erklären Sie Lebens-Stress, Coping und Ressourcen.\n- Verdeutlichen Sie am Fall die Bewältigung der Person."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Ressourcen sind personal oder sozial. Coping ist positiv oder negativ."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Lebens-Stress ist ein Belastungs- und Spannungszustand durch eine Störung der Abgestimmtheit von Person und Umwelt. Coping ist jeder Versuch, stressreiche Situationen zu bewältigen. Ressourcen sind die Kräfte, die zur Bewältigung zur Verfügung stehen."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 1) ist Anna nach dem Tod der Mutter überfordert (Lebens-Stress). Sie blockt Hilfe ab (negatives Coping), Tante und Lehrerin wären soziale Ressourcen."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Begriffe sauber trennen und jeweils mit einer Textstelle belegen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Schüler lernt nach einer Trennung der Eltern noch mehr, spricht mit seiner Trainerin und sucht eine Beratung auf. Ordne ein.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Er zeigt positives Coping: Er bewältigt die Situation aktiv. Ressourcen: personal (Motivation), sozial (Trainerin, Beratung). Der Stress kann sinken, Kompetenzgefühl und Selbstwert werden gestärkt.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Lebens-Stress, Ressourcen und Coping definieren\n- personale und soziale Ressourcen unterscheiden\n- Coping bewerten\n- Selbststeuerung einordnen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
     }
    ]
   }
