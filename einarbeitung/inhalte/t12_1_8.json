@@ -1,122 +1,307 @@
 {
- "titel": "Bindungsförderung in der Frühpädagogik",
+ "titel": "Bindungsförderung in der Frühpädagogik: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst, wie **Fremdbetreuung** und **Eingewöhnung** die Bindung beeinflussen. Plane etwa 20 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Einstieg: Schadet Krippe der Bindung?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was die Forschung zu **Fremdbetreuung und Bindung** sagt\n- **Ziel und Ablauf der Eingewöhnung**\n- Wie die **Fachkraft** zur neuen Bindungsperson wird"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Frau Weiß fragt die Erzieherin: „Wird meine Tochter in der Krippe bindungsgestört?“ Die Erzieherin antwortet: „Das hängt von mehreren Dingen ab.“"
+     "text": "Viele Eltern kehren nach dem ersten Lebensjahr ihres Kindes in den Beruf zurück. Das Kind wird in der Krippe, bei einer Tagesmutter oder später im Hort betreut.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Das Risiko für unsichere Bindung steigt, wenn **viele Betreuungsstunden** schon im ersten Lebensjahr, **wechselndes Personal** und **mangelnde Feinfühligkeit** der Eltern zusammentreffen."
-    },
-    {
-     "typ": "text",
-     "text": "Schützend wirken eine feinfühlige Beziehung zuhause, hohe Qualität der Einrichtung, ein günstiger Betreuungsschlüssel, feste Strukturen und feinfühlige Fachkräfte."
-    },
-    {
-     "typ": "text",
-     "text": "Hauptziel der **Eingewöhnung**: mit Hilfe einer vertrauten Bezugsperson eine stabile Beziehung zwischen Erzieherin und Kind aufbauen; Trennungen werden allmählich gesteigert."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Nicht die Fremdbetreuung an sich entscheidet, sondern die Qualität der Beziehungen und der Rahmenbedingungen."
+     "typ": "frei",
+     "frage": "Schadet das der Bindung? Notiere deine Vermutung und deine Begründung, bevor du weiterliest.",
+     "hinweis": "3–4 Sätze",
+     "muster": "Individuelle Antwort. Die Forschung antwortet differenziert: Das Risiko für unsichere Bindung steigt nur, wenn mehrere ungünstige Bedingungen zusammentreffen. Entscheidend ist die Qualität."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Fremdbetreuung und Bindung: Was sagt die Forschung?",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Welcher Faktor erhöht das Risiko?",
-     "optionen": [
-      "feste Bezugserzieherin",
-      "ständig wechselndes Personal",
-      "behutsame Eingewöhnung"
-     ],
-     "richtig": 1,
-     "erklaerung": "Wechselnde Personen erschweren Bindung."
+     "typ": "text",
+     "text": "Mit **Fremdbetreuung** ist die Betreuung durch Tagesmütter, in Krippen, Kitas oder Horten gemeint. Studien zeigen: Das Risiko für eine unsichere Bindung steigt nur, wenn **mehrere Bedingungen** zusammentreffen."
     },
     {
      "typ": "sortieren",
-     "titel": "Risiko oder Schutz?",
+     "titel": "Risikoerhöhend oder schützend?",
      "kategorien": [
       {
-       "name": "Risiko",
+       "name": "risikoerhöhend",
        "items": [
-        "viele Stunden im 1. Lebensjahr",
-        "wechselndes Personal",
-        "wenig feinfühlige Eltern"
+        "viele Betreuungsstunden, schon im 1. Lebensjahr",
+        "ständig wechselndes Fachpersonal",
+        "mangelnde Feinfühligkeit der Eltern",
+        "schlechte Betreuungsqualität bei vorbelasteter Eltern-Kind-Beziehung"
        ]
       },
       {
-       "name": "Schutz",
+       "name": "schützend",
        "items": [
-        "feinfühlige Fachkräfte",
-        "behutsame Eingewöhnung",
-        "gutes Betreuungsverhältnis"
+        "gute, feinfühlige Beziehung zuhause",
+        "hohe Qualität der Einrichtung, gutes Betreuungsverhältnis",
+        "feinfühlige Fachkräfte und feste Tagesstrukturen",
+        "behutsame Eingewöhnung"
        ]
       }
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze.",
-     "text": "Bei der Eingewöhnung werden Anwesenheitsdauer und Trennungsphasen {{allmählich}} gesteigert. Trennungsleid kann nicht abgewöhnt, sondern nur durch eine {{vertraute}} Person gemildert werden.",
-     "woerter": [
-      "allmählich",
-      "vertraute",
-      "sofort"
+     "typ": "text",
+     "text": "Entscheidend ist also die **Qualität** der Betreuung und der Beziehungen, nicht allein die Tatsache, dass fremdbetreut wird. Hilfreich ist ein günstiger Betreuungsschlüssel: Ideal wäre etwa 1 : 2 bis 1 : 3 (eine Fachkraft für zwei bis drei Kinder). In der Praxis ist die Gruppe oft deutlich größer, sodass feinfühliges, promptes Reagieren schwerer fällt."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Aussage zur Fremdbetreuung stimmt?",
+     "optionen": [
+      "Fremdbetreuung gefährdet die Bindung nicht automatisch, entscheidend ist die Qualität.",
+      "Fremdbetreuung führt immer zu unsicherer Bindung.",
+      "Nur die Dauer der Betreuung spielt eine Rolle."
+     ],
+     "richtig": 0,
+     "erklaerung": "Das Risiko steigt nur, wenn mehrere ungünstige Bedingungen zusammentreffen."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Die Eingewöhnung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Bei jeder Form der Fremdbetreuung ist die Trennung von der primären Bindungsperson für das Kleinkind **Stress**. Solange die Eltern dabei sind, verhalten sich Kinder in fremder Umgebung wenig ängstlich, das ändert sich, wenn sie gehen. Die Eingewöhnung soll diesen Stress regulieren."
+    },
+    {
+     "typ": "merke",
+     "text": "Das Hauptziel der Eingewöhnung ist, mit Hilfe einer vertrauten Bezugsperson, eine stabile Beziehung zwischen Erzieherin und Kind aufzubauen.",
+     "label": "Definition: Hauptziel der Eingewöhnung"
+    },
+    {
+     "typ": "text",
+     "text": "- Das Kind lernt die neue Umgebung, Abläufe, Regeln und Personen in einem entspannten Tempo kennen.\n- Die vertraute Bindungsperson begleitet das Kind zunächst und dient als sichere Basis.\n- Die Anwesenheitsdauer in der Einrichtung und die Trennungsphasen werden allmählich gesteigert.\n- Trennungsschmerz kann nicht „abgewöhnt“, sondern nur durch eine vertraute Person gemildert werden."
+    },
+    {
+     "typ": "situation",
+     "text": "Elias (14 Monate) startet in der Krippe. In der ersten Woche bleibt seine Mutter im Gruppenraum und sitzt am Rand. Die Bezugserzieherin Frau Winter nähert sich vorsichtig an und wird beim Wickeln und Füttern zur vertrauten Person. Erst als Elias sich von Frau Winter trösten lässt, geht die Mutter für kurze Zeit hinaus und kommt wieder, bevor Elias lange weinen muss.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Eingewöhnung von Elias in die richtige Reihenfolge.",
+     "hinweis": "Ablauf",
+     "absaetze": [
+      "Die Mutter bleibt im Gruppenraum und sitzt am Rand.",
+      "Frau Winter nähert sich vorsichtig und wird beim Wickeln und Füttern zur vertrauten Person.",
+      "Elias lässt sich von Frau Winter trösten.",
+      "Die Mutter geht kurz hinaus und kommt wieder, bevor Elias lange weinen muss."
      ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Die Fachkraft als neue Bindungsperson",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ist die Eingewöhnung gelungen, wird die Erzieherin zu einer bedeutenden Bezugsperson, oft die erste feste Beziehung außerhalb der Familie (**sekundäre Bindung**). In Belastungssituationen kann sie eine weitere sichere Basis sein. Dafür brauchen Fachkräfte:"
+    },
+    {
+     "typ": "text",
+     "text": "- **Feinfühligkeit** im Alltag (Signale wahrnehmen, deuten, prompt reagieren)\n- **Wissen über Bindungsverhalten**, um jedes Kind mit seinem Verhalten zu verstehen\n- **verlässliche Strukturen** (feste Bezugserzieherin, regelmäßiger Tagesablauf)\n- **Zusammenarbeit mit den Eltern** (Austausch, Rituale beim Abschied, Transparenz)"
+    },
+    {
+     "typ": "merke",
+     "text": "Rituale beim Abschied (z. B. winken am Fenster), ein vertrauter Gegenstand (Kuscheltier) und eine verlässliche Rückkehr der Eltern geben dem Kind Sicherheit.",
+     "label": "Für die Praxis"
+    },
+    {
+     "typ": "merke",
+     "text": "Fremdbetreuung gefährdet die Bindung nicht automatisch. Qualität, behutsame Eingewöhnung und feinfühlige Fachkräfte sind entscheidend.",
+     "label": "Merke"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne der Anforderung an die Fachkraft ein Beispiel zu.",
+     "paare": [
+      [
+       "Feinfühligkeit",
+       "Sie bemerkt das leise Weinen und tröstet sofort."
+      ],
+      [
+       "verlässliche Strukturen",
+       "Eine feste Bezugserzieherin und ein regelmäßiger Tagesablauf."
+      ],
+      [
+       "Zusammenarbeit mit den Eltern",
+       "Ein Abschiedsritual wird gemeinsam abgesprochen."
+      ],
+      [
+       "Wissen über Bindungsverhalten",
+       "Sie versteht, dass ein Kind nach der Trennung klammert."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Anwenden: Eingewöhnung beurteilen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Mia (13 Monate) wird in der Krippe angemeldet. Die Mutter bringt sie am ersten Tag, bleibt zehn Minuten und geht dann, „damit sie sich schnell daran gewöhnt“. Mia weint, die Erzieherin lenkt sie mit Spielzeug ab. Am dritten Tag bleibt Mia bereits acht Stunden.",
+     "label": "Fall"
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen stimmen?",
+     "stamm": "Welche Aussagen zu Mias Eingewöhnung treffen zu?",
      "aussagen": [
       {
-       "text": "Fremdbetreuung schadet der Bindung automatisch.",
-       "richtig": false,
-       "erklaerung": "Es kommt auf Bedingungen an."
-      },
-      {
-       "text": "Die Erzieherin kann zu einer sekundären Bindungsperson werden.",
+       "text": "Die Trennung nach zehn Minuten ist zu schnell. Mia hat keine vertraute Person als sichere Basis.",
        "richtig": true,
-       "erklaerung": "Sie ist oft die erste feste Beziehung außerhalb der Familie."
+       "erklaerung": "Die Eingewöhnung soll in entspanntem Tempo mit vertrauter Bezugsperson erfolgen."
       },
       {
-       "text": "Rituale beim Abschied helfen.",
+       "text": "Die schnelle Steigerung auf acht Stunden erhöht das Risiko für unsichere Bindung.",
        "richtig": true,
-       "erklaerung": "Sie geben Sicherheit."
+       "erklaerung": "Viele Betreuungsstunden im 1. Lebensjahr sind risikoerhöhend."
       },
       {
-       "text": "Je kürzer die Eingewöhnung, desto besser.",
+       "text": "Trennungsschmerz kann durch schnelles Gewöhnen „abgewöhnt“ werden.",
        "richtig": false,
-       "erklaerung": "Behutsame Eingewöhnung regelt den Stress."
+       "erklaerung": "Er kann nur durch eine vertraute Person gemildert werden."
+      },
+      {
+       "text": "Ablenken ersetzt den Aufbau einer vertrauten Beziehung.",
+       "richtig": false,
+       "erklaerung": "Das Hauptziel ist eine stabile Beziehung zwischen Erzieherin und Kind."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Formuliere eine kurze Antwort an Frau Weiß (3–4 Sätze).",
-     "hinweis": "3–4 Sätze",
-     "muster": "Fremdbetreuung führt nicht automatisch zu unsicherer Bindung. Entscheidend sind die Qualität der Einrichtung, feinfühlige Fachkräfte, ein günstiger Betreuungsschlüssel und eine behutsame Eingewöhnung. Eine feinfühlige Beziehung zuhause schützt zusätzlich.",
+     "frage": "Gib der Mutter und der Erzieherin einen Rat, wie die Eingewöhnung gelingen kann. Begründe mit der Bindungstheorie.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Die Mutter sollte zunächst im Gruppenraum bleiben und als sichere Basis dienen. Die Bezugserzieherin baut beim Wickeln und Füttern langsam Vertrauen auf. Erst wenn Mia sich von ihr trösten lässt, folgen kurze Trennungen, die allmählich verlängert werden. Rituale beim Abschied und ein Kuscheltier geben Sicherheit. Begründung: Die Eingewöhnung soll den Trennungsstress regulieren und eine stabile Beziehung zwischen Erzieherin und Kind aufbauen.",
      "kriterien": [
-      "differenziert",
-      "Faktoren genannt",
-      "Eingewöhnung"
+      "vertraute Person als Basis",
+      "Steigerung allmählich",
+      "Begründung mit Bindung"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Bindungsförderung in der Frühpädagogik**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie Bedingungen, die das Risiko unsicherer Bindung bei Fremdbetreuung erhöhen.\n- Erklären Sie das Ziel der Eingewöhnung.\n- Verdeutlichen Sie am Fall, wie die Fachkraft Bindung fördern kann."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Bei Fremdbetreuung erhöhen viele Betreuungsstunden schon im ersten Lebensjahr, wechselndes Personal und mangelnde Feinfühligkeit das Risiko unsicherer Bindung."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Das Hauptziel der Eingewöhnung ist, mit Hilfe einer vertrauten Bezugsperson eine stabile Beziehung zwischen Erzieherin und Kind aufzubauen. Die Trennung von der primären Bindungsperson ist Stress, den die Eingewöhnung regulieren soll."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 4) bleibt die Mutter zunächst am Rand. Die Bezugserzieherin wird beim Wickeln zur vertrauten Person (sekundäre Bindung). Erst danach folgen kurze Trennungen. Rituale beim Abschied geben zusätzlich Sicherheit."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Entscheidend ist die Qualität, nicht allein die Fremdbetreuung. Formuliere differenziert: „gefährdet nicht automatisch“. Nenne konkrete Maßnahmen der Fachkraft.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Beurteile die Aussage: „Krippenkinder haben immer eine schlechtere Bindung.“ Begründe mit Risiko- und Schutzfaktoren.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Die Aussage ist pauschal und falsch. Das Risiko für unsichere Bindung steigt nur, wenn mehrere Bedingungen zusammentreffen: viele Betreuungsstunden im 1. Lebensjahr, wechselndes Personal, mangelnde Feinfühligkeit der Eltern. Schützend wirken eine feinfühlige Beziehung zuhause, hohe Qualität der Einrichtung, ein guter Betreuungsschlüssel, feinfühlige Fachkräfte und behutsame Eingewöhnung. Entscheidend ist die Qualität der Betreuung.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Risiko- und Schutzfaktoren bei Fremdbetreuung nennen\n- Ziel und Ablauf der Eingewöhnung erklären\n- die Fachkraft als sekundäre Bindungsperson beschreiben\n- Maßnahmen der Bindungsförderung ableiten"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_8"
  ]
 }

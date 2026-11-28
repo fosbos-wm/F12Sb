@@ -1,129 +1,338 @@
 {
- "titel": "Angst und Abwehrmechanismen",
+ "titel": "Angst und Abwehrmechanismen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst die **drei Angstformen** und die wichtigsten **Abwehrmechanismen** und erkennst sie in Fällen. Plane etwa 25 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Einstieg: Herzklopfen vor dem Referat",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **Angst** nach Freud ist und welche **drei Formen** es gibt\n- Welche **Abwehrmechanismen** das Ich einsetzt\n- Wann Abwehr zu **seelischen Fehlentwicklungen** führt"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Lotta (4) bekommt ein Geschwisterchen. Plötzlich will sie wieder aus dem Fläschchen trinken, spricht Babysprache und möchte getragen werden. Ihr Vater ist ratlos."
+     "text": "Herzklopfen vor dem Referat, ein schlechtes Gewissen nach einer Lüge, Angst vor den eigenen Wutgefühlen. Freud erklärt: Immer wenn Es, Über-Ich und Realität nicht im Gleichgewicht sind, entsteht Angst. Das Ich versucht, sich zu schützen.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Angst** ist eine Reaktion des Ich auf eine Bedrohung. Freud unterscheidet **Realangst**, **moralische Angst** (Gewissen) und **neurotische Angst** (Es)."
-    },
-    {
-     "typ": "text",
-     "text": "**Abwehrmechanismen** schützen das Ich unbewusst vor Angst: Verdrängung, Projektion, Identifikation, Regression, Fixierung."
-    },
-    {
-     "typ": "text",
-     "text": "Werden sie starr und dauerhaft eingesetzt, wird die Realität verzerrt und es drohen psychische Störungen."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Angst = Warnsignal des Ich · Abwehr = unbewusster Schutz. Problematisch wird es, wenn Abwehr starr und dauerhaft ist."
+     "typ": "frei",
+     "frage": "Was tust du, wenn dich etwas ängstigt oder du ein schlechtes Gewissen hast? Nenne Strategien, die du von dir oder anderen kennst.",
+     "hinweis": "Stichpunkte",
+     "muster": "Individuelle Antwort. Viele dieser Strategien (verdrängen, anderen die Schuld geben, sich wie ein Kind verhalten) entsprechen Abwehrmechanismen."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Begriffe klären: Angst und ihre drei Formen",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Lotta nässt wieder ein/trinkt wieder aus dem Fläschchen. Welcher Mechanismus?",
-     "optionen": [
-      "Projektion",
-      "Regression",
-      "Verdrängung"
-     ],
-     "richtig": 1,
-     "erklaerung": "Rückfall auf eine frühere Entwicklungsstufe unter Stress."
+     "typ": "merke",
+     "text": "Die Angst ist eine Reaktion des Ich auf eine bevorstehende und aktuelle Bedrohung.",
+     "label": "Definition: Angst"
+    },
+    {
+     "typ": "text",
+     "text": "Angst ist eine Funktion des Ich: Sie warnt vor Gefahren und veranlasst zu Handlungen, die die Angst verringern. Freud unterscheidet drei Grundformen, je nachdem, woher die Bedrohung kommt."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Mechanismus zu.",
+     "titel": "Ordne jeder Angstform zu, was das Ich fürchtet.",
+     "paare": [
+      [
+       "Realangst (Angst vor der Realität)",
+       "die Folgen, die in der Außenwelt auf die Erfüllung eines Wunsches folgen würden"
+      ],
+      [
+       "moralische Angst (Gewissensangst)",
+       "die Forderungen des Über-Ichs"
+      ],
+      [
+       "neurotische Angst (Angst vor dem Es)",
+       "von den Ansprüchen des Es überwältigt zu werden"
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "text": "Lena sitzt in der Klausur und sieht den Spickzettel ihrer Nachbarin. Realangst: „Wenn die Lehrerin das merkt, gibt es eine Sechs.“ Moralische Angst: „Ich will keine Betrügerin sein, ich würde mich schämen.“ Neurotische Angst: Lena erschrickt darüber, wie stark der Impuls ist, und fürchtet, sich nicht mehr beherrschen zu können.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "mc",
+     "frage": "Ein Jugendlicher bekommt Schuldgefühle und Selbstvorwürfe, weil er gelogen hat. Welche Angstform liegt vor?",
+     "optionen": [
+      "moralische Angst (Angst vor dem Über-Ich)",
+      "Realangst",
+      "neurotische Angst"
+     ],
+     "richtig": 0,
+     "erklaerung": "Schuldgefühle, Selbstvorwürfe und Gewissensbisse zeigen die Forderungen des Über-Ichs."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Theorie 1: Abwehrmechanismen",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "Das Ich schützt sich unbewusst vor Angst, die aus dem Konflikt zwischen Es, Über-Ich und Realität entsteht.",
+     "label": "Definition: Abwehrmechanismen"
+    },
+    {
+     "typ": "text",
+     "text": "Abwehrmechanismen laufen **unbewusst** ab. Kurzfristig entlasten sie. Werden sie aber dauerhaft, starr und übertrieben eingesetzt, verzerren sie die Wahrnehmung der Realität. Das ist nach psychoanalytischer Auffassung ein Ausgangspunkt für psychische Störungen."
+    },
+    {
+     "typ": "merke",
+     "text": "Verdrängung im psychoanalytischen Sinn bezeichnet das Abschieben von Erlebensinhalten, die der Mensch nicht wahrhaben will oder kann und die Angst auslösen, in das Unbewusste.",
+     "label": "Definition: Verdrängung"
+    },
+    {
+     "typ": "text",
+     "text": "Verdrängung ist kein einmaliger Vorgang: Das Verdrängte bleibt im Unbewussten und drückt weiter Richtung Bewusstsein. Das Ich muss dauerhaft Kraft aufwenden, um es „unten“ zu halten, Kraft, die für andere Aufgaben fehlt."
+    },
+    {
+     "typ": "merke",
+     "text": "Projektion bezeichnet einen Mechanismus, bei dem Angst auslösende Wünsche, Bedürfnisse oder Triebregungen, die man an sich selbst nicht wahrhaben kann bzw. will, anderen Personen bzw. Personengruppen oder Gegenständen zugeschrieben und dort bekämpft werden.",
+     "label": "Definition: Projektion"
+    },
+    {
+     "typ": "merke",
+     "text": "Identifikation bezeichnet einen Mechanismus, bei dem das eigene Selbstwertgefühl erhöht und die eigene Angst bekämpft wird durch die Gleichsetzung mit einer Person oder Institution, die einen höheren Rang besitzt.",
+     "label": "Definition: Identifikation"
+    },
+    {
+     "typ": "text",
+     "text": "**Fixierung** und **Regression** (aus der psychosexuellen Entwicklung) zählen ebenfalls zu den Abwehrmechanismen: Bei der Fixierung bleibt die Entwicklung in einer frühen Phase hängen, bei der Regression fällt man unter Stress auf ein früheres Entwicklungsniveau zurück."
+    },
+    {
+     "typ": "situation",
+     "text": "Herr Kraus hat selbst Lust, die Besprechung zu schwänzen, und ist sich dessen nicht bewusst. Er unterstellt seinem Kollegen: „Der will sich doch nur drücken!“ (Projektion). Seine Tochter spielt nach dem Konzert ihrer Lieblingssängerin stundenlang deren Lieder nach und trägt die gleichen Kleider (Identifikation).",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Alltagsbeispiele dem Abwehrmechanismus zu.",
      "paare": [
       [
        "Verdrängung",
-       "Peinliches wird „vergessen“, wirkt aber weiter"
+       "Ein Schüler hat nach einer peinlichen Prüfung „alles vergessen“, bekommt aber vor jeder Prüfung Kopfschmerzen."
       ],
       [
        "Projektion",
-       "eigene unannehmliche Eigenschaften werden bei anderen gesehen"
+       "Jemand, der selbst gereizt ist, behauptet: „Alle sind heute so aggressiv zu mir!“"
       ],
       [
        "Identifikation",
-       "Eigenschaften einer bewunderten Person werden übernommen"
+       "Ein Kind, das sich im Dunkeln fürchtet, spielt „Superheld“."
       ],
       [
        "Regression",
-       "Rückfall auf früheres Entwicklungsniveau"
+       "Ein Kind nässt nach der Geburt des Geschwisterchens wieder ein."
+      ],
+      [
+       "Fixierung",
+       "Orale Fixierung zeigt sich später in Kauen, Rauchen oder Essen als Trost."
       ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Theorie 2: Wenn die Abwehr zu stark wird",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Nach der Psychoanalyse haben seelische Fehlentwicklungen vor allem zwei Wurzeln."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Erklärungsansatz 1: Bringe den Verlauf in die richtige Reihenfolge.",
+     "hinweis": "Ungleichgewicht der Persönlichkeit",
+     "absaetze": [
+      "Fehlformen der Erziehung (Ablehnung, Vernachlässigung, Überbehütung, Verwöhnung)",
+      "Es, Ich, Über-Ich und Realität geraten aus dem Gleichgewicht",
+      "Angst entsteht",
+      "Starres, übertriebenes Abwehren",
+      "Die Realität wird verleugnet oder verzerrt wahrgenommen",
+      "Unangemessene Problemlösungen und psychische Störungen"
      ]
     },
     {
-     "typ": "zuordnung",
-     "titel": "Welche Angstform ist es?",
-     "paare": [
-      [
-       "Realangst",
-       "Angst vor Strafe oder Blamage"
-      ],
-      [
-       "moralische Angst",
-       "Schuldgefühle, Gewissensbisse"
-      ],
-      [
-       "neurotische Angst",
-       "Angst, von eigenen Impulsen überwältigt zu werden"
-      ]
-     ]
+     "typ": "text",
+     "text": "**Erklärungsansatz 2: Fixierung und Regression.** Zu starke Frustration oder Verwöhnung in einer Phase führt zur Fixierung der Libido. Bei späterer Belastung kommt es zur Regression auf diese Phase, mit Verhaltensweisen und Persönlichkeitsmerkmalen, die zu ihr passen."
+    },
+    {
+     "typ": "merke",
+     "text": "Angst ist das Warnsignal des Ich, Abwehrmechanismen sind seine unbewussten Schutzmaßnahmen. Problematisch wird es erst, wenn sie starr und dauerhaft eingesetzt werden.",
+     "label": "Merke"
+    },
+    {
+     "typ": "mc",
+     "frage": "Wann werden Abwehrmechanismen nach Freud zum Problem?",
+     "optionen": [
+      "Wenn sie dauerhaft, starr und übertrieben eingesetzt werden",
+      "Sobald sie überhaupt auftreten",
+      "Wenn die Person sie bewusst steuert"
+     ],
+     "richtig": 0,
+     "erklaerung": "Kurzfristig entlasten Abwehrmechanismen. Dauerhaft und starr verzerren sie die Realität."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Anwenden: Abwehr im Fall erkennen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Herr Berger (45) ist gerade gekündigt worden. Er sagt allen, es mache ihm nichts aus, und spricht nie darüber. Gleichzeitig wirft er seiner Frau vor: „Du bist so gereizt!“ Abends isst er maßlos Schokolade.",
+     "label": "Fall"
     },
     {
      "typ": "kprim",
-     "stamm": "Herr Yilmaz ist selbst unpünktlich und sagt ständig: „Meine Mitarbeiter sind unzuverlässig!“ Was stimmt?",
+     "stamm": "Welche Aussagen zu Herrn Berger treffen zu?",
      "aussagen": [
       {
-       "text": "Er zeigt Projektion.",
+       "text": "Dass er die Kündigung nicht an sich heranlässt, zeigt Verdrängung.",
        "richtig": true,
-       "erklaerung": "Eigene Eigenschaften werden bei anderen gesehen."
+       "erklaerung": "Unangenehme Erlebnisinhalte werden ins Unbewusste abgeschoben."
       },
       {
-       "text": "Er zeigt Regression.",
+       "text": "Dass er seiner Frau Gereiztheit vorwirft, kann eine Projektion sein.",
+       "richtig": true,
+       "erklaerung": "Eigene unannehmliche Gefühle werden bei anderen gesehen."
+      },
+      {
+       "text": "Das übermäßige Essen kann auf eine Regression in die orale Phase hinweisen.",
+       "richtig": true,
+       "erklaerung": "Unter Stress fällt er auf ein früheres Niveau zurück."
+      },
+      {
+       "text": "Abwehrmechanismen laufen bewusst ab, er entscheidet sich also bewusst dafür.",
        "richtig": false,
-       "erklaerung": "Es gibt keinen Rückfall auf ein früheres Niveau."
-      },
-      {
-       "text": "Der Mechanismus läuft unbewusst ab.",
-       "richtig": true,
-       "erklaerung": "Abwehr ist unbewusst."
-      },
-      {
-       "text": "Der Mechanismus entlastet ihn kurzfristig.",
-       "richtig": true,
-       "erklaerung": "Das Problem liegt scheinbar bei den anderen."
+       "erklaerung": "Abwehrmechanismen laufen unbewusst ab."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Warum kann dauerhaftes Abwehren problematisch werden?",
-     "hinweis": "2–3 Sätze",
-     "muster": "Starre Abwehr verfälscht die Wahrnehmung der Realität; Probleme werden nicht gelöst, es kommt zu unangemessenen Entscheidungen, und das Verdrängte wirkt weiter. Das kann zu psychischen Störungen führen.",
+     "frage": "Erkläre an Herrn Berger, warum Abwehrmechanismen kurzfristig entlasten, auf Dauer aber ein Problem werden können.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Kurzfristig schützen sie Herrn Berger vor der Angst und dem Schmerz der Kündigung. Verdrängt er sie aber dauerhaft, muss das Ich ständig Kraft aufwenden, um sie „unten“ zu halten. Die Projektion verzerrt seine Wahrnehmung der Realität (seine Frau wird zur „Gereizten“) und belastet die Beziehung. Starr und übertrieben eingesetzt, können solche Mechanismen ein Ausgangspunkt für psychische Störungen werden.",
      "kriterien": [
-      "Realitätsverzerrung",
-      "Folge benannt"
+      "Entlastung erklärt",
+      "Folgen benannt",
+      "Fachbegriffe genutzt"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Angst und Abwehrmechanismen**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie drei Abwehrmechanismen.\n- Erklären Sie den Abwehrmechanismus Projektion.\n- Verdeutlichen Sie am Fall, welche Formen der Angst und welche Abwehrmechanismen erkennbar sind."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Im Fall zeigt Herr Berger Verdrängung, Projektion und Regression."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Verdrängung ist das Abschieben von Erlebensinhalten, die Angst auslösen, in das Unbewusste. Projektion bedeutet, dass eigene unannehmliche Wünsche oder Gefühle anderen zugeschrieben und dort bekämpft werden. Regression ist der Rückfall auf ein früheres Entwicklungsniveau unter Stress."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Herr Berger (Z. 2) behauptet, die Kündigung mache ihm nichts aus (Verdrängung). Er wirft seiner Frau Gereiztheit vor (Projektion, Z. 3). Er isst abends maßlos (Regression in die orale Phase)."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Nenne den Abwehrmechanismus mit Definition und belege ihn mit einer Zeilenangabe. Erkläre, dass Abwehr unbewusst abläuft und erst bei starrem, dauerhaftem Einsatz zum Problem wird.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Sophie (16) hat Angst vor der mündlichen Prüfung. Sie sagt: „Die Lehrerin hat mich auf dem Kieker.“ Dabei hat sie nicht gelernt und schämt sich dafür. Erkläre Sophies Verhalten mit dem passenden Abwehrmechanismus.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Sophie zeigt Projektion: Ihre unangenehme Einsicht, dass sie nicht gelernt hat und sich schämt, wird auf die Lehrerin übertragen („hat mich auf dem Kieker“) und dort bekämpft. Das Ich schützt sich unbewusst vor der Angst (moralische Angst, Schuldgefühle) aus dem Konflikt zwischen Es, Über-Ich und Realität. Wird das dauerhaft eingesetzt, verzerrt es die Wahrnehmung der Realität.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Angst definieren und die drei Formen unterscheiden\n- Verdrängung, Projektion, Identifikation, Fixierung und Regression erklären\n- Abwehrmechanismen in Fällen erkennen\n- begründen, wann Abwehr zu seelischen Fehlentwicklungen führt"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_4"
  ]
 }

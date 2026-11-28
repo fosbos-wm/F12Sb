@@ -1,132 +1,370 @@
 {
- "titel": "Lebensspanne und Entwicklungsaufgaben",
+ "titel": "Lebensspanne und Entwicklungsaufgaben: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst die **Entwicklungspsychologie der Lebensspanne** und **Entwicklungsaufgaben** kennen. Plane etwa 20 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Lebensspanne",
+   "titel": "Einstieg: Entwicklung hört nie auf",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Warum Entwicklung ein **lebenslanger Prozess** ist (Baltes)\n- Was **Lebensabschnitte, Übergänge und Entwicklungsaufgaben** sind\n- Welche **Entwicklungsaufgaben** im Jugend- und frühen Erwachsenenalter anstehen und was die **sechs Leitlinien** der Lebensspanne sagen"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Ayla (17) macht ihr Fachabitur und weiß nicht, was danach kommt. Sie verbringt viel Zeit mit ihrer Clique und streitet mit den Eltern über Ausgehzeiten."
+     "text": "Mit 16 den Körper akzeptieren, mit 20 den Beruf finden, mit 30 eine Familie gründen, mit 75 nach einem Sturz wieder gehen lernen: Entwicklung endet nicht mit der Kindheit.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Nach Baltes ist Entwicklung ein **lebenslanger Prozess** mit drei Merkmalen: Weiterentwicklung, Erhaltung/Wiedererlangung, Ausgleich von Verlusten."
-    },
-    {
-     "typ": "text",
-     "text": "Eine **Entwicklungsaufgabe** ist eine Anforderung, die in einem bestimmten Lebensabschnitt auftritt und in diesem Abschnitt bewältigt werden muss. Sie entsteht aus körperlicher Reife, Erwartungen der Gesellschaft und persönlichen Zielen."
-    },
-    {
-     "typ": "text",
-     "text": "Im Jugendalter u. a.: neue Körpergestalt akzeptieren, Geschlechtsrolle ausgestalten, Ablösung von den Eltern, Berufsvorbereitung, Lebensform, Wertesystem, Identität."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Entwicklung hört nie auf. Lebensübergänge (Transitionen) verlangen besondere Bewältigung."
+     "typ": "frei",
+     "frage": "Früher dachte man: Bis 20 wächst man, dann bleibt man stabil, im Alter baut man ab. Stimmt das? Begründe mit Beispielen aus deinem Umfeld.",
+     "hinweis": "3–5 Sätze",
+     "muster": "Individuelle Antwort. Die Entwicklungspsychologie der Lebensspanne widerspricht: Wachstum und Abbau gibt es in jeder Lebensphase, Entwicklung dauert ein Leben lang."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Lebensspanne",
+   "titel": "Theorie 1: Entwicklung als lebenslanger Prozess (Baltes)",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Ein Kletterer wechselt nach einer Verletzung zum Schwimmen. Welches Merkmal nach Baltes?",
-     "optionen": [
-      "Weiterentwicklung",
-      "Erhaltung",
-      "Ausgleich von Verlusten"
-     ],
-     "richtig": 2,
-     "erklaerung": "Das alte Niveau ist nicht mehr erreichbar."
+     "typ": "text",
+     "text": "Paul B. Baltes beschrieb 1990 die **Entwicklungspsychologie der Lebensspanne**: Entwicklung ist ein lebenslanger Prozess, nicht auf einzelne Kindheitsphasen beschränkt. Sie wird von drei zentralen Merkmalen bestimmt."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne zu.",
+     "titel": "Ordne jedem Merkmal das Beispiel zu.",
      "paare": [
       [
        "Weiterentwicklung",
-       "Zunahme von Fähigkeiten, z. B. Krabbeln lernen"
+       "Ein Baby lernt krabbeln und zieht sich an Möbeln hoch."
       ],
       [
-       "Erhaltung/Wiedererlangung",
-       "Niveau halten oder nach Verlust wiederherstellen"
+       "Erhaltung / Wiedererlangung",
+       "Nach einem Schlaganfall trainiert eine 78-Jährige täglich und kann ihre Hand fast wieder normal bewegen."
       ],
       [
        "Ausgleich von Verlusten",
-       "mit niedrigerem Niveau oder Alternative zufrieden"
+       "Nach einer Knieverletzung wechselt ein Kletterer zum Schwimmen."
       ]
      ]
     },
     {
-     "typ": "sortieren",
-     "titel": "Aus welcher Quelle entsteht die Aufgabe?",
-     "kategorien": [
-      {
-       "name": "körperliche Reife",
-       "items": [
-        "neue Körpergestalt akzeptieren"
-       ]
-      },
-      {
-       "name": "Erwartungen der Gesellschaft",
-       "items": [
-        "schulfähig sein mit 6 Jahren",
-        "Berufsausbildung abschließen"
-       ]
-      },
-      {
-       "name": "persönliche Ziele",
-       "items": [
-        "eine Familie gründen wollen"
-       ]
-      }
+     "typ": "text",
+     "text": "Mit zunehmendem Alter nehmen die Verluste zu und die Möglichkeiten des Ausgleichs ab. Das **traditionelle Konzept** unterscheidet drei Phasen nacheinander: Aufbau und Wachstum, Reifung und Stabilität, Altern oder Abbau. Die **Theorie der Lebensspanne** sagt dagegen: Wachstum und Abbau gibt es in jeder Lebensphase, Altern und Abbau werden nicht gleichgesetzt."
+    },
+    {
+     "typ": "mc",
+     "frage": "Was sagt die Theorie der Lebensspanne?",
+     "optionen": [
+      "Entwicklung enthält über die gesamte Lebensspanne Wachstum und Abbau.",
+      "Entwicklung endet im frühen Erwachsenenalter.",
+      "Altern bedeutet immer nur Abbau."
+     ],
+     "richtig": 0,
+     "erklaerung": "Wachstum und Abbau gibt es in jeder Lebensphase."
+    },
+    {
+     "typ": "text",
+     "text": "**Die sechs Leitlinien im Überblick:** (1) Entwicklung endet nicht im frühen Erwachsenenalter: Wachstum und Abbau, Spezialisierung. (2) Verschiedene Dimensionen einer Funktion verlaufen unterschiedlich: Erfahrungswissen bleibt oft erhalten, die Verarbeitungsgeschwindigkeit sinkt. (3) Es gibt Spielräume (Reservekapazitäten) und Grenzen („testing the limits“). (4) Verluste können kompensiert werden: **selektive Optimierung**. (5) Verläufe sind interindividuell verschieden. (6) Entwicklung geschieht in Interaktion mit Kontexten: Alters- und Generationseffekte."
+    },
+    {
+     "typ": "merke",
+     "text": "Das Entwicklungsmodell der selektiven Optimierung geht davon aus, dass Einbußen in einzelnen Funktionsbereichen mit einer Optimierung in anderen kompensiert werden können.",
+     "label": "Definition: Selektive Optimierung"
+    },
+    {
+     "typ": "situation",
+     "text": "Ältere Schreibkräfte schreiben genauso schnell wie jüngere, obwohl ihre psychomotorische Reaktionsgeschwindigkeit nachweislich langsamer wird: Sie gleichen die Verlangsamung durch die erfahrungsbedingt optimierte Fähigkeit aus, den zu schreibenden Text vorab auszulesen und zu verstehen.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Beispielen die passende Leitlinie zu.",
+     "paare": [
+      [
+       "Leitlinie 2: unterschiedliche Verläufe",
+       "Erfahrungswissen bleibt bis ins hohe Alter erhalten, die Verarbeitungsgeschwindigkeit nimmt ab."
+      ],
+      [
+       "Leitlinie 3: Spielräume und Grenzen",
+       "Eine 70-Jährige lernt mit Gedächtnisstrategien besser, schneidet im schnellen Reaktionstest aber schlechter ab als ihre Enkelin."
+      ],
+      [
+       "Leitlinie 4: Kompensation",
+       "Ältere Schreibkräfte gleichen langsamere Reaktionen durch Vorauslesen des Textes aus."
+      ],
+      [
+       "Leitlinie 6: Kontexte",
+       "Großmutter und Enkelin nutzen das Smartphone verschieden: Alters- oder Generationseffekt?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Lebensspanne",
+   "titel": "Begriffe klären: Lebensabschnitt, Übergang, Entwicklungsaufgabe",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "Ein Lebensabschnitt ist eine bestimmte Zeitspanne im Leben eines Menschen, in welcher bestimmte Anforderungen, die die Entwicklung mit sich bringt, hervortreten.",
+     "label": "Definition: Lebensabschnitt"
+    },
+    {
+     "typ": "merke",
+     "text": "Ein Lebensübergang (Transition) ist ein Wechsel von einem Lebensabschnitt zu einem anderen; dieser Wechsel bringt bestimmte Anforderungen, die bewältigt werden müssen, mit sich.",
+     "label": "Definition: Lebensübergang (Transition)"
+    },
+    {
+     "typ": "text",
+     "text": "Ein Lebensabschnitt ist z. B. das Jugendalter. Übergänge sind z. B. Schulende, Auszug von zuhause, Heirat oder der Ausstieg aus dem Berufsleben. Verdichten sich dabei Anforderungen und entsteht emotionale Belastung, spricht man von **kritischen Lebensereignissen** (z. B. Krankheit, Unfall, Scheidung). Übergänge können aber auch positiv sein, etwa die Geburt eines Kindes."
+    },
+    {
+     "typ": "merke",
+     "text": "Unter einer Entwicklungsaufgabe versteht man eine Anforderung, die in einem bestimmten Lebensabschnitt eines Menschen auftritt und in diesem Abschnitt bewältigt werden muss.",
+     "label": "Definition: Entwicklungsaufgabe"
+    },
+    {
+     "typ": "text",
+     "text": "Entwicklungsaufgaben entstehen aus **drei Quellen**:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder Quelle das Beispiel zu.",
+     "paare": [
+      [
+       "körperliche Reife",
+       "In der Pubertät verändert sich der Körper durch Hormone, der Jugendliche muss die neue Erscheinung akzeptieren."
+      ],
+      [
+       "Erwartungen der Gesellschaft",
+       "Mit sechs Jahren beginnt die Schulpflicht: Das Kind soll schulfähig sein."
+      ],
+      [
+       "persönliche Ziele und Werte",
+       "Eine 22-Jährige möchte eine Familie gründen und mindestens zwei Kinder haben."
+      ]
      ]
     },
     {
+     "typ": "text",
+     "text": "Wird eine Aufgabe erfolgreich bewältigt, erleichtert das die nächsten Aufgaben. Schwierigkeiten können sich dagegen „fortsetzen“. Eltern und Pädagogen können durch passende Impulse und Unterstützung die Bewältigung fördern."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Lebensspanne",
+   "titel": "Theorie 2: Entwicklungsaufgaben im Jugend- und frühen Erwachsenenalter",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Im Jugendalter** stehen sieben Aufgaben an:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder Aufgabe zu, worum es geht.",
+     "paare": [
+      [
+       "Neue körperliche Gestalt akzeptieren",
+       "Der veränderte Körper gehört zu mir, auch wenn er mir nicht immer gefällt."
+      ],
+      [
+       "Geschlechtsrolle ausgestalten",
+       "Geschlechtsidentität und sexuelle Orientierung entwickeln, die eigene Rolle finden."
+      ],
+      [
+       "Emotionale Ablösung von den Eltern",
+       "Wunsch nach Unabhängigkeit, die Peergroup wird wichtiger, die Beziehung zu den Eltern verändert sich, sie bricht nicht ab."
+      ],
+      [
+       "Berufliche Laufbahn vorbereiten",
+       "Lebensziele klären, Ausbildung und Berufswahl, wirtschaftliche Selbstständigkeit."
+      ],
+      [
+       "Auf eine Lebensform vorbereiten",
+       "Alleine, in Partnerschaft, Familie oder WG: Welche Form passt zu mir?"
+      ],
+      [
+       "Eigenes Wertesystem aufbauen",
+       "In der Auseinandersetzung mit der Erwachsenenwelt eigene Überzeugungen finden."
+      ],
+      [
+       "Identität finden",
+       "Wer bin ich? Selbstverständnis als einmalige Person."
+      ]
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "In der Psychologie meint man mit Identität das Selbstverständnis eines Menschen als einmalige und unverwechselbare Person sowohl in der eigenen Betrachtung als auch in der durch die soziale Umwelt.",
+     "label": "Definition: Identität"
+    },
+    {
+     "typ": "text",
+     "text": "**Erik H. Erikson** sieht im Ausprobieren von Rollen, Gruppen und Meinungen einen wichtigen Schritt zur eigenen Identität. **Robert J. Havighurst** beschrieb Entwicklungsaufgaben für den ganzen Lebenslauf. Für das frühe Erwachsenenalter (ca. 23 bis 30 Jahre) nennt er z. B. eine feste Partnerschaft eingehen, Kinder bekommen, sich im Beruf etablieren und einen eigenen Lebensstil finden. Seine Aufgaben spiegeln allerdings die Normen seiner Zeit (USA, Mitte des 20. Jahrhunderts), heute sind die Wege vielfältiger."
+    },
+    {
+     "typ": "merke",
+     "text": "Wer weiß, welche Aufgaben anstehen, kann Jugendliche gezielt unterstützen: Raum für eigene Entscheidungen geben, Berufsorientierung ermöglichen, Peerkontakte fördern und Fehler zulassen.",
+     "label": "Für die Praxis"
+    },
+    {
+     "typ": "merke",
+     "text": "Entwicklung dauert ein Leben lang. In jedem Lebensabschnitt stehen Entwicklungsaufgaben an, Übergänge (Transitionen) verlangen besondere Bewältigung.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Lebensspanne",
+   "titel": "Anwenden: Aufgaben im Fall erkennen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Selin (17) schließt bald die Schule ab. Sie möchte Erzieherin werden, streitet aber oft mit ihren Eltern, die sich Sorgen machen. Ihr Freundeskreis ist ihr gerade wichtiger als die Familie. Sie probiert verschiedene Styles aus und fragt sich: „Wer bin ich eigentlich?“",
+     "label": "Fall"
+    },
+    {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur Peergroup stimmen?",
+     "stamm": "Welche Aussagen zu Selin treffen zu?",
      "aussagen": [
       {
-       "text": "Sie wird im Jugendalter wichtiger.",
+       "text": "Die Berufswahl ist die Entwicklungsaufgabe „Berufliche Laufbahn vorbereiten“.",
        "richtig": true,
-       "erklaerung": "Gleichaltrige bieten neue Beziehungen."
+       "erklaerung": "Ausbildung und Berufswahl gehören dazu."
       },
       {
-       "text": "Jugendliche lösen sich komplett von den Eltern.",
-       "richtig": false,
-       "erklaerung": "Die Beziehung verändert sich eher."
-      },
-      {
-       "text": "Sie unterstützt die Identitätsfindung.",
+       "text": "Die Streitigkeiten mit den Eltern und die wichtige Peergroup zeigen die emotionale Ablösung.",
        "richtig": true,
-       "erklaerung": "Rollen werden ausprobiert."
+       "erklaerung": "Die Beziehung zu den Eltern verändert sich, sie bricht nicht ab."
       },
       {
-       "text": "Peergroups sind für die Entwicklung bedeutungslos.",
+       "text": "Das Ausprobieren von Styles passt zu Eriksons Sicht auf den Weg zur Identität.",
+       "richtig": true,
+       "erklaerung": "Das Ausprobieren von Rollen ist ein wichtiger Schritt."
+      },
+      {
+       "text": "Das Schulende ist keine Transition, weil es ein vorhersehbares Ereignis ist.",
        "richtig": false,
-       "erklaerung": "Sie befriedigen eigene Bedürfnisse."
+       "erklaerung": "Schulende ist ein Beispiel für einen Lebensübergang."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Nenne drei Entwicklungsaufgaben, die Ayla bewältigen muss, mit Begründung.",
-     "hinweis": "3–4 Sätze",
-     "muster": "Berufliche Laufbahn vorbereiten (Fachabitur, Entscheidung), emotionale Ablösung von den Eltern (Clique, Streit um Ausgehzeiten), Identität finden (Wer will ich sein?).",
+     "frage": "Erkläre, woher Selins Entwicklungsaufgaben kommen. Nenne die drei Quellen und ordne mit Beispielen zu.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Körperliche Reife: Selin akzeptiert ihren veränderten Körper und ihren Stil. Erwartungen der Gesellschaft: Das Schulende verlangt Berufsentscheidung und wirtschaftliche Selbstständigkeit. Persönliche Ziele und Werte: Sie möchte Erzieherin werden und fragt sich, wer sie ist (Identität). Eltern und Lehrkräfte können durch Raum für Entscheidungen, Berufsorientierung und Peerkontakte unterstützen.",
      "kriterien": [
-      "drei Aufgaben",
-      "Fallbezug"
+      "drei Quellen",
+      "am Fall zugeordnet",
+      "Unterstützung"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Lebensspanne",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Lebensspanne und Entwicklungsaufgaben**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie drei Entwicklungsaufgaben des Jugendalters.\n- Erklären Sie den Begriff Entwicklungsaufgabe und die Quellen von Entwicklungsaufgaben.\n- Verdeutlichen Sie am Fall, wie die Entwicklungspsychologie der Lebensspanne Entwicklung im Alter beschreibt."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Im Jugendalter stehen unter anderem die Aufgaben Identität finden, emotionale Ablösung von den Eltern und berufliche Laufbahn vorbereiten an."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Eine Entwicklungsaufgabe ist eine Anforderung, die in einem bestimmten Lebensabschnitt auftritt und in diesem bewältigt werden muss. Sie entsteht aus körperlicher Reife, Erwartungen der Gesellschaft und persönlichen Zielen und Werten."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 3) möchte Selin Erzieherin werden und löst sich von den Eltern (Aufgaben Beruf und Ablösung). Die Schulabschluss-Transition ist ein Lebensübergang. Eltern und Lehrkräfte können durch Berufsorientierung unterstützen."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Nenne bei Entwicklungsaufgaben immer die Quelle (körperlich, gesellschaftlich, persönlich) und eine Zeilenangabe. Bei Baltes: Wachstum und Abbau in jeder Lebensphase, Spielräume und Grenzen, selektive Optimierung.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Herr Ott (75) kann nach einem Sturz nicht mehr wandern. Er wechselt zu Spaziergängen im Park und trainiert täglich Balance. Erkläre sein Verhalten mit der Theorie der Lebensspanne nach Baltes.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Herr Ott zeigt die Merkmale Erhaltung beziehungsweise Wiedererlangung (Balance trainieren) und Ausgleich von Verlusten (Spaziergänge statt Wandern, ein niedrigeres Niveau oder eine Alternative). Das entspricht der selektiven Optimierung: Einbußen in einem Bereich werden durch Optimierung in anderen kompensiert. Entwicklung ist ein lebenslanger Prozess mit Wachstum und Abbau; es gibt Spielräume (Training) und Grenzen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Lebensspanne",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Entwicklung nach Baltes als lebenslangen Prozess erklären\n- Lebensabschnitt, Lebensübergang und Entwicklungsaufgabe definieren\n- die drei Quellen und die sieben Jugend-Aufgaben nennen\n- die sechs Leitlinien der Lebensspanne kennen und anwenden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_9"
  ]
 }

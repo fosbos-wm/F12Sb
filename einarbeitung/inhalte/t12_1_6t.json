@@ -1,134 +1,281 @@
 {
- "titel": "Bindungstypen",
+ "titel": "Bindungstypen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst den **Bindungsbegriff**, die **vier Phasen** und die **Bindungstypen** nach Ainsworth kennen. Plane etwa 25 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Einstieg: Wie reagiert ein Kind beim Wiedersehen?",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Wie Mary Ainsworth Bindungsqualität misst\n- Die vier **Bindungstypen** und ihr Verhalten bei Trennung und Wiedersehen\n- Welches **Mutterverhalten** zu welchem Typ gehört"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "In der Krippe beginnen vier Kinder die Eingewöhnung. Anna winkt kurz und spielt weiter, Benjamin weint, lässt sich trösten und begrüßt seine Mutter freudig, Christine klammert und wehrt sich zugleich, Daniel verhält sich widersprüchlich."
+     "text": "Zwei Kleinkinder werden kurz von ihrer Mutter getrennt. Als sie wiederkommt, läuft das eine Kind weinend auf sie zu, lässt sich trösten und spielt dann weiter. Das andere schaut kaum auf und spielt weiter, als wäre nichts passiert.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Bindung** ist die besondere, enge, relativ dauerhafte und stark emotionale Beziehung zwischen einem Kind und seiner Bindungsperson. Sie ist **sicherer Hafen** und **Sicherheitsbasis**."
-    },
-    {
-     "typ": "text",
-     "text": "Phasen: Vor-Bindung (0–2 Monate), beginnende Bindung (ca. 3–6), eigentliche Bindung (ab ca. 7), zielkorrigierte Partnerschaft (ab ca. 24 Monate)."
-    },
-    {
-     "typ": "text",
-     "text": "Typen: **B** sicher, **A** unsicher-vermeidend, **C** unsicher-ambivalent, **D** desorganisiert. Entscheidend ist das Verhalten bei der Wiedervereinigung."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Sichere Bindung ermöglicht freies Erkunden (Bindungs-Explorations-Balance)."
+     "typ": "frei",
+     "frage": "Welches Kind wirkt auf dich „sicherer“? Was könnte hinter dem Verhalten des zweiten Kindes stecken?",
+     "hinweis": "3–4 Sätze",
+     "muster": "Auf den ersten Blick wirkt das zweite Kind „cool“. Doch Untersuchungen zeigen, dass bei solchen Kindern innere Anspannung messbar ist: Es handelt sich um unsicher-vermeidende Bindung. Das erste Kind zeigt sichere Bindung."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Die Fremde Situation",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "Mary Ainsworth entwickelte Ende der 1960er-Jahre das Experiment der **„Fremden Situation“**. Ein Kleinkind (ca. 12 bis 18 Monate) wird in einem Spielraum kurz von der Mutter getrennt, trifft auf eine fremde Person und wird wieder mit der Mutter vereint. Entscheidend ist, **wie das Kind bei der Wiedervereinigung reagiert**."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe den Ablauf in die logische Reihenfolge.",
+     "hinweis": "Ablauf der Fremden Situation",
+     "absaetze": [
+      "Kind und Mutter sind im Spielraum.",
+      "Eine fremde Person kommt hinzu.",
+      "Die Mutter verlässt kurz den Raum (Trennung).",
+      "Die Mutter kommt zurück (Wiedervereinigung).",
+      "Man beobachtet, wie das Kind reagiert."
+     ]
+    },
+    {
      "typ": "mc",
-     "frage": "Wer ist Bindungsperson?",
+     "frage": "Was ist bei der Fremden Situation entscheidend?",
      "optionen": [
-      "jede Person, die das Kind ablenkt",
-      "eine Person, die trösten und beruhigen kann und mit der das Kind eine enge Beziehung hat",
-      "nur die leibliche Mutter"
+      "Die Reaktion des Kindes bei der Wiedervereinigung mit der Mutter",
+      "Wie lange das Kind weint, wenn die Mutter geht",
+      "Ob das Kind mit der fremden Person spielt"
      ],
-     "richtig": 1,
-     "erklaerung": "Bindung entsteht durch Vertrautheit, nicht durch Herkunft."
+     "richtig": 0,
+     "erklaerung": "Entscheidend ist die Reaktion bei der Wiedervereinigung."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Die vier Bindungstypen",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "Das Kind zeigt Kummer bei der Trennung, begrüßt die Mutter freudig, lässt sich schnell trösten und spielt dann weiter. Typisches Mutterverhalten: feinfühlig, verlässlich, prompt.",
+     "label": "Definition: Bindungstyp B: sicher gebunden"
+    },
+    {
+     "typ": "merke",
+     "text": "Das Kind zeigt kaum Kummer, ignoriert oder meidet die Mutter beim Wiedersehen und wirkt „cool“ (innere Anspannung ist dennoch messbar). Typisches Mutterverhalten: eher zurückweisend, wenig Körperkontakt, Signale werden übersehen.",
+     "label": "Definition: Bindungstyp A: unsicher-vermeidend"
+    },
+    {
+     "typ": "merke",
+     "text": "Das Kind zeigt starken Kummer, sucht Nähe, wehrt die Mutter beim Wiedersehen aber auch ab (Klammern und Wegstoßen) und lässt sich schwer beruhigen. Typisches Mutterverhalten: unberechenbar, mal feinfühlig, mal abweisend.",
+     "label": "Definition: Bindungstyp C: unsicher-ambivalent"
+    },
+    {
+     "typ": "merke",
+     "text": "Das Kind zeigt widersprüchliches, nicht einordenbares Verhalten (Erstarren, Angst vor der Bindungsperson). Typisches Mutterverhalten: oft belastete Eltern (z. B. Traumata, psychische Erkrankung), beängstigendes Verhalten.",
+     "label": "Definition: Bindungstyp D: desorganisiert"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Typ zu.",
+     "titel": "Ordne dem Mutterverhalten den Bindungstyp zu.",
      "paare": [
       [
-       "B – sicher",
-       "Kummer bei Trennung, freudige Begrüßung, schnell getröstet"
+       "feinfühlig, verlässlich, prompt",
+       "B: sicher gebunden"
       ],
       [
-       "A – unsicher-vermeidend",
-       "kaum Kummer, ignoriert die Mutter beim Wiedersehen"
+       "eher zurückweisend, wenig Körperkontakt, übersieht Signale",
+       "A: unsicher-vermeidend"
       ],
       [
-       "C – unsicher-ambivalent",
-       "klammert und stößt zugleich weg"
+       "unberechenbar: mal feinfühlig, mal abweisend",
+       "C: unsicher-ambivalent"
       ],
       [
-       "D – desorganisiert",
-       "widersprüchlich, erstarrt, Angst vor der Bindungsperson"
+       "belastet, teils beängstigendes Verhalten",
+       "D: desorganisiert"
       ]
      ]
     },
     {
+     "typ": "merke",
+     "text": "Bindungstypen sind Tendenzen, keine Schicksale: Sie beschreiben die Beziehung zu einer Person und können sich durch neue Erfahrungen (z. B. feinfühlige Erzieherin) verändern.",
+     "label": "Für die Praxis"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Anwenden: Typen im Fall erkennen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Lukas (14 Monate) weint, als seine Mutter geht, lässt sich beim Wiedersehen aber sofort trösten und spielt weiter. Ben (15 Monate) bleibt beim Weggehen scheinbar unberührt und wendet sich beim Wiedersehen ab. Carla (13 Monate) weint heftig, klammert sich an die Mutter und stößt sie im nächsten Moment weg.",
+     "label": "Fall"
+    },
+    {
      "typ": "zuordnung",
-     "titel": "Ordne die Phase zu.",
+     "titel": "Ordne den Kindern den Bindungstyp zu.",
      "paare": [
       [
-       "Vor-Bindung",
-       "0–2 Monate, Signale an alle Menschen"
+       "Lukas",
+       "B: sicher gebunden"
       ],
       [
-       "beginnende Bindung",
-       "3–6 Monate, vertraute Personen werden unterschieden"
+       "Ben",
+       "A: unsicher-vermeidend"
       ],
       [
-       "eigentliche Bindung",
-       "ab ca. 7 Monaten, aktive Nähe, Trennungsangst"
-      ],
-      [
-       "zielkorrigierte Partnerschaft",
-       "ab ca. 24 Monaten, Verhandeln mit Sprache"
+       "Carla",
+       "C: unsicher-ambivalent"
       ]
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Christine klammert und wehrt die Mutter zugleich ab. Welche Aussagen passen?",
+     "stamm": "Welche Aussagen zu den Bindungstypen sind richtig?",
      "aussagen": [
       {
-       "text": "Typ C (unsicher-ambivalent).",
+       "text": "Bens „coole“ Haltung bedeutet nicht, dass er keinen Stress erlebt.",
        "richtig": true,
-       "erklaerung": "Klammern und Wegstoßen."
+       "erklaerung": "Beim unsicher-vermeidenden Typ ist innere Anspannung messbar."
       },
       {
-       "text": "Typ B (sicher).",
-       "richtig": false,
-       "erklaerung": "Sicher gebundene Kinder beruhigen sich schnell."
-      },
-      {
-       "text": "Die Mutter verhält sich oft unberechenbar.",
+       "text": "Carlas Mutter war vermutlich unberechenbar: mal feinfühlig, mal abweisend.",
        "richtig": true,
-       "erklaerung": "Mal feinfühlig, mal ablehnend."
+       "erklaerung": "Das ist das typische Mutterverhalten beim Typ C."
       },
       {
-       "text": "Der Typ ist unveränderlich.",
+       "text": "Der Bindungstyp eines Kindes bleibt sein Leben lang unverändert.",
        "richtig": false,
-       "erklaerung": "Neue Erfahrungen können ihn verändern."
+       "erklaerung": "Typen sind Tendenzen, keine Schicksale."
+      },
+      {
+       "text": "Ein Bindungstyp beschreibt die Beziehung zu einer bestimmten Person.",
+       "richtig": true,
+       "erklaerung": "Deshalb können neue Beziehungen (feinfühlige Erzieherin) etwas verändern."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Erkläre in 3–4 Sätzen die Bindungs-Explorations-Balance.",
-     "hinweis": "3–4 Sätze",
-     "muster": "Bei Sicherheit zeigt das Kind Explorationsverhalten und erkundet die Umwelt; bei Angst oder Belastung überwiegt das Bindungsverhalten und es sucht Nähe. Eine sichere Bindung ermöglicht freies Erkunden, eine unsichere hemmt es.",
+     "frage": "Beurteile die Aussage einer Mutter: „Mein Sohn weint nie, wenn ich gehe, er ist ganz selbstständig.“ Welchen Hinweis aus der Bindungsforschung würdest du geben?",
+     "hinweis": "4–6 Sätze",
+     "muster": "Wenn ein Kind beim Trennen und Wiedersehen kaum Kummer zeigt und die Mutter meidet, kann das auf eine unsicher-vermeidende Bindung (A) hindeuten: Es wirkt „cool“, die innere Anspannung ist aber messbar. Die Beobachtung allein reicht nicht für ein Urteil. Hinweis: Feinfühligkeit im Alltag stärkt die Bindung, Bindungstypen sind Tendenzen und können sich durch neue Erfahrungen verändern.",
      "kriterien": [
-      "Bindungs- und Explorationsverhalten",
-      "Situationen",
-      "Wirkung"
+      "Typ A erkannt",
+      "Anspannung erklärt",
+      "Hinweis zur Feinfühligkeit"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Bindungstypen**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die vier Bindungstypen nach Ainsworth.\n- Erklären Sie das Verhalten des Kindes in der Fremden Situation.\n- Ordnen Sie das Kind im Fall einem Bindungstyp zu und begründen Sie."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Im Fall zeigt das Kind eine unsicher-vermeidende Bindung (Typ A)."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Bei der Wiedervereinigung ignoriert oder meidet das Kind die Mutter und zeigt kaum Kummer, obwohl innere Anspannung messbar ist. Typisches Mutterverhalten: eher zurückweisend, wenig Körperkontakt, Signale werden übersehen."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 3) wendet sich Ben beim Wiedersehen von der Mutter ab. Die Mutter reagiert selten auf seine Signale. Das passt zu Typ A. Eine feinfühlige Erzieherin kann ihm neue, sichere Erfahrungen ermöglichen."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Begründe die Zuordnung immer mit dem Verhalten bei Trennung und Wiedersehen und mit einer Zeilenangabe. Weise auf die Veränderbarkeit hin: Typen sind Tendenzen, keine Schicksale.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Zoe (14 Monate) weint stark, wenn die Mutter geht, klammert sich beim Wiedersehen an sie und wehrt sie zugleich ab. Ordne den Bindungstyp zu und erkläre, welches Mutterverhalten dazu passt.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Zoe zeigt Typ C, unsicher-ambivalent: starker Kummer, Nähe suchen und zugleich Abwehr (Klammern und Wegstoßen), schwer zu beruhigen. Typisches Mutterverhalten: unberechenbar, mal feinfühlig, mal abweisend. Das Kind weiß nicht, was es erwarten kann. Der Typ ist eine Tendenz und kann durch feinfühlige neue Bezugspersonen verändert werden.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- die Fremde Situation beschreiben\n- die Bindungstypen A, B, C und D unterscheiden\n- Mutterverhalten und Bindungstyp zuordnen\n- begründen, warum Bindungstypen keine Schicksale sind"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_6t"
  ]
 }

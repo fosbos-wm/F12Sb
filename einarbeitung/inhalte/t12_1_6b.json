@@ -1,121 +1,298 @@
 {
- "titel": "Feinfühligkeit und gelungene Bindung",
+ "titel": "Feinfühligkeit und gelungene Bindung: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst die **fünf Bestandteile der Feinfühligkeit** kennen und wendest sie an. Plane etwa 20 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Einstieg: Ein Baby schreit",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **Feinfühligkeit** ist und aus welchen **fünf Bausteinen** sie besteht\n- Warum Feinfühligkeit **kein Verwöhnen** ist\n- Wie Erziehende **gelungene Bindung** fördern"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Sven schaut Fußball, als sein Baby Mila im Nebenzimmer unruhig wird. Er gibt ihr das Fläschchen. Mila trinkt wenig und weint weiter: Sie wollte Nähe."
+     "text": "Ein Baby schreit. Hunger? Müde? Windel? Einsamkeit? Eine Mutter beugt sich über das Bettchen, lauscht und weiß meist nach wenigen Sekunden, was es braucht.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Feinfühligkeit** bedeutet, die Signale des Kindes wahrzunehmen, richtig zu interpretieren und angemessen und sofort darauf zu reagieren."
-    },
-    {
-     "typ": "text",
-     "text": "Bestandteile: Signale wahrnehmen · richtig interpretieren · Bedürfnis erkennen · angemessen reagieren · prompt reagieren."
-    },
-    {
-     "typ": "text",
-     "text": "Feinfühligkeit ist kein Verwöhnen: Säuglinge brauchen **Ko-Regulation**, aus der sich Selbstregulation entwickelt."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Feinfühligkeit ist der wichtigste Einflussfaktor für sichere Bindung."
+     "typ": "frei",
+     "frage": "Was muss die Mutter alles können, um zu wissen, was das Baby braucht? Sammle Stichpunkte.",
+     "hinweis": "Stichpunkte",
+     "muster": "Sie muss das Signal bemerken, richtig deuten, das Bedürfnis erkennen, angemessen und schnell reagieren. Mary Ainsworth nannte diese Fähigkeit Feinfühligkeit."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Begriffe klären: Die fünf Bausteine",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Warum soll die Reaktion prompt sein?",
-     "optionen": [
-      "Damit das Kind schneller einschläft",
-      "Damit das Kind Signal und Reaktion verknüpfen kann",
-      "Damit Eltern Zeit sparen"
-     ],
-     "richtig": 1,
-     "erklaerung": "So erlebt das Kind Wirksamkeit."
+     "typ": "merke",
+     "text": "Feinfühligkeit im Umgang mit dem Kind bedeutet, seine Signale wahrzunehmen, richtig zu interpretieren und angemessen und sofort darauf zu reagieren.",
+     "label": "Definition: Feinfühligkeit"
+    },
+    {
+     "typ": "text",
+     "text": "Mary Ainsworth sah in der Feinfühligkeit den wichtigsten Schlüssel zur sicheren Bindung. Sie besteht aus fünf Bausteinen, die aufeinander aufbauen."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne zu.",
+     "titel": "Ordne jedem Baustein das Beispiel zu.",
      "paare": [
       [
-       "Signale wahrnehmen",
-       "Das leise Quengeln überhaupt bemerken"
+       "1 Signale wahrnehmen",
+       "Der Vater hört das leise Quengeln im Nebenraum, obwohl er Radio hört."
       ],
       [
-       "richtig interpretieren",
-       "Nicht nach eigenen Wünschen deuten"
+       "2 Richtig interpretieren",
+       "Er deutet das Quengeln nicht als „Das Kind will mich ärgern“, sondern als Zeichen von Müdigkeit."
       ],
       [
-       "Bedürfnis erkennen",
-       "Sich in das Kind hineinversetzen"
+       "3 Bedürfnis erkennen",
+       "Es ist nicht Hunger, sondern das Bedürfnis nach Nähe nach einem lauten Tag."
       ],
       [
-       "prompt reagieren",
-       "Innerhalb einer für das Kind erträglichen Zeit"
+       "4 Angemessen reagieren",
+       "Er nimmt das Kind auf den Arm, statt ihm das Fläschchen zu geben."
+      ],
+      [
+       "5 Prompt reagieren",
+       "Er geht sofort hin, so erlebt das Kind: „Ich kann etwas bewirken.“"
       ]
      ]
     },
     {
+     "typ": "text",
+     "text": "Wenn Signale ignoriert, falsch gedeutet oder zu spät beantwortet werden, erlebt das Kind: „Meine Stimme zählt nicht.“ Wird eine Bezugsperson dagegen verlässlich als erreichbar erlebt, entsteht **emotionale Verfügbarkeit**, die Grundlage für Vertrauen und Selbstsicherheit."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Theorie: Feinfühligkeit ist kein Verwöhnen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Frau Roth hat gerade Stress und will das Kind schnell ins Bett bringen. Als die kleine Maja unruhig wird und mehr Aufmerksamkeit will, deutet sie das als „Müdigkeit“ und legt sie ins Bettchen. Sie hat das Signal bemerkt, aber durch ihre eigene Stimmung verzerrt interpretiert. Majas eigentliches Bedürfnis nach Nähe bleibt unbeantwortet.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "mc",
+     "frage": "An welchem Baustein scheitert Frau Roth?",
+     "optionen": [
+      "Richtig interpretieren: Die eigene Stimmung verzerrt die Deutung.",
+      "Signale wahrnehmen: Sie hört Maja nicht.",
+      "Prompt reagieren: Sie geht erst nach einer Stunde hin."
+     ],
+     "richtig": 0,
+     "erklaerung": "Sie bemerkt das Signal, deutet es aber verzerrt nach ihrer eigenen Stimmung."
+    },
+    {
+     "typ": "text",
+     "text": "Viele Eltern fürchten, ihr Kind zu verwöhnen, wenn sie immer sofort reagieren. Die Bindungsforschung widerspricht: Ein Säugling hat noch kein bewusstes „Ich“ und kann seine Bedürfnisse nicht selbst steuern. Er ist auf **Ko-Regulation** angewiesen: Die Bezugsperson beruhigt und reguliert ihn von außen. Die Fähigkeit zur Selbstregulation wird durch viele solcher Erfahrungen gelernt. Bleibt die Ko-Regulation aus, kann sich das negativ auf die Entwicklung auswirken."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Feinfühligkeit oder Verwöhnen/Überbehüten?",
+     "kategorien": [
+      {
+       "name": "Feinfühligkeit",
+       "items": [
+        "Das Kind in zunehmender Selbstständigkeit und Kommunikation fördern",
+        "Sich an den Signalen des Kindes orientieren",
+        "Folge: Urvertrauen, Selbstwertgefühl, Neugier"
+       ]
+      },
+      {
+       "name": "Verwöhnen / Überbehüten",
+       "items": [
+        "Dem Kind alles abnehmen, auch was es selbst kann",
+        "Sich an den Ängsten oder Wünschen des Erwachsenen orientieren",
+        "Folge: Unselbstständigkeit, geringe Frustrationstoleranz"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Gelungene Bindung fördern: Was Erziehende tun",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "- **Bindung herstellen:** durch Nähe, Zärtlichkeit, Fürsorge, Schutz, Körperkontakt und Ansprache.\n- **Nähe und Entdeckungslust akzeptieren:** Nähe geben, wenn das Kind sie braucht, nicht, wenn der Erwachsene sie will; Freiräume lassen und nicht bevormunden, aber da sein, wenn das Kind Schutz sucht.\n- **Verfügbar sein:** Das Kind soll nicht das Gefühl haben, allein gelassen oder abgewiesen zu werden.\n- **Feste Bezugsperson:** Nur so kann das Kleinkind seine Neugier ausleben und Selbstsicherheit aufbauen."
+    },
+    {
      "typ": "lueckentext",
-     "titel": "Ergänze.",
-     "text": "Ein Säugling kann seine Bedürfnisse nicht allein steuern. Er braucht {{Ko-Regulation}} durch die Bezugsperson; so lernt er später {{Selbstregulation}}.",
+     "titel": "Ergänze den Text.",
+     "text": "Feinfühligkeit bedeutet, die {{Signale}} des Kindes wahrzunehmen, richtig zu {{interpretieren}} und angemessen und {{sofort}} darauf zu reagieren. Ein Säugling ist auf {{Ko-Regulation}} angewiesen. Nähe gibt man dem Kind, wenn es sie {{braucht}}, nicht, wenn der Erwachsene sie will.",
      "woerter": [
+      "Signale",
+      "interpretieren",
+      "sofort",
       "Ko-Regulation",
-      "Selbstregulation",
-      "Verwöhnung"
+      "braucht",
+      "Strafen",
+      "verwöhnen"
      ]
     },
     {
+     "typ": "merke",
+     "text": "Feinfühligkeit = Signale wahrnehmen, richtig deuten, Bedürfnis erkennen, angemessen und prompt reagieren. Sie ist der wichtigste Einflussfaktor für sichere Bindung und hat nichts mit Verwöhnen zu tun.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Anwenden: Feinfühligkeit im Fall",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Die Erzieherin Frau Kern sieht, dass der zweijährige Ali beim Abholen der anderen Kinder stumm in der Ecke sitzt. Sie geht sofort zu ihm, setzt sich neben ihn und fragt leise: „Du vermisst deine Mama, oder?“ Dann nimmt sie ihn auf den Schoß, bis er sich beruhigt.",
+     "label": "Fall"
+    },
+    {
      "typ": "kprim",
-     "stamm": "Frau Kaya lässt ihr 3 Monate altes Baby nachts schreien, „damit es nicht verwöhnt wird“. Was stimmt?",
+     "stamm": "Welche Bausteine der Feinfühligkeit zeigt Frau Kern?",
      "aussagen": [
       {
-       "text": "Das widerspricht der Feinfühligkeit.",
+       "text": "Sie nimmt das leise Signal wahr.",
        "richtig": true,
-       "erklaerung": "Signale werden nicht prompt beantwortet."
+       "erklaerung": "Sie bemerkt, dass Ali stumm in der Ecke sitzt."
       },
       {
-       "text": "Ein Baby kann man durch prompte Reaktion verwöhnen.",
+       "text": "Sie deutet es richtig: Ali vermisst seine Mutter.",
+       "richtig": true,
+       "erklaerung": "Sie versetzt sich in das Kind hinein."
+      },
+      {
+       "text": "Sie reagiert angemessen und prompt.",
+       "richtig": true,
+       "erklaerung": "Sie geht sofort hin und gibt Nähe."
+      },
+      {
+       "text": "Sie verwöhnt Ali, weil sie ihm Nähe gibt.",
        "richtig": false,
-       "erklaerung": "Das ist nicht der Fall."
-      },
-      {
-       "text": "Das Baby kann erleben, dass seine Signale nicht zählen.",
-       "richtig": true,
-       "erklaerung": "Das gefährdet Urvertrauen."
-      },
-      {
-       "text": "Feinfühligkeit fördert die Selbstständigkeit.",
-       "richtig": true,
-       "erklaerung": "Sichere Basis ermöglicht Erkunden."
+       "erklaerung": "Sie orientiert sich an Alis Signalen. Verwöhnen hieße, ihm alles abzunehmen."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Gib Frau Kaya drei Hinweise, wie sie nachts feinfühlig reagieren kann.",
-     "hinweis": "3–4 Sätze",
-     "muster": "Auf Weinen schnell reagieren und trösten; Nähe anbieten (Hautkontakt, Stimme); beruhigende, feste Rituale. Begründung: So lernt das Kind, dass es sich auf die Bezugsperson verlassen kann.",
+     "frage": "Erkläre, weshalb prompte Reaktionen ein Kind nicht verwöhnen. Nenne den Fachbegriff aus dem Text.",
+     "hinweis": "4–5 Sätze",
+     "muster": "Ein Säugling oder Kleinkind kann seine Bedürfnisse nicht selbst steuern. Er ist auf Ko-Regulation angewiesen: Die Bezugsperson beruhigt ihn von außen. Aus vielen solchen Erfahrungen lernt das Kind später die Selbstregulation. Prompte, am Kind orientierte Reaktionen fördern Urvertrauen und Selbstwertgefühl. Verwöhnen dagegen heißt, dem Kind alles abzunehmen, auch was es selbst kann.",
      "kriterien": [
-      "drei Hinweise",
-      "Begründung"
+      "Ko-Regulation genannt",
+      "Unterschied zum Verwöhnen"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Feinfühligkeit**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die Bausteine der Feinfühligkeit.\n- Erklären Sie, warum Feinfühligkeit zu sicherer Bindung führt.\n- Verdeutlichen Sie am Fall, wie die Fachkraft feinfühlig handelt."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Feinfühligkeit besteht aus fünf Bausteinen: Signale wahrnehmen, richtig interpretieren, Bedürfnis erkennen, angemessen und prompt reagieren."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Wird eine Bezugsperson verlässlich als erreichbar erlebt, entsteht emotionale Verfügbarkeit, die Grundlage für Vertrauen und Selbstsicherheit. Das Kind erlebt: „Ich kann etwas bewirken.“ Feinfühligkeit ist nach Ainsworth der wichtigste Schlüssel zur sicheren Bindung."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Frau Kern (Z. 2) bemerkt Alis leises Signal, deutet es richtig und reagiert sofort. Damit zeigt sie Feinfühligkeit und stärkt die Bindung. Sie verwöhnt nicht, weil sie sich an Alis Signalen orientiert."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Nenne immer alle Bausteine, die im Fall erkennbar sind, mit Zeilenangaben. Grenze Feinfühligkeit ausdrücklich vom Verwöhnen ab (Ko-Regulation).",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Mutter lässt ihr Baby nachts bewusst weinen, „damit es sich nicht an Hilfe gewöhnt“. Beurteile das mit der Bindungsforschung.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Ein Säugling hat noch kein bewusstes Ich und kann sich nicht selbst regulieren, er braucht Ko-Regulation. Werden Signale ignoriert oder zu spät beantwortet, erlebt das Kind: „Meine Stimme zählt nicht.“ Prompte Reaktion verwöhnt nicht, sondern fördert Urvertrauen und sichere Bindung. Das Weinenlassen kann sich negativ auf die Entwicklung auswirken.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Feinfühligkeit definieren und die fünf Bausteine nennen\n- Feinfühligkeit und Verwöhnen unterscheiden\n- Ko-Regulation erklären\n- Maßnahmen für gelungene Bindung nennen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_6b"
  ]
 }

@@ -1,135 +1,372 @@
 {
- "titel": "Freuds Persönlichkeitsmodell",
+ "titel": "Freuds Persönlichkeitsmodell: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst Freuds **Bewusstseinsschichten** und die **drei Instanzen** kennen und wendest sie an. Plane etwa 25 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Einstieg: Der Streit in mir",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was Freud unter dem **Unbewussten** versteht\n- Wie **Es, Ich und Über-Ich** die Persönlichkeit steuern\n- Was **Ich-Stärke** bedeutet und wie Erziehung sie beeinflusst"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Mia findet in der Pause eine volle Geldbörse. Ein Teil von ihr denkt: „Das Geld könnte ich gut brauchen.“ Ein anderer: „Das gehört mir nicht.“ Nach kurzem Überlegen bringt sie die Börse ins Sekretariat."
+     "text": "Du möchtest abnehmen. Beim Bäcker siehst du ein Stück Kuchen. Ein Teil von dir sagt: „Das will ich jetzt!“ Ein anderer: „Du wolltest doch abnehmen.“ Und dann überlegst du, ob du es dir heute leisten kannst.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "Freud unterscheidet **bewusst**, **vorbewusst** und **unbewusst**. Das Unbewusste beeinflusst Erleben und Verhalten maßgeblich (Fehlleistungen, Träume)."
-    },
-    {
-     "typ": "text",
-     "text": "Die Persönlichkeit besteht aus **Es** (Lustprinzip, „Ich will!“), **Ich** (Realitätsprinzip, vermittelt) und **Über-Ich** (Moralitätsprinzip, „Du sollst!“)."
-    },
-    {
-     "typ": "text",
-     "text": "Ein **starkes Ich** gleicht die Ansprüche von Es, Über-Ich und Realität aus. Bei einem schwachen Ich siegt eine der Instanzen oder die Realität."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Es = will · Über-Ich = soll · Ich = vermittelt. Ich-Stärke = gelungener Ausgleich."
+     "typ": "frei",
+     "frage": "Beschreibe: Welche „inneren Stimmen“ melden sich bei dir? Wie entscheidest du am Ende?",
+     "hinweis": "3–4 Sätze",
+     "muster": "Individuelle Antwort. Freud würde die Stimmen als Es („Ich will!“), Über-Ich („Du sollst!“) und Ich (überlegt, was geht) bezeichnen."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Begriffe klären: Unbewusstes und Triebe",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Welche Instanz arbeitet nach dem Realitätsprinzip?",
-     "optionen": [
-      "Es",
-      "Ich",
-      "Über-Ich"
-     ],
-     "richtig": 1,
-     "erklaerung": "Das Ich prüft die Realität und vermittelt."
+     "typ": "text",
+     "text": "Freud (1856–1939) ging davon aus, dass das Seelenleben Gesetzmäßigkeiten folgt: Jedes Erleben und Verhalten hat einen Grund, auch wenn dieser der Person selbst nicht bewusst ist. Dieses Prinzip nennt er **psychischen Determinismus**. Darum haben auch Versprecher, Vergessen und Träume für ihn eine Bedeutung."
     },
     {
-     "typ": "zuordnung",
-     "titel": "Ordne zu.",
-     "paare": [
-      [
-       "Es",
-       "angeboren, drängt auf sofortige Befriedigung"
-      ],
-      [
-       "Ich",
-       "prüft die Realität und sucht Kompromisse"
-      ],
-      [
-       "Über-Ich",
-       "verinnerlichte Normen, Gewissen"
-      ]
-     ]
+     "typ": "merke",
+     "text": "Als bewusst werden alle seelischen Vorgänge bezeichnet, die eine Person bemerkt und zu denen sie unmittelbaren Zugang hat.",
+     "label": "Definition: bewusst"
+    },
+    {
+     "typ": "merke",
+     "text": "Als vorbewusst werden alle bewusstseinsfähigen seelischen Vorgänge bezeichnet, um die ein Mensch nicht spontan weiß, die jedoch dem Bewusstsein wieder voll zugänglich gemacht werden können.",
+     "label": "Definition: vorbewusst"
+    },
+    {
+     "typ": "merke",
+     "text": "Als unbewusst werden alle seelischen Vorgänge bezeichnet, die nicht, bzw. nicht mehr in das Bewusstsein dringen, das Erleben und Verhalten eines Menschen aber maßgeblich beeinflussen.",
+     "label": "Definition: unbewusst"
     },
     {
      "typ": "sortieren",
-     "titel": "Sortiere die Aussagen den Instanzen zu.",
+     "titel": "Ordne die Beispiele der Bewusstseinsschicht zu.",
      "kategorien": [
       {
-       "name": "Es",
+       "name": "bewusst",
        "items": [
-        "„Ich will das jetzt!“",
-        "Suche nach Lust"
+        "Ich merke gerade, dass ich Hunger habe.",
+        "Ich bemerke mein Herzklopfen vor dem Referat."
        ]
       },
       {
-       "name": "Ich",
+       "name": "vorbewusst",
        "items": [
-        "„Ich warte, dann geht es ohne Ärger.“",
-        "plant und wägt ab"
+        "Der Name meiner früheren Lehrerin fällt mir nach kurzem Nachdenken ein.",
+        "Ich weiß gerade nicht mehr, was ich gestern gegessen habe, kann es aber abrufen."
        ]
       },
       {
-       "name": "Über-Ich",
+       "name": "unbewusst",
        "items": [
-        "„Das gehört sich nicht.“",
-        "Schuldgefühle"
+        "Ein verdrängter peinlicher Vorfall wirkt in Versprechern weiter.",
+        "Jonas vergisst zum dritten Mal den Zahnarzttermin aus unbewusster Angst."
        ]
       }
      ]
     },
     {
+     "typ": "text",
+     "text": "Zwei Grundtriebe treiben uns an: Der **Lebenstrieb (Eros)** zielt auf Selbsterhaltung, Überleben, Fortpflanzung und Lust. Seine psychische Energie heißt **Libido**. Der **Todestrieb (Thanatos)** zielt auf Auflösung und Zerstörung und zeigt sich als Destruktivität, Aggression und Lust am Zerstören."
+    },
+    {
+     "typ": "mc",
+     "frage": "Wie nennt man die psychische Energie des Lebenstriebs?",
+     "optionen": [
+      "Libido",
+      "Thanatos",
+      "Sublimierung"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Energie des Lebenstriebs (Eros) heißt Libido."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Theorie 1: Die drei Instanzen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Später entwickelte Freud ein zweites Modell: Die Persönlichkeit besteht aus drei „Instanzen“, die zusammenwirken und sich gegenseitig bremsen."
+    },
+    {
+     "typ": "merke",
+     "text": "Das Es ist die Instanz der Triebe, der Wünsche und der Bedürfnisse.",
+     "label": "Definition: Es"
+    },
+    {
+     "typ": "text",
+     "text": "Das Es ist **angeboren**, die älteste Instanz und im ersten Lebensjahr vorherrschend. Es folgt dem **Lustprinzip**: „Ich will!“ und drängt auf sofortige Befriedigung."
+    },
+    {
+     "typ": "merke",
+     "text": "Das Ich ist die Instanz, welche die bewusste Auseinandersetzung mit der Realität leistet.",
+     "label": "Definition: Ich"
+    },
+    {
+     "typ": "text",
+     "text": "Das Ich entwickelt sich aus dem Es, weil die Außenwelt nicht jeden Wunsch sofort erfüllt. Es folgt dem **Realitätsprinzip**: Es prüft die Realität, plant und trifft Entscheidungen."
+    },
+    {
+     "typ": "merke",
+     "text": "Das Über-Ich ist diejenige Instanz, welche die Wert- und Normvorstellungen umfasst, das Verhalten des Ichs im Sinne der geltenden Moral führt und eine weiter gehende Vervollkommnung zum Ziel hat.",
+     "label": "Definition: Über-Ich"
+    },
+    {
+     "typ": "text",
+     "text": "Das Über-Ich entsteht in der Erziehung: Gebote und Verbote der Eltern werden übernommen. Es folgt dem **Moralitätsprinzip**: „Du sollst!“ / „Du darfst nicht!“. Es ist Gewissen und Ich-Ideal."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder Instanz ihr Prinzip zu.",
+     "paare": [
+      [
+       "Es",
+       "Lustprinzip"
+      ],
+      [
+       "Ich",
+       "Realitätsprinzip"
+      ],
+      [
+       "Über-Ich",
+       "Moralitätsprinzip"
+      ]
+     ]
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die innere Stimme der Instanz zu.",
+     "paare": [
+      [
+       "„Ich will!“",
+       "Es"
+      ],
+      [
+       "„Ich überlege, was geht.“",
+       "Ich"
+      ],
+      [
+       "„Du sollst! Du darfst nicht!“",
+       "Über-Ich"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Theorie 2: Zusammenarbeit und Ich-Stärke",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "So arbeiten die Instanzen zusammen:"
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe den Ablauf in die richtige Reihenfolge.",
+     "hinweis": "Der Ablauf bei einem Wunsch",
+     "absaetze": [
+      "Das Es meldet einen Wunsch an.",
+      "Das Über-Ich bewertet ihn: erlaubt oder verboten? Bei Verstößen drohen Schuldgefühle und Gewissensbisse.",
+      "Das Ich prüft die Realität und vermittelt.",
+      "Zugelassene Wünsche werden verwirklicht, nicht zugelassene werden abgewehrt oder verdrängt."
+     ]
+    },
+    {
+     "typ": "situation",
+     "text": "Mia findet in der Pause eine volle Geldbörse. Es: „Das Geld könnte ich gut brauchen, nimm es!“ Über-Ich: „Fremdes Eigentum behält man nicht. Das wäre Diebstahl.“ Ich: prüft, dass jemand zugesehen haben könnte, eine Anzeige drohen würde und Mia sich schlecht fühlen würde. Das Ich entscheidet sich für einen Kompromiss: Mia gibt die Börse im Sekretariat ab und hofft auf einen Finderlohn.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "merke",
+     "text": "Unter Ich-Stärke versteht man, dass dem Ich die ausgleichende Funktion zwischen Es, Über-Ich und Realität gelingt.",
+     "label": "Definition: Ich-Stärke"
+    },
+    {
+     "typ": "text",
+     "text": "Ein **starkes Ich** vermittelt zwischen den Ansprüchen: Die Person nimmt ihre Wünsche wahr, nimmt aber auch Rücksicht auf andere, schließt Kompromisse und kann Wünsche zurückstellen, weil sie sich **selbstbestimmt** dazu entscheidet. Bei einem **schwachen Ich** gelingt der Ausgleich nicht, die Person verhält sich eher **fremdbestimmt**. Drei Formen: das Es siegt über das Ich (Triebwünsche im Übermaß befriedigt), das Über-Ich siegt (Wünsche weitgehend unterdrückt) oder die Realität siegt (das Ich wird von den Erwartungen der Umwelt beherrscht)."
+    },
+    {
+     "typ": "text",
+     "text": "**Erziehung und Ich-Stärke:** Kinder brauchen Erfolgserlebnisse, Zuwendung, einfühlsame Eltern (Perspektivenübernahme), Freiräume, Grenzen, dosierte Enttäuschungen und die Förderung von Ich-Funktionen wie Sprache, Denken, Gedächtnis und Mut. Autoritäre und überbehütende Erziehung fördert ein zu starkes Über-Ich. Laissez-faire, inkonsequente oder vernachlässigende Erziehung führt zu einem zu schwachen Über-Ich: Die Ansprüche des Es werden maßlos."
+    },
+    {
+     "typ": "merke",
+     "text": "Es = will (Lust) · Über-Ich = soll (Moral) · Ich = vermittelt (Realität). Wenn das Ich diesen Ausgleich schafft, spricht man von Ich-Stärke.",
+     "label": "Merke"
+    },
+    {
+     "typ": "mc",
+     "frage": "Ein Jugendlicher darf zu Hause fast nichts selbst entscheiden und hat starke Schuldgefühle bei jeder Kleinigkeit. Welche Erziehung und welche Folge passen?",
+     "optionen": [
+      "Autoritäre, überbehütende Erziehung; das Über-Ich ist zu stark",
+      "Laissez-faire-Erziehung; das Es siegt über das Ich",
+      "Vernachlässigung; das Über-Ich ist zu schwach"
+     ],
+     "richtig": 0,
+     "erklaerung": "Viele Gebote und viel Lenkung fördern ein zu starkes Über-Ich: Wünsche werden weitgehend unterdrückt."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Anwenden: Instanzen im Fall",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Lena (17) sitzt in der Klausur und sieht den Spickzettel ihrer Nachbarin. Sie spürt den starken Wunsch abzuschreiben. Gleichzeitig denkt sie: „Das ist Betrug, ich würde mich schämen.“ Sie überlegt, dass die Lehrerin es merken könnte, und lässt es bleiben.",
+     "label": "Fall"
+    },
+    {
      "typ": "kprim",
-     "stamm": "Ben (5) fragt vor jedem Spiel „Darf ich?“ und weint bei Fehlern. Seine Eltern sind sehr streng. Welche Aussagen passen?",
+     "stamm": "Welche Aussagen zu Lena treffen zu?",
      "aussagen": [
       {
-       "text": "Das Über-Ich ist sehr stark ausgeprägt.",
+       "text": "Der Wunsch abzuschreiben stammt aus dem Es.",
        "richtig": true,
-       "erklaerung": "Viele Gebote und Verbote werden verinnerlicht."
+       "erklaerung": "Das Es ist die Instanz der Wünsche und Bedürfnisse."
       },
       {
-       "text": "Das Es setzt sich im Übermaß durch.",
+       "text": "Der Gedanke „Das ist Betrug, ich würde mich schämen“ kommt aus dem Über-Ich.",
+       "richtig": true,
+       "erklaerung": "Moral, Gewissen und Schuldgefühle gehören zum Über-Ich."
+      },
+      {
+       "text": "Dass Lena die Folgen abwägt und sich entscheidet, ist die Leistung des Ichs.",
+       "richtig": true,
+       "erklaerung": "Das Ich prüft die Realität und vermittelt."
+      },
+      {
+       "text": "Lena hat ein schwaches Ich, weil sie ihren Wunsch zurückstellt.",
        "richtig": false,
-       "erklaerung": "Es werden eher Wünsche unterdrückt."
-      },
-      {
-       "text": "Eine Form von Ich-Schwäche liegt vor.",
-       "richtig": true,
-       "erklaerung": "Das Über-Ich siegt über das Ich."
-      },
-      {
-       "text": "Autoritäre Erziehung kann das begünstigen.",
-       "richtig": true,
-       "erklaerung": "Viel Lenkung stärkt das Über-Ich."
+       "erklaerung": "Wer Wünsche selbstbestimmt zurückstellt, zeigt Ich-Stärke."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Beschreibe die Geldbörsen-Situation mit den drei Instanzen.",
-     "hinweis": "4–5 Sätze",
-     "muster": "Das Es will das Geld; das Über-Ich verbietet Diebstahl und droht mit Schuldgefühlen; das Ich prüft die Realität (Folgen, Entdeckung) und entscheidet sich für den Kompromiss, die Börse abzugeben.",
+     "frage": "Erkläre das Verhalten von Lena mit dem Instanzenmodell. Nenne alle drei Instanzen und belege jede mit einer Stelle aus dem Fall.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Das Es meldet den Wunsch abzuschreiben (Lustprinzip, Lust auf Erfolg ohne Anstrengung). Das Über-Ich bewertet ihn als Betrug und droht mit Scham und Schuldgefühlen (Moralitätsprinzip). Das Ich prüft die Realität (die Lehrerin könnte es merken) und vermittelt: Es entscheidet sich selbstbestimmt gegen das Abschreiben. Weil dem Ich der Ausgleich gelingt, spricht man von Ich-Stärke.",
      "kriterien": [
       "alle drei Instanzen genannt",
-      "Prinzip erkennbar",
-      "Ergebnis des Ich"
+      "je eine Belegstelle",
+      "Ich-Stärke begründet"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Freuds Persönlichkeitsmodell**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die drei Instanzen nach Freud.\n- Erklären Sie die Aufgaben von Es, Ich und Über-Ich.\n- Verdeutlichen Sie am Fall, wie die Instanzen zusammenwirken und ob ein starkes oder schwaches Ich vorliegt."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Nach Freud besteht die Persönlichkeit aus Es, Ich und Über-Ich."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Das Es ist die Instanz der Triebe, der Wünsche und der Bedürfnisse (Lustprinzip). Das Über-Ich umfasst Wert- und Normvorstellungen (Moralitätsprinzip). Das Ich leistet die bewusste Auseinandersetzung mit der Realität und vermittelt (Realitätsprinzip)."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 4) möchte Tim sofort das Handy nutzen (Es). Er weiß, dass es verboten ist und hat ein schlechtes Gewissen (Über-Ich). Er wartet bis zur Pause (Ich). Damit zeigt er Ich-Stärke."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Verwende immer die Definitionen der Instanzen und belege jede Instanz mit einer Zeile aus dem Fall. Beurteile am Ende die Ich-Stärke (Ausgleich gelungen oder nicht).",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ben (5) will unbedingt das Spielzeug eines anderen Kindes haben. Die Erzieherin sagt: „Fremdes nimmt man nicht.“ Ben schreit zuerst, fragt dann aber, ob er es später ausleihen darf. Erkläre das mit dem Instanzenmodell.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das Es äußert den Wunsch nach dem Spielzeug und drängt auf sofortige Befriedigung (Lustprinzip, Schreien). Das Über-Ich beginnt sich zu entwickeln: Die Regel der Erzieherin („Fremdes nimmt man nicht“) wird übernommen (Moralitätsprinzip). Das Ich prüft die Realität und sucht einen Kompromiss: Er fragt, ob er es später ausleihen darf. Damit gelingt der Ausgleich, ein Zeichen wachsender Ich-Stärke.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- die drei Bewusstseinsschichten und die zwei Triebe unterscheiden\n- Es, Ich und Über-Ich mit Prinzip und Aufgabe beschreiben\n- Ich-Stärke definieren und die drei Formen des schwachen Ichs erkennen\n- Fälle mit dem Instanzenmodell erklären"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_2"
  ]
 }

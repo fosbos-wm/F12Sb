@@ -1,134 +1,315 @@
 {
- "titel": "Bindung: Begriff, Phasen und Bindungstypen",
+ "titel": "Bindung: Begriff, Phasen und Bindungstypen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst den **Bindungsbegriff**, die **vier Phasen** und die **Bindungstypen** nach Ainsworth kennen. Plane etwa 25 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Einstieg: Nähe suchen, Welt entdecken",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **Bindung** ist und wer **Bindungsperson** sein kann\n- Wie **sicherer Hafen** und **Sicherheitsbasis** zusammenwirken\n- Die **vier Phasen** der Bindungsentwicklung und die **vier Bindungstypen** im Überblick"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "In der Krippe beginnen vier Kinder die Eingewöhnung. Anna winkt kurz und spielt weiter, Benjamin weint, lässt sich trösten und begrüßt seine Mutter freudig, Christine klammert und wehrt sich zugleich, Daniel verhält sich widersprüchlich."
+     "text": "Ein Kleinkind krabbelt auf dem Spielplatz los, erkundet den Sandkasten und schaut alle paar Minuten zurück zur Mutter. Stolpert es oder erschrickt, eilt es zu ihr. Dann geht es wieder auf Entdeckungstour.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Bindung** ist die besondere, enge, relativ dauerhafte und stark emotionale Beziehung zwischen einem Kind und seiner Bindungsperson. Sie ist **sicherer Hafen** und **Sicherheitsbasis**."
-    },
-    {
-     "typ": "text",
-     "text": "Phasen: Vor-Bindung (0–2 Monate), beginnende Bindung (ca. 3–6), eigentliche Bindung (ab ca. 7), zielkorrigierte Partnerschaft (ab ca. 24 Monate)."
-    },
-    {
-     "typ": "text",
-     "text": "Typen: **B** sicher, **A** unsicher-vermeidend, **C** unsicher-ambivalent, **D** desorganisiert. Entscheidend ist das Verhalten bei der Wiedervereinigung."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Sichere Bindung ermöglicht freies Erkunden (Bindungs-Explorations-Balance)."
+     "typ": "frei",
+     "frage": "Was beobachtest du? Warum schaut das Kind immer wieder zur Mutter zurück?",
+     "hinweis": "2–4 Sätze",
+     "muster": "Das Kind sucht Sicherheit: Die Mutter ist sein sicherer Hafen (Schutz, Trost) und seine Sicherheitsbasis, von der aus es die Welt erkundet. Das ist das Wechselspiel aus Nähe suchen und Welt erkunden, das im Zentrum der Bindungstheorie steht."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Begriffe klären: Bindung und Bindungsperson",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "Ein Säugling kommt „unfertig“ zur Welt und ist auf Schutz und Versorgung angewiesen. In den ersten Lebensjahren verknüpfen sich Nervenzellen, und die Gehirnentwicklung wird stark von der emotionalen Zuwendung geprägt. Die Bindungstheorie geht auf **John Bowlby** und **Mary Ainsworth** zurück; im deutschsprachigen Raum wurde sie durch **Karin und Klaus Grossmann** bekannt."
+    },
+    {
+     "typ": "merke",
+     "text": "Bindung im Sinne der Bindungstheorie ist die besondere, enge, relativ dauerhafte und stark emotionale Beziehung zwischen einem Kind und seiner Bindungsperson, die es betreut.",
+     "label": "Definition: Bindung"
+    },
+    {
+     "typ": "merke",
+     "text": "Eine Bindungsperson ist eine Person, die mit einer anderen Person in einer engeren positiven emotionalen Beziehung steht.",
+     "label": "Definition: Bindungsperson"
+    },
+    {
+     "typ": "text",
+     "text": "Nur die Bindungsperson kann ein Kind **trösten und beruhigen** und ihm Angst und Unsicherheit nehmen. Ein Spielpartner kann es ablenken, aber nicht wirklich beruhigen. Eine Bindung ist nicht von Natur aus da, sondern muss **aufgebaut** werden: „Nicht die biologische Herkunft bindet, sondern die Vertrautheit.“ (Largo) Deshalb kann jede Person Bindungsperson sein, die sich um die emotionalen und sozialen Bedürfnisse des Kindes kümmert (Eltern, Großeltern, Tagesmutter, Erzieherin). Das Kind bildet eine Hierarchie: Eine Person ist die **Hauptbindungsperson**."
+    },
+    {
      "typ": "mc",
-     "frage": "Wer ist Bindungsperson?",
+     "frage": "Wer kann Bindungsperson eines Kindes sein?",
      "optionen": [
-      "jede Person, die das Kind ablenkt",
-      "eine Person, die trösten und beruhigen kann und mit der das Kind eine enge Beziehung hat",
-      "nur die leibliche Mutter"
+      "Jede Person, die sich um die emotionalen und sozialen Bedürfnisse des Kindes kümmert",
+      "Nur die leibliche Mutter",
+      "Nur Personen, die mit dem Kind verwandt sind"
      ],
-     "richtig": 1,
-     "erklaerung": "Bindung entsteht durch Vertrautheit, nicht durch Herkunft."
+     "richtig": 0,
+     "erklaerung": "Nicht die biologische Herkunft bindet, sondern die Vertrautheit."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Theorie 1: Sicherer Hafen und Sicherheitsbasis",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die Bindungsperson ist für das Kind zugleich **sicherer Hafen** (Schutz, Trost und Geborgenheit bei Angst) und **Sicherheitsbasis** (von hier aus entdeckt es die Welt). Zwischen **Bindungsverhalten** und **Explorationsverhalten** besteht eine Balance."
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne den Typ zu.",
+     "titel": "Ordne zu: Was überwiegt in welcher Situation?",
      "paare": [
       [
-       "B – sicher",
-       "Kummer bei Trennung, freudige Begrüßung, schnell getröstet"
+       "Wohlbefinden, Sicherheit",
+       "Explorationsverhalten (Beispiel: Das Kind baut im Sandkasten eine Burg.)"
       ],
       [
-       "A – unsicher-vermeidend",
-       "kaum Kummer, ignoriert die Mutter beim Wiedersehen"
-      ],
-      [
-       "C – unsicher-ambivalent",
-       "klammert und stößt zugleich weg"
-      ],
-      [
-       "D – desorganisiert",
-       "widersprüchlich, erstarrt, Angst vor der Bindungsperson"
+       "Angst, Belastung, Unsicherheit",
+       "Bindungsverhalten (Beispiel: Ein Hund bellt, das Kind läuft zur Mutter und klammert.)"
       ]
      ]
     },
     {
+     "typ": "merke",
+     "text": "Bindungs-Explorations-Balance: Eine sichere Bindung ermöglicht aktives Erkunden, eine unsichere Bindung hemmt es.",
+     "label": "Merke"
+    },
+    {
+     "typ": "mc",
+     "frage": "Ein Kind spielt entspannt im Garten, ein Gewitter kracht, es rennt weinend zur Erzieherin. Was zeigt das?",
+     "optionen": [
+      "Das Bindungsverhalten überwiegt, die Erzieherin ist sicherer Hafen.",
+      "Das Explorationsverhalten überwiegt, die Erzieherin ist Sicherheitsbasis.",
+      "Das Kind hat keine Bindung zur Erzieherin."
+     ],
+     "richtig": 0,
+     "erklaerung": "Bei Angst überwiegt das Bindungsverhalten. Die Bindungsperson bietet Schutz und Trost: sicherer Hafen."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Theorie 2: Die vier Phasen und die vier Bindungstypen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die Bindung entwickelt sich in vier Phasen. Die Altersangaben sind grobe Richtwerte."
+    },
+    {
      "typ": "zuordnung",
-     "titel": "Ordne die Phase zu.",
+     "titel": "Ordne jeder Phase das typische Verhalten zu.",
      "paare": [
       [
-       "Vor-Bindung",
-       "0–2 Monate, Signale an alle Menschen"
+       "1 Vor-Bindung (0 bis 2 Monate)",
+       "Das Baby richtet seine Signale an alle Menschen gleichermaßen."
       ],
       [
-       "beginnende Bindung",
-       "3–6 Monate, vertraute Personen werden unterschieden"
+       "2 Beginnende Bindung (ca. 3 bis 6 Monate)",
+       "Das Baby unterscheidet vertraute Personen und wendet seine Signale bevorzugt ihnen zu."
       ],
       [
-       "eigentliche Bindung",
-       "ab ca. 7 Monaten, aktive Nähe, Trennungsangst"
+       "3 Eigentliche Bindung (ab ca. 7 Monaten)",
+       "Das Kind sucht aktiv Nähe, vermisst die Bindungsperson und zeigt Trennungsangst."
       ],
       [
-       "zielkorrigierte Partnerschaft",
-       "ab ca. 24 Monaten, Verhandeln mit Sprache"
+       "4 Zielkorrigierte Partnerschaft (ab ca. 24 Monaten)",
+       "Mit der Sprache kann das Kind verhandeln und die Sicht der Bindungsperson besser nachvollziehen."
       ]
      ]
+    },
+    {
+     "typ": "text",
+     "text": "Mary Ainsworth entwickelte Ende der 1960er-Jahre das Experiment der **„Fremden Situation“**: Ein Kleinkind (ca. 12 bis 18 Monate) wird in einem Spielraum kurz von der Mutter getrennt, trifft auf eine fremde Person und wird wieder mit der Mutter vereint. Entscheidend ist, wie das Kind bei der **Wiedervereinigung** reagiert. So entstehen vier Bindungstypen:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jedem Bindungstyp das Verhalten zu.",
+     "paare": [
+      [
+       "B: sicher gebunden",
+       "zeigt Kummer bei der Trennung, begrüßt die Mutter freudig, lässt sich schnell trösten und spielt weiter"
+      ],
+      [
+       "A: unsicher-vermeidend",
+       "zeigt kaum Kummer, ignoriert oder meidet die Mutter beim Wiedersehen"
+      ],
+      [
+       "C: unsicher-ambivalent",
+       "starker Kummer, sucht Nähe, wehrt die Mutter aber auch ab, lässt sich schwer beruhigen"
+      ],
+      [
+       "D: desorganisiert",
+       "widersprüchliches, nicht einordenbares Verhalten (Erstarren, Angst vor der Bindungsperson)"
+      ]
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Bindung = enge, dauerhafte, stark emotionale Beziehung. Die Bindungsperson ist sicherer Hafen und Sicherheitsbasis. Vier Phasen führen zur Bindung, vier Typen (A, B, C, D) beschreiben ihre Qualität. Bindungstypen sind Tendenzen, keine Schicksale: Sie können sich durch neue Erfahrungen verändern.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Anwenden: Bindung im Fall erkennen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Emre (9 Monate) schreit, sobald seine Mutter den Raum verlässt, und beruhigt sich nur bei ihr. Im Sandkasten (2 Jahre später) spielt er entspannt, schaut aber öfter zu ihr hinüber. Fällt er hin, läuft er zu ihr, lässt sich trösten und spielt weiter.",
+     "label": "Fall"
     },
     {
      "typ": "kprim",
-     "stamm": "Christine klammert und wehrt die Mutter zugleich ab. Welche Aussagen passen?",
+     "stamm": "Welche Aussagen zu Emre treffen zu?",
      "aussagen": [
       {
-       "text": "Typ C (unsicher-ambivalent).",
+       "text": "Mit 9 Monaten zeigt er Trennungsangst, das passt zur Phase der eigentlichen Bindung.",
        "richtig": true,
-       "erklaerung": "Klammern und Wegstoßen."
+       "erklaerung": "Ab ca. 7 Monaten sucht das Kind aktiv Nähe und zeigt Trennungsangst."
       },
       {
-       "text": "Typ B (sicher).",
-       "richtig": false,
-       "erklaerung": "Sicher gebundene Kinder beruhigen sich schnell."
-      },
-      {
-       "text": "Die Mutter verhält sich oft unberechenbar.",
+       "text": "Die Mutter ist sein sicherer Hafen und seine Sicherheitsbasis.",
        "richtig": true,
-       "erklaerung": "Mal feinfühlig, mal ablehnend."
+       "erklaerung": "Bei Unsicherheit sucht er Trost, von ihr aus erkundet er die Welt."
       },
       {
-       "text": "Der Typ ist unveränderlich.",
+       "text": "Dass er sich trösten lässt und weiterspielt, passt zu einer sicheren Bindung.",
+       "richtig": true,
+       "erklaerung": "Das entspricht dem Typ B."
+      },
+      {
+       "text": "Weil er nur bei der Mutter Trost findet, hat er keine Bindung entwickelt.",
        "richtig": false,
-       "erklaerung": "Neue Erfahrungen können ihn verändern."
+       "erklaerung": "Nur die Bindungsperson kann trösten, das zeigt gerade die Bindung."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Erkläre in 3–4 Sätzen die Bindungs-Explorations-Balance.",
-     "hinweis": "3–4 Sätze",
-     "muster": "Bei Sicherheit zeigt das Kind Explorationsverhalten und erkundet die Umwelt; bei Angst oder Belastung überwiegt das Bindungsverhalten und es sucht Nähe. Eine sichere Bindung ermöglicht freies Erkunden, eine unsichere hemmt es.",
+     "frage": "Erkläre am Fall Emre, was man unter Bindungs-Explorations-Balance versteht.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Im Sandkasten fühlt sich Emre sicher und zeigt Explorationsverhalten (er spielt). Fällt er hin, überwiegt das Bindungsverhalten: Er läuft zur Mutter, die als sicherer Hafen Trost gibt. Danach kehrt er zum Erkunden zurück, die Mutter ist Sicherheitsbasis. Eine sichere Bindung ermöglicht aktives Erkunden.",
      "kriterien": [
-      "Bindungs- und Explorationsverhalten",
-      "Situationen",
-      "Wirkung"
+      "beide Verhaltensweisen genannt",
+      "sicherer Hafen und Basis",
+      "am Fall belegt"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Bindung, Bindungsphasen und Bindungstypen**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die vier Phasen der Bindungsentwicklung.\n- Erklären Sie die Begriffe sicherer Hafen und Sicherheitsbasis.\n- Verdeutlichen Sie am Fall das Bindungs- und Explorationsverhalten."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Die Bindungsentwicklung verläuft in vier Phasen: Vor-Bindung, beginnende Bindung, eigentliche Bindung und zielkorrigierte Partnerschaft."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Die Bindungsperson ist für das Kind sicherer Hafen (Schutz, Trost bei Angst) und Sicherheitsbasis, von der aus es die Welt entdeckt. Bei Angst überwiegt das Bindungsverhalten, bei Sicherheit das Explorationsverhalten."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 4) läuft das Kind bei Angst zur Erzieherin (Bindungsverhalten), nach dem Trost spielt es weiter (Exploration). Die Erzieherin ist sein sicherer Hafen und seine Basis."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Definiere Bindung immer mit den Merkmalen eng, dauerhaft, stark emotional. Begründe Zuordnungen von Bindungsverhalten und Explorationsverhalten mit einer Zeile aus dem Fall.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Mia (2) bleibt bei der Eingewöhnung zunächst bei ihrer Mutter, dann erkundet sie den Gruppenraum und kehrt immer wieder zur Mutter zurück. Erkläre ihr Verhalten mit der Bindungstheorie.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Mia zeigt Bindungs- und Explorationsverhalten im Wechsel. Die Mutter ist ihre Sicherheitsbasis: Von ihr aus erkundet Mia den Gruppenraum (Exploration). Bei Unsicherheit kehrt sie zum sicheren Hafen zurück (Bindungsverhalten), holt sich Schutz und Sicherheit und erkundet dann weiter. Das zeigt die Bindungs-Explorations-Balance einer sicheren Bindung.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Bindung und Bindungsperson definieren\n- sicheren Hafen, Sicherheitsbasis und Balance erklären\n- die vier Phasen der Bindungsentwicklung beschreiben\n- die vier Bindungstypen im Überblick unterscheiden"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_6"
  ]
 }

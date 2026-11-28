@@ -1,112 +1,290 @@
 {
- "titel": "Kritische Würdigung der Psychoanalyse",
+ "titel": "Kritische Würdigung der Psychoanalyse: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst, **Stärken und Schwächen** der Theorie Freuds zu beurteilen. Plane etwa 20 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 30 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Einstieg: Zwischen Verehrung und Zweifel",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Welche **Stärken** die Psychoanalyse hat\n- Welche **Kritikpunkte** es gibt und wie man sie begründet\n- Wie du in der Prüfung ein **ausgewogenes Fazit** formulierst"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Eine Erzieherin sagt zu einer Mutter: „Das Trotzen Ihres Sohnes ist der Ödipuskonflikt, das ist normal.“ Die Mutter fragt: „Ist das bewiesen?“"
+     "text": "Kaum eine Theorie hat die Welt so gespalten wie die von Sigmund Freud: Die einen verehren sie, die anderen halten sie für unwissenschaftlich.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Stärken:** umfassende Erklärung vieler Verhaltensweisen, Entdeckung der Bedeutung des Unbewussten und der frühen Kindheit, praktischer Nutzen in Beratung und Pädagogik."
-    },
-    {
-     "typ": "text",
-     "text": "**Schwächen:** vage Begriffe, kaum wissenschaftlich überprüfbar, Verallgemeinerung aus klinischen Fällen, kulturelle Abhängigkeit."
-    },
-    {
-     "typ": "text",
-     "text": "Empirie: Zusammenhänge zwischen oralen/analen Merkmalen sind teilweise belegt; der Primärnarzissmus gilt als widerlegt."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Psychoanalyse = umfassend und wirkungsmächtig, aber schwer überprüfbar und kulturell geprägt."
+     "typ": "frei",
+     "frage": "Du kennst jetzt Es, Ich, Über-Ich, Phasen und Abwehrmechanismen. Was überzeugt dich an der Theorie, was kommt dir fragwürdig vor?",
+     "hinweis": "3–5 Sätze",
+     "muster": "Individuelle Antwort. Mögliche Stärken: umfassend, Bedeutung des Unbewussten und der frühen Kindheit. Mögliche Zweifel: schwer überprüfbar, Betonung der Sexualität, kulturelle Prägung."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Stärken der psychoanalytischen Theorie",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "Zu einer **kritischen Würdigung** gehören immer beide Seiten: Stärken und Schwächen. Zuerst die Stärken:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder Stärke die passende Erklärung zu.",
+     "paare": [
+      [
+       "umfassend",
+       "Sie erklärt eine Vielzahl von Verhaltensweisen und beachtet die gesamte Persönlichkeit."
+      ],
+      [
+       "Entdeckung des Unbewussten",
+       "Sie lenkt den Blick darauf, dass unbewusste Wünsche und Gefühle das Erleben und Verhalten beeinflussen."
+      ],
+      [
+       "Bedeutung der frühen Kindheit",
+       "Sie betont, wie wichtig frühe Erfahrungen und die Beziehung zu den Eltern für die spätere Persönlichkeit sind."
+      ],
+      [
+       "praktischer Nutzen",
+       "Ihre Erkenntnisse sind bedeutsam für Erziehungsberatung, Kinder- und Jugendpsychiatrie, Therapie und Pädagogik."
+      ],
+      [
+       "Anstoß für Forschung und Kultur",
+       "Sie hat unzählige empirische Untersuchungen angeregt und Kunst und Literatur beeinflusst."
+      ]
+     ]
+    },
+    {
      "typ": "mc",
-     "frage": "Warum ist die Theorie schwer überprüfbar?",
+     "frage": "Welche Aussage nennt eine Stärke der Psychoanalyse?",
      "optionen": [
-      "Sie ist zu einfach",
-      "Jedes Ergebnis lässt sich als Bestätigung deuten",
-      "Es gibt keine Kinder zum Untersuchen"
+      "Sie lenkt den Blick auf unbewusste Wünsche und Gefühle.",
+      "Alle Annahmen sind empirisch bewiesen.",
+      "Sie wurde an gesunden Menschen aller Kulturen gewonnen."
      ],
-     "richtig": 1,
-     "erklaerung": "Eine nicht widerlegbare Theorie ist schwer zu prüfen."
+     "richtig": 0,
+     "erklaerung": "Die Entdeckung des Unbewussten ist eine Stärke. Die beiden anderen Aussagen sind falsch."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Kritikpunkte der psychoanalytischen Theorie",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**a) Begriffe und Überprüfbarkeit.** Die Begriffe sind oft **vage** (Was genau sind „Es“ oder „Ich“?), und Freud hat Definitionen im Lauf der Zeit verändert. Die Hypothesen greifen so ineinander, dass sie sich **schwer prüfen** lassen. Wenn jedes Ergebnis passt, kann die Theorie nicht widerlegt werden und erklärt am Ende wenig."
+    },
+    {
+     "typ": "situation",
+     "text": "Nach Freud müsste ein Kind seinen Vater hassen. Zeigt es Zuneigung, gilt das als „verkehrter Hass“ (Reaktionsbildung). Egal, was das Kind tut, die Theorie behält recht. Eine Theorie, die nicht widerlegt werden kann, ist wissenschaftlich schwer zu prüfen.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "text",
+     "text": "**b) Allgemeingültigkeit.** Freud stützte sich vor allem auf die Analyse seelisch kranker (neurotischer) Patienten, wollte aber Aussagen für **alle** Menschen treffen (Verallgemeinerung). Anthropologische Studien zeigen, dass andere Kulturen mit anderen Erziehungsformen andere Verhaltensmuster hervorbringen; der „klassische“ Ödipuskonflikt ließ sich dort nicht überall nachweisen (**Kulturabhängigkeit**)."
+    },
+    {
+     "typ": "text",
+     "text": "**c) Empirische Befunde.** Teilweise bestätigt: Für orale und anale Persönlichkeitsmerkmale gibt es Belege, dass die beschriebenen Eigenschaften gemeinsam auftreten; der „anale Charakter“ gilt als klarer belegt als der „orale“. Dass Erziehungspraktiken diese Eigenschaften verursachen, ist aber kaum nachweisbar. Widerlegt: Die Vorstellung eines frühen „Primärnarzissmus“ wird von der Säuglingsforschung widerlegt: Neugeborene reagieren schon aufmerksam auf Reize der Umgebung."
     },
     {
      "typ": "sortieren",
-     "titel": "Stärke oder Kritik?",
+     "titel": "Sortiere die Aussagen: Stärke oder Kritik?",
      "kategorien": [
       {
        "name": "Stärke",
        "items": [
-        "betont frühe Kindheit",
-        "erklärt viele Verhaltensweisen",
-        "praktischer Nutzen in der Beratung"
+        "Sie hat die Bedeutung des Unbewussten entdeckt.",
+        "Sie hat Kunst und Literatur beeinflusst.",
+        "Sie betont frühe Kindheitserfahrungen."
        ]
       },
       {
        "name": "Kritik",
        "items": [
-        "vage Begriffe",
-        "Aussagen aus Patientenfällen verallgemeinert",
-        "kulturelle Unterschiede bleiben unberücksichtigt"
+        "Ihre Hypothesen sind kaum überprüfbar.",
+        "Sie stützt sich vor allem auf kranke Patienten.",
+        "Der Ödipuskonflikt ist kulturübergreifend nicht bestätigt."
        ]
       }
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen zur Empirie stimmen?",
+     "stamm": "Welche Aussagen zur Kritik an der Psychoanalyse sind richtig?",
      "aussagen": [
       {
-       "text": "Orale Merkmale treten teilweise gemeinsam auf (z. B. Rauchen, Nägelkauen).",
+       "text": "Wenn jedes Ergebnis zur Theorie passt, kann sie nicht widerlegt werden.",
        "richtig": true,
-       "erklaerung": "Das ist teilweise belegt."
+       "erklaerung": "Das ist der Kritikpunkt der fehlenden Überprüfbarkeit."
       },
       {
-       "text": "Der Primärnarzissmus ist bestätigt.",
-       "richtig": false,
-       "erklaerung": "Neugeborene reagieren aufmerksam auf Reize."
-      },
-      {
-       "text": "Die Entstehung durch Erziehung ist kaum belegt.",
+       "text": "Freud gewann seine Aussagen vor allem aus der Analyse neurotischer Patienten.",
        "richtig": true,
-       "erklaerung": "Methodische Schwierigkeiten."
+       "erklaerung": "Das ist der Kritikpunkt der Verallgemeinerung."
       },
       {
-       "text": "Freuds Phasenmodell ist insgesamt vollständig bestätigt.",
+       "text": "Der Primärnarzissmus wurde durch die Säuglingsforschung bestätigt.",
        "richtig": false,
-       "erklaerung": "Nur einzelne Zusammenhänge sind teilweise belegt."
+       "erklaerung": "Er wird widerlegt: Neugeborene reagieren aufmerksam auf Reize der Umgebung."
+      },
+      {
+       "text": "Der „anale Charakter“ gilt als klarer belegt als der „orale“.",
+       "richtig": true,
+       "erklaerung": "Das gehört zu den teilweise bestätigten Befunden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Fazit: Wie beurteilt man Freud heute?",
+   "bloecke": [
+    {
+     "typ": "sortieren",
+     "titel": "Was bleibt, was ist überholt oder umstritten?",
+     "kategorien": [
+      {
+       "name": "bleibt",
+       "items": [
+        "Das Unbewusste beeinflusst Erleben und Verhalten.",
+        "Frühe Erfahrungen sind prägend.",
+        "Abwehrmechanismen erklären Alltagsverhalten."
+       ]
+      },
+      {
+       "name": "überholt oder umstritten",
+       "items": [
+        "Die allgemeine Trieb- und Phasenlehre ist nur teilweise belegt.",
+        "Penisneid und Ödipuskonflikt als allgemeine Annahmen.",
+        "Die starke Betonung der Sexualität."
+       ]
       }
      ]
     },
     {
+     "typ": "merke",
+     "text": "Die Psychoanalyse ist umfassend und wirkungsmächtig, aber schwer überprüfbar, an kranken Patienten gewonnen und kulturell geprägt.",
+     "label": "Merke"
+    },
+    {
+     "typ": "text",
+     "text": "**So argumentierst du in der Prüfung:** Nenne eine Stärke und eine Schwäche, erkläre sie mit einem Fachbegriff und verdeutliche sie an einem Beispiel. Schließe mit einem Fazit: Die Theorie bietet wertvolle Denkanstöße, ist aber nur eingeschränkt wissenschaftlich überprüfbar."
+    },
+    {
      "typ": "frei",
-     "frage": "Antworte der Mutter in 3–4 Sätzen: Ist der Ödipuskonflikt bewiesen?",
+     "frage": "Formuliere ein Fazit in 3 bis 4 Sätzen: Wie beurteilst du die Psychoanalyse?",
      "hinweis": "3–4 Sätze",
-     "muster": "Nein. Er ist eine Annahme Freuds, die empirisch nicht belegt und kulturübergreifend nicht bestätigt wurde. Die Theorie ist schwer überprüfbar, weil jedes Verhalten gedeutet werden kann. Trotz kann viele andere Ursachen haben, z. B. Autonomieentwicklung.",
+     "muster": "Die Psychoanalyse ist umfassend und hat den Blick auf Unbewusstes und frühe Kindheit gelenkt (Stärke). Ihre Hypothesen sind aber kaum überprüfbar und wurden vor allem an kranken Patienten gewonnen (Schwäche). Sie bietet wertvolle Denkanstöße, ist aber nur eingeschränkt wissenschaftlich überprüfbar."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **die kritische Würdigung der Psychoanalyse**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie zwei Stärken und zwei Schwächen der Psychoanalyse.\n- Beurteilen Sie die Psychoanalyse unter Einbezug ihrer Stärken und Schwächen.\n- Verdeutlichen Sie eine Kritik an einem Beispiel."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Eine Stärke der Psychoanalyse ist die Entdeckung des Unbewussten. Eine Schwäche ist die schwere Überprüfbarkeit."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Die Psychoanalyse lenkt den Blick darauf, dass unbewusste Wünsche und Gefühle Erleben und Verhalten beeinflussen. Ihre Hypothesen greifen so ineinander, dass sie sich kaum widerlegen lassen: Egal, ob ein Kind seinen Vater hasst oder mag, die Theorie behält recht."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Zeigt ein Kind Zuneigung zum Vater, gilt das als „verkehrter Hass“. Eine Theorie, die jedes Verhalten erklärt, kann nicht widerlegt werden. Insgesamt bietet die Theorie wertvolle Denkanstöße, ist aber nur eingeschränkt überprüfbar."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Beurteilen heißt: Stärken und Schwächen gegeneinander abwägen und zu einem begründeten Urteil kommen. Ein Fazit gehört immer dazu.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Beurteile die Psychoanalyse: Nenne je zwei Stärken und zwei Schwächen und schließe mit einem Fazit.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Stärken: Sie entdeckte das Unbewusste und betont die Bedeutung der frühen Kindheit. Schwächen: Die Hypothesen sind kaum überprüfbar, und die Aussagen stützen sich vor allem auf neurotische Patienten, ihre Allgemeingültigkeit ist daher fraglich. Fazit: Die Theorie bietet wertvolle Denkanstöße und hat viel Forschung angeregt, ist aber nur eingeschränkt wissenschaftlich überprüfbar.",
      "kriterien": [
-      "nicht bewiesen",
-      "Begründung",
-      "alternative Erklärung"
+      "je zwei Stärken und Schwächen",
+      "mit Fachbegriffen erklärt",
+      "begründetes Fazit"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- fünf Stärken der Psychoanalyse nennen\n- drei Kritikpunkte erklären (Überprüfbarkeit, Allgemeingültigkeit, empirische Befunde)\n- entscheiden, was bleibt und was überholt ist\n- ein begründetes Fazit formulieren"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_5"
  ]
 }

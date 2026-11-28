@@ -1,134 +1,344 @@
 {
- "titel": "Vulnerabilität und Resilienz",
+ "titel": "Vulnerabilität und Resilienz: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst, warum manche Menschen Krisen besser überstehen: **Risiko- und Schutzfaktoren**. Plane etwa 20 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Resilienz",
+   "titel": "Einstieg: Zwei Schüler, dieselbe Prüfung",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was **Resilienz** und **Vulnerabilität** bedeuten\n- Welche **Risikofaktoren** und **Schutzfaktoren** es gibt (Kauai-Studie)\n- Wie man **Resilienz fördert**"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Jana (9) lebt in einer Familie mit Streit und Alkoholproblemen. Trotzdem ist sie neugierig und gut in der Schule. Sie hat eine enge Beziehung zu ihrer Oma und eine gute Freundin."
+     "text": "Zwei Schüler fallen durch dieselbe Prüfung. Der eine zieht sich zurück und entwickelt Ängste. Die andere sagt: „Dann eben im zweiten Anlauf“ und findet neue Wege.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Resilienz** bedeutet psychische Widerstandskraft und bezeichnet die Fähigkeit, schwierige Lebenssituationen und belastende Ereignisse erfolgreich zu überstehen. **Vulnerabilität** ist die erhöhte psychische Verletzlichkeit."
-    },
-    {
-     "typ": "text",
-     "text": "**Risikofaktoren** erhöhen die Wahrscheinlichkeit zu erkranken (kindbezogen, umweltbezogen, Trauma). **Schutzfaktoren** ermöglichen trotz Risiken eine positive Entwicklung (personal und sozial)."
-    },
-    {
-     "typ": "text",
-     "text": "Resilienz ist keine feste Größe und lässt sich fördern."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Risikofaktoren erhöhen die Verletzbarkeit, Schutzfaktoren machen widerstandsfähig."
+     "typ": "frei",
+     "frage": "Woran könnte es liegen, dass die beiden so unterschiedlich reagieren? Sammle mögliche Gründe.",
+     "hinweis": "Stichpunkte",
+     "muster": "Mögliche Gründe: Selbstvertrauen, Unterstützung durch Familie und Freunde, frühere Erfahrungen, Denkstil (Optimismus). Die Forschung erklärt das mit Risikofaktoren (erhöhen die Verletzlichkeit) und Schutzfaktoren (machen widerstandsfähig)."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Resilienz",
+   "titel": "Begriffe klären: Resilienz und Vulnerabilität",
    "bloecke": [
     {
+     "typ": "merke",
+     "text": "Resilienz bedeutet psychische Widerstandskraft und bezeichnet die Fähigkeit, schwierige Lebenssituationen und belastende Ereignisse erfolgreich zu überstehen.",
+     "label": "Definition: Resilienz"
+    },
+    {
+     "typ": "merke",
+     "text": "Vulnerabilität bezeichnet die erhöhte psychische Verletzlichkeit und damit die geringe psychische Widerstandskraft eines Menschen gegenüber ungünstigen Einflüssen und starken Belastungen.",
+     "label": "Definition: Vulnerabilität"
+    },
+    {
+     "typ": "text",
+     "text": "Resilienz ist **keine feste Größe**: Sie verändert sich im Lauf des Lebens und hängt von der Situation und den Erfahrungen ab. Es gibt Phasen erhöhter Verletzlichkeit, zum Beispiel bei schwierigen Entwicklungsaufgaben. Resilienz bedeutet nicht, dass nichts weh tut, sondern dass die **Funktionsfähigkeit** erhalten bleibt oder wiederhergestellt wird."
+    },
+    {
+     "typ": "situation",
+     "text": "Max besteht die Schule nicht, zerbricht daran und entwickelt Ängste, die ihn auch an einer anderen Schule hindern (Vulnerabilität). Georg besteht ebenfalls nicht, verarbeitet die Krise aber ohne dauerhafte Beeinträchtigung (Resilienz).",
+     "label": "Beispiel"
+    },
+    {
      "typ": "mc",
-     "frage": "Welcher ist ein sozialer Schutzfaktor?",
+     "frage": "Was bedeutet Resilienz?",
      "optionen": [
-      "hohe Selbstwirksamkeit",
-      "sichere Bindung",
-      "Optimismus"
+      "Dass die Funktionsfähigkeit trotz Belastung erhalten bleibt oder wiederhergestellt wird",
+      "Dass ein Mensch nie Schmerz empfindet",
+      "Dass ein Mensch immer gleich widerstandsfähig bleibt"
      ],
-     "richtig": 1,
-     "erklaerung": "Sichere Bindung liegt im sozialen Umfeld."
+     "richtig": 0,
+     "erklaerung": "Resilienz heißt nicht, dass nichts weh tut. Sie ist veränderbar und hängt von Situation und Erfahrungen ab."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Resilienz",
+   "titel": "Theorie 1: Risikofaktoren",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "Risikofaktoren sind Einflüsse auf den Menschen, die die Wahrscheinlichkeit zu erkranken wesentlich erhöhen und von denen eine Gefährdung der gesunden Entwicklung ausgeht.",
+     "label": "Definition: Risikofaktoren"
+    },
+    {
+     "typ": "text",
+     "text": "Risikofaktoren sind **keine Ursachen**, die eine Krankheit sicher auslösen, sie erhöhen nur die Wahrscheinlichkeit."
     },
     {
      "typ": "sortieren",
-     "titel": "Risiko oder Schutz?",
+     "titel": "Ordne die Risikofaktoren der Art zu.",
      "kategorien": [
       {
-       "name": "Risikofaktor",
+       "name": "kindbezogen (Person oder durch Umwelt bedingt)",
        "items": [
-        "Armut",
-        "chronischer Streit in der Familie",
-        "psychische Erkrankung der Eltern"
+        "Frühgeburt",
+        "chronische Krankheiten",
+        "unsichere Bindung",
+        "geringes Selbstwertgefühl"
        ]
       },
       {
-       "name": "Schutzfaktor",
+       "name": "umweltbezogen",
        "items": [
-        "Selbstwertgefühl",
-        "positive Freundschaften",
-        "stabile Beziehung zu Erwachsenen"
+        "Armut",
+        "chronischer Streit in der Familie",
+        "psychische Störungen der Eltern",
+        "Erziehungsdefizite"
+       ]
+      },
+      {
+       "name": "traumatische Erlebnisse",
+       "items": [
+        "Kriegshandlungen",
+        "Naturkatastrophen",
+        "schwere Unfälle",
+        "Missbrauch"
        ]
       }
      ]
     },
     {
-     "typ": "zuordnung",
-     "titel": "Ordne zu.",
-     "paare": [
-      [
-       "Resilienz",
-       "psychische Widerstandskraft"
-      ],
-      [
-       "Vulnerabilität",
-       "erhöhte Verletzlichkeit"
-      ],
-      [
-       "Schutzfaktoren",
-       "ermöglichen positive Entwicklung trotz Risiken"
-      ],
-      [
-       "Risikofaktoren",
-       "erhöhen die Wahrscheinlichkeit zu erkranken"
-      ]
-     ]
+     "typ": "text",
+     "text": "Risiken treten selten allein auf. Je mehr Faktoren zusammenkommen und je länger sie wirken (z. B. jahrelange Gewalt in der Familie), desto größer ist die Verletzbarkeit. Frühere Belastungen erhöhen außerdem die Wahrscheinlichkeit weiterer Risiken."
     },
     {
      "typ": "kprim",
-     "stamm": "Welche Aussagen stimmen?",
+     "stamm": "Welche Aussagen zu Risikofaktoren sind richtig?",
      "aussagen": [
       {
-       "text": "Resilienz ist unveränderlich angeboren.",
+       "text": "Ein Risikofaktor löst eine Störung nicht sicher aus.",
+       "richtig": true,
+       "erklaerung": "Er erhöht nur die Wahrscheinlichkeit."
+      },
+      {
+       "text": "Je mehr Risikofaktoren zusammenkommen, desto größer ist die Verletzbarkeit.",
+       "richtig": true,
+       "erklaerung": "Risiken häufen sich und verstärken sich."
+      },
+      {
+       "text": "Armut ist ein kindbezogener Risikofaktor.",
        "richtig": false,
-       "erklaerung": "Sie verändert sich im Lauf des Lebens."
+       "erklaerung": "Armut gehört zu den umweltbezogenen Risikofaktoren."
       },
       {
-       "text": "Autoritative Erziehung fördert Resilienz.",
+       "text": "Auch frühere Belastungen erhöhen die Wahrscheinlichkeit weiterer Risiken.",
        "richtig": true,
-       "erklaerung": "Wärme und klare Regeln."
+       "erklaerung": "Das gehört zur Häufung von Risiken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Resilienz",
+   "titel": "Theorie 2: Schutzfaktoren und Resilienzförderung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die **Kauai-Studie** (Werner & Smith) begleitete einen ganzen Geburtsjahrgang auf der Hawaii-Insel Kauai über Jahrzehnte. Ergebnis: Viele Kinder mit hohen Risiken entwickelten sich trotzdem positiv. Sie besaßen Schutzfaktoren."
+    },
+    {
+     "typ": "merke",
+     "text": "Schutzfaktoren sind Bedingungen, die trotz Vorliegen von Risikofaktoren eine positive Entwicklung ermöglichen und dazu beitragen, schwierige Situationen im Leben erfolgreich zu überstehen.",
+     "label": "Definition: Schutzfaktoren"
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Personal oder sozial?",
+     "kategorien": [
+      {
+       "name": "personale Schutzfaktoren (in der Person)",
+       "items": [
+        "Robustheit, Beständigkeit",
+        "positive Grundstimmung, Optimismus",
+        "hohes Selbstwertgefühl und hohe Selbstwirksamkeit",
+        "eigene Stärken erkennen und nutzen"
+       ]
       },
       {
-       "text": "Selbstwirksamkeit ist die Überzeugung, Situationen bewältigen zu können.",
-       "richtig": true,
-       "erklaerung": "Ein Schutzfaktor."
+       "name": "soziale Schutzfaktoren (im Umfeld)",
+       "items": [
+        "sichere Bindung in der frühen Kindheit (wichtigster Schutzfaktor)",
+        "positives Erziehungsklima mit Wertschätzung und klaren Regeln",
+        "stabile Beziehungen zu Erwachsenen",
+        "Freundschaften und positive Peer-Beziehungen"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Schutzfaktoren werden auch **Ressourcen** genannt. Personale und soziale Faktoren stehen in Wechselwirkung. **Selbstwirksamkeit** meint die Überzeugung, Situationen bewältigen zu können."
+    },
+    {
+     "typ": "text",
+     "text": "**Resilienz fördern:** Die Förderung zielt darauf, Risikofaktoren zu mindern und Schutzfaktoren zu stärken. Ansatzpunkte:"
+    },
+    {
+     "typ": "text",
+     "text": "- sichere Bindung und ein harmonisches, stabiles Familienklima\n- ein autoritativer Erziehungsstil: Wärme und klare Regeln, hohe, aber realistische Erwartungen\n- Selbstwertgefühl und Selbstwirksamkeit durch Erfolgserlebnisse stärken\n- einen positiven Denkstil fördern und die Wahrnehmung von Risiken verändern\n- positive Freundschaften und soziale Netzwerke unterstützen\n- Handlungskompetenzen aufbauen: Konflikt- und Bewältigungsstrategien lernen"
+    },
+    {
+     "typ": "merke",
+     "text": "Risikofaktoren erhöhen die Verletzbarkeit (Vulnerabilität), Schutzfaktoren machen widerstandsfähig (Resilienz). Resilienz ist veränderbar und kann gefördert werden.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Resilienz",
+   "titel": "Anwenden: Fall Nils",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Nils (10) lebt in Armut, seine Eltern streiten ständig, die Mutter ist suchtkrank. Er hat aber eine feste Bezugsperson in der Großmutter, ist handwerklich begabt, hat einen besten Freund und seine Klassenlehrerin traut ihm viel zu. Er sagt: „Das schaffe ich schon.“",
+     "label": "Fall"
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Ordne die Merkmale in Nils' Fall zu.",
+     "kategorien": [
+      {
+       "name": "Risikofaktoren",
+       "items": [
+        "Armut",
+        "chronischer Streit der Eltern",
+        "suchtkranke Mutter"
+       ]
       },
       {
-       "text": "Je mehr Risiken zusammenkommen, desto verletzlicher ist ein Kind.",
-       "richtig": true,
-       "erklaerung": "Risiken kumulieren."
+       "name": "Schutzfaktoren",
+       "items": [
+        "feste Bezugsperson Großmutter",
+        "bester Freund",
+        "Lehrerin traut ihm viel zu",
+        "„Das schaffe ich schon“ (Selbstwirksamkeit)"
+       ]
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Erkläre in 3–4 Sätzen, warum Jana trotz hoher Belastung gut zurechtkommt.",
-     "hinweis": "3–4 Sätze",
-     "muster": "Jana hat Schutzfaktoren: Oma als feste Bezugsperson, gute Freundin, Lob in der Schule, Zuversicht und Neugier. Sie wirken wie ein Schutzschirm gegen Risiken (Streit, Alkohol, Armut).",
+     "frage": "Erkläre mit Fachbegriffen, warum sich Nils trotz hoher Risiken gut entwickeln kann, und nenne zwei Fördermaßnahmen für die Schule.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Nils hat mehrere umweltbezogene Risikofaktoren (Armut, Streit, suchtkranke Mutter). Er besitzt aber Schutzfaktoren: soziale (feste Bezugsperson, Freund, Lehrerin) und personale (Selbstwirksamkeit, Stärken). Sie ermöglichen trotz Risiken eine positive Entwicklung (Resilienz). Maßnahmen: Nils etwas zutrauen und Erfolgserlebnisse ermöglichen, verlässliche Bezugspersonen bieten, Fehler als Lernchance sehen, positive Peerkontakte fördern.",
      "kriterien": [
-      "Schutzfaktoren genannt",
-      "Risiken benannt",
-      "Zusammenhang"
+      "Risiko- und Schutzfaktoren genannt",
+      "Resilienz erklärt",
+      "zwei Maßnahmen"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Resilienz",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Vulnerabilität und Resilienz**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie je zwei Risiko- und Schutzfaktoren.\n- Erklären Sie, wie Schutzfaktoren Resilienz ermöglichen.\n- Verdeutlichen Sie am Fall, welche Faktoren die Entwicklung beeinflussen, und leiten Sie Fördermaßnahmen ab."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Risikofaktoren im Fall sind Armut und ein chronischer Streit der Eltern. Schutzfaktoren sind eine feste Bezugsperson und hohe Selbstwirksamkeit."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Risikofaktoren erhöhen die Wahrscheinlichkeit zu erkranken und die Verletzbarkeit (Vulnerabilität). Schutzfaktoren ermöglichen trotz Risiken eine positive Entwicklung und machen widerstandsfähig (Resilienz). Personale und soziale Schutzfaktoren stehen in Wechselwirkung."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Nils (Z. 2) erlebt Armut und Streit (Risiko). Seine Großmutter als feste Bezugsperson und sein Satz „Das schaffe ich schon“ (Z. 5) sind Schutzfaktoren. Die Lehrerin kann seine Selbstwirksamkeit durch Erfolgserlebnisse stärken."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Ordne Faktoren immer der richtigen Gruppe zu (kindbezogen, umweltbezogen, traumatisch; personal, sozial) und belege sie mit Zeilenangabe. Schreibe, dass Risikofaktoren nur die Wahrscheinlichkeit erhöhen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Mara (15) wächst bei einer alleinerziehenden, arbeitslosen Mutter auf. Sie hat gute Noten, eine beste Freundin und eine Jugendleiterin, die ihr viel zutraut. Erkläre Maras Entwicklung mit Risiko- und Schutzfaktoren und leite eine Förderung ab.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Risikofaktoren: Armut und Belastung durch Arbeitslosigkeit (umweltbezogen). Schutzfaktoren: gute Noten und Selbstwirksamkeit (personal), beste Freundin und Jugendleiterin als Erwachsene mit stabiler Beziehung (sozial). Sie erhöhen Maras Widerstandskraft (Resilienz). Förderung: Erfolgserlebnisse, Zutrauen, Unterstützung ihrer Freundschaften und Bewältigungsstrategien.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Resilienz",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Resilienz, Vulnerabilität, Risiko- und Schutzfaktoren definieren\n- Faktoren den passenden Gruppen zuordnen\n- die Kauai-Studie einordnen\n- Maßnahmen der Resilienzförderung nennen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_10"
  ]
 }

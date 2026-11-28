@@ -1,112 +1,266 @@
 {
- "titel": "Primäre und sekundäre Bindungen",
+ "titel": "Primäre und sekundäre Bindungen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du unterscheidest **primäre und sekundäre Bindungsbeziehungen** und erkennst ihre Bedeutung für spätere Beziehungen. Plane etwa 20 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 30 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Einstieg: Von der ersten Bindung zu vielen Beziehungen",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Den Unterschied zwischen **primären** und **sekundären** Bindungsbeziehungen\n- Welche **sekundären Bindungen** im Lebenslauf dazukommen\n- Wie die frühe Bindung **spätere Beziehungen prägt**"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Leon (5) wurde als Baby feinfühlig versorgt. Sein Vater spielt am Wochenende wild mit ihm. In der Kita baut Leon schnell eine Beziehung zu seiner Bezugserzieherin auf."
+     "text": "Zuerst Mama oder Papa, dann Oma, die Erzieherin in der Kita, die Lehrerin, die beste Freundin, später der Partner: Im Lauf des Lebens bauen wir viele Bindungen auf.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Primäre Bindungsbeziehungen** sind Bindungen zu Personen, zu denen der Säugling in den ersten Lebensmonaten den intensivsten Kontakt aufbaut."
-    },
-    {
-     "typ": "text",
-     "text": "**Sekundäre Bindungsbeziehungen** sind Bindungen, die das Kind bzw. der Jugendliche im weiteren Verlauf seiner Entwicklung nach der primären Bindungserfahrung aufbaut (Vater, Familie, Erzieherin, Lehrkraft, Peers, Partner)."
-    },
-    {
-     "typ": "text",
-     "text": "Die primäre Bindung ist das Fundament für Bindungsfähigkeit; sicher gebundene Menschen gestalten Beziehungen eher mit Vertrauen."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Primär = erste, intensivste Bindung · sekundär = spätere Bindungen. Frühe Erfahrungen prägen, spätere Beziehungen können korrigieren."
+     "typ": "frei",
+     "frage": "Welche Menschen waren oder sind in deinem Leben besonders wichtig? Was unterscheidet die allerersten von den späteren?",
+     "hinweis": "3–4 Sätze",
+     "muster": "Individuelle Antwort. Die Bindungstheorie unterscheidet primäre (erste, intensivste) und sekundäre (spätere) Bindungsbeziehungen."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Primäre und sekundäre Bindungsbeziehungen",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Welche Beziehung ist sekundär?",
-     "optionen": [
-      "Säugling – Hauptbezugsperson in den ersten Monaten",
-      "Kind – Erzieherin in der Kita",
-      "beides"
-     ],
-     "richtig": 1,
-     "erklaerung": "Die Erzieherin kommt später dazu."
+     "typ": "merke",
+     "text": "Primäre Bindungsbeziehungen sind Bindungen zu Personen, zu denen der Säugling in den ersten Lebensmonaten den intensivsten Kontakt aufbaut.",
+     "label": "Definition: Primäre Bindungsbeziehungen"
     },
     {
+     "typ": "text",
+     "text": "Das ist in der Regel die Mutter, kann aber auch der Vater oder eine andere Hauptbezugsperson sein. Die primäre Bindung ist das **Fundament** für Sozialverhalten und Bindungsfähigkeit: Sie prägt, wie emotional sicher und selbstbewusst ein Mensch später ist und wie er Beziehungen gestaltet."
+    },
+    {
+     "typ": "merke",
+     "text": "Sekundäre Bindungsbeziehungen sind Bindungen, die das Kind bzw. der Jugendliche im weiteren Verlauf seiner Entwicklung nach der primären Bindungserfahrung aufbaut.",
+     "label": "Definition: Sekundäre Bindungsbeziehungen"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder sekundären Beziehung ihre Besonderheit zu.",
+     "paare": [
+      [
+       "Vater und Familie",
+       "Väter stimulieren eher die Motorik und das Neugierverhalten, die primäre Bindungsperson bietet vor allem Sicherheit und Schutz."
+      ],
+      [
+       "Erzieherinnen und Lehrkräfte",
+       "Das Kind muss lernen, die Aufmerksamkeit zu teilen; eine gute Beziehung zur Lehrkraft trägt zu guten Leistungen bei."
+      ],
+      [
+       "Gleichaltrige (Peers)",
+       "Jugendliche zeigen ein ähnliches Bindungsverhalten wie in der primären Bindung."
+      ],
+      [
+       "Partnerschaft im Erwachsenenalter",
+       "Erwachsene zeigen Einstellungen und Verhaltensweisen, die ihrem Bindungstyp entsprechen."
+      ]
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Wann spricht man von einer sekundären Bindungsbeziehung?",
+     "optionen": [
+      "Wenn sie nach der primären Bindungserfahrung im weiteren Verlauf aufgebaut wird",
+      "Wenn sie schwächer ist als die primäre Bindung",
+      "Wenn sie nur zu Familienmitgliedern besteht"
+     ],
+     "richtig": 0,
+     "erklaerung": "Sekundäre Bindungen entstehen nach der primären Bindungserfahrung, etwa zu Erzieherinnen, Peers oder Partnern."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Wie früh prägt das spätere Beziehungen?",
+   "bloecke": [
+    {
      "typ": "sortieren",
-     "titel": "Primär oder sekundär?",
+     "titel": "Sicher oder unsicher gebunden: Was passt zu wem?",
      "kategorien": [
       {
-       "name": "primär",
+       "name": "sicher gebundene Menschen",
        "items": [
-        "Beziehung des Säuglings zur Mutter in den ersten Lebensmonaten"
+        "verbinden Beziehungen mit Vertrauen, Freundschaft und Glück",
+        "können stabile, tragfähige Beziehungen eingehen und erhalten"
        ]
       },
       {
-       "name": "sekundär",
+       "name": "unsicher gebundene Menschen",
        "items": [
-        "Vater (später aufgebaut)",
-        "Erzieherin",
-        "Lehrerin",
-        "Freunde im Jugendalter",
-        "Partner im Erwachsenenalter"
+        "haben oft Probleme mit zu großer Nähe, mit Eifersucht und Misstrauen",
+        "können sich weniger gut auf stabile Bindungen einlassen"
        ]
       }
      ]
     },
     {
+     "typ": "situation",
+     "text": "Nele wurde als Baby feinfühlig versorgt. Als sie in die Kita kommt, baut sie schnell Vertrauen zu ihrer Bezugserzieherin auf (sekundäre Bindung) und geht später offen auf Mitschüler zu. Ihr Cousin Tim erlebte als Baby wenig Zuwendung; in der Partnerschaft hält er später Distanz und reagiert eifersüchtig, ein Hinweis auf eine unsichere Bindungserfahrung.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "merke",
+     "text": "Die primäre Bindung bildet die Basis (Bowlby spricht von „inneren Arbeitsmodellen“ für Beziehungen), spätere Beziehungen können sie aber ergänzen und korrigieren. Frühe Erfahrungen sind prägend, aber kein unveränderliches Schicksal.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Anwenden: Bindungen im Lebenslauf",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Jonas (16) wurde als Baby wenig beachtet. Seine Lehrerin in der 5. Klasse interessierte sich sehr für ihn, ermutigte ihn und war verlässlich da. Heute hat Jonas zwei enge Freunde, bleibt aber in Beziehungen misstrauisch und eifersüchtig.",
+     "label": "Fall"
+    },
+    {
      "typ": "kprim",
-     "stamm": "Welche Aussagen stimmen?",
+     "stamm": "Welche Aussagen zu Jonas treffen zu?",
      "aussagen": [
       {
-       "text": "Väter stimulieren eher Motorik und Neugier.",
+       "text": "Die Beziehung zur Lehrerin ist eine sekundäre Bindung.",
        "richtig": true,
-       "erklaerung": "Die primäre Person bietet vor allem Schutz."
+       "erklaerung": "Sie wurde nach der primären Bindungserfahrung aufgebaut."
       },
       {
-       "text": "Eine Erzieherin hat gleich viel Zeit pro Kind wie die Familie.",
-       "richtig": false,
-       "erklaerung": "Sie muss ihre Aufmerksamkeit teilen."
-      },
-      {
-       "text": "Unsicher gebundene Erwachsene haben oft Probleme mit Nähe und Eifersucht.",
+       "text": "Seine Eifersucht kann auf eine unsichere primäre Bindung hinweisen.",
        "richtig": true,
-       "erklaerung": "Typisch für unsichere Bindung."
+       "erklaerung": "Unsicher gebundene Menschen haben oft Probleme mit Misstrauen und Eifersucht."
       },
       {
-       "text": "Frühe Bindung bestimmt unveränderlich das ganze Leben.",
+       "text": "Sekundäre Bindungen können die frühe Erfahrung ergänzen und korrigieren.",
+       "richtig": true,
+       "erklaerung": "Frühe Erfahrungen sind kein unveränderliches Schicksal."
+      },
+      {
+       "text": "Wer früh unsicher gebunden war, kann nie stabile Beziehungen führen.",
        "richtig": false,
-       "erklaerung": "Spätere Beziehungen können ergänzen und korrigieren."
+       "erklaerung": "Das wäre ein Schicksalsglaube. Spätere Beziehungen können korrigieren."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Erkläre in 3 Sätzen, warum Leon vermutlich schnell Vertrauen zur Erzieherin fasst.",
-     "hinweis": "3 Sätze",
-     "muster": "Leon hat eine sichere primäre Bindung erlebt. Sie ist das Fundament für Bindungsfähigkeit. Er überträgt sein Vertrauen auf neue Bezugspersonen (sekundäre Bindung).",
+     "frage": "Erkläre am Fall Jonas, wie primäre und sekundäre Bindungen zusammenhängen.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Die primäre Bindung (erste Monate) ist das Fundament: Weil Jonas wenig Zuwendung erlebte, zeigt er später Misstrauen und Eifersucht (Hinweis auf unsichere Bindung). Die sekundäre Bindung zur Lehrerin ergänzt und korrigiert diese Basis: Sie ist ermutigend und verlässlich. Deshalb hat Jonas zwei enge Freunde. Frühe Erfahrungen sind prägend, aber nicht unveränderlich.",
      "kriterien": [
-      "primäre Bindung",
-      "Fundament",
-      "Übertragung"
+      "primär und sekundär unterschieden",
+      "Zusammenhang erklärt",
+      "Veränderbarkeit"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **primäre und sekundäre Bindungen**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie sekundäre Bindungsbeziehungen.\n- Erklären Sie den Unterschied zwischen primärer und sekundärer Bindung.\n- Verdeutlichen Sie am Fall, wie die frühe Bindung spätere Beziehungen beeinflusst."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Man unterscheidet primäre und sekundäre Bindungsbeziehungen."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Primäre Bindungsbeziehungen sind Bindungen zu Personen, zu denen der Säugling in den ersten Lebensmonaten den intensivsten Kontakt aufbaut. Sekundäre Bindungsbeziehungen werden im weiteren Verlauf nach der primären Erfahrung aufgebaut (Erzieherinnen, Lehrkräfte, Peers, Partner)."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 3) baut Nele, die feinfühlig versorgt wurde, schnell Vertrauen zur Bezugserzieherin auf (sekundäre Bindung). Ihr Cousin Tim hält in der Partnerschaft Distanz (Hinweis auf unsichere Bindung). Frühe Erfahrungen prägen, sind aber kein Schicksal."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Nenne bei „sekundär“ immer ein konkretes Beispiel aus dem Fall. Vermeide Aussagen wie „wird nie…“, frühe Erfahrungen sind prägend, aber veränderbar.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Leyla (17) hatte als Kind eine sichere Bindung zu ihrer Mutter. In der Ausbildung baut sie schnell vertrauensvolle Beziehungen zu Kolleginnen auf. Erkläre das mit der Bindungstheorie.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Die primäre Bindung zur Mutter war sicher und ist das Fundament für Sozialverhalten und Bindungsfähigkeit. Sicher gebundene Menschen verbinden Beziehungen mit Vertrauen und können stabile, tragfähige Beziehungen eingehen. Die Beziehungen zu Kolleginnen sind sekundäre Bindungen, die auf diesem Fundament aufbauen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- primäre und sekundäre Bindungsbeziehungen definieren\n- sekundäre Bindungen im Lebenslauf benennen\n- den Einfluss der frühen Bindung auf spätere Beziehungen erklären\n- Schicksalsglaube kritisch zurückweisen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_7"
  ]
 }

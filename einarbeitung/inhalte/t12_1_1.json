@@ -1,119 +1,397 @@
 {
- "titel": "Entwicklung und Entwicklungsbedingungen",
+ "titel": "Entwicklung und Entwicklungsbedingungen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "In diesem Selbstlernkurs klärst du, was Entwicklung ist und wie **Anlage, Umwelt und Selbststeuerung** zusammenwirken. Plane etwa 20 bis 25 Minuten ein.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
  "abschnitte": [
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 1: Situation und Kernwissen",
+   "kicker": "LB 12.1 · Entwicklung",
+   "titel": "Einstieg: Zwei Schwestern, ein Haus",
    "bloecke": [
     {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Was die Psychologie unter **Entwicklung** versteht und woran man sie erkennt\n- Welche drei Bedingungen Entwicklung formen: **Anlage, Umwelt, Selbststeuerung**\n- Wie diese Bedingungen **zusammenwirken** und was das für die Erziehung bedeutet"
+    },
+    {
      "typ": "situation",
-     "label": "Lernsituation",
-     "text": "Die eineiigen Zwillinge Amira und Leyla (15) wachsen in derselben Familie auf. Amira ist Klassenbeste, Leyla engagiert sich im Jugendzentrum und macht kaum Hausaufgaben. Die Eltern fragen: „Wie kann das sein? Sie haben doch die gleichen Gene!“"
+     "text": "Zwei Schwestern wachsen mit denselben Eltern im selben Haus auf. Die eine liebt Handball und Mannschaftsgeist, die andere sitzt am liebsten mit einem Buch im Zimmer.",
+     "label": "Lernsituation"
     },
     {
-     "typ": "text",
-     "text": "**Entwicklung** ist eine gerichtete, zeitlich geordnete Reihe von miteinander zusammenhängenden Veränderungen des Erlebens und Verhaltens."
-    },
-    {
-     "typ": "text",
-     "text": "Drei Bedingungen wirken zusammen: die **Anlage** (genetische Ausstattung, bei der Befruchtung festgelegt), die **Umwelt** (natürlich, kulturell, ökonomisch, sozial) und die **Selbststeuerung** (der Mensch gestaltet seine Entwicklung aktiv mit)."
-    },
-    {
-     "typ": "text",
-     "text": "Anteile lassen sich nicht zuverlässig trennen: Die Bedingungen **beeinflussen sich wechselseitig** (sechs Wirkbeziehungen)."
-    },
-    {
-     "typ": "merke",
-     "label": "Merke",
-     "text": "Anlage = Möglichkeiten · Umwelt = Entfaltung · Selbststeuerung = aktives Mitgestalten. Nicht „entweder – oder“, sondern **Zusammenspiel**."
+     "typ": "frei",
+     "frage": "Woran könnte es liegen, dass die beiden so verschieden sind? Sammle alle Gründe, die dir einfallen.",
+     "hinweis": "Stichpunkte genügen",
+     "muster": "Mögliche Gründe: unterschiedliche Veranlagung (Temperament, Begabung), unterschiedliche Erfahrungen (Freunde, Verein, Rolle in der Familie), eigene Entscheidungen und Interessen. Genau diese drei Gruppen unterscheidet die Psychologie: Anlage, Umwelt und Selbststeuerung."
     }
    ]
   },
   {
-   "kicker": "LB 12.1",
-   "titel": "Seite 2: Aufgaben mit Rückmeldung",
+   "kicker": "LB 12.1 · Entwicklung",
+   "titel": "Begriffe klären: Was heißt „Entwicklung“?",
    "bloecke": [
     {
-     "typ": "mc",
-     "frage": "Was gehört zum Entwicklungsbegriff?",
-     "optionen": [
-      "Veränderungen sind zufällig und ungeordnet",
-      "Veränderungen laufen in einer geordneten Reihenfolge auf ein Ziel hin",
-      "Entwicklung endet mit der Pubertät"
-     ],
-     "richtig": 1,
-     "erklaerung": "Entwicklung ist gerichtet und zeitlich geordnet."
+     "typ": "text",
+     "text": "Im Alltag sagen wir: „Mit der Zeit ist er so geworden.“ Für die Psychologie ist aber **nicht jede Veränderung eine Entwicklung**. Sie interessiert sich für das **Erleben** (Denken, Fühlen, Wünsche) und das **Verhalten** (Sprechen, Bewegen, Handeln) und fragt, wie sich beides im Laufe des Lebens verändert."
+    },
+    {
+     "typ": "merke",
+     "text": "Entwicklung ist eine gerichtete, zeitlich geordnete Reihe von miteinander zusammenhängenden Veränderungen des Erlebens und Verhaltens.",
+     "label": "Definition: Entwicklung"
+    },
+    {
+     "typ": "text",
+     "text": "Jedes Merkmal der Definition hat eine eigene Bedeutung:"
     },
     {
      "typ": "zuordnung",
-     "titel": "Ordne die Begriffe zu.",
+     "titel": "Ordne jedem Merkmal die passende Bedeutung zu.",
      "paare": [
       [
-       "Anlage",
-       "genetische Ausstattung, bei der Befruchtung festgelegt"
+       "gerichtet",
+       "Die Veränderungen laufen auf ein Ziel hin."
       ],
       [
-       "Umwelt",
-       "alle äußeren Einflüsse, z. B. Familie, Kultur, Klima"
+       "zeitlich geordnet",
+       "Die Veränderungen folgen in einer festen, nicht umkehrbaren Reihenfolge."
       ],
       [
-       "Selbststeuerung",
-       "aktives Herbeiführen und Beeinflussen der eigenen Entwicklung"
+       "zusammenhängend",
+       "Die Veränderungen bauen aufeinander auf und beeinflussen sich."
+      ],
+      [
+       "lebensalterbezogen",
+       "Bestimmte Veränderungen lassen sich Altersspannen zuordnen."
       ]
      ]
     },
     {
-     "typ": "lueckentext",
-     "titel": "Ergänze den Text.",
-     "text": "Eineiige Zwillinge haben die gleiche {{Anlage}}. Trotzdem unterscheiden sie sich, weil sie ihre {{Umwelt}} unterschiedlich erleben und durch ihre {{Selbststeuerung}} eigene Wege gehen.",
-     "woerter": [
-      "Anlage",
-      "Umwelt",
-      "Selbststeuerung",
-      "Vererbung"
+     "typ": "mc",
+     "frage": "Ein Kind brabbelt, spricht dann Wörter und später ganze Sätze. Welches Merkmal von Entwicklung zeigt das besonders?",
+     "optionen": [
+      "zeitlich geordnet: feste, nicht umkehrbare Reihenfolge",
+      "gerichtet: es läuft nur auf ein Ziel zu",
+      "lebensalterbezogen: nur im Kindergarten möglich"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Reihenfolge brabbeln, Wörter, Sätze ist fest und nicht umkehrbar. Das nennt man zeitlich geordnet."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Entwicklung",
+   "titel": "Theorie 1: Anlage und Umwelt",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die Entwicklungspsychologie unterscheidet drei Gruppen von Bedingungen, die Entwicklung auslösen und in Gang halten: die **Anlage** (innere, genetische Faktoren), die **Umwelt** (äußere Faktoren) und die **Selbststeuerung** (das aktive Mitgestalten durch die Person selbst). Zuerst die Anlage."
+    },
+    {
+     "typ": "merke",
+     "text": "Mit Anlage bezeichnen wir die genetische Ausstattung eines Lebewesens, die bei der Befruchtung festgelegt wird.",
+     "label": "Definition: Anlage"
+    },
+    {
+     "typ": "text",
+     "text": "Die Anlage ist kein fertiges Ergebnis, sondern eine **Werdemöglichkeit**: Sie legt fest, was möglich ist. Ob und wie weit sich eine Fähigkeit entfaltet, hängt von den Erfahrungen ab. Außerdem sorgt sie dafür, dass Entwicklungsschritte in fester Reihenfolge ablaufen und es **sensible Phasen** gibt, in denen bestimmte Fähigkeiten besonders gut erworben werden."
+    },
+    {
+     "typ": "text",
+     "text": "Drei Begriffe werden oft verwechselt:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Begriffen die Bedeutung zu.",
+     "paare": [
+      [
+       "vererbt",
+       "Das Kind hat die Erbanlage von den Eltern erhalten (z. B. Augenfarbe)."
+      ],
+      [
+       "angeboren",
+       "Bei der Geburt vorhanden, vererbt oder im Mutterleib erworben (z. B. Schädigung durch Alkohol in der Schwangerschaft)."
+      ],
+      [
+       "erworben",
+       "Durch Umwelteinflüsse zustande gekommen (z. B. Radfahren können)."
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Die **Umwelt** entfaltet die Anlagen. Man unterscheidet vier Bereiche:"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne den Umweltbereichen passende Beispiele zu.",
+     "paare": [
+      [
+       "natürliche Umwelt",
+       "Klima, Landschaft, Ernährung, Tag-Nacht-Rhythmus"
+      ],
+      [
+       "kulturelle Umwelt",
+       "Sprache, Werte und Normen, Medien, Bücher"
+      ],
+      [
+       "ökonomische Umwelt",
+       "Wohnraum, Wohngegend, Vermögen der Familie"
+      ],
+      [
+       "soziale Umwelt",
+       "Familie, Freundeskreis, Schule, Verein"
+      ]
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Maya hat Musikalität geerbt, wächst aber ohne Instrumente und Musikunterricht auf und singt nie. Was zeigt das?",
+     "optionen": [
+      "Die Anlage ist nur eine Möglichkeit, die Umwelt muss sie entfalten.",
+      "Anlage ist unwichtig, nur Umwelt zählt.",
+      "Die Selbststeuerung hat die Anlage verändert."
+     ],
+     "richtig": 0,
+     "erklaerung": "Die Anlage legt fest, was möglich ist. Ohne passende Umwelt bleibt sie ungenutzt."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Entwicklung",
+   "titel": "Theorie 2: Selbststeuerung und das Zusammenspiel",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "Mit Selbststeuerung werden alle Kräfte bezeichnet, mit denen das Individuum als aktives Wesen „von sich aus“ Entwicklungsprozesse herbeiführt und seine Entwicklung beeinflusst.",
+     "label": "Definition: Selbststeuerung"
+    },
+    {
+     "typ": "text",
+     "text": "Schon kleine Kinder sind keine „leeren Gefäße“, in die man etwas hineinfüllt: Sie erkunden, probieren, wiederholen und setzen sich Ziele. Die Selbststeuerung kann Anlage und Umwelt **verstärken oder bremsen**."
+    },
+    {
+     "typ": "situation",
+     "text": "Elif hat eine große Begabung für Mathematik (Anlage), ihre Eltern fördern sie mit Büchern und Nachhilfe (Umwelt), doch sie interessiert sich nur für Fußball und bleibt in Mathe mittelmäßig. Ihre Selbststeuerung wirkt hier hemmend. Entscheidet sie sich später für ein Mathematikstudium, wirkt sie fördernd.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "text",
+     "text": "Die alte Frage „Was ist wichtiger, Anlage oder Umwelt?“ gilt heute als **überholt**: Über die Anteile der einzelnen Bedingungen lassen sich keine zuverlässigen Aussagen machen. Anlage, Umwelt und Selbststeuerung beeinflussen sich **wechselseitig**. Daraus ergeben sich sechs Wirkbeziehungen."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Beispiele der passenden Wirkbeziehung zu.",
+     "paare": [
+      [
+       "Anlage → Umwelt",
+       "Ein sehr lebhaftes Kind fordert mehr Aufmerksamkeit ein und prägt so, wie die Eltern reagieren."
+      ],
+      [
+       "Umwelt → Anlage",
+       "Musikalische Begabung zeigt sich nur, wenn Instrumente und Unterricht verfügbar sind."
+      ],
+      [
+       "Umwelt → Selbststeuerung",
+       "Ermutigende Lehrkräfte lassen Schüler selbst mehr wagen."
+      ],
+      [
+       "Selbststeuerung → Umwelt",
+       "Wer aktiv Freunde sucht, gestaltet sich sein soziales Umfeld."
+      ],
+      [
+       "Selbststeuerung → Anlage",
+       "Wer regelmäßig trainiert, entfaltet sportliche Anlagen stärker."
+      ],
+      [
+       "Anlage → Selbststeuerung",
+       "Ein angeborenes Temperament (neugierig) beeinflusst, wie aktiv sich ein Kind die Welt erschließt."
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "text": "Eineiige Zwillinge haben die gleiche Anlage. Wachsen beide in einer sehr strengen Familie auf, können sie sich trotzdem unterschiedlich entwickeln: Der eine passt sich an, die andere rebelliert. Der Unterschied entsteht durch die Selbststeuerung und dadurch, wie jede die gleiche Umwelt erlebt.",
+     "label": "Beispiel"
+    },
+    {
+     "typ": "merke",
+     "text": "Entwicklung ist ein Zusammenspiel: Anlage gibt die Möglichkeiten, die Umwelt entfaltet sie, die Selbststeuerung macht den Menschen zum Mitgestalter seiner Entwicklung.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Entwicklung",
+   "titel": "Anwenden: Fälle erkennen und erklären",
+   "bloecke": [
+    {
+     "typ": "sortieren",
+     "titel": "Ordne die Beispiele der Bedingung zu, die im Vordergrund steht.",
+     "kategorien": [
+      {
+       "name": "Anlage",
+       "items": [
+        "Augenfarbe der Eltern geerbt",
+        "angeborenes ruhiges Temperament",
+        "Veranlagung zu großer Körpergröße"
+       ]
+      },
+      {
+       "name": "Umwelt",
+       "items": [
+        "Eine Familie zieht in eine Gegend ohne Spielplätze.",
+        "Die Eltern lesen jeden Abend vor.",
+        "Im Verein wird ein Kind ermutigt."
+       ]
+      },
+      {
+       "name": "Selbststeuerung",
+       "items": [
+        "Ein Kind übt freiwillig stundenlang Skateboardfahren.",
+        "Eine Schülerin setzt sich das Ziel, Erzieherin zu werden.",
+        "Ein Junge sucht gezielt Freunde mit gleichen Interessen."
+       ]
+      }
      ]
     },
     {
      "typ": "kprim",
-     "stamm": "Leyla sucht sich im Jugendzentrum selbst ihren Freundeskreis. Welche Aussagen stimmen?",
+     "stamm": "Tarik (6) ist sehr neugierig, seine Eltern fördern ihn mit vielen Büchern. Er sucht sich selbst eine Bibliothekskarte und liest alles über Dinosaurier. Welche Aussagen treffen zu?",
      "aussagen": [
       {
-       "text": "Das ist ein Beispiel für Selbststeuerung.",
+       "text": "Seine Neugier ist ein Beispiel für die Anlage (Temperament).",
        "richtig": true,
-       "erklaerung": "Leyla gestaltet aktiv ihr Umfeld."
+       "erklaerung": "Ein angeborenes Temperament zählt zur Anlage."
       },
       {
-       "text": "Ihre Umwelt wirkt dadurch nicht mehr auf sie.",
-       "richtig": false,
-       "erklaerung": "Die selbst gestaltete Umwelt wirkt wieder auf sie zurück."
-      },
-      {
-       "text": "Es zeigt die Wirkbeziehung Selbststeuerung → Umwelt.",
+       "text": "Die Bücher der Eltern gehören zur Umwelt.",
        "richtig": true,
-       "erklaerung": "Sie beeinflusst ihre soziale Umwelt."
+       "erklaerung": "Bücher gehören zur kulturellen und sozialen Umwelt."
       },
       {
-       "text": "Anlage spielt keine Rolle mehr.",
+       "text": "Dass er sich eine Bibliothekskarte besorgt, zeigt Selbststeuerung.",
+       "richtig": true,
+       "erklaerung": "Er gestaltet seine Entwicklung aktiv mit."
+      },
+      {
+       "text": "Man kann sagen, dass bei Tarik die Anlage zu 60 % und die Umwelt zu 40 % wirkt.",
        "richtig": false,
-       "erklaerung": "Anlage wirkt immer mit."
+       "erklaerung": "Über Anteile lassen sich keine zuverlässigen Aussagen machen. Die Bedingungen wirken wechselseitig."
       }
      ]
     },
     {
      "typ": "frei",
-     "frage": "Erkläre den Eltern in drei Sätzen, wie die Unterschiede zwischen den Zwillingen entstehen können.",
-     "hinweis": "3–4 Sätze",
-     "muster": "Die Anlage ist gleich, aber Anlage ist nur eine Möglichkeit. Beide erleben die Familie unterschiedlich und gestalten ihre Umwelt aktiv mit: Amira richtet sich auf Leistung aus, Leyla auf Freunde. Das ist Selbststeuerung; sie wirkt zurück auf Umwelt und Anlage.",
+     "frage": "Eine Erzieherin sagt: „Das Kind ist halt so, das liegt in den Genen.“ Nimm Stellung: Warum greift diese Aussage zu kurz? Nenne alle drei Bedingungen.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Die Aussage verkürzt Entwicklung auf die Anlage. Anlage ist nur eine Werdemöglichkeit; ob sie sich entfaltet, hängt von der Umwelt ab (Anregungen, Beziehungen, Vorbilder). Zusätzlich gestaltet das Kind seine Entwicklung durch Selbststeuerung mit. Alle drei Bedingungen wirken wechselseitig, Anteile lassen sich nicht bestimmen. Erziehende können die Umwelt gestalten und die Selbststeuerung stärken (Interessen aufgreifen, Entscheidungen zutrauen); die Anlage selbst lässt sich nicht verändern, aber durch passende Förderung entfalten.",
      "kriterien": [
-      "Fachbegriffe Anlage, Umwelt, Selbststeuerung genannt",
-      "Wechselwirkung begründet",
-      "Fallbezug"
+      "Anlage als Möglichkeit erklärt",
+      "Umwelt genannt",
+      "Selbststeuerung genannt",
+      "Wechselwirkung begründet"
      ]
     }
    ]
+  },
+  {
+   "kicker": "LB 12.1 · Entwicklung",
+   "titel": "Ausblick: So kommt das in der Prüfung vor",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Entwicklungsbedingungen**:"
+    },
+    {
+     "typ": "text",
+     "text": "- Nennen Sie die drei Bedingungen der Entwicklung.\n- Erklären Sie die Wirkbeziehungen zwischen Anlage, Umwelt und Selbststeuerung.\n- Verdeutlichen Sie am Fall, welche Bedingungen die Entwicklung des Kindes beeinflussen."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Zur Entwicklung von Nele tragen Anlage, Umwelt und Selbststeuerung bei."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Die Anlage ist die genetische Ausstattung und legt fest, was möglich ist. Die Umwelt (sozial, kulturell, ökonomisch, natürlich) entfaltet diese Möglichkeiten. Die Selbststeuerung ist das aktive Mitgestalten durch das Kind. Alle drei beeinflussen sich wechselseitig."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Nele (Z. 5) ist sehr neugierig (Anlage → Selbststeuerung). Ihre Eltern fördern sie mit Büchern (Umwelt → Anlage). Sie sucht sich selbst Freunde im Verein und gestaltet so ihre soziale Umwelt (Selbststeuerung → Umwelt)."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Nenne im Fall immer alle drei Bedingungen und mindestens eine Wirkbeziehung mit Zeilenangabe. Sage nie, dass eine Bedingung zu einem bestimmten Prozentsatz wirkt.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Mia (4) ist sehr schüchtern. Ihre Erzieherin ermutigt sie täglich, kleine Aufgaben vor der Gruppe zu übernehmen. Mia beginnt, sich freiwillig als Ordnungsdienst zu melden. Erkläre mit den drei Bedingungen, wie es zu Mias Entwicklung kommt.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Anlage: Mia bringt ein eher zurückhaltendes Temperament mit. Umwelt: Die Erzieherin ermutigt sie (soziale Umwelt) und entfaltet so ihre Möglichkeiten (Umwelt → Anlage). Selbststeuerung: Mia meldet sich freiwillig als Ordnungsdienst, sie gestaltet ihre Entwicklung aktiv mit; die ermutigende Umwelt stärkt ihre Selbststeuerung (Umwelt → Selbststeuerung). Alle Bedingungen wirken zusammen.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Entwicklung",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
+    },
+    {
+     "typ": "text",
+     "text": "- Entwicklung mit allen vier Merkmalen definieren\n- Anlage, Umwelt (vier Bereiche) und Selbststeuerung unterscheiden\n- die sechs Wirkbeziehungen an Beispielen erkennen\n- Fälle mit den drei Bedingungen erklären und die Frage Anlage oder Umwelt kritisch einordnen"
+    },
+    {
+     "typ": "merke",
+     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
+     "label": "Wie geht es weiter?"
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
+     "hinweis": "2–3 Sätze",
+     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
+    }
+   ]
   }
+ ],
+ "themen": [
+  "t12_1_1"
  ]
 }
