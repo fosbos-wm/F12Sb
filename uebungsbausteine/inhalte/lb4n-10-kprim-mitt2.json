@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Aussagen prüfen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zu Ich-Botschaften sind richtig?",
+   "statements": [
+    {
+     "text": "Sie drücken Gefühle und Bedürfnisse aus, ohne anzugreifen.",
+     "richtig": true
+    },
+    {
+     "text": "Sie bestehen aus Gefühl, Situation, Grund und Wunsch.",
+     "richtig": true
+    },
+    {
+     "text": "Sie enthalten möglichst Wörter wie „immer“ und „nie“.",
+     "richtig": false
+    },
+    {
+     "text": "Sie stammen von Paul Watzlawick.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu Du-Botschaften sind richtig?",
+   "statements": [
+    {
+     "text": "Sie klagen an und werten.",
+     "richtig": true
+    },
+    {
+     "text": "Sie versetzen den Gesprächspartner in Verteidigungshaltung.",
+     "richtig": true
+    },
+    {
+     "text": "Sie sollten bevorzugt eingesetzt werden.",
+     "richtig": false
+    },
+    {
+     "text": "Sie fördern immer das Verständnis.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur Metakommunikation sind richtig?",
+   "statements": [
+    {
+     "text": "Sie macht die Kommunikationssituation zum Thema.",
+     "richtig": true
+    },
+    {
+     "text": "Sie umfasst Gespräche über die Beziehung und die Kommunikation.",
+     "richtig": true
+    },
+    {
+     "text": "Sie bedeutet, nur über Sachthemen zu sprechen.",
+     "richtig": false
+    },
+    {
+     "text": "Sie ist nur nach einem Streit sinnvoll.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

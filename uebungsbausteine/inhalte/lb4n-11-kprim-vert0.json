@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Lehrer zum Schüler („Ich bin unbegabt in Mathe“): „Sie glauben, dass Sie unbegabt sind.“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Der Lehrer paraphrasiert.",
+     "richtig": true
+    },
+    {
+     "text": "Er wiederholt die Aussage mit eigenen Worten.",
+     "richtig": true
+    },
+    {
+     "text": "Er verbalisiert ein Gefühl.",
+     "richtig": false
+    },
+    {
+     "text": "Er gibt einen Ratschlag.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Teamleiter vor dem Team: „Du bist faul und unorganisiert. Du musst dich ändern!“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Das Vier-Augen-Prinzip wird verletzt.",
+     "richtig": true
+    },
+    {
+     "text": "Er interpretiert und wertet statt zu beschreiben.",
+     "richtig": true
+    },
+    {
+     "text": "Er gibt beobachtbares Verhalten wieder.",
+     "richtig": false
+    },
+    {
+     "text": "Er führt ein dialogisches Gespräch.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Feedback hilft, sich selbst realistisch wahrzunehmen.",
+     "richtig": true
+    },
+    {
+     "text": "Feedback ist immer hilfreich, egal wie es formuliert wird.",
+     "richtig": false
+    },
+    {
+     "text": "Man sollte sich vergewissern, ob man eine Botschaft richtig verstanden hat.",
+     "richtig": true
+    },
+    {
+     "text": "Feedback sollte den Empfänger zur Änderung verpflichten.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

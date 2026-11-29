@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Symmetrisch, komplementär oder Störung",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Symmetrisch",
+  "Komplementär",
+  "Störung"
+ ],
+ "items": [
+  {
+   "t": "Komplimente werden zurückgegeben.",
+   "k": 0
+  },
+  {
+   "t": "Beide Partner sind ebenbürtig und gleichberechtigt.",
+   "k": 0
+  },
+  {
+   "t": "Zwei gleichaltrige Freunde reden auf Augenhöhe.",
+   "k": 0
+  },
+  {
+   "t": "Ein Lehrer führt, die Schüler folgen.",
+   "k": 1
+  },
+  {
+   "t": "Arzt und Patient",
+   "k": 1
+  },
+  {
+   "t": "Eltern geben Orientierung, das kleine Kind vertraut.",
+   "k": 1
+  },
+  {
+   "t": "Jeder will etwas gleicher sein und überbietet den anderen.",
+   "k": 2
+  },
+  {
+   "t": "Die Tochter entscheidet nie etwas selbst.",
+   "k": 2
+  },
+  {
+   "t": "Die Mutter bestimmt immer alles, die Tochter fragt immer nach.",
+   "k": 2
+  },
+  {
+   "t": "Ein Streit um Status wird immer lauter.",
+   "k": 2
+  },
+  {
+   "t": "Schimpfworte werden zurückgegeben.",
+   "k": 0
+  },
+  {
+   "t": "Ein Partner ist aufbrausend, der andere „die Ruhe selbst“.",
+   "k": 1
+  }
+ ]
+}

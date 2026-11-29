@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Jonas deutet Leas „Ok.“ als genervt. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Die analogen Signale fehlen.",
+     "richtig": true
+    },
+    {
+     "text": "Die Nachricht ist mehrdeutig.",
+     "richtig": true
+    },
+    {
+     "text": "Lea hat sicher genervt gemeint.",
+     "richtig": false
+    },
+    {
+     "text": "Es liegt Datenmissbrauch vor.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Ein Foto von Mira wird ohne Erlaubnis geteilt und täglich kommentiert. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Es liegt Datenmissbrauch vor.",
+     "richtig": true
+    },
+    {
+     "text": "Es liegt Cybermobbing vor.",
+     "richtig": true
+    },
+    {
+     "text": "Es handelt sich um eine Ich-Botschaft.",
+     "richtig": false
+    },
+    {
+     "text": "Die Reichweite ist begrenzt und unwichtig.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Auch Nichtantworten kann eine Mitteilung sein (1. Axiom).",
+     "richtig": true
+    },
+    {
+     "text": "Emojis ersetzen alle analogen Signale vollständig.",
+     "richtig": false
+    },
+    {
+     "text": "Ich-Botschaften helfen auch im Chat.",
+     "richtig": true
+    },
+    {
+     "text": "Im Internet gelten die Axiome nicht.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

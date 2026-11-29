@@ -1,0 +1,111 @@
+{
+ "titel": "K-Prim-Test 1: Stunden 1 bis 3",
+ "anleitung": "Lernstandsmessung: Entscheide bei jeder Aussage, ob sie zutrifft oder nicht. Die letzte Aufgabe ist eine Fallvignette.",
+ "aufgaben": [
+  {
+   "frage": "Wissen 1 – Soziale Interaktion und Kommunikation: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Soziale Interaktion ist das wechselseitig aufeinander bezogene Verhalten zwischen Menschen.",
+     "richtig": true
+    },
+    {
+     "text": "Soziale Kommunikation umfasst Vermittlung, Aufnahme und Austausch von Informationen zwischen Personen.",
+     "richtig": true
+    },
+    {
+     "text": "Der Begriff Information meint ausschließlich sachliche Inhalte wie Nachrichten.",
+     "richtig": false
+    },
+    {
+     "text": "Wer interagiert, kommuniziert nicht zwingend gleichzeitig.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 2 – Erfolgreiche und gestörte Kommunikation: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Kommunikation ist erfolgreich, wenn die gewünschte und beabsichtigte Wirkung eintritt.",
+     "richtig": true
+    },
+    {
+     "text": "Kommunikation ist gestört, wenn die Partner ihr Ziel nicht erreichen.",
+     "richtig": true
+    },
+    {
+     "text": "Gestörte Kommunikation hat nie Folgen für Beziehungen.",
+     "richtig": false
+    },
+    {
+     "text": "Vorrangiges Ziel sozialer Kommunikation ist das Erfüllen von Erwartungen und das Befriedigen von Bedürfnissen.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 3 – Organon-Modell nach Bühler: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Der Ausdruck ist dem Sender zugeordnet und drückt dessen Innerlichkeit aus.",
+     "richtig": true
+    },
+    {
+     "text": "Der Appell ist den „Dingen“ zugeordnet und teilt etwas über sie mit.",
+     "richtig": false
+    },
+    {
+     "text": "Die Darstellung ist den Gegenständen und Sachverhalten zugeordnet.",
+     "richtig": true
+    },
+    {
+     "text": "Im Mittelpunkt des Modells steht die Botschaft (das Organon, griech. Werkzeug).",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 4 – Transfer: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Ein Gespräch, das einen Streit auslöst, kann trotz Interaktion als gestörte Kommunikation gelten.",
+     "richtig": true
+    },
+    {
+     "text": "Wenn der Empfänger durch den Appell zu etwas aufgefordert wird, wird sein Verhalten gesteuert.",
+     "richtig": true
+    },
+    {
+     "text": "Sender und Empfänger sind im Organon-Modell dasselbe wie die „Dinge“.",
+     "richtig": false
+    },
+    {
+     "text": "Wer nur schweigend neben jemandem sitzt, interagiert nie.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fallvignette: Im Kindergarten sagt die Erzieherin zu Tom: „Die Jacke liegt schon wieder am Boden!“ Tom zieht die Schultern hoch und geht, ohne die Jacke aufzuheben. Die Erzieherin seufzt und sagt später zur Kollegin, Tom höre nie zu. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Die Äußerung hat auch eine Appellfunktion: Tom soll die Jacke aufheben.",
+     "richtig": true
+    },
+    {
+     "text": "Die Erzieherin erreicht ihr Ziel nicht; die Kommunikation ist gestört.",
+     "richtig": true
+    },
+    {
+     "text": "Da Tom nichts sagt, findet keine Kommunikation statt.",
+     "richtig": false
+    },
+    {
+     "text": "Die Darstellungsfunktion der Äußerung betrifft die Jacke am Boden.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

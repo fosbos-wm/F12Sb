@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Aussagen prüfen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zur Kultur sind richtig?",
+   "statements": [
+    {
+     "text": "Kultur prägt Wahrnehmung, Denken und Handeln.",
+     "richtig": true
+    },
+    {
+     "text": "Alle Mitglieder einer Kultur verhalten sich gleich.",
+     "richtig": false
+    },
+    {
+     "text": "Werte und Normen gehören zur Kultur.",
+     "richtig": true
+    },
+    {
+     "text": "Kultur betrifft nur die Sprache.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu Codes sind richtig?",
+   "statements": [
+    {
+     "text": "Blickkontakt ist ein nonverbaler Code.",
+     "richtig": true
+    },
+    {
+     "text": "Direktheit gehört zu den verbalen Codes.",
+     "richtig": true
+    },
+    {
+     "text": "Gleiche Gesten haben in allen Kulturen dieselbe Bedeutung.",
+     "richtig": false
+    },
+    {
+     "text": "Nonverbale Codes sind immer eindeutig.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu Missverständnissen sind richtig?",
+   "statements": [
+    {
+     "text": "Fehldeutungen entstehen, wenn nach den eigenen Normen gedeutet wird.",
+     "richtig": true
+    },
+    {
+     "text": "Stereotype helfen, den einzelnen Menschen zu verstehen.",
+     "richtig": false
+    },
+    {
+     "text": "Nachfragen kann Missverständnisse klären.",
+     "richtig": true
+    },
+    {
+     "text": "Ethnozentrismus fördert interkulturelle Verständigung.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

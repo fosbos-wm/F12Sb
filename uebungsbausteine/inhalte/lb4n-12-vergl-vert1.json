@@ -1,0 +1,42 @@
+{
+ "titel": "Theorievergleich: Missverständnis und gelungene Verständigung",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Missverständnis",
+  "Gelungene Verständigung"
+ ],
+ "karten": [
+  {
+   "t": "Eigene Normen werden zum Maßstab gemacht.",
+   "s": 0
+  },
+  {
+   "t": "Signale werden vorschnell gedeutet.",
+   "s": 0
+  },
+  {
+   "t": "Verallgemeinerungen über Gruppen",
+   "s": 0
+  },
+  {
+   "t": "Der andere wird als unhöflich bewertet.",
+   "s": 0
+  },
+  {
+   "t": "Perspektivwechsel",
+   "s": 1
+  },
+  {
+   "t": "Nachfragen und Metakommunikation",
+   "s": 1
+  },
+  {
+   "t": "Aktives Zuhören und Ich-Botschaften",
+   "s": 1
+  },
+  {
+   "t": "Unterschiede anerkennen",
+   "s": 1
+  }
+ ]
+}

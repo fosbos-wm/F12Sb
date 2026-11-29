@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Aussagen prüfen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zum fünften Axiom sind richtig?",
+   "statements": [
+    {
+     "text": "Kommunikationsabläufe können symmetrisch und/oder komplementär sein.",
+     "richtig": true
+    },
+    {
+     "text": "Symmetrisch bedeutet Über- und Unterordnung.",
+     "richtig": false
+    },
+    {
+     "text": "Komplementär bedeutet sich ergänzend.",
+     "richtig": true
+    },
+    {
+     "text": "Symmetrische Beziehungen sind immer besser als komplementäre.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur gelungenen Kommunikation sind richtig?",
+   "statements": [
+    {
+     "text": "Beide Abläufe, symmetrisch und komplementär, sind vorhanden.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Beziehung sollte immer nur symmetrisch verlaufen.",
+     "richtig": false
+    },
+    {
+     "text": "Verhaltensweisen bedingen und ergänzen sich gegenseitig.",
+     "richtig": true
+    },
+    {
+     "text": "Komplementarität bedeutet, dass einer dem anderen eine Rolle aufzwingt.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Störungen sind richtig?",
+   "statements": [
+    {
+     "text": "Bei der symmetrischen Eskalation will jeder etwas gleicher sein.",
+     "richtig": true
+    },
+    {
+     "text": "Starre Komplementarität kann zu Unselbständigkeit führen.",
+     "richtig": true
+    },
+    {
+     "text": "Symmetrische Eskalation entsteht, wenn der Unterschied akzeptiert wird.",
+     "richtig": false
+    },
+    {
+     "text": "Starre Komplementarität ist ein Merkmal gelungener Kommunikation.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

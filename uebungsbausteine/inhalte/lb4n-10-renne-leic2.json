@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Was ist eine Ich-Botschaft?",
+   "o": [
+    "eine Anklage gegen den anderen",
+    "eine Frage nach dem Befinden",
+    "Methode, eigene Gefühle und Bedürfnisse auszudrücken, ohne andere anzugreifen",
+    "eine Wiederholung des Gesagten"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Von wem stammt die Methode der Ich-Botschaften?",
+   "o": [
+    "Karl Bühler",
+    "Paul Watzlawick",
+    "Thomas Gordon",
+    "Friedemann Schulz von Thun"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wie viele Teile hat eine Ich-Botschaft?",
+   "o": [
+    "fünf",
+    "zwei",
+    "vier",
+    "drei"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was ist der erste Teil der Ich-Botschaft?",
+   "o": [
+    "dem anderen die Schuld geben",
+    "den Wunsch äußern",
+    "den Grund erklären",
+    "das Gefühl benennen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was ist der letzte Teil der Ich-Botschaft?",
+   "o": [
+    "einen Wunsch äußern",
+    "einen Vorwurf formulieren",
+    "die Situation beschreiben",
+    "ein Gefühl benennen"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was bewirken Du-Botschaften häufig?",
+   "o": [
+    "Entspannung",
+    "Einigung",
+    "Verständnis",
+    "Verteidigungshaltung"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wie lautet die Merkformel?",
+   "o": [
+    "Ich habe recht, weil …",
+    "Ich fühle mich …, wenn …, weil … . Ich wünsche mir …",
+    "Du bist …, weil …",
+    "Wir müssen …, sonst …"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welche Wörter soll man in Ich-Botschaften vermeiden?",
+   "o": [
+    "höfliche Anreden",
+    "Wünsche",
+    "Verallgemeinerungen wie „immer“ oder „nie“",
+    "Gefühlswörter"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was macht die Metakommunikation zum Thema?",
+   "o": [
+    "die Hausaufgaben",
+    "die Kommunikationssituation selbst",
+    "das Wetter",
+    "den Lehrplan"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welche zwei Aspekte fasst die Metakommunikation zusammen?",
+   "o": [
+    "Hören und Schweigen",
+    "Lob und Tadel",
+    "Fragen und Antworten",
+    "Kommunikation über die Beziehung und über die Kommunikation selbst"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welcher Satz ist eine Ich-Botschaft?",
+   "o": [
+    "„Ich bin enttäuscht, wenn du absagst, weil mir das Treffen wichtig ist.“",
+    "„Du bist unzuverlässig.“",
+    "„Typisch du!“",
+    "„Du sagst immer ab!“"
+   ],
+   "r": 0
+  }
+ ]
+}

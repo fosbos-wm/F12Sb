@@ -1,0 +1,51 @@
+{
+ "titel": "Blockfall: Du-Botschaft, Ich-Botschaft oder Metakommunikation",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Du-Botschaft",
+  "Ich-Botschaft",
+  "Metakommunikation"
+ ],
+ "items": [
+  {
+   "t": "„Du hörst mir nie zu!“",
+   "k": 0
+  },
+  {
+   "t": "„Du redest vielleicht einen Unsinn!“",
+   "k": 0
+  },
+  {
+   "t": "„Typisch, nie machst du etwas im Haushalt!“",
+   "k": 0
+  },
+  {
+   "t": "„Ich bin enttäuscht, wenn du absagst, weil mir das Treffen wichtig ist.“",
+   "k": 1
+  },
+  {
+   "t": "„Ich fühle mich übergangen, wenn mein Vorschlag nicht beachtet wird.“",
+   "k": 1
+  },
+  {
+   "t": "„Ich wünsche mir, dass wir die Aufgaben aufteilen.“",
+   "k": 1
+  },
+  {
+   "t": "„Wie erleben wir gerade unser Gespräch?“",
+   "k": 2
+  },
+  {
+   "t": "„Ich merke, dass ich mich angegriffen fühle. Wie geht es dir?“",
+   "k": 2
+  },
+  {
+   "t": "„Ist mein Anliegen bei dir angekommen?“",
+   "k": 2
+  },
+  {
+   "t": "„Wie stehen wir eigentlich zueinander?“",
+   "k": 2
+  }
+ ]
+}

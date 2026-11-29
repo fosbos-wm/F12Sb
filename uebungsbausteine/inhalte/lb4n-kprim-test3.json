@@ -1,0 +1,111 @@
+{
+ "titel": "K-Prim-Test 3: Stunden 7 bis 9",
+ "anleitung": "Lernstandsmessung: Entscheide bei jeder Aussage, ob sie zutrifft oder nicht. Die letzte Aufgabe ist eine Fallvignette.",
+ "aufgaben": [
+  {
+   "frage": "Wissen 1 – Viertes Axiom: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Digitale Kommunikation ist sprachlich-begrifflich und eher eindeutig.",
+     "richtig": true
+    },
+    {
+     "text": "Analoge Kommunikation ist eher mehrdeutig und eignet sich gut für Gefühle und Stimmungen.",
+     "richtig": true
+    },
+    {
+     "text": "„Digital“ bedeutet bei Watzlawick, dass Nachrichten über das Internet verschickt werden.",
+     "richtig": false
+    },
+    {
+     "text": "Digitale Kommunikation transportiert vor allem den Inhaltsaspekt.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 2 – Fünftes Axiom: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "In symmetrischen Beziehungen streben die Partner nach Gleichheit.",
+     "richtig": true
+    },
+    {
+     "text": "Komplementäre Beziehungen beruhen auf Unterschieden und ergänzen sich.",
+     "richtig": true
+    },
+    {
+     "text": "Symmetrisch bedeutet „gut“, komplementär bedeutet „schlecht“.",
+     "richtig": false
+    },
+    {
+     "text": "Gelungene Kommunikation enthält symmetrische und komplementäre Abläufe.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 3 – Störungen: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Symmetrische Eskalation: Die Partner schaukeln sich in ihrem Verhalten gegenseitig hoch.",
+     "richtig": true
+    },
+    {
+     "text": "Starre Komplementarität kann Abhängigkeit, Unselbständigkeit und Fremdbestimmung fördern.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Beziehung, die nur komplementär verläuft, ist immer gelungen.",
+     "richtig": false
+    },
+    {
+     "text": "Widersprüchliche Signale auf digitaler und analoger Ebene können Verwirrung stiften.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 4 – Fünf Axiome anwenden: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Um einen Fall zu analysieren, ordnet man Beobachtungen den passenden Axiomen zu und begründet am Text.",
+     "richtig": true
+    },
+    {
+     "text": "Ein Axiom reicht immer aus, um einen Konflikt vollständig zu erklären.",
+     "richtig": false
+    },
+    {
+     "text": "Das erste Axiom kann auch dann relevant sein, wenn jemand beleidigt schweigt.",
+     "richtig": true
+    },
+    {
+     "text": "Der Beziehungsaspekt wird häufig analog, etwa durch Tonfall und Mimik, ausgedrückt.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fallvignette: Lena sagt „Alles gut“, verschränkt aber die Arme und schaut zur Seite. Tim antwortet: „Dann ist ja gut“ und geht. Später wirft Lena ihm vor, er interessiere sich nicht für sie. Tim erwidert: „Du hast doch gesagt, es sei alles gut!“ Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Digitale und analoge Ebene widersprechen sich: Das Wort sagt „gut“, Körpersprache sagt etwas anderes.",
+     "richtig": true
+    },
+    {
+     "text": "Tim orientiert sich am Inhaltsaspekt, Lena erwartet, dass der analoge Beziehungsaspekt verstanden wird.",
+     "richtig": true
+    },
+    {
+     "text": "Dass Lena schweigt, zeigt, dass sie nicht kommuniziert.",
+     "richtig": false
+    },
+    {
+     "text": "Die Störung hängt mit dem zweiten und vierten Axiom zusammen.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

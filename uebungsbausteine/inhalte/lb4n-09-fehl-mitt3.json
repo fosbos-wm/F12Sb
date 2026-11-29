@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Lisa und Jan: Zuordnung prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Eine Schülerin ordnet die Störungen im Fall Lisa und Jan zu:",
+ "saetze": [
+  {
+   "t": "Lisas „Gibt immer einen Grund“ ist eine Entwertung (1. Axiom).",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Jans Bericht über den Bus ist ein Beispiel für Druck und Zwang.",
+   "falsch": true,
+   "korr": "Es ist eine Beschränkung auf die Inhaltsebene (2. Axiom)."
+  },
+  {
+   "t": "Lisas wütende Miene bei „schön, dass du da bist“ ist eine Nichtübereinstimmung (4. Axiom).",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Jans Augenverdrehen bei der Bitte um Frieden ist eine symmetrische Eskalation.",
+   "falsch": true,
+   "korr": "Es ist eine Nichtübereinstimmung (4. Axiom) bzw. Entwertung (1. Axiom)."
+  },
+  {
+   "t": "Lisas Rechtfertigung mit Jans Filmwahl ist eine widersprüchliche Interpunktion (3. Axiom).",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Das Ankündigen von Zuspätkommen auf beiden Seiten ist eine starre Komplementarität.",
+   "falsch": true,
+   "korr": "Es ist eine symmetrische Eskalation (5. Axiom)."
+  },
+  {
+   "t": "Lisas „Ich bin immer pünktlich“ setzt Jan unter Druck (3. Axiom).",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

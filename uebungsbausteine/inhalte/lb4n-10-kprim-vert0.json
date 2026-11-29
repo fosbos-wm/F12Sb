@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Lea: „Typisch! Nie machst du etwas im Haushalt!“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Es handelt sich um eine Du-Botschaft.",
+     "richtig": true
+    },
+    {
+     "text": "Die Verallgemeinerung „nie“ verstärkt den Vorwurf.",
+     "richtig": true
+    },
+    {
+     "text": "Es handelt sich um eine Ich-Botschaft.",
+     "richtig": false
+    },
+    {
+     "text": "Die Aussage fördert das Verständnis.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Lea: „Ich bin erschöpft, wenn ich Geschirr sehe, weil ich mich allein verantwortlich fühle. Ich wünsche mir, dass wir aufteilen.“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Gefühl, Situation, Grund und Wunsch sind enthalten.",
+     "richtig": true
+    },
+    {
+     "text": "Die Aussage enthält keine Verallgemeinerung.",
+     "richtig": true
+    },
+    {
+     "text": "Es fehlt der Wunsch.",
+     "richtig": false
+    },
+    {
+     "text": "Es handelt sich um eine Du-Botschaft.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Metakommunikation kann Störungen vorbeugen.",
+     "richtig": true
+    },
+    {
+     "text": "Ich-Botschaften wirken nur, wenn man ehrlich bleibt und respektvoll spricht.",
+     "richtig": true
+    },
+    {
+     "text": "Wer „Ich finde, du bist faul“ sagt, sendet eine echte Ich-Botschaft.",
+     "richtig": false
+    },
+    {
+     "text": "Ich-Botschaften verhindern jede Auseinandersetzung.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

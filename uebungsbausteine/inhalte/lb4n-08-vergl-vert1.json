@@ -1,0 +1,46 @@
+{
+ "titel": "Theorievergleich: Erfolg und Störung beim fünften Axiom",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Symmetrische Kommunikation",
+  "Komplementäre Kommunikation"
+ ],
+ "karten": [
+  {
+   "t": "Partner sind ebenbürtig und gleichberechtigt.",
+   "s": 0
+  },
+  {
+   "t": "Die Kommunikation ist ausgewogen und umkehrbar.",
+   "s": 0
+  },
+  {
+   "t": "Komplimente werden zurückgegeben.",
+   "s": 0
+  },
+  {
+   "t": "Beispiel: Partnerbeziehung",
+   "s": 0
+  },
+  {
+   "t": "Über- bzw. Unterordnungsverhältnis",
+   "s": 1
+  },
+  {
+   "t": "Beruht auf Unterschieden, die angenommen und anerkannt werden",
+   "s": 1
+  },
+  {
+   "t": "Beispiel: Arzt und Patient",
+   "s": 1
+  },
+  {
+   "t": "Beispiel: Lehrer und Schüler",
+   "s": 1
+  },
+  {
+   "t": "Schimpfworte werden nicht zurückgegeben.",
+   "s": 1
+  }
+ ]
+}

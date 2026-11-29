@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Lisa sagt „schön, dass du da bist“ mit wütender Miene. Welche Störung?",
+   "o": [
+    "Nichtübereinstimmung von digitaler und analoger Modalität (4. Axiom)",
+    "Entwertung (1. Axiom)",
+    "symmetrische Eskalation (5. Axiom)",
+    "Druck und Zwang (3. Axiom)"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Lisa: „Gibt immer einen Grund.“ Welche Störung?",
+   "o": [
+    "Entwertung (1. Axiom)",
+    "Nichtübereinstimmung (4. Axiom)",
+    "Beschränkung auf die Inhaltsebene (2. Axiom)",
+    "starre Komplementarität (5. Axiom)"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Jan berichtet nur über Bus und Baustelle. Welche Störung?",
+   "o": [
+    "Mehrdeutigkeit (4. Axiom)",
+    "Druck und Zwang (3. Axiom)",
+    "Beschränkung auf die Inhaltsebene (2. Axiom)",
+    "Entwertung (1. Axiom)"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Lisa: „Ich bin immer pünktlich, wenn mir etwas wichtig ist.“ Welche Störung?",
+   "o": [
+    "Überwiegen der digitalen Modalität",
+    "Druck und Zwang (3. Axiom)",
+    "Entwertung (1. Axiom)",
+    "Konfusion (2. Axiom)"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Lisa rechtfertigt ihr Zuspätkommen mit Jans Filmwahl. Welche Störung?",
+   "o": [
+    "Nichtübereinstimmung (4. Axiom)",
+    "Ungeschehen-Machen (1. Axiom)",
+    "symmetrische Eskalation (5. Axiom)",
+    "widersprüchliche Interpunktion (3. Axiom)"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Jan bittet um Frieden und verdreht die Augen. Welche Störung?",
+   "o": [
+    "Beziehungsblindheit (2. Axiom)",
+    "selbsterfüllende Prophezeiung (3. Axiom)",
+    "starre Komplementarität (5. Axiom)",
+    "Nichtübereinstimmung (4. Axiom)"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Lisa: „Ich werde nächstes Mal auch zu spät sein.“ Jan: „Dann komme ich auch später.“ Welche Störung?",
+   "o": [
+    "Konfusion (2. Axiom)",
+    "Entwertung (1. Axiom)",
+    "starre Komplementarität (5. Axiom)",
+    "symmetrische Eskalation (5. Axiom)"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wie beginnt man eine Fallanalyse?",
+   "o": [
+    "nur das Ende lesen",
+    "Fall lesen und Äußerungen und Verhalten markieren",
+    "sofort eine Lösung formulieren",
+    "nur die Überschrift lesen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was gehört zum Belegen einer Störung am Fall?",
+   "o": [
+    "nur das Axiom",
+    "ein Lehrbuchzitat ohne Fallbezug",
+    "eine eigene Meinung",
+    "Zeilenangabe, Zitat oder Verhalten"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welche Technik hilft Lisa, Vorwürfe zu vermeiden?",
+   "o": [
+    "Ignorieren",
+    "Entwertung",
+    "Ich-Botschaft",
+    "Du-Botschaft"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wofür steht das Hochschaukeln im Gespräch von Lisa und Jan?",
+   "o": [
+    "Beziehungsblindheit",
+    "Flucht in Symptome",
+    "symmetrische Eskalation",
+    "starre Komplementarität"
+   ],
+   "r": 2
+  }
+ ]
+}

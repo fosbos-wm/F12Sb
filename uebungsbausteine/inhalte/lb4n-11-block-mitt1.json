@@ -1,0 +1,51 @@
+{
+ "titel": "Blockfall: Paraphrasieren, Verbalisieren oder Feedback",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Paraphrasieren",
+  "Verbalisieren",
+  "Feedback-Regel verletzt"
+ ],
+ "items": [
+  {
+   "t": "„Du meinst, dass die Aufgabe zu schwer für dich ist.“",
+   "k": 0
+  },
+  {
+   "t": "„Du sagst, dass du heute keine Lust zum Lernen hast.“",
+   "k": 0
+  },
+  {
+   "t": "„Sie glauben, dass Sie unbegabt sind.“",
+   "k": 0
+  },
+  {
+   "t": "„Das macht dich wohl traurig.“",
+   "k": 1
+  },
+  {
+   "t": "„Du bist wütend, dass dir niemand zugehört hat.“",
+   "k": 1
+  },
+  {
+   "t": "„Das hat dich aber geärgert!“",
+   "k": 1
+  },
+  {
+   "t": "„Du bist unorganisiert und faul.“ (vor dem ganzen Team)",
+   "k": 2
+  },
+  {
+   "t": "„Du musst dich endlich ändern!“",
+   "k": 2
+  },
+  {
+   "t": "Feedback nur mit negativen Punkten, ohne Positives",
+   "k": 2
+  },
+  {
+   "t": "Monolog statt Gespräch",
+   "k": 2
+  }
+ ]
+}

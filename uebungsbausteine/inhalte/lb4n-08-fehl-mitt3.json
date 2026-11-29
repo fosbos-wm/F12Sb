@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung zum fünften Axiom prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre das fünfte Axiom“ antwortet ein Schüler:",
+ "saetze": [
+  {
+   "t": "Kommunikationsabläufe können symmetrisch und/oder komplementär sein.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Symmetrisch bedeutet, dass die Partner über- und untergeordnet sind.",
+   "falsch": true,
+   "korr": "Symmetrisch bedeutet gleichwertig bzw. ebenbürtig."
+  },
+  {
+   "t": "Komplementär bedeutet ergänzend.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Symmetrische Beziehungen sind gut, komplementäre schlecht.",
+   "falsch": true,
+   "korr": "Beide Formen haben nichts mit Werturteilen wie gut oder schlecht zu tun."
+  },
+  {
+   "t": "Gelungen ist die Kommunikation, wenn beide Abläufe vorhanden sind.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Eine rein symmetrische Beziehung ist immer störungsfrei.",
+   "falsch": true,
+   "korr": "Störungen ergeben sich, wenn die Beziehung nur symmetrisch oder nur komplementär verläuft."
+  },
+  {
+   "t": "Starre Komplementarität kann Unselbständigkeit zur Folge haben.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

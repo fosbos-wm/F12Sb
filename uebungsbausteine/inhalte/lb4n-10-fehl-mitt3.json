@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung zu Ich-Botschaften prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre Ich-Botschaften“ antwortet ein Schüler:",
+ "saetze": [
+  {
+   "t": "Ich-Botschaften drücken Gefühle und Bedürfnisse aus, ohne andere anzugreifen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Eine Ich-Botschaft besteht aus drei Teilen.",
+   "falsch": true,
+   "korr": "Sie besteht aus vier Teilen: Gefühl, Situation, Grund, Wunsch."
+  },
+  {
+   "t": "Die Situation wird ohne Vorwürfe beschrieben.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Verallgemeinerungen wie „immer“ oder „nie“ sind in Ich-Botschaften wichtig.",
+   "falsch": true,
+   "korr": "Verallgemeinerungen sollen vermieden werden."
+  },
+  {
+   "t": "Die Methode stammt aus der Kommunikationspsychologie, besonders von Thomas Gordon.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Du-Botschaften fördern das Verständnis.",
+   "falsch": true,
+   "korr": "Du-Botschaften versetzen in Verteidigungshaltung."
+  },
+  {
+   "t": "Zum Schluss äußert man einen Wunsch.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

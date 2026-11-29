@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung zum Feedback prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre Aktives Zuhören und Feedback“ antwortet eine Schülerin:",
+ "saetze": [
+  {
+   "t": "Aktives Zuhören heißt, sich aktiv am Gespräch zu beteiligen, ohne es an sich zu reißen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Paraphrasieren bedeutet, Gefühle direkt anzusprechen.",
+   "falsch": true,
+   "korr": "Paraphrasieren bedeutet, Aussagen mit eigenen Worten zu wiederholen."
+  },
+  {
+   "t": "Verbalisieren bedeutet, indirekt ausgedrückte Gefühle direkt anzusprechen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Feedback soll auf Charaktereigenschaften und Interpretationen beruhen.",
+   "falsch": true,
+   "korr": "Feedback soll auf beobachtbarem bzw. messbarem Verhalten beruhen."
+  },
+  {
+   "t": "Feedback soll in Ich-Formulierung erfolgen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Feedback soll vor möglichst vielen Zuhörern gegeben werden.",
+   "falsch": true,
+   "korr": "Es gilt das Vier-Augen-Prinzip: nur die Beteiligten sind anwesend."
+  },
+  {
+   "t": "Feedback soll Informationen geben und nicht den anderen ändern wollen.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

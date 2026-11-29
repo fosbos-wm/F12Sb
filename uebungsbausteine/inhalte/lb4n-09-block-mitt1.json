@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Welches Axiom ist betroffen?",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "1./2. Axiom",
+  "3./4. Axiom",
+  "5. Axiom"
+ ],
+ "items": [
+  {
+   "t": "Lisa entwertet Jans Erklärung: „Gibt immer einen Grund.“",
+   "k": 0
+  },
+  {
+   "t": "Jan verdreht die Augen und entwertet Lisas Aussage.",
+   "k": 0
+  },
+  {
+   "t": "Jan berichtet nur über Bus und Baustelle.",
+   "k": 0
+  },
+  {
+   "t": "Lisa: „So ein Quatsch“ macht Jans Vorwurf lächerlich.",
+   "k": 0
+  },
+  {
+   "t": "Lisa: „Ich bin immer pünktlich, wenn mir etwas wichtig ist.“",
+   "k": 1
+  },
+  {
+   "t": "Lisa sieht ihr Zuspätkommen als Reaktion auf Jans Filmwahl.",
+   "k": 1
+  },
+  {
+   "t": "Wütende Miene bei „schön, dass du da bist“",
+   "k": 1
+  },
+  {
+   "t": "Beleidigter Tonfall bei „nicht weiter wichtig“",
+   "k": 1
+  },
+  {
+   "t": "Beide wollen „gleicher“ sein als der andere.",
+   "k": 2
+  },
+  {
+   "t": "Lisa: „Ich werde nächstes Mal auch zu spät sein.“",
+   "k": 2
+  },
+  {
+   "t": "Jan: „Dann komme ich auch später.“",
+   "k": 2
+  },
+  {
+   "t": "Beide schaukeln sich im Wettstreit hoch.",
+   "k": 2
+  }
+ ]
+}

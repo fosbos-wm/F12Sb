@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Was bedeutet Paraphrasieren?",
+   "o": [
+    "Ratschläge geben",
+    "Aussagen mit eigenen Worten wiederholen",
+    "den Gesprächspartner unterbrechen",
+    "Gefühle direkt ansprechen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was bedeutet Verbalisieren emotionaler Erlebnisinhalte?",
+   "o": [
+    "dem anderen widersprechen",
+    "ein Urteil abgeben",
+    "indirekt ausgedrückte Gefühle direkt ansprechen",
+    "den Inhalt wiederholen"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welche Aussage ist ein Beispiel für Paraphrasieren?",
+   "o": [
+    "„Mach doch mehr Übungen!“",
+    "„Sie glauben, dass Sie in Mathematik unbegabt sind.“",
+    "„Das hat dich aber geärgert!“",
+    "„Das stimmt gar nicht.“"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welche Aussage ist ein Beispiel für Verbalisieren?",
+   "o": [
+    "„Sie glauben, Sie sind unbegabt.“",
+    "„Du bist unordentlich.“",
+    "„Das hat dich aber geärgert!“",
+    "„Das war ein Fehler.“"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wie wirkt Verbalisieren auf den Sender?",
+   "o": [
+    "Er verteidigt sich.",
+    "Er fühlt sich kontrolliert.",
+    "Er hat keine Wirkung.",
+    "Er fühlt sich besser verstanden und weiß, dass seine Gefühle akzeptiert werden."
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was ist Feedback?",
+   "o": [
+    "ein Streit",
+    "Rückmeldung über die Wirkung der eigenen Person und des Verhaltens auf andere",
+    "ein Lob",
+    "eine Anweisung"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wann soll man Feedback geben?",
+   "o": [
+    "vor allen anderen",
+    "immer sofort",
+    "nur wenn der andere es hören kann und will",
+    "nur bei Fehlern"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Worauf soll Feedback basieren?",
+   "o": [
+    "auf Charaktereigenschaften",
+    "auf Vermutungen",
+    "auf beobachtbarem bzw. messbarem Verhalten",
+    "auf Gerüchten"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wie soll der Eindruck vermittelt werden?",
+   "o": [
+    "als Gerücht",
+    "in Du-Formulierung",
+    "als Befehl",
+    "in Ich-Formulierung"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was bedeutet das Vier-Augen-Prinzip?",
+   "o": [
+    "Rückmeldung in der Gruppe",
+    "vier Beobachter im Raum",
+    "schriftliche Rückmeldung",
+    "nur die Anwesenheit der Beteiligten"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wozu soll Feedback dienen?",
+   "o": [
+    "Fehler beweisen",
+    "Information geben, nicht den anderen ändern wollen",
+    "Schuld verteilen",
+    "den anderen ändern"
+   ],
+   "r": 1
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "titel": "Theorievergleich: Chat und persönliches Gespräch",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Persönliches Gespräch",
+  "Chat/Messenger"
+ ],
+ "karten": [
+  {
+   "t": "Mimik, Gestik und Tonfall sind vorhanden.",
+   "s": 0
+  },
+  {
+   "t": "Rückmeldungen sind sofort sichtbar.",
+   "s": 0
+  },
+  {
+   "t": "Missverständnisse lassen sich schnell klären.",
+   "s": 0
+  },
+  {
+   "t": "Begrenzte Reichweite und kaum Dauerhaftigkeit",
+   "s": 0
+  },
+  {
+   "t": "Analoge Signale fehlen oder sind reduziert.",
+   "s": 1
+  },
+  {
+   "t": "Zeitversatz und ständige Erreichbarkeit",
+   "s": 1
+  },
+  {
+   "t": "Große Reichweite und Dauerhaftigkeit",
+   "s": 1
+  },
+  {
+   "t": "Anonymität und Distanz können Hemmungen senken.",
+   "s": 1
+  }
+ ]
+}

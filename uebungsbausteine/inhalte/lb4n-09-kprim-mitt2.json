@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Aussagen prüfen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zur Fallanalyse mit den Axiomen sind richtig?",
+   "statements": [
+    {
+     "text": "Man prüft jedes Axiom mit einer Prüffrage.",
+     "richtig": true
+    },
+    {
+     "text": "Es genügt, die Störung zu benennen, ein Beleg ist unnötig.",
+     "richtig": false
+    },
+    {
+     "text": "Störungen sollten am Fall mit Zeile oder Zitat belegt werden.",
+     "richtig": true
+    },
+    {
+     "text": "Pro Fall kann höchstens ein Axiom gestört sein.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Zuordnungen sind richtig?",
+   "statements": [
+    {
+     "text": "Entwertung gehört zum ersten Axiom.",
+     "richtig": true
+    },
+    {
+     "text": "Beschränkung auf die Inhaltsebene gehört zum zweiten Axiom.",
+     "richtig": true
+    },
+    {
+     "text": "Symmetrische Eskalation gehört zum vierten Axiom.",
+     "richtig": false
+    },
+    {
+     "text": "Nichtübereinstimmung gehört zum dritten Axiom.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu Lisa und Jan sind richtig?",
+   "statements": [
+    {
+     "text": "Lisas Miene und Worte stimmen nicht überein.",
+     "richtig": true
+    },
+    {
+     "text": "Jan geht auf die Beziehungsebene ausführlich ein.",
+     "richtig": false
+    },
+    {
+     "text": "Beide wollen im Streit nicht unterlegen sein.",
+     "richtig": true
+    },
+    {
+     "text": "Jan und Lisa sind sich über Ursache und Wirkung einig.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

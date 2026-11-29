@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung zu digitalen Medien prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre Besonderheiten und Gefährdungen digitaler Kommunikation“ antwortet ein Schüler:",
+ "saetze": [
+  {
+   "t": "In vielen Chats fehlen Mimik, Gestik und Tonfall.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Nachrichten im Netz sind immer eindeutig.",
+   "falsch": true,
+   "korr": "Wegen fehlender analoger Signale sind sie oft mehrdeutig."
+  },
+  {
+   "t": "Cybermobbing ist wiederholtes Bloßstellen mit digitalen Medien.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Bei Cybermobbing sollte man Beweise sofort löschen.",
+   "falsch": true,
+   "korr": "Beweise (z. B. Screenshots) sollte man sichern."
+  },
+  {
+   "t": "Datenmissbrauch ist die unbefugte Nutzung personenbezogener Daten.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Anonymität erhöht immer die Hemmungen.",
+   "falsch": true,
+   "korr": "Anonymität kann Hemmungen senken."
+  },
+  {
+   "t": "Ich-Botschaften helfen auch bei der Kommunikation im Chat.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

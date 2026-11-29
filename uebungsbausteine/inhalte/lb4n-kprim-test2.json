@@ -1,0 +1,111 @@
+{
+ "titel": "K-Prim-Test 2: Stunden 4 bis 6",
+ "anleitung": "Lernstandsmessung: Entscheide bei jeder Aussage, ob sie zutrifft oder nicht. Die letzte Aufgabe ist eine Fallvignette.",
+ "aufgaben": [
+  {
+   "frage": "Wissen 1 – Erstes Axiom: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Alles Verhalten in Gegenwart anderer hat Mitteilungscharakter.",
+     "richtig": true
+    },
+    {
+     "text": "Man kann sich in einer sozialen Situation nicht nicht verhalten.",
+     "richtig": true
+    },
+    {
+     "text": "Wer schweigt und wegschaut, kommuniziert nicht.",
+     "richtig": false
+    },
+    {
+     "text": "Ein Hinweis auf ein gestörtes erstes Axiom ist, wenn jemand Kommunikationsangebote ignoriert oder abweist, als gäbe es keine Mitteilung.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 2 – Zweites Axiom: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Der Inhaltsaspekt betrifft das Was, der Beziehungsaspekt das Wie einer Mitteilung.",
+     "richtig": true
+    },
+    {
+     "text": "Der Inhaltsaspekt bestimmt den Beziehungsaspekt.",
+     "richtig": false
+    },
+    {
+     "text": "Störungen sind zu erwarten, wenn Inhalts- und Beziehungsebene verwechselt werden.",
+     "richtig": true
+    },
+    {
+     "text": "Der Beziehungsaspekt sagt, wie der Sender die Mitteilung verstanden haben möchte.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 3 – Drittes Axiom: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Das Verhalten ist Reaktion auf das Verhalten des anderen und zugleich Reiz für ihn.",
+     "richtig": true
+    },
+    {
+     "text": "Kommunikation ist ein Regelkreis ohne eindeutigen Anfang und ohne Ende.",
+     "richtig": true
+    },
+    {
+     "text": "Interpunktion bedeutet, vorangegangenes Verhalten als Ursache des eigenen Verhaltens zu deuten.",
+     "richtig": true
+    },
+    {
+     "text": "Beim dritten Axiom ist immer eindeutig, wer „angefangen“ hat.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 4 – Transfer: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "„Du hörst mir nie zu, deshalb schreie ich“ ist ein Beispiel für eine einseitige Interpunktion.",
+     "richtig": true
+    },
+    {
+     "text": "Eine selbsterfüllende Prophezeiung kann ein Verhalten erzeugen, das die Behauptung scheinbar bestätigt.",
+     "richtig": true
+    },
+    {
+     "text": "Das zweite Axiom besagt, dass Kommunikation nur Inhalte transportiert.",
+     "richtig": false
+    },
+    {
+     "text": "Wer im Gespräch absichtlich auf eine Frage nicht antwortet, teilt dennoch etwas mit.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fallvignette: Norbert kommt später von der Arbeit nach Hause und sagt: „Ist das Essen noch warm?“ Hannah antwortet kühl: „Klar, ich habe ja nichts anderes zu tun.“ Norbert zieht sich zurück und schaltet den Fernseher an; Hannah fühlt sich dadurch bestätigt, dass er sich nicht für sie interessiert. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Der Inhaltsaspekt von Norberts Frage betrifft das Essen, der Beziehungsaspekt kann als Vorwurf oder Desinteresse gedeutet werden.",
+     "richtig": true
+    },
+    {
+     "text": "Hannah und Norbert deuten das Verhalten des anderen jeweils als Ursache des eigenen Verhaltens (Interpunktion).",
+     "richtig": true
+    },
+    {
+     "text": "Norberts Rückzug zeigt, dass er nicht kommuniziert.",
+     "richtig": false
+    },
+    {
+     "text": "Das Verhalten beider verstärkt sich gegenseitig wie in einem Regelkreis.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

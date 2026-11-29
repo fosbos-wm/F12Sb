@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Welche Gefährdung liegt vor?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "In einer Klassengruppe wird ein peinliches Foto von Mira ohne Erlaubnis geteilt; täglich schreiben mehrere Mitschüler Beleidigungen.",
+   "frage": "Welche Gefährdungen liegen vor?",
+   "optionen": [
+    "Vernachlässigung realer Beziehungen",
+    "nur ein Missverständnis durch fehlende Signale",
+    "symmetrische Eskalation",
+    "Datenmissbrauch und Cybermobbing"
+   ],
+   "r": 3,
+   "belege": [
+    {
+     "t": "Alle Beteiligten sind einverstanden.",
+     "ok": false
+    },
+    {
+     "t": "Ein Foto wird ohne Zustimmung weitergegeben.",
+     "ok": true
+    },
+    {
+     "t": "Es gibt wiederholte Beleidigungen vor Publikum.",
+     "ok": true
+    }
+   ],
+   "erkl": "Unbefugte Weitergabe von Daten und wiederholtes Bloßstellen sind Merkmale."
+  },
+  {
+   "fall": "Beim Familienessen schaut jeder aufs Smartphone. Gespräche entstehen kaum.",
+   "frage": "Welche Gefährdung liegt vor?",
+   "optionen": [
+    "Cybermobbing",
+    "Konfusion",
+    "Vernachlässigung realer Beziehungen",
+    "Datenmissbrauch"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "Die Beziehungsebene wird kaum gepflegt.",
+     "ok": true
+    },
+    {
+     "t": "Gespräche vor Ort werden vom Smartphone verdrängt.",
+     "ok": true
+    },
+    {
+     "t": "Jemand wird online bedroht.",
+     "ok": false
+    }
+   ],
+   "erkl": "Reale Kontakte werden zugunsten digitaler Medien vernachlässigt."
+  },
+  {
+   "fall": "Nach der Nachricht „Ok.“ sind beide verärgert, weil sie unterschiedlich gemeint und gedeutet wurde.",
+   "frage": "Welche Besonderheit liegt vor?",
+   "optionen": [
+    "Datenmissbrauch",
+    "fehlende nonverbale Signale und dadurch Mehrdeutigkeit",
+    "Anonymität",
+    "große Reichweite"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Tonfall und Mimik fehlen.",
+     "ok": true
+    },
+    {
+     "t": "Persönliche Daten wurden weitergegeben.",
+     "ok": false
+    },
+    {
+     "t": "Die Nachricht ist mehrdeutig.",
+     "ok": true
+    }
+   ],
+   "erkl": "Fehlende analoge Signale führen zu Mehrdeutigkeit und Fehldeutung."
+  }
+ ]
+}

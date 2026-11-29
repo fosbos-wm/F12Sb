@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Welches Problem liegt vor?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Ein Gast fragt in einem Restaurant, ob es noch einen Tisch gibt. Der Kellner antwortet indirekt: „Das wird schwierig.“ Der Gast versteht das als „ja“ und wartet.",
+   "frage": "Welches Problem liegt vor?",
+   "optionen": [
+    "symmetrische Eskalation",
+    "Missverständnis durch Indirektheit (verbale Codes)",
+    "Überwiegen der analogen Modalität",
+    "Beziehungsblindheit"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Wort und Mimik widersprechen sich.",
+     "ok": false
+    },
+    {
+     "t": "Die indirekte Aussage wird anders gedeutet als gemeint.",
+     "ok": true
+    },
+    {
+     "t": "Der Gast fragt nicht nach.",
+     "ok": true
+    }
+   ],
+   "erkl": "Indirekte oder direkte Aussagen sind kulturell unterschiedlich üblich."
+  },
+  {
+   "fall": "Ein Lehrer sagt zu einer neuen Schülerin: „Alle aus Land X sind sehr still.“",
+   "frage": "Welches Problem liegt vor?",
+   "optionen": [
+    "Metakommunikation",
+    "Verbalisieren",
+    "Perspektivwechsel",
+    "Stereotypisierung"
+   ],
+   "r": 3,
+   "belege": [
+    {
+     "t": "Er sieht die Schülerin als Einzelne nicht.",
+     "ok": true
+    },
+    {
+     "t": "Er verallgemeinert über eine Gruppe.",
+     "ok": true
+    },
+    {
+     "t": "Er fragt nach ihrer Sicht.",
+     "ok": false
+    }
+   ],
+   "erkl": "Stereotype sind Verallgemeinerungen und sagen nichts über den Einzelnen."
+  },
+  {
+   "fall": "Ein Kollege fragt eine neue Mitarbeiterin: „Wie ist das bei euch üblich, wenn man Vorgesetzten widerspricht? Bei uns diskutiert man das offen.“",
+   "frage": "Was liegt vor?",
+   "optionen": [
+    "gelungene interkulturelle Kommunikation durch Nachfragen und Perspektivwechsel",
+    "Du-Botschaft",
+    "Stereotyp",
+    "Ethnozentrismus"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Er fragt nach ihrer Sicht.",
+     "ok": true
+    },
+    {
+     "t": "Er benennt seine eigene Norm, ohne sie aufzuzwingen.",
+     "ok": true
+    },
+    {
+     "t": "Er erklärt ihr Verhalten für falsch.",
+     "ok": false
+    }
+   ],
+   "erkl": "Nachfragen und Metakommunikation klären Unterschiede."
+  }
+ ]
+}

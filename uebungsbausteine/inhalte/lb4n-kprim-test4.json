@@ -1,0 +1,111 @@
+{
+ "titel": "K-Prim-Test 4: Stunden 10 bis 13",
+ "anleitung": "Lernstandsmessung: Entscheide bei jeder Aussage, ob sie zutrifft oder nicht. Die letzte Aufgabe ist eine Fallvignette.",
+ "aufgaben": [
+  {
+   "frage": "Wissen 1 – Ich-Botschaften und Metakommunikation: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Ich-Botschaften drücken Gefühle und Bedürfnisse aus, ohne den anderen anzugreifen.",
+     "richtig": true
+    },
+    {
+     "text": "Du-Botschaften urteilen oder werten häufig und lösen Verteidigung aus.",
+     "richtig": true
+    },
+    {
+     "text": "Metakommunikation macht die Kommunikationssituation selbst zum Thema.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Ich-Botschaft beginnt immer mit einem Vorwurf an den anderen.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 2 – Aktives Zuhören und Feedback: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Paraphrasieren heißt, Aussagen des Partners mit eigenen Worten wiederzugeben.",
+     "richtig": true
+    },
+    {
+     "text": "Beim Verbalisieren emotionaler Erlebnisinhalte werden indirekt ausgedrückte Gefühle direkt angesprochen.",
+     "richtig": true
+    },
+    {
+     "text": "Feedback ist die Rückmeldung zur Wirkung der eigenen Person und des eigenen Verhaltens auf andere.",
+     "richtig": true
+    },
+    {
+     "text": "Beim aktiven Zuhören schweigt man ausschließlich und gibt keine Rückmeldung.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 3 – Kulturelle Unterschiede und digitale Medien: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Dieselbe Geste kann in verschiedenen Kulturen Unterschiedliches bedeuten.",
+     "richtig": true
+    },
+    {
+     "text": "Fehlende nonverbale Signale in Chats können zu Missverständnissen führen.",
+     "richtig": true
+    },
+    {
+     "text": "Cybermobbing ist ein einmaliger Streit im Chat.",
+     "richtig": false
+    },
+    {
+     "text": "Datenmissbrauch ist die unbefugte Nutzung oder Weitergabe personenbezogener Daten.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Wissen 4 – Transfer: Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Bei Konflikten in Chats kann ein Telefonat oder persönliches Gespräch sinnvoll sein.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Ich-Botschaft hat die Form „Ich fühle mich …, wenn …, weil … . Ich wünsche mir …“.",
+     "richtig": true
+    },
+    {
+     "text": "Kulturelle Prägung betrifft nur die verbale, nicht die nonverbale Kommunikation.",
+     "richtig": false
+    },
+    {
+     "text": "Ob Feedback hilft oder schadet, hängt auch von der sprachlichen Form ab.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fallvignette: In einem Team verspätet sich Ali, der neu aus einem anderen Kulturkreis zugezogen ist, zur Sitzung. Leiter Frank sagt vor allen: „Du bist immer unzuverlässig!“ Ali schaut zu Boden und schweigt. Später schreibt Frank im Chat nur: „Wir müssen reden.“ Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Frank verwendet eine Du-Botschaft, die anklagt und Verteidigung auslösen kann.",
+     "richtig": true
+    },
+    {
+     "text": "Alis Blickverhalten kann kulturell geprägt sein und sollte nicht vorschnell gedeutet werden.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Ich-Botschaft mit Wunsch und anschließendem Nachfragen wäre geeigneter.",
+     "richtig": true
+    },
+    {
+     "text": "„Wir müssen reden.“ im Chat ist eindeutig und führt sicher zu keinem Missverständnis.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

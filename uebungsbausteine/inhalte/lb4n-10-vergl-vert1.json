@@ -1,0 +1,42 @@
+{
+ "titel": "Theorievergleich: Du-Botschaft und Ich-Botschaft",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Du-Botschaft",
+  "Ich-Botschaft"
+ ],
+ "karten": [
+  {
+   "t": "Klagt den Gesprächspartner an",
+   "s": 0
+  },
+  {
+   "t": "Urteilt, wertet, setzt herab",
+   "s": 0
+  },
+  {
+   "t": "Versetzt in Verteidigungshaltung",
+   "s": 0
+  },
+  {
+   "t": "Nutzt Verallgemeinerungen wie „immer“ und „nie“",
+   "s": 0
+  },
+  {
+   "t": "Drückt eigene Gefühle und Bedürfnisse aus",
+   "s": 1
+  },
+  {
+   "t": "Beschreibt die Situation ohne Vorwurf",
+   "s": 1
+  },
+  {
+   "t": "Enthält einen Wunsch",
+   "s": 1
+  },
+  {
+   "t": "Entschärft Konflikte und fördert Verständnis",
+   "s": 1
+  }
+ ]
+}

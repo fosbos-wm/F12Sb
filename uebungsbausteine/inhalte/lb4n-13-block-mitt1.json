@@ -1,0 +1,51 @@
+{
+ "titel": "Blockfall: Besonderheit, Gefährdung oder Umgang",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Besonderheiten",
+  "Gefährdungen",
+  "Umgang"
+ ],
+ "items": [
+  {
+   "t": "Mimik und Tonfall fehlen.",
+   "k": 0
+  },
+  {
+   "t": "Nachrichten verbreiten sich schnell.",
+   "k": 0
+  },
+  {
+   "t": "Antworten erfolgen zeitversetzt.",
+   "k": 0
+  },
+  {
+   "t": "Cybermobbing",
+   "k": 1
+  },
+  {
+   "t": "Datenmissbrauch",
+   "k": 1
+  },
+  {
+   "t": "Vernachlässigung realer Beziehungen",
+   "k": 1
+  },
+  {
+   "t": "Ich-Botschaften verwenden",
+   "k": 2
+  },
+  {
+   "t": "Bei Konflikten telefonieren",
+   "k": 2
+  },
+  {
+   "t": "Privatsphäre-Einstellungen nutzen",
+   "k": 2
+  },
+  {
+   "t": "Beweise sichern und Hilfe holen",
+   "k": 2
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Was fehlt oft in der Chat-Kommunikation?",
+   "o": [
+    "Buchstaben",
+    "Mimik, Gestik und Tonfall",
+    "Wörter",
+    "Satzzeichen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was bedeutet Cybermobbing?",
+   "o": [
+    "Hilfe im Netz",
+    "wiederholtes Beleidigen und Bloßstellen mit digitalen Medien",
+    "ein Gespräch am Telefon",
+    "ein einmaliger Streit im Chat"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was ist Datenmissbrauch?",
+   "o": [
+    "das Löschen von Daten",
+    "unbefugte Nutzung oder Weitergabe personenbezogener Daten",
+    "das Ändern von Passwörtern",
+    "das Speichern eigener Daten"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Warum wirken Nachrichten schnell mehrdeutig?",
+   "o": [
+    "weil sie sofort gelöscht werden",
+    "weil sie immer wahr sind",
+    "weil sie zu lang sind",
+    "weil analoge Signale fehlen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was bedeutet Reichweite?",
+   "o": [
+    "die Dauer der Antwort",
+    "die Länge der Nachricht",
+    "wie viele Menschen eine Nachricht erreichen kann",
+    "die Anzahl der Emojis"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was kann Anonymität bewirken?",
+   "o": [
+    "mehr Vertrauen",
+    "mehr Nähe",
+    "mehr Rücksicht",
+    "Hemmungen sinken"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was zählt zur Vernachlässigung realer Beziehungen?",
+   "o": [
+    "Handy unterbricht ständig Gespräche vor Ort",
+    "ein persönliches Treffen",
+    "ein Telefonat mit Freunden",
+    "ein Brief"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was hilft bei Missverständnissen im Chat?",
+   "o": [
+    "Du-Botschaften",
+    "Rückfragen und Metakommunikation",
+    "noch kürzere Nachrichten",
+    "Schweigen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was soll man bei Cybermobbing tun?",
+   "o": [
+    "zurückschlagen",
+    "die Nachrichten sofort löschen",
+    "nichts sagen",
+    "Beweise sichern und Hilfe holen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welches Axiom besagt, dass auch Nichtantworten etwas mitteilt?",
+   "o": [
+    "das fünfte Axiom",
+    "das dritte Axiom",
+    "kein Axiom",
+    "das erste Axiom"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was bedeutet „digital“ bei Watzlawick?",
+   "o": [
+    "im Internet",
+    "mit Computern",
+    "ausdruckshaft",
+    "sprachlich-begrifflich"
+   ],
+   "r": 3
+  }
+ ]
+}

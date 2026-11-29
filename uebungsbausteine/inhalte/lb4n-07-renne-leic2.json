@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Wie lautet das vierte Axiom?",
+   "o": [
+    "Kommunikationsabläufe sind symmetrisch oder komplementär.",
+    "Menschliche Kommunikation bedient sich digitaler und analoger Modalitäten.",
+    "Man kann nicht nicht kommunizieren.",
+    "Jede Kommunikation hat einen Inhalts- und Beziehungsaspekt."
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was ist digitale Kommunikation?",
+   "o": [
+    "Kommunikation über das Internet",
+    "Kommunikation mit Computern",
+    "ausdruckshafte Kommunikation",
+    "sprachlich-begriffliche Kommunikation"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was ist analoge Kommunikation?",
+   "o": [
+    "nicht begriffssprachliche, ausdruckshafte Kommunikation",
+    "sprachlich-begriffliche Kommunikation",
+    "schriftliche Kommunikation",
+    "Kommunikation mit Zahlen"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welche Kommunikation ist eher eindeutig?",
+   "o": [
+    "keine",
+    "beide gleich",
+    "analoge",
+    "digitale"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welche Kommunikation ist eher mehrdeutig?",
+   "o": [
+    "digitale",
+    "keine",
+    "beide gleich",
+    "analoge"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wofür eignet sich digitale Kommunikation gut?",
+   "o": [
+    "für Körperhaltung",
+    "für Mimik",
+    "für komplexe, abstrakte Inhalte",
+    "für Gefühle und Stimmungen"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wofür eignet sich analoge Kommunikation gut?",
+   "o": [
+    "für Zahlen",
+    "für Fachbegriffe",
+    "für komplexe, abstrakte Inhalte",
+    "für Gefühle und Stimmungen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welchem Aspekt ist die digitale Kommunikation zugeordnet?",
+   "o": [
+    "dem Inhaltsaspekt",
+    "der Symmetrie",
+    "dem Beziehungsaspekt",
+    "der Interpunktion"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welchem Aspekt ist die analoge Kommunikation zugeordnet?",
+   "o": [
+    "dem Inhaltsaspekt",
+    "der Komplementarität",
+    "der Interpunktion",
+    "dem Beziehungsaspekt"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was bedeutet Nichtübereinstimmung?",
+   "o": [
+    "Wort und Ausdruck stimmen überein.",
+    "Beide Partner schweigen.",
+    "Beide sprechen gleichzeitig.",
+    "Wort und Ausdruck widersprechen sich."
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was ist ein Beispiel für eine Störung durch Nichtübereinstimmung?",
+   "o": [
+    "„Gute Nacht“ am Abend",
+    "„Ich bin nicht sauer!“ mit zusammengebissenen Zähnen",
+    "„Ich bin traurig“ mit traurigem Gesicht",
+    "„Danke“ mit freundlichem Lächeln"
+   ],
+   "r": 1
+  }
+ ]
+}

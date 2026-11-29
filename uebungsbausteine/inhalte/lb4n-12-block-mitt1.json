@@ -1,0 +1,51 @@
+{
+ "titel": "Blockfall: Wert, Norm oder Code",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Werte/Normen",
+  "Verbale Codes",
+  "Nonverbale Codes"
+ ],
+ "items": [
+  {
+   "t": "Pünktlichkeit gilt als wichtig.",
+   "k": 0
+  },
+  {
+   "t": "Respekt vor Älteren ist wünschenswert.",
+   "k": 0
+  },
+  {
+   "t": "Man begrüßt Gäste zuerst.",
+   "k": 0
+  },
+  {
+   "t": "Direkte Aussagen oder höfliche Umschreibungen",
+   "k": 1
+  },
+  {
+   "t": "Wortwahl und Redewendungen",
+   "k": 1
+  },
+  {
+   "t": "Verwendung der Fremdsprache",
+   "k": 1
+  },
+  {
+   "t": "Blickkontakt oder gesenkter Blick",
+   "k": 2
+  },
+  {
+   "t": "Abstand beim Gespräch",
+   "k": 2
+  },
+  {
+   "t": "Handschlag, Verbeugung oder Umarmung",
+   "k": 2
+  },
+  {
+   "t": "Kopfnicken oder -schütteln",
+   "k": 2
+  }
+ ]
+}

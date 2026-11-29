@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Welcher Teil fehlt oder was ist der Fehler?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "„Ich finde, du bist einfach faul und kümmerst dich nie um etwas.“",
+   "frage": "Was ist der Fehler?",
+   "optionen": [
+    "Es fehlt nur der Wunsch",
+    "Es ist eine verkappte Du-Botschaft mit Wertung und Verallgemeinerung",
+    "Es ist eine vollständige Ich-Botschaft",
+    "Es ist Metakommunikation"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "„nie“ verallgemeinert.",
+     "ok": true
+    },
+    {
+     "t": "Ein eigenes Gefühl wird benannt.",
+     "ok": false
+    },
+    {
+     "t": "Der andere wird bewertet („faul“).",
+     "ok": true
+    }
+   ],
+   "erkl": "Ein „Ich finde, du bist …“ bleibt ein Urteil über den anderen und ist keine Ich-Botschaft."
+  },
+  {
+   "fall": "„Ich bin enttäuscht, wenn du zu spät kommst, weil mir der Abend wichtig ist.“",
+   "frage": "Welcher Teil der Ich-Botschaft fehlt?",
+   "optionen": [
+    "der Wunsch",
+    "der Grund",
+    "die Situation",
+    "das Gefühl"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Gefühl: „enttäuscht“ ist enthalten.",
+     "ok": true
+    },
+    {
+     "t": "Situation und Grund sind enthalten.",
+     "ok": true
+    },
+    {
+     "t": "Ein Wunsch wird geäußert.",
+     "ok": false
+    }
+   ],
+   "erkl": "Es fehlt der vierte Teil: „Ich wünsche mir, dass du Bescheid sagst.“"
+  },
+  {
+   "fall": "„Mir fällt auf, dass wir uns hochschaukeln. Wie erlebst du das Gespräch gerade?“",
+   "frage": "Was liegt vor?",
+   "optionen": [
+    "eine Du-Botschaft",
+    "Metakommunikation",
+    "eine symmetrische Eskalation",
+    "eine selbsterfüllende Prophezeiung"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Ein Vorwurf wird erhoben.",
+     "ok": false
+    },
+    {
+     "t": "Das Gespräch selbst wird Thema.",
+     "ok": true
+    },
+    {
+     "t": "Es wird gefragt, wie der andere die Kommunikation erlebt.",
+     "ok": true
+    }
+   ],
+   "erkl": "Die Kommunikationssituation selbst wird zum Thema gemacht."
+  }
+ ]
+}

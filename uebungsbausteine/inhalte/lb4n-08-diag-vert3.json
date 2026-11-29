@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Welche Störung liegt vor?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Zwei Kollegen streiten, wer mehr arbeitet. Jeder erwidert die Aussage des anderen mit einer noch größeren Aufzählung und wird dabei lauter.",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Beziehungsblindheit",
+    "symmetrische Eskalation",
+    "starre Komplementarität",
+    "Nichtübereinstimmung"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Jeder will überlegen bzw. gleicher sein.",
+     "ok": true
+    },
+    {
+     "t": "Die Äußerungen werden immer lauter und schärfer.",
+     "ok": true
+    },
+    {
+     "t": "Einer führt, der andere folgt.",
+     "ok": false
+    }
+   ],
+   "erkl": "Typisch: gleiche Reaktion mit steigender Intensität („Du aber auch!“)."
+  },
+  {
+   "fall": "Ein Ehemann trifft sämtliche Entscheidungen; seine Frau fragt ihn bei jeder Kleinigkeit und hat nie eine eigene Meinung geäußert.",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Überwiegen der analogen Modalität",
+    "widersprüchliche Interpunktion",
+    "starre Komplementarität",
+    "symmetrische Eskalation"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "Die Frau zeigt Abhängigkeit und Unselbständigkeit.",
+     "ok": true
+    },
+    {
+     "t": "Beide wetteifern um Überlegenheit.",
+     "ok": false
+    },
+    {
+     "t": "Es besteht immer dasselbe Führen und Folgen.",
+     "ok": true
+    }
+   ],
+   "erkl": "Die starre Aufteilung in Führende und Geführte verhindert Selbständigkeit und führt zu Fremdbestimmung."
+  },
+  {
+   "fall": "Zwei Freundinnen sprechen auf Augenhöhe, geben Komplimente zurück und wechseln bei Entscheidungen auch ab: mal bestimmt die eine, mal die andere.",
+   "frage": "Wie ist die Kommunikation einzuordnen?",
+   "optionen": [
+    "symmetrische Eskalation",
+    "gelungen: symmetrische und komplementäre Abläufe sind vorhanden",
+    "Überwiegen einer Modalität",
+    "starre Komplementarität"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Die Führung wechselt (komplementär).",
+     "ok": true
+    },
+    {
+     "t": "Sie sind ebenbürtig (symmetrisch).",
+     "ok": true
+    },
+    {
+     "t": "Eine Beziehungsform dominiert dauerhaft.",
+     "ok": false
+    }
+   ],
+   "erkl": "Gelungen ist Kommunikation, wenn beide Abläufe vorhanden sind."
+  }
+ ]
+}

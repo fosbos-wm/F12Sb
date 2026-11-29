@@ -1,0 +1,46 @@
+{
+ "titel": "Theorievergleich: Erfolg und Störung beim vierten Axiom",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Erfolgreiche Kommunikation (4. Axiom)",
+  "Gestörte Kommunikation (4. Axiom)"
+ ],
+ "karten": [
+  {
+   "t": "Eindeutige Kodierung der Botschaft",
+   "s": 0
+  },
+  {
+   "t": "Übereinstimmung der digitalen und analogen Modalität",
+   "s": 0
+  },
+  {
+   "t": "Ausgeglichenheit der beiden Modalitäten",
+   "s": 0
+  },
+  {
+   "t": "Fähigkeit, vom Analogen ins Digitale zu übersetzen",
+   "s": 0
+  },
+  {
+   "t": "Ich-Botschaften und offene Botschaften",
+   "s": 0
+  },
+  {
+   "t": "Mehrdeutigkeit der Botschaft",
+   "s": 1
+  },
+  {
+   "t": "Überwiegen einer Modalität",
+   "s": 1
+  },
+  {
+   "t": "Nichtübereinstimmung von digitaler und analoger Modalität",
+   "s": 1
+  },
+  {
+   "t": "Nichtbewusstsein analoger Kommunikation",
+   "s": 1
+  }
+ ]
+}

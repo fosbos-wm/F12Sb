@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Lisa: „Ich bin immer pünktlich, wenn mir etwas wichtig ist.“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Das setzt Jan unter Druck (3. Axiom).",
+     "richtig": true
+    },
+    {
+     "text": "Lisa stellt sich als überlegen dar (Gefahr der Eskalation).",
+     "richtig": true
+    },
+    {
+     "text": "Es handelt sich um Beziehungsblindheit.",
+     "richtig": false
+    },
+    {
+     "text": "Lisa und Jan haben die gleiche Interpunktion.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Jan: „Können wir uns friedlich unterhalten?“ (verdreht die Augen). Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Digital und analog stimmen nicht überein.",
+     "richtig": true
+    },
+    {
+     "text": "Jan widerspricht mit der Mimik seiner Bitte.",
+     "richtig": true
+    },
+    {
+     "text": "Es liegt ein Überwiegen der digitalen Modalität vor.",
+     "richtig": false
+    },
+    {
+     "text": "Die Botschaft ist eindeutig.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Verbesserungen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Lisa formuliert eine Ich-Botschaft statt Vorwürfen.",
+     "richtig": true
+    },
+    {
+     "text": "Jan weist Lisa darauf hin, dass sie hysterisch sei.",
+     "richtig": false
+    },
+    {
+     "text": "Beide sprechen über ihr Gespräch (Metakommunikation).",
+     "richtig": true
+    },
+    {
+     "text": "Beide steigern ihre Kritik, bis einer nachgibt.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

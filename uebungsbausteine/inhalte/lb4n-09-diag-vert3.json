@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Welches Axiom ist gestört?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Ein Schüler sagt zu seiner Lehrerin: „Ich lerne nur nicht, weil Sie so streng sind.“ Die Lehrerin sagt: „Ich bin nur streng, weil Sie nicht lernen.“",
+   "frage": "Welches Axiom ist gestört?",
+   "optionen": [
+    "3. Axiom: widersprüchliche Interpunktion",
+    "1. Axiom: Entwertung",
+    "5. Axiom: starre Komplementarität",
+    "4. Axiom: Nichtübereinstimmung"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Jeder sieht das Verhalten des anderen als Ursache.",
+     "ok": true
+    },
+    {
+     "t": "Wort und Ausdruck widersprechen sich.",
+     "ok": false
+    },
+    {
+     "t": "Ursache und Wirkung werden unterschiedlich festgelegt.",
+     "ok": true
+    }
+   ],
+   "erkl": "Typisch: „Ich … weil du …“ auf beiden Seiten."
+  },
+  {
+   "fall": "Eine Mitarbeiterin sagt: „Ich bin überhaupt nicht gestresst“, seufzt dabei tief und massiert sich die Schläfen.",
+   "frage": "Welches Axiom ist gestört?",
+   "optionen": [
+    "4. Axiom: Nichtübereinstimmung",
+    "2. Axiom: Konfusion",
+    "5. Axiom: symmetrische Eskalation",
+    "3. Axiom: selbsterfüllende Prophezeiung"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Beide überbieten sich im Wettstreit.",
+     "ok": false
+    },
+    {
+     "t": "Es gibt eine analoge Botschaft, die das Wort widerlegt.",
+     "ok": true
+    },
+    {
+     "t": "Wort und Ausdruck widersprechen sich.",
+     "ok": true
+    }
+   ],
+   "erkl": "Digital sagt sie „nicht gestresst“, analog zeigt sie Stress."
+  },
+  {
+   "fall": "Zwei Kollegen streiten, wer mehr leistet. Jeder erwidert die Aufzählung des anderen mit einer noch längeren und wird dabei lauter.",
+   "frage": "Welches Axiom ist gestört?",
+   "optionen": [
+    "1. Axiom: Flucht in Symptome",
+    "2. Axiom: Beziehungsblindheit",
+    "5. Axiom: symmetrische Eskalation",
+    "4. Axiom: Überwiegen der analogen Modalität"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "Einer führt, der andere folgt.",
+     "ok": false
+    },
+    {
+     "t": "Die Äußerungen werden immer lauter.",
+     "ok": true
+    },
+    {
+     "t": "Jeder will „gleicher“ sein und überbietet den anderen.",
+     "ok": true
+    }
+   ],
+   "erkl": "Typisch: Überbieten und Hochschaukeln."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Was liegt vor?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Mia sagt: „Ich schaff das nie, die Prüfung ist viel zu schwer.“ Ihr Freund antwortet: „Du hast Angst, durchzufallen.“",
+   "frage": "Welche Technik wendet der Freund an?",
+   "optionen": [
+    "Paraphrasieren",
+    "Verbalisieren emotionaler Erlebnisinhalte",
+    "Metakommunikation",
+    "Du-Botschaft"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Er spricht das indirekt ausgedrückte Gefühl direkt an.",
+     "ok": true
+    },
+    {
+     "t": "Er gibt einen Ratschlag.",
+     "ok": false
+    },
+    {
+     "t": "Er wiederholt nur den Inhalt der Aussage.",
+     "ok": false
+    }
+   ],
+   "erkl": "„Angst“ wird benannt, obwohl Mia nur über die Schwere der Prüfung gesprochen hat."
+  },
+  {
+   "fall": "Ein Lehrer sagt zur Schülerin: „Du hast gesagt, dass du mit der Gruppe nicht klarkommst.“",
+   "frage": "Welche Technik wendet der Lehrer an?",
+   "optionen": [
+    "Verbalisieren",
+    "Paraphrasieren",
+    "Du-Botschaft",
+    "Feedback"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Er bewertet das Verhalten.",
+     "ok": false
+    },
+    {
+     "t": "Er wiederholt die Aussage mit eigenen Worten.",
+     "ok": true
+    },
+    {
+     "t": "Er benennt ein Gefühl direkt.",
+     "ok": false
+    }
+   ],
+   "erkl": "Der Inhalt der Aussage wird mit eigenen Worten wiedergegeben."
+  },
+  {
+   "fall": "Eine Mitarbeiterin sagt unter vier Augen: „Mir ist aufgefallen, dass die letzten zwei Berichte nach dem Termin kamen. Ich finde deine Zusammenfassungen sehr klar. Wie siehst du das?“",
+   "frage": "Wie ist die Rückmeldung einzuordnen?",
+   "optionen": [
+    "Paraphrasieren",
+    "symmetrische Eskalation",
+    "misslungenes Feedback durch Interpretation",
+    "gelungenes Feedback"
+   ],
+   "r": 3,
+   "belege": [
+    {
+     "t": "Sie wertet und interpretiert.",
+     "ok": false
+    },
+    {
+     "t": "Sie nennt positive und negative Elemente.",
+     "ok": true
+    },
+    {
+     "t": "Sie beschreibt beobachtbares Verhalten.",
+     "ok": true
+    }
+   ],
+   "erkl": "Ich-Formulierung, beobachtbares Verhalten, positive und negative Elemente, Vier-Augen-Prinzip und Dialog sind erfüllt."
+  }
+ ]
+}

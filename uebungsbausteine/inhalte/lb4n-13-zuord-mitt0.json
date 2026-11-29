@@ -1,0 +1,30 @@
+{
+ "titel": "Zuordnung: Beispiele erkennen",
+ "anleitung": "Ordne jedem Begriff die passende Erklärung zu.",
+ "paare": [
+  [
+   "„Ok.“ ohne Emoji wird als genervt gedeutet.",
+   "Missverständnis durch fehlende Signale"
+  ],
+  [
+   "Ein privates Foto wird ohne Erlaubnis geteilt.",
+   "Datenmissbrauch"
+  ],
+  [
+   "Eine Gruppe beleidigt täglich eine Mitschülerin.",
+   "Cybermobbing"
+  ],
+  [
+   "Beim Essen schaut jeder aufs Handy.",
+   "Vernachlässigung realer Beziehungen"
+  ],
+  [
+   "„Ich bin unsicher, wie dein Ok gemeint war.“",
+   "Ich-Botschaft/Metakommunikation"
+  ],
+  [
+   "Screenshots als Beweis sichern",
+   "Maßnahme bei Cybermobbing"
+  ]
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "titel": "Theorievergleich: Die Axiome im Vergleich",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "1./2. Axiom",
+  "3. Axiom",
+  "4. Axiom",
+  "5. Axiom"
+ ],
+ "karten": [
+  {
+   "t": "Entwertung: „Gibt immer einen Grund.“",
+   "s": 0
+  },
+  {
+   "t": "Beschränkung auf die Inhaltsebene",
+   "s": 0
+  },
+  {
+   "t": "Widersprüchliche Interpunktion",
+   "s": 1
+  },
+  {
+   "t": "Druck und Zwang",
+   "s": 1
+  },
+  {
+   "t": "Nichtübereinstimmung von Wort und Mimik",
+   "s": 2
+  },
+  {
+   "t": "Mehrdeutigkeit: „nicht weiter wichtig“ (sarkastisch)",
+   "s": 2
+  },
+  {
+   "t": "Hochschaukeln im Wettstreit",
+   "s": 3
+  },
+  {
+   "t": "Beide kündigen an, zu spät zu kommen.",
+   "s": 3
+  },
+  {
+   "t": "Augenverdrehen entwertet die Aussage.",
+   "s": 0
+  },
+  {
+   "t": "Lisa rechtfertigt sich mit Jans Verhalten.",
+   "s": 1
+  },
+  {
+   "t": "Wütende Miene bei „schön, dass du da bist“",
+   "s": 2
+  },
+  {
+   "t": "Jeder will „gleicher“ sein.",
+   "s": 3
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Wie lautet das fünfte Axiom sinngemäß?",
+   "o": [
+    "Kommunikationsabläufe können symmetrisch und/oder komplementär sein.",
+    "Man kann nicht nicht kommunizieren.",
+    "Jede Kommunikation hat einen Inhalts- und Beziehungsaspekt.",
+    "Kommunikation bedient sich digitaler und analoger Modalitäten."
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was bedeutet symmetrisch?",
+   "o": [
+    "über- und untergeordnet",
+    "schweigsam",
+    "gleichwertig, ebenbürtig",
+    "ergänzend"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was bedeutet komplementär?",
+   "o": [
+    "gestört",
+    "digital",
+    "ergänzend, mit Über- und Unterordnung",
+    "gleichrangig"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welches Beispiel passt zur symmetrischen Kommunikation?",
+   "o": [
+    "Partnerbeziehung",
+    "Lehrer–Schüler",
+    "Eltern–kleines Kind",
+    "Arzt–Patient"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welches Beispiel passt zur komplementären Kommunikation?",
+   "o": [
+    "zwei gleichaltrige Freunde",
+    "zwei Mitschüler",
+    "Arzt–Patient",
+    "Geschwister gleichen Alters"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was beschreibt die Primärposition?",
+   "o": [
+    "die übergeordnete Rolle des Führenden",
+    "die Rolle des Zuhörers",
+    "die Rolle des Beobachters",
+    "die untergeordnete Rolle"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was ist eine symmetrische Eskalation?",
+   "o": [
+    "Die Partner schaukeln sich im Kampf „Jeder will gleicher sein“ hoch.",
+    "Beide stimmen zu.",
+    "Ein Partner führt immer.",
+    "Beide schweigen."
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was kennzeichnet eine starre Komplementarität?",
+   "o": [
+    "ausgeglichener Wechsel",
+    "Gleichrangigkeit",
+    "Abhängigkeit, Unselbständigkeit und Fremdbestimmung",
+    "ständiger Wettstreit"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wann ist Kommunikation beim fünften Axiom gelungen?",
+   "o": [
+    "wenn nur symmetrisch kommuniziert wird",
+    "wenn beide Abläufe vorhanden sind",
+    "wenn nicht kommuniziert wird",
+    "wenn nur komplementär kommuniziert wird"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wann ergeben sich Störungen?",
+   "o": [
+    "wenn beide Formen vorkommen",
+    "wenn gesprochen wird",
+    "wenn gelächelt wird",
+    "wenn eine Beziehung nur symmetrisch oder nur komplementär verläuft"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was sagen Symmetrie und Komplementarität nach Watzlawick aus?",
+   "o": [
+    "Sie haben nichts mit Werturteilen wie gut oder schlecht zu tun.",
+    "Symmetrie ist gut, Komplementarität schlecht.",
+    "Nur Symmetrie ist erlaubt.",
+    "Komplementarität ist normal, Symmetrie abnormal."
+   ],
+   "r": 0
+  }
+ ]
+}

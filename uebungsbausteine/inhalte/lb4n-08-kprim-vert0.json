@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Paul und Max überbieten sich bei Handys bis zum Streit. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Es liegt eine symmetrische Eskalation vor.",
+     "richtig": true
+    },
+    {
+     "text": "Beide wollen nicht unterlegen sein.",
+     "richtig": true
+    },
+    {
+     "text": "Es liegt eine starre Komplementarität vor.",
+     "richtig": false
+    },
+    {
+     "text": "Die Kommunikation beruht auf anerkannten Unterschieden.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Die Mutter entscheidet alles für die erwachsene Tochter. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Die Mutter nimmt die Primärposition ein.",
+     "richtig": true
+    },
+    {
+     "text": "Annas Abhängigkeit und Fremdbestimmung sind Merkmale starrer Komplementarität.",
+     "richtig": true
+    },
+    {
+     "text": "Die Beziehung ist symmetrisch.",
+     "richtig": false
+    },
+    {
+     "text": "Es liegt ein Überwiegen der digitalen Modalität vor.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Eine rein komplementäre Beziehung kann Eigenständigkeit verhindern.",
+     "richtig": true
+    },
+    {
+     "text": "Eine gelungene Beziehung vermeidet jede Form von Über- und Unterordnung.",
+     "richtig": false
+    },
+    {
+     "text": "Eine Beziehung kann zeitweise symmetrisch und zeitweise komplementär verlaufen.",
+     "richtig": true
+    },
+    {
+     "text": "Eskalation entsteht nur in komplementären Beziehungen.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

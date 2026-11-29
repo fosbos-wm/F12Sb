@@ -1,0 +1,47 @@
+{
+ "titel": "Theorievergleich: Paraphrasieren und Verbalisieren",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Paraphrasieren",
+  "Verbalisieren",
+  "Feedback"
+ ],
+ "karten": [
+  {
+   "t": "Aussagen mit eigenen Worten wiederholen",
+   "s": 0
+  },
+  {
+   "t": "Man vergewissert sich, ob man richtig verstanden hat.",
+   "s": 0
+  },
+  {
+   "t": "Der Inhalt steht im Mittelpunkt.",
+   "s": 0
+  },
+  {
+   "t": "Indirekt ausgedrückte Gefühle direkt ansprechen",
+   "s": 1
+  },
+  {
+   "t": "Der Sender fühlt sich besser verstanden.",
+   "s": 1
+  },
+  {
+   "t": "Der Gefühlsinhalt steht im Mittelpunkt.",
+   "s": 1
+  },
+  {
+   "t": "Rückmeldung über die Wirkung der eigenen Person",
+   "s": 2
+  },
+  {
+   "t": "Ich-Formulierung, beobachtbares Verhalten",
+   "s": 2
+  },
+  {
+   "t": "Vier-Augen-Prinzip und dialogisches Gespräch",
+   "s": 2
+  }
+ ]
+}

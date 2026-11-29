@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Aussagen prüfen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zu Besonderheiten digitaler Kommunikation sind richtig?",
+   "statements": [
+    {
+     "text": "Analoge Signale fehlen oder sind reduziert.",
+     "richtig": true
+    },
+    {
+     "text": "Nachrichten sind immer eindeutig.",
+     "richtig": false
+    },
+    {
+     "text": "Nachrichten können schnell eine große Reichweite haben.",
+     "richtig": true
+    },
+    {
+     "text": "Anonymität erhöht stets die Hemmungen.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu Gefährdungen sind richtig?",
+   "statements": [
+    {
+     "text": "Cybermobbing ist wiederholtes Bloßstellen mit digitalen Medien.",
+     "richtig": true
+    },
+    {
+     "text": "Datenmissbrauch bedeutet unbefugte Nutzung personenbezogener Daten.",
+     "richtig": true
+    },
+    {
+     "text": "Cybermobbing endet automatisch nach einer Nachricht.",
+     "richtig": false
+    },
+    {
+     "text": "Digitale Medien schaden realen Beziehungen nie.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zum Umgang sind richtig?",
+   "statements": [
+    {
+     "text": "Bei Missverständnissen helfen Rückfragen und Metakommunikation.",
+     "richtig": true
+    },
+    {
+     "text": "Bei Konflikten ist ein Telefonat oder persönliches Gespräch oft sinnvoll.",
+     "richtig": true
+    },
+    {
+     "text": "Man sollte immer sofort im Affekt antworten.",
+     "richtig": false
+    },
+    {
+     "text": "Beweise bei Cybermobbing sollte man umgehend löschen.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Was ist Kultur?",
+   "o": [
+    "nur Sprache",
+    "nur Musik und Kunst",
+    "Gesamtheit geteilter Werte, Normen und Verhaltensweisen einer Gruppe",
+    "nur Religion"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was sind Werte?",
+   "o": [
+    "Verhaltensregeln",
+    "Gesetze",
+    "Zeichen",
+    "Vorstellungen davon, was wünschenswert ist"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was sind Normen?",
+   "o": [
+    "Vorstellungen vom Wünschenswerten",
+    "Gefühle",
+    "Verhaltensregeln und Erwartungen",
+    "Sprachen"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was gehört zu den nonverbalen Codes?",
+   "o": [
+    "Wortwahl",
+    "Fremdsprachen",
+    "Satzbau",
+    "Blickkontakt, Gestik, Körperdistanz"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was gehört zu den verbalen Codes?",
+   "o": [
+    "Sprache, Wortwahl, Direktheit",
+    "Gestik",
+    "Körperdistanz",
+    "Mimik"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was bedeutet Ethnozentrismus?",
+   "o": [
+    "Wissen über alle Kulturen",
+    "Die eigene Kultur wird zum Maßstab gemacht.",
+    "kein Interesse an Kultur",
+    "alle Kulturen werden gleich bewertet"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was ist ein Stereotyp?",
+   "o": [
+    "ein vereinfachtes, verallgemeinerndes Bild von Gruppen",
+    "eine Gesetzesnorm",
+    "eine genaue Beschreibung jedes Einzelnen",
+    "ein Gesprächsabschluss"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Wie lässt sich ein Missverständnis klären?",
+   "o": [
+    "durch Schweigen",
+    "durch Vorurteile",
+    "durch Nachfragen und Metakommunikation",
+    "durch Entwertung"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welches Axiom ist bei kulturell geprägter Körpersprache besonders betroffen?",
+   "o": [
+    "nur das erste Axiom",
+    "das vierte Axiom (analoge Kommunikation)",
+    "kein Axiom",
+    "das fünfte Axiom"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was hilft interkultureller Kommunikation?",
+   "o": [
+    "Verallgemeinern",
+    "Eigene Regeln durchsetzen",
+    "Ignorieren",
+    "Perspektivwechsel und Nachfragen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wie wirkt gesenkter Blick in manchen Kulturen?",
+   "o": [
+    "als Lüge in jeder Kultur",
+    "als Respekt",
+    "als Unhöflichkeit in jeder Kultur",
+    "als Wut"
+   ],
+   "r": 1
+  }
+ ]
+}

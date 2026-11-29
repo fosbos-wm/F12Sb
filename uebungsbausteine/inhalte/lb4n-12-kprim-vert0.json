@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Mei schaut zu Boden und nickt, der Anleiter hält sie für unaufmerksam. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Das Signal ist kulturell unterschiedlich kodiert.",
+     "richtig": true
+    },
+    {
+     "text": "Die Beziehungsbotschaft Respekt kommt nicht an.",
+     "richtig": true
+    },
+    {
+     "text": "Mei ist sicher unaufmerksam.",
+     "richtig": false
+    },
+    {
+     "text": "Der Anleiter nutzt Metakommunikation.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Herr Bauer nennt Frau Silvas Verspätung „respektlos“. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Er deutet nach seinen Normen.",
+     "richtig": true
+    },
+    {
+     "text": "Seine Aussage enthält eine negative Beziehungsbotschaft.",
+     "richtig": true
+    },
+    {
+     "text": "Frau Silva hat sicher bewusst respektlos gehandelt.",
+     "richtig": false
+    },
+    {
+     "text": "Beide haben die gleichen Normen zur Zeit.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Nachfragen und Perspektivwechsel verbessern die Verständigung.",
+     "richtig": true
+    },
+    {
+     "text": "Kenntnis kultureller Unterschiede ersetzt Nachfragen.",
+     "richtig": false
+    },
+    {
+     "text": "Beschreibungen kultureller Muster gelten nicht für jeden Einzelnen.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Kultur ist besser als die andere.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung zur interkulturellen Kommunikation prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre kulturelle Unterschiede in der Kommunikation“ antwortet ein Schüler:",
+ "saetze": [
+  {
+   "t": "Kultur prägt Werte, Normen und Verhaltensweisen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Nonverbale Signale haben in allen Kulturen dieselbe Bedeutung.",
+   "falsch": true,
+   "korr": "Dieselben Signale können je nach Kultur Unterschiedliches bedeuten."
+  },
+  {
+   "t": "Zu den verbalen Codes zählen Sprache und Direktheit.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Man sollte fremde Verhaltensweisen immer nach den eigenen Normen beurteilen.",
+   "falsch": true,
+   "korr": "Man sollte nicht nach eigenen Normen beurteilen (Ethnozentrismus), sondern die Perspektive wechseln."
+  },
+  {
+   "t": "Nachfragen kann Missverständnisse klären.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Stereotype geben zuverlässig Auskunft über jeden Einzelnen.",
+   "falsch": true,
+   "korr": "Stereotype sind Verallgemeinerungen und sagen nichts über den Einzelnen."
+  },
+  {
+   "t": "Auch Blickkontakt ist ein kulturell geprägter Code.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}
