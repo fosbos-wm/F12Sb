@@ -5573,6 +5573,16 @@
    "bib": true
   },
   {
+   "id": "px-resilienz-baum",
+   "wocheId": "t12_1_10",
+   "kategorie": "praxis",
+   "titel": "Mein Resilienz-Baum: Risiko- und Schutzfaktoren beurteilen",
+   "hinweis": "Einzel- oder Partnerarbeit · 2 × 45 Min. · Resilienz-Baum (A3) und Fachtext",
+   "url": "aufgaben/LB1-11_Praxis_Mein-Resilienz-Baum.pdf",
+   "ord": 10,
+   "bib": true
+  },
+  {
    "id": "lb4-info-01",
    "wocheId": "t12_4_01",
    "kategorie": "lehrtext",
@@ -7259,6 +7269,555 @@
    "titel": "K-Prim-Test 4: Stunden 10 bis 13",
    "url": "uebungsbausteine/station.html?s=lb4n-kprim-test4",
    "ord": 40
+  },
+  {
+   "id": "vid-t12_1_1",
+   "wocheId": "t12_1_1",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Entwicklungsbegriff und Entwicklungsbedingungen",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_1",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_2",
+   "wocheId": "t12_1_2",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Freud: Instanzenmodell",
+   "hinweis": "ca. 9 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_2",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_3",
+   "wocheId": "t12_1_3",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Freud: Psychosexuelle Entwicklung",
+   "hinweis": "ca. 9 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_3",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_4",
+   "wocheId": "t12_1_4",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Freud: Abwehrmechanismen",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_4",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_5",
+   "wocheId": "t12_1_5",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Freud: Kritische Würdigung",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_5",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_6",
+   "wocheId": "t12_1_6",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Bindungsbegriff und Phasen",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_6",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_6t",
+   "wocheId": "t12_1_6t",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Bindungstypen",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_6t",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_6b",
+   "wocheId": "t12_1_6b",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Feinfühligkeit und gelungene Bindung",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_6b",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_7",
+   "wocheId": "t12_1_7",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Primäre und sekundäre Bindungen",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_7",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_8",
+   "wocheId": "t12_1_8",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Bindungsförderung (Frühpädagogik)",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_8",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_9",
+   "wocheId": "t12_1_9",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Lebensspanne nach Baltes",
+   "hinweis": "ca. 9 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_9",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_1_10",
+   "wocheId": "t12_1_10",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Vulnerabilität und Resilienz",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_1_10",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_01",
+   "wocheId": "t12_2_01",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Begriff Persönlichkeit",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_01",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_02",
+   "wocheId": "t12_2_02",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Testverfahren und Big-Five-Einführung",
+   "hinweis": "ca. 9 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_02",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_03",
+   "wocheId": "t12_2_03",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Big Five – Info",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_03",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_04",
+   "wocheId": "t12_2_04",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Big Five – Vertiefung",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_04",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_05",
+   "wocheId": "t12_2_05",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Carl Rogers: personenzentrierte Theorie",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_05",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_06",
+   "wocheId": "t12_2_06",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Menschenbild",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_06",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_07",
+   "wocheId": "t12_2_07",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Aktualisierungstendenz",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_07",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_08",
+   "wocheId": "t12_2_08",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Selbstkonzept",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_08",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_09",
+   "wocheId": "t12_2_09",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Bildung und Wirkung des Selbstkonzepts",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_09",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_10",
+   "wocheId": "t12_2_10",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Selbstregulation",
+   "hinweis": "ca. 9 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_10",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_11",
+   "wocheId": "t12_2_11",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Identität und Marcia",
+   "hinweis": "ca. 9 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_11",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_12",
+   "wocheId": "t12_2_12",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Flexibilität und Abwehr",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_12",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_13",
+   "wocheId": "t12_2_13",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Zwei Ebenen des Bewertens",
+   "hinweis": "ca. 9 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_13",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_14",
+   "wocheId": "t12_2_14",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Kongruenz und Inkongruenz",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_14",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_15",
+   "wocheId": "t12_2_15",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Bewältigung von Erfahrungen",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_15",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_16",
+   "wocheId": "t12_2_16",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Entstehung psychischer Störungen",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_16",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_17",
+   "wocheId": "t12_2_17",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Bedeutung für die Erziehung",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_17",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_18",
+   "wocheId": "t12_2_18",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Rogers: Kritische Würdigung",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_18",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_2_19",
+   "wocheId": "t12_2_19",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Vergleich Rogers und Freud",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_2_19",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_01",
+   "wocheId": "t12_3_01",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Begriff Soziale Arbeit",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_01",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_02",
+   "wocheId": "t12_3_02",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Aufgabenbereiche",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_02",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_03",
+   "wocheId": "t12_3_03",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Handlungskonzepte",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_03",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_04",
+   "wocheId": "t12_3_04",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Verhaltensanalyse",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_04",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_05",
+   "wocheId": "t12_3_05",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Klassisches Konditionieren",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_05",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_06",
+   "wocheId": "t12_3_06",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Operantes Konditionieren",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_06",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_07",
+   "wocheId": "t12_3_07",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Interventionen üben",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_07",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_08",
+   "wocheId": "t12_3_08",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Fachaufsatz Anne",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_08",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_09",
+   "wocheId": "t12_3_09",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Life Model: Ökologie und Transaktion",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_09",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_10",
+   "wocheId": "t12_3_10",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Life Model: Anpassung",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_10",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_11",
+   "wocheId": "t12_3_11",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Habitat und Nische",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_11",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_12",
+   "wocheId": "t12_3_12",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Stress, Coping, Ressourcen",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_12",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_13",
+   "wocheId": "t12_3_13",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Methode für die Praxis",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_13",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_14",
+   "wocheId": "t12_3_14",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Fall Frau Müller",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_14",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_15",
+   "wocheId": "t12_3_15",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Kritische Würdigung",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_15",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_16",
+   "wocheId": "t12_3_16",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Thiersch: Lebenswelt",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_16",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_3_17",
+   "wocheId": "t12_3_17",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Thiersch: Maximen",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_3_17",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_01",
+   "wocheId": "t12_4_01",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Soziale Interaktion und Kommunikation",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_01",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_02",
+   "wocheId": "t12_4_02",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Erfolgreiche und gestörte Kommunikation",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_02",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_03",
+   "wocheId": "t12_4_03",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Organon-Modell nach Bühler",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_03",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_04",
+   "wocheId": "t12_4_04",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Watzlawick: erstes Axiom",
+   "hinweis": "ca. 10 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_04",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_05",
+   "wocheId": "t12_4_05",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Watzlawick: zweites Axiom",
+   "hinweis": "ca. 7 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_05",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_06",
+   "wocheId": "t12_4_06",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Watzlawick: drittes Axiom",
+   "hinweis": "ca. 8 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_06",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_07",
+   "wocheId": "t12_4_07",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Watzlawick: viertes Axiom",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_07",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_08",
+   "wocheId": "t12_4_08",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Watzlawick: fünftes Axiom",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_08",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_09",
+   "wocheId": "t12_4_09",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Die fünf Axiome anwenden",
+   "hinweis": "ca. 5 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_09",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_10",
+   "wocheId": "t12_4_10",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Ich-Botschaften und Metakommunikation",
+   "hinweis": "ca. 6 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_10",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_11",
+   "wocheId": "t12_4_11",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Aktives Zuhören und Feedback",
+   "hinweis": "ca. 5 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_11",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_12",
+   "wocheId": "t12_4_12",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Kulturelle Unterschiede",
+   "hinweis": "ca. 5 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_12",
+   "ord": 10
+  },
+  {
+   "id": "vid-t12_4_13",
+   "wocheId": "t12_4_13",
+   "kategorie": "video",
+   "titel": "Interaktives Lernvideo: Kommunikation in digitalen Medien",
+   "hinweis": "ca. 5 Min. + Aufgaben",
+   "url": "videos/index.html?id=t12_4_13",
+   "ord": 10
   }
  ]
 }
