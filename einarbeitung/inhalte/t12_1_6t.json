@@ -2,7 +2,7 @@
  "titel": "Bindungstypen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.1 · Bindung",
@@ -31,7 +31,41 @@
   },
   {
    "kicker": "LB 12.1 · Bindung",
-   "titel": "Die Fremde Situation",
+   "titel": "Erklärt: Die „Fremde Situation“ und die vier Bindungstypen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Mary Ainsworth entwickelte Ende der 1960er-Jahre ein Experiment, um die **Qualität der Bindung** zu messen: die **„Fremde Situation“**. Ein Kleinkind (ca. 12 bis 18 Monate) wird in einem Spielraum kurz von der Mutter getrennt, trifft auf eine fremde Person und wird wieder mit der Mutter vereint. Entscheidend ist, **wie das Kind bei der Wiedervereinigung reagiert**."
+    },
+    {
+     "typ": "text",
+     "text": "**B – sicher gebunden:** zeigt Kummer bei der Trennung, begrüßt die Mutter freudig, lässt sich schnell trösten und spielt dann weiter. Typisches Mutterverhalten: feinfühlig, verlässlich, prompt. **A – unsicher-vermeidend:** zeigt kaum Kummer, ignoriert oder meidet die Mutter beim Wiedersehen und wirkt „cool“ (innere Anspannung ist dennoch messbar); Mutter eher zurückweisend, wenig Körperkontakt, Signale werden übersehen. **C – unsicher-ambivalent:** starker Kummer, sucht Nähe, wehrt die Mutter aber auch ab (Klammern und Wegstoßen), lässt sich schwer beruhigen; Mutter unberechenbar, mal feinfühlig, mal abweisend. **D – desorganisiert:** widersprüchliches, nicht einordenbares Verhalten (Erstarren, Angst vor der Bindungsperson); oft belastete Eltern (z. B. Traumata, psychische Erkrankung) mit beängstigendem Verhalten."
+    },
+    {
+     "typ": "merke",
+     "text": "Bindungstypen: **B sicher – A unsicher-vermeidend – C unsicher-ambivalent – D desorganisiert.** Entscheidend ist das Verhalten beim **Wiedersehen**.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Erklärt: Typen sind Tendenzen, keine Schicksale",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die Bindungstypen beschreiben die Beziehung zu **einer bestimmten Person**. Sie sind **Tendenzen, keine Schicksale** und können sich durch neue Erfahrungen verändern, z. B. durch eine feinfühlige Erzieherin. Für die Zuordnung am Fall achtest du auf drei Dinge: **Verhalten bei der Trennung** (Kummer?), **Verhalten beim Wiedersehen** (Nähe suchen, meiden, beides?) und **Beruhigung** (lässt sich das Kind trösten?)."
+    },
+    {
+     "typ": "merke",
+     "text": "Zuordnung am Fall: **Trennung – Wiedersehen – Trost.**",
+     "label": "Vorgehen"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Üben: Die Fremde Situation",
    "bloecke": [
     {
      "typ": "text",
@@ -64,7 +98,7 @@
   },
   {
    "kicker": "LB 12.1 · Bindung",
-   "titel": "Die vier Bindungstypen",
+   "titel": "Üben: Die vier Bindungstypen",
    "bloecke": [
     {
      "typ": "merke",
@@ -277,5 +311,6 @@
  ],
  "themen": [
   "t12_1_6t"
- ]
+ ],
+ "voranlegen": true
 }

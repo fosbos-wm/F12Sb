@@ -206,7 +206,7 @@
    "bloecke": [
     {
      "typ": "text",
-     "text": "**1. Widersprüchliche Interpunktion.** Ursache und Wirkung werden von den Partnern **unterschiedlich** festgelegt. **Erkennungsmerkmale:** „Ich … weil du …“ auf beiden Seiten; Streit darüber, wer angefangen hat; keine befriedigende Lösung. *Beispiel: Herr Gernert (Alkoholiker): Seine Frau: „Weil er so viel trinkt, muss ich ihm ins Gewissen reden.“ Er: „Je mehr sie mir ins Gewissen redet, desto ärger wird es, ich muss zur Flasche greifen.“*"
+     "text": "**1. Widersprüchliche Interpunktion.** Ursache und Wirkung werden von den Partnern **unterschiedlich** festgelegt. **Erkennungsmerkmale:** „Ich … weil du …“ auf beiden Seiten; Streit darüber, wer angefangen hat; keine befriedigende Lösung. Beispiel: Herr Gernert (Alkoholiker): Seine Frau: „Weil er so viel trinkt, muss ich ihm ins Gewissen reden.“ Er: „Je mehr sie mir ins Gewissen redet, desto ärger wird es, ich muss zur Flasche greifen.“"
     },
     {
      "typ": "text",
@@ -214,11 +214,11 @@
     },
     {
      "typ": "text",
-     "text": "**3. Selbsterfüllende Prophezeiung.** Behauptungen über eine Person, die nicht wahr sein müssen, aber ein entsprechendes Verhalten erzeugen. **Erkennungsmerkmale:** Zuschreibungen wie „Du wirst …“, „Aus dir wird nie …“, die später scheinbar bestätigt werden. *„Du wirst es in deinem Leben zu nichts bringen!“, „Du wirst einmal im Gefängnis landen!“*"
+     "text": "**3. Selbsterfüllende Prophezeiung.** Behauptungen über eine Person, die nicht wahr sein müssen, aber ein entsprechendes Verhalten erzeugen. **Erkennungsmerkmale:** Zuschreibungen wie „Du wirst …“, „Aus dir wird nie …“, die später scheinbar bestätigt werden. „Du wirst es in deinem Leben zu nichts bringen!“, „Du wirst einmal im Gefängnis landen!“"
     },
     {
      "typ": "text",
-     "text": "**4. Druck und Zwang.** Der Sender setzt tatsächlich einen **Anfangspunkt**, indem er dem anderen ein Verhalten mehr oder weniger aufzwingt. **Erkennungsmerkmale:** Kontrolle, Ultimaten, Druck; je mehr Druck, desto mehr Gegenreaktion. *Benjamins Vater kontrolliert die Hausaufgaben, Benjamin lernt umso weniger.*"
+     "text": "**4. Druck und Zwang.** Der Sender setzt tatsächlich einen **Anfangspunkt**, indem er dem anderen ein Verhalten mehr oder weniger aufzwingt. **Erkennungsmerkmale:** Kontrolle, Ultimaten, Druck; je mehr Druck, desto mehr Gegenreaktion. Benjamins Vater kontrolliert die Hausaufgaben, Benjamin lernt umso weniger."
     },
     {
      "typ": "zuordnung",
@@ -418,5 +418,6 @@
     }
    ]
   }
- ]
+ ],
+ "voranlegen": true
 }

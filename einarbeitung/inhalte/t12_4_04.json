@@ -221,7 +221,7 @@
     },
     {
      "typ": "text",
-     "text": "**Unterscheide ähnliche Störungen:** *Ignorieren* heißt, dass **gar nicht** auf das Gesagte eingegangen wird. *Widerwillige Annahme* heißt, dass **geantwortet** wird, aber ohne Bereitschaft. *Entwertung* heißt, dass auf das Gesagte **eingegangen** wird, aber so, dass es abgewertet wird (Ironie, Themenwechsel, Bagatellisieren)."
+     "text": "**Unterscheide ähnliche Störungen:** Ignorieren heißt, dass **gar nicht** auf das Gesagte eingegangen wird. Widerwillige Annahme heißt, dass **geantwortet** wird, aber ohne Bereitschaft. Entwertung heißt, dass auf das Gesagte **eingegangen** wird, aber so, dass es abgewertet wird (Ironie, Themenwechsel, Bagatellisieren)."
     },
     {
      "typ": "mc",
@@ -418,5 +418,6 @@
     }
    ]
   }
- ]
+ ],
+ "voranlegen": true
 }

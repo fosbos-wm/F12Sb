@@ -2,7 +2,7 @@
  "titel": "Life Model: Anpassung: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Life Model",
@@ -31,7 +31,60 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Anpassung",
+   "titel": "Erklärt: Was „Anpassung“ im Life Model bedeutet",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Im Alltag klingt „Anpassung“ nach „sich fügen“. Im Life Model ist das **anders gemeint**: Anpassung bezeichnet den Prozess, durch den eine **Übereinstimmung** zwischen dem Individuum mit seinen Bedürfnissen, Rechten und Zielen und den Anforderungen bzw. Möglichkeiten seiner Umwelt hergestellt wird. Das kann durch Veränderung der **Person** und/oder der **Umwelt** geschehen. Sie meint **nicht** die bloße Einordnung in bestehende Verhältnisse."
+    },
+    {
+     "typ": "text",
+     "text": "Im Einstiegsbeispiel verändert die Gemeinde die Umwelt (Baggersee, Straße), um Bedürfnisse der Menschen und Umweltmöglichkeiten besser abzustimmen – und beides hat Folgen für die Lebensumwelt."
+    },
+    {
+     "typ": "merke",
+     "text": "Anpassung = **Übereinstimmung herstellen** zwischen Person und Umwelt – durch Veränderung von Person und Umwelt, nicht durch bloßes Einfügen.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Anpassungsfördernd oder anpassungsfeindlich?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Anpassungsfördernde Transaktionen** führen zu einer Übereinstimmung von Person und Umwelt und damit zu einem **positiven Person-Umwelt-Verhältnis**. Beispiel: ein Jugendzentrum, das die Bedürfnisse Jugendlicher aufnimmt. **Anpassungsfeindliche Transaktionen** führen zu einem Missverhältnis und beeinträchtigen die Entwicklung. Beispiel: Das Jugendzentrum wird geschlossen, die Jugendlichen haben keinen Treffpunkt mehr."
+    },
+    {
+     "typ": "merke",
+     "text": "anpassungsfördernd → Übereinstimmung, positives Verhältnis. **anpassungsfeindlich → Missverhältnis**, Entwicklung wird beeinträchtigt.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Die vier Umwelten",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Life Model unterscheidet vier Bereiche der Umwelt. **Natürliche Umwelt:** die belebte und unbelebte Natur, in der der Mensch lebt (Landschaft, Klima, Ernährung, Flora und Fauna, tages- und jahreszeitliche Rhythmen). **Kulturelle Umwelt:** die vom Menschen geschaffene bzw. veränderte Welt (Gebäude, Straßen, Werte, Bräuche). **Soziale Umwelt:** der Mensch in seinen Organisationsformen und Beziehungen (Familie, Freundeskreis, Schule, Verein, Stadtteil, Gesellschaft). **Ökonomische Umwelt:** die wirtschaftlichen Gegebenheiten (Wohnverhältnisse, Einkommens- und Vermögensverhältnisse)."
+    },
+    {
+     "typ": "text",
+     "text": "Zuordnungshilfe: Natur → natürlich; Menschengemachtes → kulturell; Beziehungen und Einrichtungen → sozial; Geld und Wohnen → ökonomisch. Beim Jugendzentrum: die Schließung aus Spargründen ist ökonomisch, die Treffen an der Tankstelle und die Beschwerden der Anwohner sind sozial."
+    },
+    {
+     "typ": "merke",
+     "text": "Vier Umwelten: **natürlich – kulturell – sozial – ökonomisch.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Üben: Anpassung",
    "bloecke": [
     {
      "typ": "merke",
@@ -78,7 +131,7 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Die vier Umwelten",
+   "titel": "Üben: Die vier Umwelten",
    "bloecke": [
     {
      "typ": "merke",
@@ -290,5 +343,6 @@
  ],
  "themen": [
   "t12_3_10"
- ]
+ ],
+ "voranlegen": true
 }

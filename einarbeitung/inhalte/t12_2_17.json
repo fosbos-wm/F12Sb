@@ -2,7 +2,7 @@
  "titel": "Die Bedeutung der personenzentrierten Theorie für die Erziehung: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Positive Beachtung und Selbstachtung",
+   "titel": "Erklärt: Positive Beachtung und Selbstachtung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Positive Beachtung** ist eine gefühlsmäßige Grundhaltung gegenüber einer anderen Person, die sich in Achtung, Anerkennung und Wärme zeigt. **Bedingungslose positive Beachtung** besteht darin, dass Achtung, Anerkennung und Wärme nicht mit Bedingungen verknüpft oder davon abhängig gemacht werden. **Selbstachtung** ist die gefühlsmäßig wertende Einstellung einer Person zu sich selbst, zu ihrer eigenen Person und die Wertschätzung, die eine Person für sich selbst und für ihr Selbst empfindet."
+    },
+    {
+     "typ": "text",
+     "text": "Der Zusammenhang: So wie die Bezugspersonen das Kind sehen und achten, so wird es sich auch selbst sehen und achten. Positive Beachtung ist nach Rogers **notwendig**, damit sich das Kind seelisch gesund entwickeln und sich selbst achten kann."
+    },
+    {
+     "typ": "merke",
+     "text": "Bezugspersonen **achten** das Kind → das Kind **achtet sich selbst.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Bedingte Zuwendung und ihre Folgen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Viele Kinder erleben: „Ich werde nur gemocht, wenn …“ („Ich mag dich nur, wenn du den Teller leer isst.“). Dann entstehen **Bewertungsbedingungen**: Wertmaßstäbe anderer Personen, die das Kind erfüllen muss, um Zuneigung und Wertschätzung zu erhalten. Das Kind übernimmt sie ins Selbstkonzept („Ich bin nur liebenswert, wenn ich Ordnung halte.“ – „Ich darf keine Wut haben.“)."
+    },
+    {
+     "typ": "text",
+     "text": "Erlebt das Kind Gefühle wie Hass, Wut oder Trauer als Bedrohung (Verlust der Liebe), nimmt es sie mit der Zeit gar nicht mehr wahr. Die ursprünglichen Aktualisierungstendenzen sind aber nicht ausgeschaltet. Das Ergebnis ist eine **Entfremdung** von wesentlichen Teilen des Erlebens – nach Rogers die wesentliche Ursache seelischer Störungen."
+    },
+    {
+     "typ": "text",
+     "text": "**Mit** bedingungsloser positiver Beachtung entstehen hohe Selbstachtung, ein flexibles Selbstkonzept, Integration der Erfahrungen (Kongruenz) und Vertrauen ins eigene Erleben. **Ohne** sie entstehen geringe Selbstachtung, ein starres Selbstkonzept, Abwehr von Erfahrungen (Inkongruenz) und möglicherweise Symptome."
+    },
+    {
+     "typ": "merke",
+     "text": "Bedingte Zuwendung → **Bewertungsbedingungen → starres Selbstkonzept → Inkongruenz.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Die förderlichen Haltungen (Rogers-Variablen)",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Tausch und Tausch zeigten, dass bestimmte Erziehungshaltungen die Persönlichkeitsentwicklung unterstützen: **Wertschätzung** (Achtung, Anerkennung, Wärme; Akzeptierung nicht der Handlung, aber der Gefühle und der Person: „Ich sehe, dass du wütend bist, und ich mag dich trotzdem.“). **Verstehen (Empathie)** (Einfühlen in die innere Welt des anderen, nicht wertend; Verstehen heißt nicht Billigen: „Du bist traurig, weil dein Freund nicht mit dir spielen wollte, stimmt’s?“). **Echtheit (Kongruenz)** (Aufrichtigkeit; das Verhalten stimmt mit den Einstellungen überein, keine Fassade: „Ich bin gerade ärgerlich, weil das Spielzeug kaputt ist.“). **Nichtdirigierende Einzeltätigkeiten** (Angebote, Anregungen, Alternativen, Rückmeldungen; Freiräume und Selbstbestimmung, bei Bedarf klare, begründete Grenzen)."
+    },
+    {
+     "typ": "merke",
+     "text": "Haltungen: **Wertschätzung – Verstehen – Echtheit – nichtdirigierende Einzeltätigkeiten.** Verstehen ≠ Billigen.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Üben: Positive Beachtung und Selbstachtung",
    "bloecke": [
     {
      "typ": "merke",
@@ -68,7 +125,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Bedingte Zuwendung: Bewertungsbedingungen",
+   "titel": "Üben: Bedingte Zuwendung: Bewertungsbedingungen",
    "bloecke": [
     {
      "typ": "text",
@@ -124,7 +181,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Die förderlichen Haltungen („Rogers-Variablen“)",
+   "titel": "Üben: Die förderlichen Haltungen („Rogers-Variablen“)",
    "bloecke": [
     {
      "typ": "text",
@@ -347,5 +404,6 @@
  ],
  "themen": [
   "t12_2_17"
- ]
+ ],
+ "voranlegen": true
 }

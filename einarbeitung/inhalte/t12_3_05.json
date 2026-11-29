@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
-   "titel": "Begriffe klären",
+   "titel": "Erklärt: Verhaltensmodifikation und klassisches Konditionieren",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Nach der Analyse und der Planung kommt die **Handlungsphase**. Hier findet die **Verhaltensmodifikation** statt: die Veränderung (Abänderung) des Verhaltens. Je nach Lerntheorie gibt es unterschiedliche Techniken. Beim **klassischen Konditionieren** wird gelernt, indem Reize miteinander gekoppelt werden (z. B. ein Reiz löst automatisch Angst aus). Die Techniken nutzen das umgekehrt: Man koppelt den Angstreiz mit etwas, das mit Angst nicht vereinbar ist."
+    },
+    {
+     "typ": "text",
+     "text": "Es gibt vier Techniken: **Gegenkonditionierung, systematische Desensibilisierung, Reizüberflutung und Aversionstherapie.**"
+    },
+    {
+     "typ": "merke",
+     "text": "Klassisches Konditionieren: Lernen durch **Kopplung von Reizen**. Techniken: Gegenkonditionierung – Desensibilisierung – Reizüberflutung – Aversionstherapie.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Erklärt: Gegenkonditionierung und systematische Desensibilisierung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Bei der **Gegenkonditionierung** wird der Reiz, der eine unerwünschte emotionale Reaktion auslöst (z. B. Angst), mehrmals gleichzeitig mit einem Reiz gekoppelt, dessen Reaktion damit **unvereinbar** ist (z. B. Freude, Genuss). Beispiel Peter (3): Er fürchtet Pelziges. Seine Betreuerin gibt ihm Süßigkeiten (angenehm) und rückt dabei das Kaninchen immer ein Stück näher. Am Ende sitzt es auf seinem Schoß."
+    },
+    {
+     "typ": "text",
+     "text": "Die **systematische Desensibilisierung** nach **Joseph Wolpe** nutzt, dass **Angst und Entspannung nicht gleichzeitig vorhanden sein können**. Sie folgt drei Grundsätzen: **(1) Entspannungstraining** – der Klient lernt, sich zu entspannen. **(2) Angsthierarchie** – eine nach Schweregrad geordnete Liste angstauslösender Situationen. **(3) Konfrontation** – der Klient stellt sich den Situationen, beginnend mit der leichtesten, real oder in der Vorstellung, bis er auch die schwerste entspannt aushält."
+    },
+    {
+     "typ": "merke",
+     "text": "Desensibilisierung: **Entspannung + Angsthierarchie + schrittweise Konfrontation.** Prinzip: Angst und Entspannung schließen sich aus.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Erklärt: Reizüberflutung und Aversionstherapie",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Bei der **Reizüberflutung (Flooding)** wird der Klient **sofort** und ohne Abstufung mit dem stark angstauslösenden Reiz konfrontiert und bleibt in der Situation, bis die Angst nachlässt. Das ist belastend und wird nur nach sorgfältiger Aufklärung und mit Einverständnis eingesetzt. Beispiel: Frau M. mit Agoraphobie geht mit der Therapeutin sofort auf die belebte Straße."
+    },
+    {
+     "typ": "text",
+     "text": "Bei der **Aversionstherapie** wird ein **anziehender** Reiz (z. B. Alkohol) mit einem **unangenehmen** Reiz gekoppelt (z. B. einem Mittel, das Übelkeit auslöst), nach dem Schema des klassischen Konditionierens. So verliert das Unerwünschte seinen Reiz. Sie wird nur eingesetzt, wenn andere Therapien nicht gewirkt haben, und mit Einwilligung."
+    },
+    {
+     "typ": "merke",
+     "text": "**Desensibilisierung** = schrittweise, entspannt. **Flooding** = sofort und voll. **Aversion** = Anziehendes mit Unangenehmem koppeln.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Üben: Begriffe klären",
    "bloecke": [
     {
      "typ": "text",
@@ -67,7 +124,7 @@
   },
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
-   "titel": "Die vier Techniken im Detail",
+   "titel": "Üben: Die vier Techniken im Detail",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -285,5 +342,6 @@
  ],
  "themen": [
   "t12_3_05"
- ]
+ ],
+ "voranlegen": true
 }

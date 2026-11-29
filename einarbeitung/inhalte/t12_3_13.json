@@ -2,7 +2,7 @@
  "titel": "Life Model: eine Methode für die Praxis: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Life Model",
@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Störungen im Passungsgefüge",
+   "titel": "Erklärt: Wie Störungen im Passungsgefüge entstehen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das **Passungsgefüge** ist das Verhältnis von Person und Umwelt: Die Bedürfnisse eines Menschen und die Möglichkeiten seiner Umwelt sollen zueinander passen. Wenn das nicht gelingt, entsteht eine **Störung im Passungsgefüge**. Auslöser sind **anpassungsfeindliche Transaktionen** – also Austauschprozesse, die zu einem Missverhältnis führen – und sie führen zu **negativem Lebens-Stress**."
+    },
+    {
+     "typ": "text",
+     "text": "Typische Problembereiche sind: **kritische Lebensereignisse** (z. B. Pubertät, Arbeitslosigkeit, Krisen wie der Übergang in die Rente), **belastende Umweltbedingungen** (z. B. Wohnverhältnisse oder Beziehungssysteme) und **Kommunikations- und Beziehungsprobleme** (z. B. in Ehe, Familie oder Freundesgruppe)."
+    },
+    {
+     "typ": "merke",
+     "text": "Drei Problembereiche: **kritische Lebensereignisse – belastende Umweltbedingungen – Kommunikations-/Beziehungsprobleme.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Zwei Ziele der Sozialen Arbeit",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die Praxis des Life Models arbeitet immer an **beiden Seiten** der Beziehung. Daraus ergeben sich zwei Ziele: **(1) Stärkung des Anpassungspotenzials der Person** – sie soll lernen, besser mit Anforderungen umzugehen (z. B. Kompetenzen aufbauen, Selbstvertrauen stärken). **(2) Beeinflussung und Gestaltung der Umwelt** – die Umwelt soll sich so verändern, dass sie den Bedürfnissen der Person eher gerecht wird (z. B. Kontakte herstellen, Angebote schaffen, Behörden einbeziehen)."
+    },
+    {
+     "typ": "text",
+     "text": "Die **ökologische Sozialarbeit** regt Menschen in ungünstigem Habitat und negativer Nische zu **Coping** an, damit Lebens-Stress bewältigt wird und sich **Selbstbestimmung und Sinngewissheit** einstellen. Selbstbestimmung heißt, das eigene Leben mitzugestalten; Sinngewissheit, dass das Leben als sinnvoll erlebt wird."
+    },
+    {
+     "typ": "merke",
+     "text": "Ziele: **Person stärken** und **Umwelt gestalten.** Endziel: Lebens-Stress bewältigen, Selbstbestimmung und Sinngewissheit.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Das Life Model als Methode am Fall Krüger",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Herr Krüger (63) steht kurz vor der Pensionierung. Er lebt allein in einer wenig ansprechenden Wohnung, kennt kaum Nachbarn und fühlt sich depressiv. Er sucht eine Familienberatungsstelle auf."
+    },
+    {
+     "typ": "text",
+     "text": "**Problembereiche erkennen:** Das kritische Lebensereignis (Pensionierung), die belastende Umweltbedingung (Wohnung) und die fehlenden Beziehungen. **Person stärken:** Herr Krüger kann lernen, neue Rollen und Interessen zu finden und Kontakte zu knüpfen. **Umwelt gestalten:** Treffpunkte im Viertel, Nachbarschaftshilfe, Seniorenangebote erschließen. So wird der Stress bewältigt und seine Selbstbestimmung wächst."
+    },
+    {
+     "typ": "merke",
+     "text": "Methode: **Problembereiche erkennen – Person stärken – Umwelt gestalten.**",
+     "label": "Vorgehen"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Üben: Störungen im Passungsgefüge",
    "bloecke": [
     {
      "typ": "text",
@@ -70,7 +127,7 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Aufgabe und Ziele",
+   "titel": "Üben: Aufgabe und Ziele",
    "bloecke": [
     {
      "typ": "merke",
@@ -273,5 +330,6 @@
  ],
  "themen": [
   "t12_3_13"
- ]
+ ],
+ "voranlegen": true
 }

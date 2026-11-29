@@ -35,7 +35,7 @@
    "bloecke": [
     {
      "typ": "text",
-     "text": "Fachbegriffe lassen sich oft aus ihren Wortteilen ableiten. **sozial** kommt von lat. *socio* (verbinden, vereinigen, teilen) und meint: die menschliche Gemeinschaft betreffend. **Interaktion** setzt sich aus *inter* (zwischen) und *actio* (das Handeln) zusammen: Handeln zwischen Menschen. **Kommunikation** geht auf *communico* zurück: gemeinsam machen, sich mitteilen, sich besprechen. Mit diesen Wortbedeutungen kannst du die beiden Begriffe schon grob unterscheiden: Bei der Interaktion geht es um das **Handeln**, bei der Kommunikation um das **Mitteilen**."
+     "text": "Fachbegriffe lassen sich oft aus ihren Wortteilen ableiten. **sozial** kommt von lat. socio (verbinden, vereinigen, teilen) und meint: die menschliche Gemeinschaft betreffend. **Interaktion** setzt sich aus inter (zwischen) und actio (das Handeln) zusammen: Handeln zwischen Menschen. **Kommunikation** geht auf communico zurück: gemeinsam machen, sich mitteilen, sich besprechen. Mit diesen Wortbedeutungen kannst du die beiden Begriffe schon grob unterscheiden: Bei der Interaktion geht es um das **Handeln**, bei der Kommunikation um das **Mitteilen**."
     },
     {
      "typ": "zuordnung",
@@ -84,7 +84,7 @@
     },
     {
      "typ": "text",
-     "text": "**Wichtig:** Der Begriff *Interaktion* ohne den Zusatz „sozial“ ist weiter. Er kann sich auch auf **Gegenstände** beziehen. Wer an einem Computer einen Befehl eingibt und die Meldung „error“ erhält, interagiert mit dem Computer – das ist aber keine *soziale* Interaktion, weil kein Mensch antwortet. Merke: **sozial** heißt, dass mindestens ein anderer Mensch beteiligt ist."
+     "text": "**Wichtig:** Der Begriff Interaktion ohne den Zusatz „sozial“ ist weiter. Er kann sich auch auf **Gegenstände** beziehen. Wer an einem Computer einen Befehl eingibt und die Meldung „error“ erhält, interagiert mit dem Computer – das ist aber keine soziale Interaktion, weil kein Mensch antwortet. Merke: **sozial** heißt, dass mindestens ein anderer Mensch beteiligt ist."
     },
     {
      "typ": "mc",
@@ -208,7 +208,7 @@
     },
     {
      "typ": "text",
-     "text": "- **Intrapersonale Kommunikation:** das Selbstgespräch. Es findet nicht in einer sozialen Situation statt.\n- **Massenkommunikation:** Hier fehlen der **gegenseitige Informationsaustausch** und die **wechselseitige Beeinflussung und Steuerung**, etwa bei Fernsehnachrichten.\n- **Interaktion mit Gegenständen:** keine *soziale* Interaktion."
+     "text": "- **Intrapersonale Kommunikation:** das Selbstgespräch. Es findet nicht in einer sozialen Situation statt.\n- **Massenkommunikation:** Hier fehlen der **gegenseitige Informationsaustausch** und die **wechselseitige Beeinflussung und Steuerung**, etwa bei Fernsehnachrichten.\n- **Interaktion mit Gegenständen:** keine soziale Interaktion."
     },
     {
      "typ": "sortieren",
@@ -422,5 +422,6 @@
     }
    ]
   }
- ]
+ ],
+ "voranlegen": true
 }

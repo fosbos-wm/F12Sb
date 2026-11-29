@@ -2,7 +2,7 @@
  "titel": "Übungen zu den Interventionen der Verhaltensmodifikation: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
-   "titel": "Technik aus der Analyse ableiten",
+   "titel": "Erklärt: Klassisch oder operant – wie du die Technik ableitest",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die **Technik** wird immer **nach der Verhaltensanalyse** und der passenden **Lerntheorie** gewählt. Der erste Entscheidungsschritt: Geht es um eine **Kopplung von Reizen** (z. B. ein Reiz löst Angst aus) oder um **Konsequenzen** (das Verhalten wird belohnt oder bleibt wirkungslos)? Im ersten Fall arbeitest du mit **klassischem Konditionieren** (Lernen durch Kopplung von Reizen), im zweiten mit **operantem Konditionieren** (Lernen durch Konsequenzen)."
+    },
+    {
+     "typ": "text",
+     "text": "**Klassische Techniken:** Gegenkonditionierung (Angstreiz mit unvereinbarem angenehmem Reiz koppeln), systematische Desensibilisierung (schrittweise Annäherung an den Angstreiz in Entspannung), Reizüberflutung (sofortige Konfrontation mit starken Reizen), Aversionstherapie (unerwünschtes Verhalten mit unangenehmem Reiz koppeln)."
+    },
+    {
+     "typ": "text",
+     "text": "**Operante Techniken:** differentielle Verstärkung (erwünschtes Verhalten wird verstärkt), Verhaltensformung (kleine Schritte zum Endverhalten verstärken), Wegnahme aufrechterhaltender Bedingungen, Schaffen von Motivation."
+    },
+    {
+     "typ": "merke",
+     "text": "**Faustregel:** Ängste und Gewohnheiten, die durch Reize ausgelöst werden → **klassisch** (z. B. Desensibilisierung). Aufbau oder Abbau von Verhalten durch **Konsequenzen** → **operant**.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Erklärt: Die Wahl begründen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "In einer Prüfung reicht es nicht, nur eine Technik zu nennen. Du musst sie **begründen** – und zwar am Fall: Welches Verhalten liegt vor? Was hält es aufrecht? Was soll sich ändern? Welche Technik passt dazu – und warum nicht eine andere?"
+    },
+    {
+     "typ": "text",
+     "text": "Beispiel: Frau S. hat **Angst vor Aufzügen**. Das ist eine Angstreaktion, die durch einen Reiz (den Aufzug) ausgelöst wird, also klassisch gelernt. Passend ist die **systematische Desensibilisierung**: Sie nähert sich dem Aufzug schrittweise und bleibt dabei entspannt. Dagegen wäre bei einem Jungen, der schreit, um Aufmerksamkeit zu bekommen, das **Wegnehmen der aufrechterhaltenden Bedingung** (keine Aufmerksamkeit für das Schreien) sinnvoller, in Verbindung mit Verstärkung von erwünschtem Verhalten."
+    },
+    {
+     "typ": "merke",
+     "text": "Begründung = **Problem am Fall → Lerntheorie → passende Technik → warum nicht andere**.",
+     "label": "Vorgehen"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Erklärt: Nach der Intervention – die Bewertung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Nach der **Handlung** folgt die **Bewertung**. Hier wird geprüft, ob die **Ziele erreicht** wurden: Hat sich das Verhalten so verändert wie geplant? Wenn ja, kann die Intervention beendet werden, und man sichert den Erfolg. Bei **Stagnation oder Rückschritten** wird das Vorgehen geändert: Man prüft die Analyse noch einmal, wählt eine andere Technik oder ändert die Schrittgröße."
+    },
+    {
+     "typ": "merke",
+     "text": "Bewertung: Ziel erreicht → abschließen. **Stagnation oder Rückschritt → Vorgehen ändern.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Üben: Technik aus der Analyse ableiten",
    "bloecke": [
     {
      "typ": "text",
@@ -92,7 +149,7 @@
   },
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
-   "titel": "Fälle zuordnen",
+   "titel": "Üben: Fälle zuordnen",
    "bloecke": [
     {
      "typ": "situation",
@@ -136,7 +193,7 @@
   },
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
-   "titel": "Nach der Intervention: Bewertung",
+   "titel": "Üben: Nach der Intervention: Bewertung",
    "bloecke": [
     {
      "typ": "text",
@@ -299,5 +356,6 @@
  ],
  "themen": [
   "t12_3_07"
- ]
+ ],
+ "voranlegen": true
 }

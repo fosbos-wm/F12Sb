@@ -2,7 +2,7 @@
  "titel": "Bildung und Wirkung des Selbstkonzepts: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,7 +31,49 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Woher kommt das Selbstkonzept?",
+   "titel": "Erklärt: Woher kommt das Selbstkonzept?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Neben dem Bedürfnis nach Aktualisierung hat jeder Mensch das Bedürfnis nach **positiver Beachtung und Anerkennung**. Um Zuwendung zu erhalten, übernimmt das Kind die Forderungen seiner Eltern und anderer Bezugspersonen: Es **verinnerlicht** sie, und sie zeigen sich im Selbstkonzept. Drei Einflüsse bestimmen das Selbstkonzept: **(1) persönliche Erfahrungen** (Erfolge und Misserfolge: „Ich kann das.“), **(2) Forderungen und Wünsche der Bezugspersonen** („Ich muss lieb und nett sein.“), **(3) Beziehungsbotschaften und Zuschreibungen** („Du bist erwünscht“ schon vor dem Sprechen; später „Du kannst sehr gut malen!“ oder „Aus dir wird sowieso nichts!“)."
+    },
+    {
+     "typ": "text",
+     "text": "Besonders prägend sind **Du-Botschaften** von wichtigen Bezugspersonen, wenn sie die **ganze Person** beurteilen („Du bist dumm“) und nicht nur ein Verhalten („Diese Aufgabe ist dir nicht gelungen“)."
+    },
+    {
+     "typ": "merke",
+     "text": "Drei Einflüsse: **eigene Erfahrungen – Forderungen der Bezugspersonen – Beziehungsbotschaften/Zuschreibungen.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Wie das Selbstkonzept wirkt",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Selbstkonzept beeinflusst **Wahrnehmung, Erleben und Verhalten**. Reize, die zum Selbstkonzept passen, werden eher wahrgenommen und als bedeutsam eingeschätzt. Menschen verhalten sich so, wie es ihrem Selbstkonzept entspricht und streben nach **Selbst-Konsistenz** (Übereinstimmung mit dem Selbstbild). Die Folge: Sie machen immer wieder „passende“ Erfahrungen, die ihr Selbstkonzept bestätigen."
+    },
+    {
+     "typ": "text",
+     "text": "Ein **positives** Selbstkonzept („Ich bin kontaktfreudig“) führt zu Kontakten, Erfolgserlebnissen, Übung – und bestätigt sich. Ein **negatives** („Ich bin kontaktscheu“) führt zu Vermeidung, Misserfolgen und mangelnder Übung – und bestätigt sich ebenfalls. Es entsteht ein **Kreislauf**. Moritz, der sich als nicht eifersüchtig sieht, meidet Erfahrungen, die Eifersucht auslösen könnten – sein Selbstbild bleibt unangetastet."
+    },
+    {
+     "typ": "text",
+     "text": "**Für die Praxis:** Geringe Schulleistungen können ein ungünstiges Selbstkonzept fördern – und ein ungünstiges Selbstkonzept kann geringe Leistungen mit bedingen. Fachkräfte sollten **Verhalten kritisieren, nicht die Person**, und Erfolgserlebnisse ermöglichen."
+    },
+    {
+     "typ": "merke",
+     "text": "Selbstkonzept → Wahrnehmung und Verhalten → **bestätigende Erfahrungen** → Selbstkonzept (Kreislauf).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Üben: Woher kommt das Selbstkonzept?",
    "bloecke": [
     {
      "typ": "text",
@@ -74,7 +116,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Wie wirkt das Selbstkonzept?",
+   "titel": "Üben: Wie wirkt das Selbstkonzept?",
    "bloecke": [
     {
      "typ": "text",
@@ -283,5 +325,6 @@
  ],
  "themen": [
   "t12_2_09"
- ]
+ ],
+ "voranlegen": true
 }

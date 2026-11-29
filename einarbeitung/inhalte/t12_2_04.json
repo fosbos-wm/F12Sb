@@ -2,7 +2,7 @@
  "titel": "Big Five: Vertiefung und Anwendung: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Persönlichkeit",
@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.2 · Persönlichkeit",
-   "titel": "Ein Profil lesen: der Dreischritt",
+   "titel": "Erklärt: Ein Big-Five-Profil lesen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ein Big-Five-Profil gibt für jeden der **fünf Faktoren** (Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit, Neurotizismus) einen Wert zwischen **niedrig und hoch** an. Wichtig: Die Werte sind **relative Ausprägungen** im Vergleich zu anderen Menschen, **keine Schulnoten**. Ein niedriger Wert ist nicht „schlecht“, ein hoher nicht automatisch „gut“."
+    },
+    {
+     "typ": "text",
+     "text": "Beim Beschreiben einer Person gehst du immer in **drei Schritten** vor: **(1) Nennen** – den Faktor benennen und die Ausprägung festhalten (Extraversion: hoch). **(2) Erklären** – sagen, was diese Ausprägung bedeutet (hohe Geselligkeit, Gesprächigkeit, Aktivität). **(3) Verdeutlichen** – mit Verhalten aus dem Fall belegen („Er spricht in der Pause alle neuen Mitschüler an.“)."
+    },
+    {
+     "typ": "merke",
+     "text": "Profil deuten: **nennen – erklären – verdeutlichen.** Werte sind **relativ**, keine Noten.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Erklärt: Was Ausprägungen für Erleben und Verhalten bedeuten",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Persönlichkeitsmerkmale beeinflussen, wie jemand Situationen wahrnimmt und reagiert – bestimmen das Verhalten aber **nicht zwingend**, die Situation spielt immer mit. **Offenheit:** sucht neue Erfahrungen, hinterfragt Regeln – ist aber in Routineaufgaben schnell gelangweilt. **Gewissenhaftigkeit:** verlässlich im Beruf und beim Lernen – bei sehr hohem Wert eventuell starr und überkorrekt. **Extraversion:** findet leicht Anschluss, ist aktiv – braucht Menschen um sich, um aufzutanken. **Verträglichkeit:** kooperativ, gibt nach – setzt eigene Interessen manchmal schwer durch. **Neurotizismus:** reagiert empfindlich und angespannt – hat unter Stress weniger günstige Bewältigungsmöglichkeiten."
+    },
+    {
+     "typ": "text",
+     "text": "Beispiel Tom (17): Offenheit hoch (liest Fantasy, interessiert sich für Kunst), Gewissenhaftigkeit niedrig (vergisst Abgabetermine, Zimmer chaotisch), Extraversion mittel, Verträglichkeit hoch (hilft Mitschülern), Neurotizismus niedrig (bleibt vor Prüfungen gelassen). **Deutung:** Tom ist kreativ und umgänglich, braucht aber Unterstützung bei der Selbstorganisation."
+    },
+    {
+     "typ": "merke",
+     "text": "Jede Ausprägung hat **Chancen und Risiken** – sie beschreibt, wertet nicht.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Erklärt: Stärken und Grenzen des Modells",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Stärken:** Die fünf Faktoren werden in verschiedenen Kulturen, Tests und Stichproben wiederholt gefunden; wenige Dimensionen machen das Modell übersichtlich und vergleichbar; es ist vielseitig einsetzbar (Beratung, Gesundheit, Forschung). **Grenzen:** Das Modell **beschreibt**, erklärt aber nicht, wie Persönlichkeit **entsteht**; fünf Faktoren erfassen nicht jede Besonderheit eines Menschen; es beruht meist auf **Selbsteinschätzung** per Fragebogen."
+    },
+    {
+     "typ": "text",
+     "text": "Für die Praxis: Pädagogische Fachkräfte können Kinder und Jugendliche differenziert beschreiben („Lea ist sehr offen, aber wenig gewissenhaft“), statt in Schubladen zu denken („Lea ist faul“). Ein Profil ist **Beschreibung, keine Bewertung**."
+    },
+    {
+     "typ": "merke",
+     "text": "Big Five: **beschreibt** gut, **erklärt** die Entstehung aber nicht; Profil = Beschreibung, keine Bewertung.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Üben: Ein Profil lesen: der Dreischritt",
    "bloecke": [
     {
      "typ": "text",
@@ -98,7 +155,7 @@
   },
   {
    "kicker": "LB 12.2 · Persönlichkeit",
-   "titel": "Was Ausprägungen für Erleben und Verhalten bedeuten",
+   "titel": "Üben: Was Ausprägungen für Erleben und Verhalten bedeuten",
    "bloecke": [
     {
      "typ": "text",
@@ -150,7 +207,7 @@
   },
   {
    "kicker": "LB 12.2 · Persönlichkeit",
-   "titel": "Stärken und Grenzen des Modells",
+   "titel": "Üben: Stärken und Grenzen des Modells",
    "bloecke": [
     {
      "typ": "sortieren",
@@ -325,5 +382,6 @@
  ],
  "themen": [
   "t12_2_04"
- ]
+ ],
+ "voranlegen": true
 }

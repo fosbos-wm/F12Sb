@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
-   "titel": "Grundannahme und Begriff Verhalten",
+   "titel": "Erklärt: Die Grundannahme und der Begriff Verhalten",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das **verhaltensorientierte Konzept** stützt sich auf die behavioristischen Lerntheorien (Konditionierungstheorien). Seine Grundannahme ist einfach und folgenreich: Auch problematisches Verhalten ist **gelernt** – und was gelernt wurde, kann **wieder verlernt** und durch neues, erwünschtes Verhalten ersetzt werden. Darum zielt die Hilfe darauf ab, unerwünschtes Verhalten **abzubauen** und erwünschtes **aufzubauen** – durch gezielte Lernhilfen."
+    },
+    {
+     "typ": "text",
+     "text": "Wichtig ist, was „Verhalten“ in diesem Konzept bedeutet: Es sind nicht nur Handlungen, die man von außen sieht. Zum Verhalten gehören heute auch **körperliche Reaktionen** (z. B. Schwitzen, Herzklopfen) und **Gedanken**. Frau Maltz zeigt alle drei Ebenen: Sie vermeidet Verkehrsmittel (Verhaltensebene), sie schwitzt und hat zitternde Hände (körperliche Ebene) und sie denkt „Ich bin zu dumm dafür“ (kognitive Ebene)."
+    },
+    {
+     "typ": "merke",
+     "text": "Verhalten ist **erlernt** und kann **verlernt** werden. Verhalten umfasst Handeln, Körperreaktionen und Gedanken.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Erklärt: Die Schritte des Konzepts und die Verhaltensanalyse",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Man geht in vier Schritten vor: **Analyse, Planung, Handlung, Bewertung.** Der erste Schritt, die **Verhaltensanalyse**, ist die Grundlage für alles Weitere: Bevor man etwas verändert, muss man das Problem genau kennen. Ihr Ziel ist eine möglichst präzise Erfassung und Beschreibung des problematischen Verhaltens auf der kognitiven, der körperlichen und der Verhaltensebene."
+    },
+    {
+     "typ": "text",
+     "text": "Zur Analyse gehören mehrere Fragen: **Was genau** ist das Problemverhalten? **Wann** tritt es auf – welche **auslösenden Bedingungen** (Situationen, die das Verhalten hervorrufen) gibt es? **Was folgt darauf** – welche **aufrechterhaltenden Bedingungen** (Konsequenzen, die das Verhalten verstärken) gibt es? Hat das Verhalten eine **Ersatz- oder Entlastungsfunktion** (es ersetzt oder entlastet etwas anderes)? Gibt es ein **Lern- und Verhaltensdefizit** (erwünschtes Verhalten wurde nie gelernt)? Und schließlich: **Was soll sich verändern** (Veränderungsziel)?"
+    },
+    {
+     "typ": "merke",
+     "text": "Analyse: **Verhalten (drei Ebenen) – auslösende Bedingungen – aufrechterhaltende Bedingungen – Ersatz-/Entlastungsfunktion – Defizit – Veränderungsziel.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Erklärt: Die Analyse am Fall Frau Maltz",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Frau Maltz bekommt bei fast jeder Fahrt mit Auto, Bus oder Bahn starke Angst: Schweiß, Atemnot, zitternde Hände, weiche Knie. Sie denkt: „Ich bin zu dumm dafür.“ Sie fährt nicht mehr. Wenn die Angst kommt, sind Familie und Freundin sofort da; ihr Mann tröstet sie, die Kinder übernehmen Hausarbeiten. Sie sagt, das finde sie „ganz angenehm“."
+    },
+    {
+     "typ": "text",
+     "text": "**Verhaltensebene:** Sie fährt nicht mehr, sie meidet Verkehrsmittel. **Körperliche Ebene:** Schweiß, Atemnot, Zittern. **Kognitive Ebene:** „Ich bin zu dumm dafür.“ **Auslösende Bedingung:** die Fahrt mit Auto, Bus oder Bahn. **Aufrechterhaltende Bedingung:** die Zuwendung von Familie und Freundin – Angst „zahlt sich aus“. **Entlastungsfunktion:** Sie wird von Hausarbeit entlastet."
+    },
+    {
+     "typ": "merke",
+     "text": "Die Analyse zeigt: Nicht nur die Angst selbst, sondern auch die **Reaktionen der Umwelt** halten das Verhalten aufrecht.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Üben: Grundannahme und Begriff Verhalten",
    "bloecke": [
     {
      "typ": "merke",
@@ -75,7 +132,7 @@
   },
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
-   "titel": "Die Verhaltensanalyse",
+   "titel": "Üben: Die Verhaltensanalyse",
    "bloecke": [
     {
      "typ": "merke",
@@ -293,5 +350,6 @@
  ],
  "themen": [
   "t12_3_04"
- ]
+ ],
+ "voranlegen": true
 }

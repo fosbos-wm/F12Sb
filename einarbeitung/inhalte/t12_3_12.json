@@ -31,7 +31,68 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Lebens-Stress und Ressourcen",
+   "titel": "Erklärt: Lebens-Stress – wenn Person und Umwelt nicht zusammenpassen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Im Life Model entsteht **Lebens-Stress** nicht aus der Person allein. Lebens-Stress ist ein Belastungs- und Spannungszustand, der durch eine **Störung der Abgestimmtheit von Person und Umwelt** ausgelöst wird: Die Anforderungen der Umwelt und die Möglichkeiten der Person passen nicht mehr zusammen. Das kann **positiv** sein, wenn man es als Herausforderung erlebt (z. B. ein neuer Job), oder **negativ**, wenn man es als Bedrohung erlebt (z. B. der Tod eines Menschen)."
+    },
+    {
+     "typ": "text",
+     "text": "Anna (17) verliert ihre Mutter. Sie zieht sich zurück, ihre Noten sinken – ein klarer Fall von negativem Lebens-Stress: Die Anforderungen (Verlust, Schule, Alltag) übersteigen im Moment ihre Möglichkeiten."
+    },
+    {
+     "typ": "merke",
+     "text": "Lebens-Stress: **Störung der Abgestimmtheit von Person und Umwelt** → positiv (Herausforderung) oder negativ (Bedrohung).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Ressourcen – woraus man Kraft schöpft",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Ressourcen** meint die Kräfte, die einem Individuum zur Bewältigung einer bestimmten Situation zur Verfügung stehen. Man unterscheidet **personale Ressourcen** (innerhalb der Person, z. B. Motivation, Problemlösefähigkeit, Selbstvertrauen) und **soziale Ressourcen** (in der Umwelt, z. B. Freunde, Familie, Beratungsstellen)."
+    },
+    {
+     "typ": "text",
+     "text": "Bei Anna ist die Tante, die sich täglich meldet, eine **soziale Ressource**, ebenso das Gesprächsangebot der Lehrerin. Eine personale Ressource könnte etwa ihre Fähigkeit sein, über ihre Gefühle zu schreiben. Die Sozialarbeiterin fragt deshalb: „Was hilft dir gerade – und woher könnte noch Unterstützung kommen?“"
+    },
+    {
+     "typ": "merke",
+     "text": "Ressourcen: **personal** (in der Person) und **sozial** (in der Umwelt).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Coping und Selbststeuerung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Coping** ist jeder Versuch, stressreiche Situationen zu bewältigen. **Positives Coping** baut den Stress ab (z. B. Hilfe annehmen, über den Verlust sprechen). **Negatives Coping** lässt den Stress bestehen oder verstärkt ihn (z. B. sich abschotten, Hilfe ablehnen). Erfolgreiche Bewältigung fördert das **Kompetenzgefühl** und den **Selbstwert**."
+    },
+    {
+     "typ": "text",
+     "text": "Wichtig ist dabei die **Selbststeuerung**: Sie bezeichnet das Gefühl, in gewissem Ausmaß Kontrolle über das eigene Leben zu haben und imstande zu sein, für die eigenen Entscheidungen und Handlungen Verantwortung zu tragen unter gleichzeitiger Berücksichtigung der Rechte und Bedürfnisse anderer. Wer sich steuern kann, bewältigt Stress eher."
+    },
+    {
+     "typ": "text",
+     "text": "Anna blockt Hilfe ab – das ist (zunächst) **negatives Coping**. Ziel der Hilfe ist, Annas Ressourcen zu aktivieren, damit sie zu positivem Coping findet."
+    },
+    {
+     "typ": "merke",
+     "text": "Coping **positiv** (baut Stress ab) oder **negativ** (Stress bleibt oder steigt). Erfolgreiches Coping stärkt Selbstwert und Kompetenzgefühl.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Üben: Lebens-Stress und Ressourcen",
    "bloecke": [
     {
      "typ": "merke",
@@ -76,7 +137,7 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Coping und Selbststeuerung",
+   "titel": "Üben: Coping und Selbststeuerung",
    "bloecke": [
     {
      "typ": "merke",
@@ -286,5 +347,6 @@
  ],
  "themen": [
   "t12_3_12"
- ]
+ ],
+ "voranlegen": true
 }

@@ -2,7 +2,7 @@
  "titel": "Thiersch: Struktur- und Handlungsmaximen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Lebensweltorientierung",
@@ -31,11 +31,80 @@
   },
   {
    "kicker": "LB 12.3 · Lebensweltorientierung",
-   "titel": "Die sechs Maximen",
+   "titel": "Erklärt: Hilfe zur Selbsthilfe und die Maximen",
    "bloecke": [
     {
      "typ": "text",
-     "text": "Zu dieser Stunde liegt kein Lehrtext vor, die Inhalte folgen dem LehrplanPLUS. Die **Struktur- und Handlungsmaximen** nach Thiersch geben vor, wie Soziale Arbeit organisiert und gestaltet sein soll. Sie dienen dem Ziel der **Hilfe zur Selbsthilfe**."
+     "text": "Thiersch geht von der **Lebenswelt** der Menschen aus: Hilfe soll dort ansetzen, wo die Menschen ihren Alltag leben. Das Ziel ist die **Hilfe zur Selbsthilfe**: Menschen sollen befähigt werden, ihren Alltag in ihrer Lebenswelt selbst zu bewältigen. Damit das gelingt, muss die Soziale Arbeit entsprechend **organisiert** und **gestaltet** sein. Dafür gibt es die **Struktur- und Handlungsmaximen**: Leitlinien, die vorgeben, wie Soziale Arbeit arbeiten soll."
+    },
+    {
+     "typ": "merke",
+     "text": "Sechs Maximen: **Prävention, Alltagsnähe, Regionalisierung/Dezentralisierung, Integration, Partizipation, Vernetzung.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Erklärt: Die sechs Maximen im Einzelnen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Prävention** – Probleme vorbeugen, bevor sie entstehen. Hilfe setzt früh an und stärkt Menschen, statt zu warten, bis die Not groß ist. Beispiel: ein Elterntreff, der Eltern im Alltag unterstützt, bevor Erziehungsprobleme eskalieren."
+    },
+    {
+     "typ": "text",
+     "text": "**Alltagsnähe** – Hilfe orientiert sich am Alltag der Menschen: an ihren Zeiten, Orten und ihrer Sprache. Sie ist leicht zugänglich und verlangt keine Hürden. Beispiel: die Sozialarbeiterin mit der Thermoskanne im Park, die Sprechstunde dort anbietet, wo die Jugendlichen sind."
+    },
+    {
+     "typ": "text",
+     "text": "**Regionalisierung / Dezentralisierung** – Hilfen werden wohnortnah im Stadtteil angeboten, nicht zentral an einer Stelle. So sind Wege kurz und die Helfenden kennen das Umfeld. Beispiel: ein Mehrgenerationenhaus im Viertel statt eines einzigen Amtes in der Innenstadt."
+    },
+    {
+     "typ": "text",
+     "text": "**Integration** – Menschen werden nicht ausgegrenzt, sondern bekommen Zugehörigkeit. Unterschiedlichkeit wird akzeptiert. Beispiel: ein Angebot für alle Jugendlichen im Viertel, nicht nur für „Problemgruppen“."
+    },
+    {
+     "typ": "text",
+     "text": "**Partizipation** – Betroffene werden beteiligt: Sie reden mit, entscheiden mit und übernehmen Verantwortung. Beispiel: ein Jugendbeirat, der Angebote mitplant."
+    },
+    {
+     "typ": "text",
+     "text": "**Vernetzung** – Hilfen und Einrichtungen arbeiten zusammen und stimmen sich ab, damit Hilfe nicht doppelt oder gar nicht geleistet wird. Beispiel: Absprachen zwischen Sozialarbeiterin, Schule, Verein und Jugendamt."
+    },
+    {
+     "typ": "merke",
+     "text": "**Merkhilfe (Frage an eine Maßnahme):** Wird vorgebeugt? Passt es zum Alltag? Ist es wohnortnah? Wird niemand ausgegrenzt? Wird mitbestimmt? Wird zusammengearbeitet?",
+     "label": "Merkhilfe"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Erklärt: Maßnahmen den Maximen zuordnen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "In Prüfungsaufgaben bekommst du meist eine **Maßnahme** und sollst die passende **Maxime** nennen und begründen. Achte auf das Schlüsselwort: früh, bevor → Prävention; dort, wo die Menschen sind, Alltag → Alltagsnähe; im Stadtteil, kurze Wege → Regionalisierung; alle dazugehören → Integration; mitentscheiden, mitplanen → Partizipation; abstimmen, zusammenarbeiten → Vernetzung."
+    },
+    {
+     "typ": "text",
+     "text": "Eine Maßnahme kann **mehrere** Maximen zugleich erfüllen. Ein Jugendbeirat im Stadtteil ist z. B. Partizipation und Regionalisierung. Begründe dann mit dem Schlüsselwort, das du am Fall findest."
+    },
+    {
+     "typ": "merke",
+     "text": "Die Maximen dienen dem Ziel der **Hilfe zur Selbsthilfe**: Menschen sollen ihren Alltag in ihrer Lebenswelt selbst bewältigen können.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Üben: Die sechs Maximen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die **Struktur- und Handlungsmaximen** nach Thiersch geben vor, wie Soziale Arbeit organisiert und gestaltet sein soll. Sie dienen dem Ziel der **Hilfe zur Selbsthilfe**."
     },
     {
      "typ": "zuordnung",
@@ -82,7 +151,7 @@
   },
   {
    "kicker": "LB 12.3 · Lebensweltorientierung",
-   "titel": "Maximen an Beispielen",
+   "titel": "Üben: Maximen an Beispielen",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -287,5 +356,6 @@
  ],
  "themen": [
   "t12_3_17"
- ]
+ ],
+ "voranlegen": true
 }

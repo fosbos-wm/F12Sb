@@ -2,7 +2,7 @@
  "titel": "Testverfahren und Persönlichkeitsinventare: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Persönlichkeit",
@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.2 · Persönlichkeit",
-   "titel": "Begriffe klären: Wege der Persönlichkeitserforschung",
+   "titel": "Erklärt: Wege der Persönlichkeitserforschung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Seit jeher versuchen Menschen, die Persönlichkeit anderer zu erfassen. Die Persönlichkeitspsychologie nutzt dafür mehrere **Methoden**: Beobachtung, Laborstudien und Experimente, Fallstudien und **Persönlichkeitsinventare**. Die Inventare (Persönlichkeitsfragebögen) sind eine besonders wichtige Methode."
+    },
+    {
+     "typ": "text",
+     "text": "Ein Persönlichkeitsinventar ist ein Fragebogen, der ein oder mehrere ausgewählte Persönlichkeitsmerkmale und deren Ausprägungsgrad erfasst und messbar macht. Die Person beschreibt sich dabei **selbst** (Selbstbeschreibung bzw. Selbstbeurteilung). Ein Inventar erfasst in der Regel **nicht die gesamte Persönlichkeit**, sondern einzelne Merkmale – zum Beispiel Ängstlichkeit, Aggression, Intelligenz, Kreativität oder das Selbstkonzept."
+    },
+    {
+     "typ": "merke",
+     "text": "Persönlichkeitsinventar = **Fragebogen zur Selbstbeschreibung**, der einzelne Merkmale und deren **Ausprägungsgrad** misst.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Erklärt: Wie Fragen aufgebaut sind und welche Inventare es gibt",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Geschlossene Fragen** haben feste Antworten (ja/nein, eine mehrstufige Skala von „stimme völlig zu“ bis „lehne völlig ab“ oder eine Auswahl). Sie lassen sich leicht auswerten und vergleichen. **Offene Fragen** werden frei in eigenen Worten beantwortet; sie liefern persönlichere Antworten, sind aber schwerer auszuwerten."
+    },
+    {
+     "typ": "text",
+     "text": "Zwei bekannte Inventare: Der **Big-Five-Persönlichkeitstest (B5T)** hat 50 Aufgaben (je Faktor 10) mit einer Skala von „trifft gar nicht zu“ bis „trifft genau zu“; er hat den 16-Persönlichkeits-Faktoren-Test (16PF) abgelöst und erfasst die fünf Faktoren der Big Five. Das **Freiburger Persönlichkeitsinventar (FPI)** hat 138 Aussagen, die mit „ja“ oder „nein“ beantwortet werden; es erfasst u. a. Lebenszufriedenheit, Gehemmtheit, Aggressivität, Erregbarkeit sowie Extraversion und Neurotizismus."
+    },
+    {
+     "typ": "merke",
+     "text": "Geschlossene Fragen: leicht auszuwerten. Offene Fragen: persönlicher, aber schwerer auszuwerten. Beispiele: **B5T** und **FPI**.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Erklärt: Wie gut sind solche Tests?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ein Inventar ist ein **Hilfsmittel, kein Urteil** über den ganzen Menschen. Eine **Stärke** ist, dass alle Befragten dieselben Fragen bekommen – die Ergebnisse sind vergleichbar und gut auszuwerten. Eine **Grenze** ist, dass sie auf der **Selbsteinschätzung** beruhen: Man kann sich besser darstellen, als man ist, oder sich selbst falsch einschätzen. Auch erfasst ein Test immer nur einzelne Merkmale."
+    },
+    {
+     "typ": "text",
+     "text": "Das gilt auch für **Online-Tests** („Welche Serienfigur bist du?“): Seriöse Inventare sind wissenschaftlich entwickelt und überprüft, Spielereien nicht. Frage dich immer: Was wird gemessen? Wie wird gemessen? Wie verlässlich ist das Ergebnis?"
+    },
+    {
+     "typ": "merke",
+     "text": "Tests sind **Hilfsmittel**: vergleichbar und gut auswertbar, aber abhängig von **Selbsteinschätzung**; kritisch einordnen.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Üben: Begriffe klären: Wege der Persönlichkeitserforschung",
    "bloecke": [
     {
      "typ": "text",
@@ -61,7 +118,7 @@
   },
   {
    "kicker": "LB 12.2 · Persönlichkeit",
-   "titel": "Theorie: Fragen, Inventare, Stärken und Grenzen",
+   "titel": "Üben: Theorie: Fragen, Inventare, Stärken und Grenzen",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -272,5 +329,6 @@
  ],
  "themen": [
   "t12_2_02"
- ]
+ ],
+ "voranlegen": true
 }

@@ -31,7 +31,84 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Die Schritte der Fallbearbeitung",
+   "titel": "Erklärt: Die Schritte der Fallbearbeitung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Bei einer Fallbearbeitung mit dem **Life Model** gehst du nicht „nach Gefühl“ vor, sondern in einer festen Reihenfolge. Jeder Schritt benutzt Begriffe, die du aus den Kursen zu Ökologie, Anpassung, Habitat und Nische sowie Lebens-Stress, Coping und Ressourcen kennst."
+    },
+    {
+     "typ": "text",
+     "text": "**1. Person und Umwelten beschreiben.** Wer ist die Person, wie lebt sie, welche Umwelten gehören dazu (Familie, Schule, Wohnheim, Nachbarschaft, Gesellschaft)?"
+    },
+    {
+     "typ": "text",
+     "text": "**2. Transaktionen prüfen.** Eine **Transaktion** ist die gegenseitige Beeinflussung von Person und Umwelt. Sie ist anpassungsfördernd, wenn sie zu Übereinstimmung von Person und Umwelt führt, und anpassungsfeindlich, wenn sie zu einem Missverhältnis führt."
+    },
+    {
+     "typ": "text",
+     "text": "**3. Habitat und Nische analysieren.** Das **Habitat** ist der unmittelbare Lebensraum, die **Nische** das Handlungsfeld und der Einfluss einer Person darin."
+    },
+    {
+     "typ": "text",
+     "text": "**4. Lebens-Stress, Coping und Ressourcen klären.** Welche Belastungen gibt es? Wie bewältigt die Person sie (Coping)? Welche **Ressourcen** (Kraft zur Bewältigung) sind vorhanden?"
+    },
+    {
+     "typ": "text",
+     "text": "**5. Ziele ableiten.** Aus der Analyse folgen Ziele **für die Person** und **für die Umwelt**. Das Life Model sucht Probleme nicht nur in der Person, sondern im Zusammenspiel."
+    },
+    {
+     "typ": "merke",
+     "text": "Fallbearbeitung: **Person – Umwelten – Transaktionen – Habitat/Nische – Stress/Coping/Ressourcen – Ziele.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Der Fall Müller – so zeigt sich das Zusammenspiel",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Frau Müller ist alleinerziehend und hat vier Kinder von drei Vätern, zu denen kaum Kontakt besteht. Sie ist überfordert, die Kinder waren oft sich selbst überlassen. Der Sohn Sebastian (10) zeigt aggressives Verhalten, wurde von seiner Schule an eine Schule zur Erziehungshilfe verwiesen und lebt im Wohnheim, wo er Fortschritte macht. Eine Familienhelferin unterstützt die Mutter."
+    },
+    {
+     "typ": "text",
+     "text": "**Was dieser Fall zeigt:** Wer nur fragt „Was ist mit Sebastian los?“ oder „Was macht Frau Müller falsch?“, sieht nur einen Ausschnitt. Das Life Model fragt: Wie passen Person und Umwelt zusammen? Sebastian reagiert auf das, was in der Familie und in der Schule geschieht – und seine Reaktion verändert wiederum die Umwelt. Das ist die **Transaktion**. Im Wohnheim erlebt er eine andere Umwelt und macht Fortschritte: ein Hinweis auf eine **anpassungsfördernde** Transaktion."
+    },
+    {
+     "typ": "text",
+     "text": "Auch Frau Müllers Satz „Alle sagen, ich bin schuld“ gehört in die Analyse: Er beschreibt hohen **Lebens-Stress** und fehlende Unterstützung. Die **Familienhelferin** ist dagegen eine **Ressource** von außen."
+    },
+    {
+     "typ": "merke",
+     "text": "Probleme sind selten nur „im Kind“ oder nur „in der Mutter“ zu verorten, sondern im **Zusammenspiel von Person, Familie, Schule und Gesellschaft**.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Von der Analyse zu den Zielen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ziele leitest du **aus der Analyse** ab. Für jedes Problem, das du erkannt hast, formulierst du, was sich ändern soll – und wer dazu etwas beitragen kann. Es gibt zwei Arten von Zielen: **Ziele für die Person** (z. B. Frau Müllers Belastung verringern, Sebastians Verhalten stabilisieren) und **Ziele für die Umwelt** (z. B. mehr Entlastung und Unterstützung für die Familie, passende Förderung in der Schule)."
+    },
+    {
+     "typ": "text",
+     "text": "Gute Ziele sind **konkret** und **überprüfbar** und knüpfen an vorhandene **Ressourcen** an. Sie sind kein Urteil darüber, wer „schuld“ ist."
+    },
+    {
+     "typ": "merke",
+     "text": "Ziele für die Person **und** für die Umwelt ableiten und an den **Ressourcen** anknüpfen.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Üben: Die Schritte der Fallbearbeitung",
    "bloecke": [
     {
      "typ": "text",
@@ -83,7 +160,7 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Der Fall",
+   "titel": "Üben: Der Fall",
    "bloecke": [
     {
      "typ": "situation",
@@ -146,7 +223,7 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Ziele ableiten",
+   "titel": "Üben: Ziele ableiten",
    "bloecke": [
     {
      "typ": "sortieren",
@@ -278,5 +355,6 @@
  ],
  "themen": [
   "t12_3_14"
- ]
+ ],
+ "voranlegen": true
 }

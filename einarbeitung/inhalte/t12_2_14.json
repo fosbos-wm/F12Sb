@@ -2,7 +2,7 @@
  "titel": "Kongruenz und Inkongruenz: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,7 +31,45 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Kongruenz",
+   "titel": "Erklärt: Kongruenz – wenn Erleben und Selbstbild zusammenpassen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Je nach Erfahrungen mit sich selbst können die Wertungen des **organismischen Erlebens** und des **Selbstkonzepts** übereinstimmen. Das ist der Fall, wenn das Kind in der Erziehung hohe Wertschätzung erfahren hat und Erfahrungen machen konnte, die seine Selbstverwirklichung unterstützen. **Kongruenz** bezeichnet die Übereinstimmung des Selbstkonzeptes mit dem organismischen Erleben einer Person."
+    },
+    {
+     "typ": "text",
+     "text": "Rogers meint damit: Was eine Person in sich selbst erfährt, sieht sie auch bewusst so, und es steht in Einklang damit, wie sie sich sieht und sein möchte. Kongruenz besteht auch, wenn die Diskrepanz zwischen **Real-Selbst und Ideal-Selbst gering** ist. Dann kann der Mensch seinem „wahren Selbst“ entsprechen, seine Möglichkeiten entfalten, Unabhängigkeit und Selbstbestimmung erlangen und sich gesund entwickeln."
+    },
+    {
+     "typ": "merke",
+     "text": "**Kongruenz** = Selbstkonzept und organismisches Erleben stimmen überein → gesunde Entwicklung.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Inkongruenz – wenn beides auseinanderfällt",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Inkongruenz** bezeichnet die Nichtübereinstimmung des Selbstkonzeptes mit dem organismischen Erleben. Beispiel: Ein Kind hat verinnerlicht „Ich bin ein guter Junge, ich muss lieb und nett sein und darf keine Wut haben.“ Nun spürt es Wut oder Hass auf jemanden. Organismus und Selbstkonzept stimmen nicht mehr überein, es gerät in Schwierigkeiten. Das „wahre Selbst“ wird in den Hintergrund gedrängt, ein Prozess der **Selbstentfremdung** beginnt. Wehrt sich das Selbstkonzept dagegen, organismische Erfahrungen zu integrieren, bleibt die Inkongruenz bestehen und es entsteht ein **Konflikt** – der Ausgangspunkt für seelische Fehlentwicklungen."
+    },
+    {
+     "typ": "text",
+     "text": "**Vergleich:** Bei Kongruenz stimmen Erleben und Selbstkonzept überein, Real- und Ideal-Selbst sind stimmig, das Erleben ist entspannt und ausgeglichen, die Folge ist gesunde Entwicklung. Bei Inkongruenz widersprechen sich beide, Real- und Ideal-Selbst klaffen zu weit auseinander (überhöhte Ideale, verinnerlichte Bewertungen), es entstehen innere Spannung und Unruhe – Ausgangspunkt für seelische Fehlentwicklungen, etwa eine Depression nach der personenzentrierten Theorie."
+    },
+    {
+     "typ": "merke",
+     "text": "**Inkongruenz** = Erleben und Selbstkonzept widersprechen sich → Spannung, Abwehr, mögliche Fehlentwicklung.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Üben: Kongruenz",
    "bloecke": [
     {
      "typ": "text",
@@ -61,7 +99,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Inkongruenz",
+   "titel": "Üben: Inkongruenz",
    "bloecke": [
     {
      "typ": "merke",
@@ -270,5 +308,6 @@
  ],
  "themen": [
   "t12_2_14"
- ]
+ ],
+ "voranlegen": true
 }

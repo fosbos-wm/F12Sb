@@ -2,7 +2,7 @@
  "titel": "Die Entstehung psychischer Störungen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,7 +31,60 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Ausgangspunkt: Inkongruenz",
+   "titel": "Erklärt: Ausgangspunkt Inkongruenz",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ausgangspunkt psychischer Störungen ist nach Rogers die **Inkongruenz**. Aus der Unvereinbarkeit von organismischem Erleben und Selbstkonzept ergeben sich innerpsychische **Spannungen**, die als quälend erlebt werden. Der Mensch versucht, sie zu beseitigen, indem er seine Aktualisierungstendenzen nicht mehr wahrnimmt. Dann ist eine positive Weiterentwicklung nicht mehr möglich: Die Selbstentfaltung **stagniert**."
+    },
+    {
+     "typ": "merke",
+     "text": "Inkongruenz → quälende Spannung → Aktualisierung wird nicht mehr wahrgenommen → Stagnation.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Wann wird es zur Störung?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Zu psychischen Störungen kommt es, wenn aufgrund von Erfahrungen die Ausblendung der eigenen Aktualisierung nicht mehr aufrechterhalten werden kann und das Selbstkonzept **erschüttert** wird. Dieses Erleben der drohenden Erschütterung geht mit **Angst** einher. Über ein **Symptom** lässt sich der Konflikt bewältigen: Das Nichtwahrnehmen der Inkongruenz gelingt, das Selbstkonzept ist geschützt – um den Preis des Leidens."
+    },
+    {
+     "typ": "text",
+     "text": "Eine psychische Störung entsteht also im Zusammenspiel von **drei Bausteinen**: **bestehende Inkongruenz** (Selbstkonzept und Erleben stimmen nicht überein), **starres Selbstkonzept** (Erfahrungen werden nicht integriert) und **aktuelles Lebensereignis** (trifft auf die Inkongruenz). Daraus folgt der **innere Konflikt**, der sich in einem **Symptom** äußert. Beispiel Sohn und Studium: Bedürfnis nach Geborgenheit (Selbstkonzept) steht gegen das Streben nach Selbstständigkeit (Organismus); das starre Selbstbild „Ich bleibe der Junge, der zu Hause bleibt“ trifft auf den Auszug wegen des Studiums – massive Ängste entstehen."
+    },
+    {
+     "typ": "merke",
+     "text": "Störung = **Inkongruenz + starres Selbstkonzept + aktuelles Lebensereignis → innerer Konflikt → Symptom.** Das Symptom ist ein Bewältigungsversuch.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Tamara und die Konsequenz für die Praxis",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Tamara sieht sich als vernünftig und stark (Ideal-Selbst „die Starke“). Ihr Erleben sagt: „Ich bin erschöpft, ich hasse meine Eltern manchmal“, und sie fühlt sich als „Versagerin“ (Real-Selbst). Beide klaffen auseinander; als die Belastung zunimmt, äußert sich der Konflikt in depressiven Verstimmungen."
+    },
+    {
+     "typ": "text",
+     "text": "Wer ein Symptom nur wegnehmen will, übersieht seine Ursache. Hilfreich ist es, den **Konflikt dahinter verstehbar** zu machen und neue Erfahrungen anzubieten, in denen die Person **angenommen** wird – etwa in einem wertschätzenden Gespräch."
+    },
+    {
+     "typ": "merke",
+     "text": "Nicht das Symptom bekämpfen, sondern den **Konflikt dahinter** verstehen und Annahme erfahrbar machen.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Üben: Ausgangspunkt: Inkongruenz",
    "bloecke": [
     {
      "typ": "text",
@@ -52,7 +105,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Wann wird es zur Störung?",
+   "titel": "Üben: Wann wird es zur Störung?",
    "bloecke": [
     {
      "typ": "text",
@@ -258,5 +311,6 @@
  ],
  "themen": [
   "t12_2_16"
- ]
+ ],
+ "voranlegen": true
 }

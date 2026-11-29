@@ -2,7 +2,7 @@
  "titel": "Identität und das Identitätsmodell nach Marcia: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Identität",
@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.2 · Identität",
-   "titel": "Was bedeutet „Identität“?",
+   "titel": "Erklärt: Was bedeutet „Identität“?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Im Alltag meint man mit Identität persönliche und unverwechselbare Daten wie Name, Alter, Geschlecht oder Augenfarbe – daher der Name „Identitätsausweis“. In der Psychologie ist der Begriff weiter: **Identität** bedeutet das Selbstverständnis eines Menschen als einmalige und unverwechselbare Person sowohl in der eigenen Betrachtung als auch in der seiner sozialen Umwelt."
+    },
+    {
+     "typ": "text",
+     "text": "Dazu gehören fünf Blickwinkel: Wer bin ich, wie bin ich? – Wer möchte ich sein? – Wie glaube ich, dass ich werde? – Für wen hält man mich? – Wie möchten andere mich haben? Die **Identitätsfindung** erfolgt vor allem in der Auseinandersetzung mit grundlegenden Werten und Normen der Gesellschaft und der Festlegung auf eigene Positionen. Sie ist eine zentrale Aufgabe des **Jugendalters**."
+    },
+    {
+     "typ": "merke",
+     "text": "Identität = **Selbstverständnis als einmalige, unverwechselbare Person** – in eigener Sicht und in der Sicht der Umwelt. Zentrale Aufgabe des Jugendalters.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Identität",
+   "titel": "Erklärt: Das Modell nach James E. Marcia",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Der Psychoanalytiker Erik Erikson beschrieb die Abschnitte der menschlichen Entwicklung. Darauf aufbauend entwickelte James E. Marcia ein Identitätsmodell. Sein Ausgangspunkt: Kinder übernehmen bis zur Pubertät die Werthaltungen ihrer Eltern. Als Jugendliche sind sie diesen mehr oder weniger **verpflichtet** und **experimentieren** zugleich mit eigenen Werthaltungen. So ergeben sich zwei Dimensionen: **Verpflichtung** gegenüber Werthaltungen (hoch – niedrig) und **Experimentierfreudigkeit** (hoch – niedrig)."
+    },
+    {
+     "typ": "text",
+     "text": "Daraus entstehen vier Identitätstypen: **Erarbeitete Identität** (Verpflichtung hoch, Experimentieren hoch): Überzeugungen wurden kritisch geprüft, feste Standpunkte, großes Selbstwertgefühl, stressresistent. **Übernommene Identität** (hoch, niedrig): übernimmt die Werte der Familie ohne kritische Auseinandersetzung; hohes Selbstwertgefühl, aber stressanfälliger und verletzbarer. **Kritische Identität / Moratorium** (niedrig, hoch): intensive Suche, wenig Verpflichtung; nicht stabil, relativ ängstlich, krisenhafte Situation. **Diffuse Identität** (niedrig, niedrig): weder Werte übernommen noch auf der Suche; unentschlossen, desinteressiert, geringer Selbstwert, Hoffnungslosigkeit, depressive Stimmungen."
+    },
+    {
+     "typ": "merke",
+     "text": "Marcia: **Verpflichtung × Experimentierfreudigkeit** → erarbeitet (hoch/hoch), übernommen (hoch/niedrig), kritisch (niedrig/hoch), diffus (niedrig/niedrig).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Identität",
+   "titel": "Erklärt: Die Typen am Beispiel Berufswahl",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Andreas (**erarbeitet**) hat mit Sozialarbeiter und Berufsberater gesprochen, Zweifel durchdacht und sich bewusst für Religionspädagogik entschieden. Wer selbstverständlich ins elterliche Geschäft einsteigt, zeigt eine **übernommene** Identität: sicher, aber ohne Auseinandersetzung mit anderen Möglichkeiten. Christine (**kritisch**) probiert Schulen und Ausbildung aus und ist weiter auf der Suche. Diana (**diffus**) ist ratlos und wünscht sich mehr Unterstützung."
+    },
+    {
+     "typ": "text",
+     "text": "Die Typen sind **keine feste zeitliche Abfolge**. Als wünschenswertes Ziel gilt, dass ein Mensch nach einer Zeit des Experimentierens klare persönliche Entscheidungen über Ziele, Überzeugungen und Wertvorstellungen trifft. Pädagogische Maßnahmen richten sich nach dem Typ: übernommen – Gelegenheit zum Hinterfragen und Ausprobieren geben; kritisch – Sicherheit geben, Entscheidungen begleiten; diffus – Interesse wecken, kleine überschaubare Schritte, Ermutigung; erarbeitet – Entscheidung bestätigen und Perspektiven eröffnen."
+    },
+    {
+     "typ": "merke",
+     "text": "Zuordnung am Fall: **Hat die Person schon Werte geprüft (Experimentieren)? Hat sie sich festgelegt (Verpflichtung)?**",
+     "label": "Vorgehen"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Identität",
+   "titel": "Üben: Was bedeutet „Identität“?",
    "bloecke": [
     {
      "typ": "text",
@@ -76,7 +133,7 @@
   },
   {
    "kicker": "LB 12.2 · Identität",
-   "titel": "Das Modell nach James E. Marcia",
+   "titel": "Üben: Das Modell nach James E. Marcia",
    "bloecke": [
     {
      "typ": "text",
@@ -135,7 +192,7 @@
   },
   {
    "kicker": "LB 12.2 · Identität",
-   "titel": "Beispiel: Berufliche Identität",
+   "titel": "Üben: Beispiel: Berufliche Identität",
    "bloecke": [
     {
      "typ": "text",
@@ -344,5 +401,6 @@
  ],
  "themen": [
   "t12_2_11"
- ]
+ ],
+ "voranlegen": true
 }

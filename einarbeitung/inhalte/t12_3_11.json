@@ -2,7 +2,7 @@
  "titel": "Life Model: Habitat und Nische: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Life Model",
@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Habitat und Nische",
+   "titel": "Erklärt: Das Habitat – der Lebensraum",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Jeder Mensch lebt an einem bestimmten Ort mit bestimmten Bedingungen. Im Life Model heißt dieser Ort **Habitat**: Habitat ist der unmittelbare Lebensraum, der das Erleben und Verhalten eines Menschen beeinflusst; er umfasst die baulichen, kulturellen und sozialen Gegebenheiten, in denen man lebt."
+    },
+    {
+     "typ": "text",
+     "text": "Dazu gehören die **baulichen** Gegebenheiten (Wohnung, Hochhaus, Grünflächen, Treffpunkte), die **kulturellen** (Werte, Bräuche, Sprache) und die **sozialen** (Nachbarn, Familie, Klassengemeinschaft). Ein Habitat kann zum Menschen passen oder nicht. Ein **unpassendes Habitat** führt zu Desorientierung und Verstimmung – man fühlt sich fehl am Platz, unsicher oder gereizt."
+    },
+    {
+     "typ": "merke",
+     "text": "**Habitat** = unmittelbarer Lebensraum (baulich, kulturell, sozial).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Die Nische – das Wirkungsfeld",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Während das Habitat den **Ort** beschreibt, beschreibt die **Nische** die **Stellung** eines Menschen darin. Nische ist die Bezeichnung für das „Wirkungsfeld einer Person“ und stellt das ihr gesellschaftlich zugestandene Handlungsfeld – die Einflussmöglichkeiten, die ein Mensch an einem Platz hat – dar. Die Frage lautet also: **Was darf ich hier bewirken, und wie werde ich gesehen?**"
+    },
+    {
+     "typ": "text",
+     "text": "Man unterscheidet zwei Arten: Eine **gute Nische** bedeutet große Einflussmöglichkeiten und **Wertschätzung** – die Person wird gehört und kann mitgestalten. Eine **schlechte Nische** bedeutet geringe Einflussmöglichkeiten, **Geringschätzung** und teils Diskriminierung – die Person erlebt Ohnmacht."
+    },
+    {
+     "typ": "merke",
+     "text": "**Nische** = gesellschaftlich zugestandenes Handlungsfeld / Einflussmöglichkeiten. **Gut:** Einfluss + Wertschätzung. **Schlecht:** wenig Einfluss + Geringschätzung.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Habitat und Nische am Fall",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Jonas (15) wohnt in einem Viertel mit vielen Hochhäusern, wenig Grün und ohne Jugendtreff. In der Klasse wird er ausgelacht und bei Entscheidungen übergangen. Im Boxverein dagegen ist er geachtet und leitet das Aufwärmen."
+    },
+    {
+     "typ": "text",
+     "text": "Sein **Habitat** (Hochhausviertel ohne Treffpunkte) bietet wenig Anregung. In der Klasse hat er eine **schlechte Nische**: Er wird ausgelacht (Geringschätzung) und kann nicht mitentscheiden (geringer Einfluss). Im Boxverein hat er eine **gute Nische**: Er wird geachtet und übernimmt Verantwortung. Daraus ergibt sich ein Ansatzpunkt für die Hilfe: die gute Nische im Verein stärken und die Situation in der Klasse verändern."
+    },
+    {
+     "typ": "merke",
+     "text": "**Ein Mensch kann gleichzeitig eine gute und eine schlechte Nische haben** – in verschiedenen Lebensbereichen.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Üben: Habitat und Nische",
    "bloecke": [
     {
      "typ": "merke",
@@ -63,7 +120,7 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Gute und schlechte Nische",
+   "titel": "Üben: Gute und schlechte Nische",
    "bloecke": [
     {
      "typ": "sortieren",
@@ -265,5 +322,6 @@
  ],
  "themen": [
   "t12_3_11"
- ]
+ ],
+ "voranlegen": true
 }

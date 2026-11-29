@@ -86,7 +86,7 @@
    "bloecke": [
     {
      "typ": "text",
-     "text": "Karl Bühler (1879–1963) war Mediziner und Psychologe und schuf **1934** ein Grundmodell der **sprachlichen Funktionen** in der Kommunikation. Er stützt sich auf den Gedanken, den Platon im *Kratylos* vorführt: Sprache ist ein **Werkzeug**."
+     "text": "Karl Bühler (1879–1963) war Mediziner und Psychologe und schuf **1934** ein Grundmodell der **sprachlichen Funktionen** in der Kommunikation. Er stützt sich auf den Gedanken, den Platon im Kratylos vorführt: Sprache ist ein **Werkzeug**."
     },
     {
      "typ": "merke",
@@ -402,5 +402,6 @@
     }
    ]
   }
- ]
+ ],
+ "voranlegen": true
 }

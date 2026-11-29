@@ -35,7 +35,7 @@
    "bloecke": [
     {
      "typ": "text",
-     "text": "**Kultur** ist die Gesamtheit geteilter **Werte** (was wünschenswert ist) und **Normen** (Verhaltensregeln). Sie prägt **verbale Codes** (Sprache, Direktheit) und **nonverbale Codes** (Mimik, Gestik, Blickkontakt, Distanz, Zeit). Weil dieselben Signale unterschiedlich kodiert sein können, entstehen **interkulturelle Missverständnisse**. *Hinweis: Beschrieben werden mögliche Muster, keine Eigenschaften jedes Einzelnen.*"
+     "text": "**Kultur** ist die Gesamtheit geteilter **Werte** (was wünschenswert ist) und **Normen** (Verhaltensregeln). Sie prägt **verbale Codes** (Sprache, Direktheit) und **nonverbale Codes** (Mimik, Gestik, Blickkontakt, Distanz, Zeit). Weil dieselben Signale unterschiedlich kodiert sein können, entstehen **interkulturelle Missverständnisse**. Hinweis: Beschrieben werden mögliche Muster, keine Eigenschaften jedes Einzelnen."
     },
     {
      "typ": "zuordnung",
@@ -349,5 +349,6 @@
     }
    ]
   }
- ]
+ ],
+ "voranlegen": true
 }

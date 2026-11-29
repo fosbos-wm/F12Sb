@@ -2,7 +2,7 @@
  "titel": "Personenzentrierte Theorie und Psychoanalyse im Vergleich: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,7 +31,68 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Der Vergleich im Überblick",
+   "titel": "Erklärt: Zwei Blicke auf den Menschen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Freud und Rogers beantworten dieselben Grundfragen – Was ist der Mensch? Was treibt ihn an? Wie entstehen Störungen? – sehr unterschiedlich. Der **Menschenbild**-Unterschied ist der Schlüssel: Freud sieht den Menschen eher **negativ**, von (teils unbewussten) Trieben beherrscht und im Konflikt zwischen Trieben und Abwehr. Rogers sieht ihn **positiv, konstruktiv und sozial**, aktiv und nicht hilflos."
+    },
+    {
+     "typ": "text",
+     "text": "Daraus folgen unterschiedliche **Antriebskräfte**: Bei Freud sind es die **Triebe** (Sexualität, Aggression), Verhalten dient der Triebreduktion. Bei Rogers gibt es **eine** Kraft, die **Aktualisierungstendenz** (Selbsterhaltung und Selbstverwirklichung). Entsprechend unterscheiden sich das **Ziel** der Therapie (Triebe bändigen, Ich stärken – bzw. Selbstverwirklichung und Kongruenz) und die Erklärung von **Störungen** (Konflikt zwischen Es, Ich und Über-Ich – bzw. Inkongruenz + starres Selbstkonzept + aktuelles Lebensereignis)."
+    },
+    {
+     "typ": "merke",
+     "text": "**Freud:** Mensch im Konflikt, Triebe, Es/Ich/Über-Ich, Unbewusstes zentral. **Rogers:** Mensch strebt nach Wachstum, Aktualisierungstendenz, Organismus und Selbstkonzept, Unbewusstes gering.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Persönlichkeitsstruktur, Angst, Abwehr und Entwicklung im Vergleich",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Persönlichkeitsstruktur:** Freud: drei Instanzen (Es, Ich, Über-Ich) und Bewusstseinsschichten. Rogers: **Organismus** und **Selbstkonzept** (Real- und Ideal-Selbst); das Selbst ist ein **Objekt** psychischer Prozesse, keine Instanz. **Angst:** Freud unterscheidet Realangst, neurotische Angst und Gewissensangst; Rogers sieht Angst als Reaktion des Organismus auf eine drohende **Erschütterung des Selbstkonzepts**. **Abwehr:** bei Freud die Abwehrmechanismen (z. B. Verdrängung, Projektion), bei Rogers **Wahrnehmungsverleugnung und Wahrnehmungsverzerrung**."
+    },
+    {
+     "typ": "text",
+     "text": "**Entwicklung:** Freud: psychosexuelle Phasen, die frühe Kindheit prägt. Rogers: Erfahrungen und Beziehungsbotschaften, besonders **bedingte oder bedingungslose Beachtung**."
+    },
+    {
+     "typ": "merke",
+     "text": "Bei **Abwehr** und **Angst** unterscheiden sich die Begriffe: Freud – Abwehrmechanismen; Rogers – Wahrnehmungsverleugnung/-verzerrung, weil das **Selbstkonzept** bedroht ist.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Gemeinsamkeiten und Beurteilung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Trotz der Unterschiede gibt es **Gemeinsamkeiten**: Beide sehen, dass im Menschen **zerstörerische Kräfte** wirken können, beide gehen von einer **angeborenen Antriebskraft** aus, beide nehmen an, dass **Symptome einen Konflikt zum Ausdruck bringen** (anders als der Behaviorismus), und beide entwickelten sich **aus der Therapie**."
+    },
+    {
+     "typ": "text",
+     "text": "Beim **Beurteilen** wägst du Stärken und Grenzen ab. Die **Psychoanalyse** erklärt, warum frühe Erfahrungen und unbewusste Konflikte später nachwirken, ist aber schwer empirisch überprüfbar und gibt wenig Handlungsanleitung für den pädagogischen Alltag. Die **personenzentrierte Theorie** gibt klare Haltungen für Erziehung und Beratung vor (Wertschätzung, Verstehen, Echtheit), arbeitet aber mit schwer messbaren Begriffen (z. B. Aktualisierungstendenz) und vernachlässigt gesellschaftliche Einflüsse."
+    },
+    {
+     "typ": "text",
+     "text": "Beispiel „Ein Kind schlägt seine Schwester“: **Psychoanalytisch** drängt das Es nach aggressiver Triebbefriedigung, das Über-Ich verbietet sie, das Ich vermittelt; verdrängte Wut kann sich später im Symptom zeigen. **Personenzentriert** erlebt das Kind Wut (Organismus), hat aber das Selbstbild „Ich bin lieb“; reagieren die Eltern mit Liebesentzug, nimmt es die Wut nicht mehr wahr (Verleugnung) – **Inkongruenz**."
+    },
+    {
+     "typ": "merke",
+     "text": "Vergleich schreiben: **Aspekt nennen – beide Theorien gegenüberstellen – am Fall verdeutlichen – Fazit.**",
+     "label": "Vorgehen"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Üben: Der Vergleich im Überblick",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -119,7 +180,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Gemeinsamkeiten",
+   "titel": "Üben: Gemeinsamkeiten",
    "bloecke": [
     {
      "typ": "text",
@@ -140,7 +201,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Beurteilen: Wann passt welche Theorie?",
+   "titel": "Üben: Beurteilen: Wann passt welche Theorie?",
    "bloecke": [
     {
      "typ": "sortieren",
@@ -329,5 +390,6 @@
  ],
  "themen": [
   "t12_2_19"
- ]
+ ],
+ "voranlegen": true
 }

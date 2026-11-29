@@ -35,7 +35,7 @@
    "bloecke": [
     {
      "typ": "text",
-     "text": "**Digitale Medien** (Messenger, soziale Netzwerke, Videotelefonie) verändern Kommunikation: **analoge Signale fehlen** oder sind reduziert, Nachrichten haben **Reichweite** und sind **dauerhaft**, Antworten erfolgen **zeitversetzt**, **Anonymität** kann Hemmungen senken. Das führt zu **Missverständnissen**, **Cybermobbing**, **Datenmissbrauch** und der **Vernachlässigung realer Beziehungen**. *Hinweis: „digital“ bei Watzlawick bedeutet sprachlich-begrifflich, nicht „im Internet“.*"
+     "text": "**Digitale Medien** (Messenger, soziale Netzwerke, Videotelefonie) verändern Kommunikation: **analoge Signale fehlen** oder sind reduziert, Nachrichten haben **Reichweite** und sind **dauerhaft**, Antworten erfolgen **zeitversetzt**, **Anonymität** kann Hemmungen senken. Das führt zu **Missverständnissen**, **Cybermobbing**, **Datenmissbrauch** und der **Vernachlässigung realer Beziehungen**. Hinweis: „digital“ bei Watzlawick bedeutet sprachlich-begrifflich, nicht „im Internet“."
     },
     {
      "typ": "zuordnung",
@@ -116,7 +116,7 @@
    "bloecke": [
     {
      "typ": "text",
-     "text": "**Datenmissbrauch:** unbefugte Nutzung oder Weitergabe personenbezogener Daten. *Erkennbar:* Fotos oder Daten werden ohne Zustimmung geteilt.\n**Cybermobbing:** absichtliches, wiederholtes Beleidigen, Bedrohen, Bloßstellen mit digitalen Medien über einen längeren Zeitraum. *Erkennbar:* Wiederholung, Publikum, Dauerbelastung, Rückzug der Betroffenen.\n**Vernachlässigung realer Beziehungen:** Gespräche werden vom Smartphone verdrängt. *Erkennbar:* Handy am Tisch, weniger persönliche Kontakte.\n**Missverständnisse durch fehlende Signale:** *Erkennbar:* Nachrichten werden unfreundlich gedeutet, Rückfragen fehlen."
+     "text": "**Datenmissbrauch:** unbefugte Nutzung oder Weitergabe personenbezogener Daten. Erkennbar: Fotos oder Daten werden ohne Zustimmung geteilt.\n**Cybermobbing:** absichtliches, wiederholtes Beleidigen, Bedrohen, Bloßstellen mit digitalen Medien über einen längeren Zeitraum. Erkennbar: Wiederholung, Publikum, Dauerbelastung, Rückzug der Betroffenen.\n**Vernachlässigung realer Beziehungen:** Gespräche werden vom Smartphone verdrängt. Erkennbar: Handy am Tisch, weniger persönliche Kontakte.\n**Missverständnisse durch fehlende Signale:** Erkennbar: Nachrichten werden unfreundlich gedeutet, Rückfragen fehlen."
     },
     {
      "typ": "zuordnung",
@@ -353,5 +353,6 @@
     }
    ]
   }
- ]
+ ],
+ "voranlegen": true
 }

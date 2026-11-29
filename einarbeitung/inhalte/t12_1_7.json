@@ -2,7 +2,7 @@
  "titel": "Primäre und sekundäre Bindungen: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 30 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.1 · Bindung",
@@ -31,7 +31,52 @@
   },
   {
    "kicker": "LB 12.1 · Bindung",
-   "titel": "Primäre und sekundäre Bindungsbeziehungen",
+   "titel": "Erklärt: Primäre Bindungsbeziehungen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Primäre Bindungsbeziehungen** sind Bindungen zu Personen, zu denen der Säugling in den ersten Lebensmonaten den intensivsten Kontakt aufbaut. Das ist in der Regel die Mutter, kann aber auch der Vater oder eine andere Hauptbezugsperson sein. Die primäre Bindung ist das **Fundament für Sozialverhalten und Bindungsfähigkeit**: Sie prägt, wie emotional sicher und selbstbewusst ein Mensch später ist und wie er Beziehungen gestaltet."
+    },
+    {
+     "typ": "merke",
+     "text": "Primär = **erste, intensivste** Bindung der ersten Lebensmonate – Fundament für spätere Beziehungen.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Erklärt: Sekundäre Bindungsbeziehungen im Lebenslauf",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Sekundäre Bindungsbeziehungen** sind Bindungen, die das Kind bzw. der Jugendliche im weiteren Verlauf seiner Entwicklung **nach** der primären Bindungserfahrung aufbaut. **Vater und Familie** (Geschwister, Großeltern, Tanten, Onkel): Väter stimulieren eher die Motorik und unterstützen das Neugierverhalten, die primäre Bindungsperson bietet vor allem Sicherheit und Schutz; alleinerziehende Väter entwickeln aber das gleiche Fürsorgeverhalten wie Mütter. **Erzieherinnen und Lehrkräfte:** Das Kind muss lernen, die Aufmerksamkeit zu teilen; in den ersten Schuljahren trägt eine gute Beziehung zur Lehrkraft zu guten Leistungen bei. **Gleichaltrige (Peers):** Jugendliche zeigen im Umgang mit Peers ein ähnliches Bindungsverhalten wie in der primären Bindung. **Partnerschaft im Erwachsenenalter:** Erwachsene zeigen Einstellungen und Verhaltensweisen, die ihrem Bindungstyp entsprechen."
+    },
+    {
+     "typ": "merke",
+     "text": "Sekundär = **später aufgebaut:** Familie – Erzieher/Lehrkräfte – Peers – Partner.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Erklärt: Wie früh prägt das spätere Beziehungen?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Sicher gebundene** Menschen verbinden Beziehungen eher mit Vertrauen, Freundschaft und Glück und können stabile, tragfähige Beziehungen eingehen und erhalten. **Unsicher gebundene** Menschen haben oft Probleme mit zu großer Nähe, mit Eifersucht und Misstrauen und können sich weniger gut auf stabile Bindungen einlassen. Die primäre Bindung bildet die Basis (Bowlby spricht von „inneren Arbeitsmodellen“ für Beziehungen), spätere Beziehungen können sie aber **ergänzen und korrigieren**."
+    },
+    {
+     "typ": "merke",
+     "text": "Frühe Erfahrungen sind **prägend, aber kein unveränderliches Schicksal.**",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Bindung",
+   "titel": "Üben: Primäre und sekundäre Bindungsbeziehungen",
    "bloecke": [
     {
      "typ": "merke",
@@ -84,7 +129,7 @@
   },
   {
    "kicker": "LB 12.1 · Bindung",
-   "titel": "Wie früh prägt das spätere Beziehungen?",
+   "titel": "Üben: Wie früh prägt das spätere Beziehungen?",
    "bloecke": [
     {
      "typ": "sortieren",
@@ -262,5 +307,6 @@
  ],
  "themen": [
   "t12_1_7"
- ]
+ ],
+ "voranlegen": true
 }

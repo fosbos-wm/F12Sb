@@ -2,7 +2,7 @@
  "titel": "Kritische Würdigung der personenzentrierten Theorie: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,6 +31,59 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Hintergrund und Sinn einer Würdigung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die personenzentrierte Theorie erlebte ihren Höhepunkt in den 1980er-Jahren. Sie wendet sich gegen die **Psychoanalyse** und den **Behaviorismus**, die eine eher mechanistische Vorstellung vom Verhalten haben. Rogers entwickelte zunächst keine Theorie, sondern eine **Therapiemethode**; erst daraus ergab sich eine Persönlichkeitstheorie."
+    },
+    {
+     "typ": "text",
+     "text": "Bei der **kritischen Würdigung** wägst du **Stärken und Schwächen** mit Begründung gegeneinander ab. Eine Theorie kann hilfreich und trotzdem angreifbar sein – beides gehört in eine gute Würdigung."
+    },
+    {
+     "typ": "merke",
+     "text": "Kritische Würdigung = **Stärken und Schwächen begründet abwägen.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Die Stärken der Theorie",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**(1) Äußerst positives Menschenbild:** Es ist eine Alternative zum Menschen als „Marionette der Umwelt“ (Behaviorismus) und als triebgesteuertes Wesen (Psychoanalyse). Der Mensch gestaltet aktiv und steuert sich selbst. **(2) Große Bedeutung für Erziehung und sozialen Alltag:** Haltungen wie Wertschätzung, Verstehen und Echtheit sowie das Akzeptieren von Gefühlen helfen in Familie, Partnerschaft und Abhängigkeitsbeziehungen. **(3) Große Bedeutung in Beratung und Therapie:** Beratungsgespräche aller Art (z. B. Erziehungsberatung, Telefonseelsorge) folgen Rogers’ Grundsätzen oder werden davon beeinflusst; die Theorie gab Anstoß für die Therapieforschung. **(4) Mensch als Ganzheit:** Rogers zerlegt den Menschen nicht in Elemente; Erleben und Verhalten sind ziel- und sinnorientiert."
+    },
+    {
+     "typ": "merke",
+     "text": "Stärken: **positives Menschenbild – Erziehung – Beratung/Therapie – Ganzheit.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Die Schwächen der Theorie",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**(1) Nur begrenzter Erklärungswert:** Die Theorie beschränkt sich auf emotionale und motivationale Prozesse; Wahrnehmung, Denken und Sprache erfasst sie kaum, und nicht jede seelische Fehlentwicklung geht auf Inkongruenz zurück. **(2) Nicht erschöpfend wissenschaftlich fundiert:** Die „gute Natur“ und die Aktualisierungstendenz sind nicht beweisbar („Glaubenssache“), Konstrukte sind schwer messbar. **(3) Unscharfe, zum Teil mehrdeutige Begriffe:** Selbst, Selbstkonzept, Erfahrung und Kongruenz werden uneinheitlich verwendet – das erschwert die Forschung. **(4) Vernachlässigung von Umwelt und gesellschaftlichen Prozessen:** Der Einzelne wird für seine Lebensgeschichte voll verantwortlich gemacht, der Mensch ist aber ein primär soziales Wesen."
+    },
+    {
+     "typ": "text",
+     "text": "**So schreibst du eine kritische Würdigung:** Nennen (Stärke oder Schwäche), Erklären (Begründung), Verdeutlichen (Beispiel). Zum Schluss ein abwägendes Fazit: Die Theorie ist ein wertvoller Impuls für Haltung und Gesprächsführung, erklärt aber nicht alles und ist wissenschaftlich begrenzt überprüft."
+    },
+    {
+     "typ": "merke",
+     "text": "Schwächen: **begrenzter Erklärungswert – nicht erschöpfend wissenschaftlich fundiert – unscharfe Begriffe – Umwelt/Gesellschaft vernachlässigt.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
    "titel": "Hintergrund",
    "bloecke": [
     {
@@ -41,7 +94,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Stärken der Theorie",
+   "titel": "Üben: Stärken der Theorie",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -69,7 +122,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Schwächen der Theorie",
+   "titel": "Üben: Schwächen der Theorie",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -342,5 +395,6 @@
  ],
  "themen": [
   "t12_2_18"
- ]
+ ],
+ "voranlegen": true
 }

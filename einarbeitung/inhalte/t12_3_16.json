@@ -2,7 +2,7 @@
  "titel": "Thiersch: Lebenswelt und Dimensionen der Analyse: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Lebensweltorientierung",
@@ -31,11 +31,68 @@
   },
   {
    "kicker": "LB 12.3 · Lebensweltorientierung",
-   "titel": "Lebenswelt und Grundidee",
+   "titel": "Erklärt: Lebenswelt und Grundidee",
    "bloecke": [
     {
      "typ": "text",
-     "text": "Zu dieser Stunde liegt kein Lehrtext vor, die Inhalte folgen dem LehrplanPLUS. Die **lebensweltorientierte Soziale Arbeit nach Hans Thiersch** geht vom **Alltag der Menschen** aus. Die **Lebenswelt** ist der Alltag, in dem Menschen ihr Leben erfahren, deuten und bewältigen. Hilfe soll **Hilfe zur Selbsthilfe** sein."
+     "text": "Die **lebensweltorientierte Soziale Arbeit** nach Hans Thiersch geht vom **Alltag der Menschen** aus. Die **Lebenswelt** ist der Alltag, in dem Menschen ihr Leben erfahren, deuten und bewältigen. Für die Hilfe heißt das: Nicht das „Problem“ steht am Anfang, sondern der Mensch mit seinem Alltag – so wie er ihn erlebt. Deshalb fragt die Sozialarbeiterin Frau Kaya nicht „Was ist Ihr Problem?“, sondern „Erzählen Sie mir einen normalen Tag.“"
+    },
+    {
+     "typ": "text",
+     "text": "Das Ziel ist die **Hilfe zur Selbsthilfe**: Menschen werden befähigt, ihren Alltag selbst zu bewältigen. Die Fachkraft nimmt ihnen nicht alles ab, sondern stärkt, was sie können, und unterstützt dort, wo es nötig ist."
+    },
+    {
+     "typ": "merke",
+     "text": "Lebenswelt = **Alltag**, den Menschen erfahren, deuten und bewältigen. Ziel: **Hilfe zur Selbsthilfe.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Erklärt: Die Dimensionen der Analyse",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Um den Alltag zu verstehen, schaut Thiersch auf vier Dimensionen. **Erfahrene Zeit:** Wie erleben Menschen Vergangenheit, Gegenwart und Zukunft? (Gibt es Hoffnung oder „keinen Ausweg“?) **Erfahrener Raum:** Wie erleben sie ihre Umgebung – Wohnung, Viertel? (Ist es eng, unsicher, vertraut?) **Soziale Bezüge:** Welche Beziehungen haben sie zu Familie, Freunden, Nachbarn? **Bewältigungsaufgaben:** Welche Aufgaben des Alltags müssen sie meistern (z. B. Kinder, Schulden, Wohnen)?"
+    },
+    {
+     "typ": "text",
+     "text": "Außerdem prägen **gesellschaftliche Bedingungen** wie Arbeit, Wohnen und Armut den Alltag. Probleme entstehen also nicht nur in der Person, sondern auch durch Lebensumstände."
+    },
+    {
+     "typ": "merke",
+     "text": "Analyse: **erfahrene Zeit – erfahrener Raum – soziale Bezüge – Bewältigungsaufgaben** (+ gesellschaftliche Bedingungen).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Erklärt: Die Dimensionen am Fall Kaya",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Frau Kaya (34) lebt mit zwei Kindern in einer Zwei-Zimmer-Wohnung. Sie ist arbeitslos, hat Schulden und keinen Kontakt zu Verwandten. Das Viertel meidet sie abends. Sie sagt: „Ich sehe keinen Ausweg.“"
+    },
+    {
+     "typ": "text",
+     "text": "**Zeit:** „Ich sehe keinen Ausweg“ – die Zukunft wirkt hoffnungslos. **Raum:** enge Wohnung, ein Viertel, das sie abends meidet. **Soziale Bezüge:** kein Kontakt zu Verwandten – wenig Rückhalt. **Bewältigungsaufgaben:** Kinder versorgen, Schulden, Arbeitssuche. **Gesellschaftliche Bedingungen:** Arbeitslosigkeit, Armut, knapper Wohnraum."
+    },
+    {
+     "typ": "merke",
+     "text": "Erst den **Alltag verstehen**, dann gemeinsam Hilfen entwickeln – so wird die Hilfe zur **Selbsthilfe**.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Lebensweltorientierung",
+   "titel": "Üben: Lebenswelt und Grundidee",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die **lebensweltorientierte Soziale Arbeit nach Hans Thiersch** geht vom **Alltag der Menschen** aus. Die **Lebenswelt** ist der Alltag, in dem Menschen ihr Leben erfahren, deuten und bewältigen. Hilfe soll **Hilfe zur Selbsthilfe** sein."
     },
     {
      "typ": "mc",
@@ -57,7 +114,7 @@
   },
   {
    "kicker": "LB 12.3 · Lebensweltorientierung",
-   "titel": "Dimensionen der Analyse",
+   "titel": "Üben: Dimensionen der Analyse",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -262,5 +319,6 @@
  ],
  "themen": [
   "t12_3_16"
- ]
+ ],
+ "voranlegen": true
 }

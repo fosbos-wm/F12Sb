@@ -2,7 +2,7 @@
  "titel": "Life Model: Ökologie und Transaktion: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Life Model",
@@ -31,7 +31,60 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Begriffe klären",
+   "titel": "Erklärt: Warum ein ökologisches Modell?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das **Life Model (Lebensvollzugsmodell)** wurde 1980 von Carel Germain und Alex Gitterman als ökologisches Denkmodell der Sozialen Arbeit entwickelt. Es übernimmt einen Gedanken aus der Biologie: **Ökologie** ist die Lehre von den Beziehungen zwischen Organismen und Umwelten. So wie ein Tier ohne seinen Lebensraum nicht verstanden werden kann, kann man auch einen Menschen nicht ohne seine Umwelt verstehen."
+    },
+    {
+     "typ": "text",
+     "text": "Man spricht von der Sicht **Person-in-Umwelt**: Verhalten wird im Zusammenhang mit der Umweltsituation gesehen. Probleme entstehen nach dem Life Model als Folge einer **fehlgelaufenen Beziehung zwischen Person und Umwelt** – nicht einfach, weil mit der Person „etwas nicht stimmt“."
+    },
+    {
+     "typ": "merke",
+     "text": "Life Model: **Person-in-Umwelt.** Probleme = fehlgelaufene Beziehung zwischen Person und Umwelt.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Transaktion – Wirkung und Rückwirkung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das wichtigste Wort des Modells ist die **Transaktion**: die ständige gegenseitige Beeinflussung von Individuum und Umwelt im Sinne von Wirkung und Rückwirkung, wobei sich beide durch diese Austauschprozesse selbst im Verlauf der Zeit formen und verändern. Es geht also nicht nur darum, dass die Umwelt auf die Person wirkt, sondern auch umgekehrt – und beide verändern sich dabei."
+    },
+    {
+     "typ": "text",
+     "text": "Im Fall des Schulhofs: Die Schule hat nur einen kleinen Hof (Umwelt wirkt auf die Jugendlichen). Die Jugendlichen stehen an der Straße, Anwohner beschweren sich (Person wirkt auf die Umwelt, die Umwelt reagiert: Verbot). Die Jugendlichen verlagern ihr Treffen in den Park (Rückwirkung). Aus der Kette entsteht eine ständige Wechselwirkung."
+    },
+    {
+     "typ": "merke",
+     "text": "Transaktion = **Wirkung und Rückwirkung** zwischen Person und Umwelt; beide verändern sich.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Die Doppelverpflichtung der Sozialen Arbeit",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Wenn Person und Umwelt sich gegenseitig beeinflussen, genügt es nicht, nur die Person zu verändern. Daraus folgt die **Doppelverpflichtung der Sozialen Arbeit**: **Hilfe für die Person und Gestaltung der Umwelt**. Im Schulhof-Fall hieße das: den Jugendlichen helfen, ihre Treffen besser zu organisieren – und die Umwelt verändern, z. B. durch einen geeigneten Platz."
+    },
+    {
+     "typ": "merke",
+     "text": "Doppelverpflichtung: **Person unterstützen + Umwelt gestalten.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Üben: Begriffe klären",
    "bloecke": [
     {
      "typ": "text",
@@ -75,7 +128,7 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Die Doppelverpflichtung",
+   "titel": "Üben: Die Doppelverpflichtung",
    "bloecke": [
     {
      "typ": "text",
@@ -269,5 +322,6 @@
  ],
  "themen": [
   "t12_3_09"
- ]
+ ],
+ "voranlegen": true
 }

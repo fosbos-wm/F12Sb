@@ -2,7 +2,7 @@
  "titel": "Zwei Ebenen des Bewertens: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,6 +31,59 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Ebene 1 – Bewerten durch den Organismus",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Zu Beginn des Lebens hat der Mensch ein eindeutiges Wertsystem. Er zieht Erfahrungen vor, die ihn als Organismus erhalten, weiterentfalten oder verwirklichen, und weist andere zurück. Ein Kleinkind bewertet Hunger negativ und Nahrung positiv; ist es satt, bewertet es Nahrung negativ. Der **Bezugspunkt** der Wertung liegt im Kind selbst, der Prozess ist **spontan und flexibel**, das Ziel die Erhaltung und Entwicklung des Organismus (aktive Aktualisierungstendenz)."
+    },
+    {
+     "typ": "merke",
+     "text": "Ebene 1: Bezugspunkt **im Menschen selbst**, spontan und flexibel („Das tut mir gut.“).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Ebene 2 – Bewerten durch das Selbstkonzept",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Kind braucht **positive Beachtung**. Zieht es seine Schwester an den Haaren und hört „böser Bub“, wird es von Zuwendung abgeschnitten. Wiederholt sich das, lernt es: Was mir guttut, ist in den Augen anderer schlecht. Es übernimmt das Werturteil der anderen (**Internalisierung**) und sagt schließlich selbst zu sich: „Böser, böser Bub.“ Dabei verliert es den Kontakt zu seinem eigenen organismischen Wertungsprozess."
+    },
+    {
+     "typ": "text",
+     "text": "**Selbstaktualisierung** bezeichnet den Teil der Erfahrungen des Organismus, der für die Erhaltung und Entwicklung der eigenen Selbstachtung und des eigenen Selbstkonzepts bedeutsam ist. Sie ist ein Teilsystem der Aktualisierungstendenz. Der Mensch besitzt also **zwei Ebenen des Bewertens**: die des Organismus und die des Selbstkonzepts."
+    },
+    {
+     "typ": "text",
+     "text": "**Vergleich:** Organismisches Wertsystem – Bezugspunkt in der Person, Kriterium ist, ob Erfahrungen Erhaltung und Entwicklung des Organismus fördern, spontan und flexibel („Das mag ich nicht.“). Verinnerlichtes soziales Wertsystem – Bezugspunkt außerhalb der Person, Kriterium ist, ob Erfahrungen halfen, positive Beachtung von außen zu erfahren, gegebenenfalls starr („Ich muss immer lieb und nett sein.“ – „Ich darf keine Wut haben.“)."
+    },
+    {
+     "typ": "merke",
+     "text": "Zwei Ebenen: **Organismus** (eigenes Erleben) und **Selbstkonzept** (verinnerlichte Wertungen anderer).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Wann passen beide Ebenen zusammen?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Unter förderlichen Bedingungen, z. B. bei hoher bedingungsloser Wertschätzung, stimmen beide Ebenen überein: Der Mensch kann das, was gut für ihn ist, auch als gut erleben – er ist **kongruent**. Fehlt die bedingungslose Wertschätzung, bewertet das Selbstkonzept anders als der Organismus: Der Mensch muss sich zwischen eigenem Erleben und der Zuwendung anderer entscheiden – es entsteht **Inkongruenz**."
+    },
+    {
+     "typ": "merke",
+     "text": "Gleiche Wertung auf beiden Ebenen → **Kongruenz.** Unterschiedliche Wertung → **Inkongruenz.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
    "titel": "Ebene 1: Bewerten durch den Organismus",
    "bloecke": [
     {
@@ -45,7 +98,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Ebene 2: Bewerten durch das Selbstkonzept",
+   "titel": "Üben: Ebene 2: Bewerten durch das Selbstkonzept",
    "bloecke": [
     {
      "typ": "text",
@@ -277,5 +330,6 @@
  ],
  "themen": [
   "t12_2_13"
- ]
+ ],
+ "voranlegen": true
 }

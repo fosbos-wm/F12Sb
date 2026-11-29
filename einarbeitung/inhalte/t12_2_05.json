@@ -2,7 +2,7 @@
  "titel": "Carl Rogers und die personenzentrierte Theorie: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,7 +31,60 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Wer war Carl Rogers?",
+   "titel": "Erklärt: Wer war Carl Rogers?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Carl Rogers** wurde am 8. Januar 1902 in Oak Park (USA) geboren. Seine Eltern betrieben Landwirtschaft, die Erziehung war streng religiös und von hartem, diszipliniertem Arbeiten geprägt. Er studierte zuerst Agrarwissenschaft, dann Theologie und schließlich Psychologie. Beruflich arbeitete er in der Erziehungsberatung und klinischen Psychologie und erprobte neue Techniken, die er zur **klientenzentrierten Therapie** zusammenfasste."
+    },
+    {
+     "typ": "text",
+     "text": "Aus seinen Therapieerfahrungen und Untersuchungen zur Veränderung von Verhalten entwickelte er später die **personenzentrierte Theorie der Persönlichkeit**. Er kritisierte eine Psychologie, die zu **abstrakt** und vom Menschen **entfremdet** ist. Er starb am 4. Februar 1987 im Alter von 85 Jahren."
+    },
+    {
+     "typ": "merke",
+     "text": "Rogers: erst **Therapiemethode** (klientenzentriert), daraus später die **personenzentrierte Persönlichkeitstheorie.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Die humanistische Psychologie als „dritte Kraft“",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Rogers gehört zur **humanistischen Psychologie**. Sie gilt neben der **Psychoanalyse** und dem **Behaviorismus** als **„dritte Kraft“** der Psychologie. Die Psychoanalyse sieht den Menschen eher von Trieben bestimmt, der Behaviorismus eher von der Umwelt geformt. Die humanistische Richtung wird nicht durch eine einheitliche Theorie zusammengehalten, sondern durch ein gleichartiges **Menschenbild**: Der Mensch ist grundsätzlich **positiv und konstruktiv** und verdient **Respekt**."
+    },
+    {
+     "typ": "merke",
+     "text": "Humanistische Psychologie = „dritte Kraft“ neben Psychoanalyse und Behaviorismus; verbindend ist das **positive Menschenbild.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Der rote Faden der personenzentrierten Theorie",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die personenzentrierte Theorie beantwortet fünf Grundfragen. Sie sind der **rote Faden** für die folgenden Kurse: **(1) Was treibt den Menschen an?** → Aktualisierungstendenz. **(2) Wie bewertet der Mensch, was er erlebt?** → organismischer Bewertungsprozess und Bewertungsbedingungen. **(3) Wie sieht der Mensch sich selbst?** → Selbstkonzept mit Real-Selbst und Ideal-Selbst. **(4) Wann ist ein Mensch seelisch gesund – wann nicht?** → Kongruenz und Inkongruenz. **(5) Was braucht ein Mensch zum Wachsen?** → bedingungslose positive Beachtung."
+    },
+    {
+     "typ": "text",
+     "text": "Das Beispiel der Erzieherin: Sie korrigiert nicht die „falschen“ Farben, sondern fragt das Kind, wie es das gemeint hat. Sie vertraut darauf, dass das Kind seine Möglichkeiten selbst entfaltet – das ist die Haltung der Theorie im Alltag."
+    },
+    {
+     "typ": "merke",
+     "text": "Fünf Fragen – fünf Schlüsselbegriffe: **Aktualisierungstendenz – Bewertungsprozess – Selbstkonzept – Kongruenz/Inkongruenz – bedingungslose positive Beachtung.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Üben: Wer war Carl Rogers?",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -74,7 +127,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Humanistische Psychologie: die „dritte Kraft“",
+   "titel": "Üben: Humanistische Psychologie: die „dritte Kraft“",
    "bloecke": [
     {
      "typ": "text",
@@ -261,5 +314,6 @@
  ],
  "themen": [
   "t12_2_05"
- ]
+ ],
+ "voranlegen": true
 }

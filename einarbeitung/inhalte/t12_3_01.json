@@ -2,7 +2,7 @@
  "titel": "Begriff Soziale Arbeit: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Soziale Arbeit",
@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.3 · Soziale Arbeit",
-   "titel": "Begriffe klären",
+   "titel": "Erklärt: Was Soziale Arbeit von „nettem Helfen“ unterscheidet",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Lena fragt sich, was Soziale Arbeit von der Hilfe eines freundlichen Nachbarn unterscheidet. Der Unterschied liegt in **drei Merkmalen**: Soziale Arbeit ist **berufsmäßig** (sie ist ein Beruf, für den man ausgebildet wird), **wissenschaftlich fundiert** (sie stützt sich auf Theorien, Methoden und Forschung) und richtet sich an **Menschen aller Altersgruppen** in Problem- und Notsituationen. Ein Nachbar hilft aus Mitmenschlichkeit – die Fachkraft hilft planvoll, begründet und professionell."
+    },
+    {
+     "typ": "text",
+     "text": "Die Definition lautet: Soziale Arbeit fasst die beiden Bereiche der Sozialarbeit und Sozialpädagogik zusammen und umfasst die berufsmäßige, wissenschaftlich fundierte Hilfeleistung an Menschen aller Altersgruppen zur Verhinderung und Bewältigung von unterschiedlichen Problem- und Notsituationen individueller und sozialer Art."
+    },
+    {
+     "typ": "merke",
+     "text": "Soziale Arbeit = **berufsmäßig + wissenschaftlich fundiert + Hilfe in Problem- und Notsituationen** (verhindern und bewältigen).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Erklärt: Sozialarbeit und Sozialpädagogik",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die Soziale Arbeit besteht aus **zwei Bereichen**. Die **Sozialarbeit** meint Einrichtungen und Maßnahmen zur Bewältigung und Verhinderung von Notsituationen (z. B. Beratung, Hilfe bei Anträgen, Unterstützung in finanzieller Not). Die **Sozialpädagogik** bezieht sich vorwiegend auf die Erziehung junger Menschen außerhalb von Familie, Schule und Berufsausbildung (z. B. Jugendarbeit, Heimerziehung). Hier wird stärker der **pädagogische Auftrag** herausgestellt."
+    },
+    {
+     "typ": "text",
+     "text": "In der Praxis lassen sich beide nicht immer trennen. Deshalb fasst man sie unter dem Begriff **Soziale Arbeit** zusammen – die Sozialpädagogik ist ein **Teilbereich** davon."
+    },
+    {
+     "typ": "merke",
+     "text": "Soziale Arbeit = **Sozialarbeit + Sozialpädagogik.** Sozialpädagogik betont den **pädagogischen** Auftrag (junge Menschen).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Erklärt: Arbeitsfelder und Träger",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ein **Arbeits- und Berufsfeld** bezeichnet einen Tätigkeitsbereich, ein Feld der beruflichen Arbeit in der Praxis (z. B. Jugendamt, Schulsozialarbeit, Suchtberatung). Fachkräfte arbeiten bei unterschiedlichen **Trägern** – also den Organisationen, die die Einrichtung betreiben."
+    },
+    {
+     "typ": "text",
+     "text": "**Öffentliche Träger** sind Einrichtungen, die in der Verantwortung des Staates – der Kommunen, Länder oder des Bundes – arbeiten (z. B. das Jugendamt). **Freie Träger** sind private und meist gemeinnützige Organisationen (z. B. Wohlfahrtsverbände wie Caritas oder Diakonie). In der Praxis arbeiten beide zusammen."
+    },
+    {
+     "typ": "merke",
+     "text": "**Öffentliche Träger** = staatlich (z. B. Jugendamt). **Freie Träger** = privat, meist gemeinnützig (z. B. Wohlfahrtsverbände).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Üben: Begriffe klären",
    "bloecke": [
     {
      "typ": "merke",
@@ -76,7 +133,7 @@
   },
   {
    "kicker": "LB 12.3 · Soziale Arbeit",
-   "titel": "Träger und Berufsfelder",
+   "titel": "Üben: Träger und Berufsfelder",
    "bloecke": [
     {
      "typ": "merke",
@@ -283,5 +340,6 @@
  ],
  "themen": [
   "t12_3_01"
- ]
+ ],
+ "voranlegen": true
 }

@@ -2,7 +2,7 @@
  "titel": "Handlungskonzepte: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Soziale Arbeit",
@@ -31,7 +31,87 @@
   },
   {
    "kicker": "LB 12.3 · Soziale Arbeit",
-   "titel": "Begriffe klären",
+   "titel": "Erklärt: Was ein Handlungskonzept ist",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "In der Sozialen Arbeit arbeitet man nicht „aus dem Bauch heraus“. Ein **Handlungskonzept** ist ein Entwurf zum beruflichen Umgang mit sozialen Problemen, in dem das **Ziel** und die **Methoden** zu diesem Ziel gedanklich vorweggenommen werden und der wissenschaftlich und auf Berufserfahrung begründet ist. Anders gesagt: Es ist ein durchdachter Plan, was erreicht werden soll und wie."
+    },
+    {
+     "typ": "text",
+     "text": "Die Frage von Jonas („Ist das alles dasselbe Konzept?“) beantwortet sich so: Die Studentin berät Frau K. (Einzelhilfe), leitet eine Elterngruppe (Gruppenarbeit) und plant ein Stadtteilfest (Gemeinwesenarbeit). Es sind **drei Methoden** mit demselben Grundgedanken."
+    },
+    {
+     "typ": "merke",
+     "text": "Handlungskonzept = **Ziel + Methoden**, wissenschaftlich und erfahrungsbasiert begründet.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Erklärt: Die drei Methoden",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Soziale Einzelhilfe (Casework):** Bei der sozialen Einzelhilfe handelt es sich um eine Betreuung, Beratung oder Therapie, in der das Individuum mit seinem Problem und seiner außergewöhnlichen Belastung im Mittelpunkt steht. Sie arbeitet mit Einzelnen, Familien oder Paaren. Beispiel: ein Beratungsgespräch mit Frau K."
+    },
+    {
+     "typ": "text",
+     "text": "**Soziale Gruppenarbeit:** Hilfe durch **sinnvolle Gruppenerlebnisse**. In der Gruppe lernen Menschen miteinander, tauschen Erfahrungen aus und stärken sich gegenseitig. Beispiel: eine Elterngruppe oder eine Jugendgruppe."
+    },
+    {
+     "typ": "text",
+     "text": "**Soziale Gemeinwesenarbeit:** Sie will die Lebensbedingungen für Menschen in einer räumlichen Einheit verbessern. Gemeinwesen bezeichnet eine bestimmte räumliche Einheit wie zum Beispiel einen Stadtteil, eine Wohnsiedlung, eine Gemeinde oder eine ganze Stadt. Beispiel: ein Stadtteilfest, das Nachbarn zusammenbringt."
+    },
+    {
+     "typ": "merke",
+     "text": "Drei Methoden: **Einzelhilfe** (Einzelne) – **Gruppenarbeit** (Gruppe) – **Gemeinwesenarbeit** (Stadtteil/Gemeinde).",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Erklärt: Ziel, Arbeitsbündnis und die vier Handlungsschritte",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Ziel der Hilfe ist die **Hilfe zur Selbsthilfe**: Der Klient wird befähigt, sein Problem selbst zu lösen. Am Anfang steht ein **Arbeitsbündnis**: eine Vereinbarung über Zeit, Ort und vorläufige Dauer der Treffen. So wissen beide, worauf sie sich einlassen."
+    },
+    {
+     "typ": "text",
+     "text": "In der Einzelhilfe geht man meist in **vier Handlungsschritten** vor: **(1) Analyse** – Was ist das Problem, welche Ursachen und Ressourcen gibt es? **(2) Planung** – Welche Ziele und welche Wege? **(3) Handlung (Intervention)** – Die Maßnahmen werden durchgeführt. **(4) Bewertung** – Wurden die Ziele erreicht? Wenn nicht, wird das Vorgehen angepasst."
+    },
+    {
+     "typ": "merke",
+     "text": "Handlungsschritte: **Analyse – Planung – Handlung (Intervention) – Bewertung.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Erklärt: Die Anwendungsprinzipien",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Wie Fachkräfte mit Klienten umgehen, ist durch **Anwendungsprinzipien** geregelt: **Akzeptieren** (den Menschen annehmen, wie er ist), **Individualisieren** (jeden Fall einzeln sehen, nicht in Schubladen stecken), **Selbstbestimmung** (der Klient entscheidet mit), **keine wertende Haltung** (nicht verurteilen), **Vertraulichkeit** (Schweigepflicht) und **Selbstkontrolle** (die Fachkraft reflektiert ihre eigenen Gefühle und lässt sich nicht von ihnen leiten)."
+    },
+    {
+     "typ": "text",
+     "text": "Am Fall: Die Sozialpädagogin Frau Weiß hört Jonas zu und wertet nicht (keine wertende Haltung, Akzeptieren). Sie vereinbaren zwei Ziele (Selbstbestimmung) und wöchentliche Termine (Arbeitsbündnis). Nach sechs Wochen schauen sie gemeinsam, was sich verändert hat (Bewertung)."
+    },
+    {
+     "typ": "merke",
+     "text": "Prinzipien: **Akzeptieren – Individualisieren – Selbstbestimmung – keine wertende Haltung – Vertraulichkeit – Selbstkontrolle.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Üben: Begriffe klären",
    "bloecke": [
     {
      "typ": "merke",
@@ -64,7 +144,7 @@
   },
   {
    "kicker": "LB 12.3 · Soziale Arbeit",
-   "titel": "Drei Methoden",
+   "titel": "Üben: Drei Methoden",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -110,7 +190,7 @@
   },
   {
    "kicker": "LB 12.3 · Soziale Arbeit",
-   "titel": "Handlungsschritte und Anwendungsprinzipien",
+   "titel": "Üben: Handlungsschritte und Anwendungsprinzipien",
    "bloecke": [
     {
      "typ": "text",
@@ -310,5 +390,6 @@
  ],
  "themen": [
   "t12_3_03"
- ]
+ ],
+ "voranlegen": true
 }

@@ -2,7 +2,7 @@
  "titel": "Aktualisierungstendenz und organismischer Bewertungsprozess: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,7 +31,45 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Die Aktualisierungstendenz",
+   "titel": "Erklärt: Die Aktualisierungstendenz in drei Richtungen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Für Rogers gibt es nur **eine** angeborene Antriebskraft: das Streben nach Selbsterhaltung und Selbstverwirklichung. Er nennt sie **Aktualisierungstendenz**. Sie zeigt sich in drei Richtungen: **(1) Erhaltung des Organismus:** Grundbedürfnisse befriedigen und Spannung abbauen – essen, wenn man Hunger hat; sich warm anziehen. **(2) Entfaltung und Verwirklichung:** Wachstum und Differenzierung, von einfach zu komplex, von starr zu beweglich – ein Kind lernt sprechen, malen, Fahrrad fahren. **(3) Unabhängigkeit und Selbstbestimmung:** weg von Fremdbestimmung und Kontrolle, hin zu Autonomie – die 16-Jährige will selbst entscheiden, was sie anzieht."
+    },
+    {
+     "typ": "text",
+     "text": "Dazu gehört die **Suche nach freudvoller Spannung**: Anstrengung, die Spaß macht – das Kleinkind lernt mühsam gehen, obwohl Krabbeln bequemer wäre."
+    },
+    {
+     "typ": "merke",
+     "text": "Aktualisierungstendenz = **eine** Antriebskraft in drei Richtungen: **Erhaltung – Entfaltung/Verwirklichung – Unabhängigkeit/Selbstbestimmung.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Wie der Organismus Erfahrungen bewertet",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Streben nach Aktualisierung geschieht immer in der Auseinandersetzung mit **Erfahrungen**. Jede Erfahrung wird ständig bewertet: Fördert sie mein Wachstum oder nicht? Förderliche Erfahrungen werden **positiv** bewertet und angestrebt, hinderliche **negativ** bewertet und gemieden. Das ist der **organismische Bewertungsprozess**."
+    },
+    {
+     "typ": "text",
+     "text": "Beispiel Gehenlernen: Eltern, die das Kind anregen und Hilfe geben, bis es allein läuft, fördern die Selbstverwirklichung – das Kind bewertet das positiv. Nehmen sie es dagegen immer an die Hand, wird die Entfaltung gehemmt. Beispiel Jacke: Die 16-jährige Tochter bewertet die Aufforderung zur Jacke negativ, weil sie unabhängig werden will."
+    },
+    {
+     "typ": "merke",
+     "text": "Fragt die Erfahrung nach **Wachstum, Selbstverwirklichung, Selbstbestimmung** – ja: positiv bewertet, nein: negativ bewertet.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Üben: Die Aktualisierungstendenz",
    "bloecke": [
     {
      "typ": "text",
@@ -85,7 +123,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Der organismische Bewertungsprozess",
+   "titel": "Üben: Der organismische Bewertungsprozess",
    "bloecke": [
     {
      "typ": "text",
@@ -281,5 +319,6 @@
  ],
  "themen": [
   "t12_2_07"
- ]
+ ],
+ "voranlegen": true
 }

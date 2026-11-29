@@ -80,11 +80,11 @@
     },
     {
      "typ": "text",
-     "text": "**Paraphrasieren:** „Das Wiederholen der Aussagen des Gesprächspartners mit eigenen Worten wird in der Psychologie als Paraphrasieren bezeichnet.“ *Beispiel:* Schüler: „Ich kann das einfach nicht, ich bin dazu unbegabt.“ Lehrer: „Sie glauben, dass Sie in Mathematik unbegabt sind.“"
+     "text": "**Paraphrasieren:** „Das Wiederholen der Aussagen des Gesprächspartners mit eigenen Worten wird in der Psychologie als Paraphrasieren bezeichnet.“ Beispiel: Schüler: „Ich kann das einfach nicht, ich bin dazu unbegabt.“ Lehrer: „Sie glauben, dass Sie in Mathematik unbegabt sind.“"
     },
     {
      "typ": "text",
-     "text": "**Verbalisieren emotionaler Erlebnisinhalte:** „Anders als beim Paraphrasieren wird hier nicht der Inhalt wiederholt, sondern es werden die Gefühle, die der Kommunikationspartner nur indirekt ausdrückt, direkt angesprochen.“ *Beispiel:* Kind: „Anton hat mir das Spielzeug weggenommen!“ Mutter: „Das hat dich aber geärgert!“ **Wirkung:** Der Sender fühlt sich besser verstanden und weiß, dass seine Gefühle akzeptiert werden."
+     "text": "**Verbalisieren emotionaler Erlebnisinhalte:** „Anders als beim Paraphrasieren wird hier nicht der Inhalt wiederholt, sondern es werden die Gefühle, die der Kommunikationspartner nur indirekt ausdrückt, direkt angesprochen.“ Beispiel: Kind: „Anton hat mir das Spielzeug weggenommen!“ Mutter: „Das hat dich aber geärgert!“ **Wirkung:** Der Sender fühlt sich besser verstanden und weiß, dass seine Gefühle akzeptiert werden."
     },
     {
      "typ": "sortieren",
@@ -353,5 +353,6 @@
     }
    ]
   }
- ]
+ ],
+ "voranlegen": true
 }

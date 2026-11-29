@@ -2,7 +2,7 @@
  "titel": "Selbstregulation als Persönlichkeitsmerkmal: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 40 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Bandura",
@@ -31,7 +31,60 @@
   },
   {
    "kicker": "LB 12.2 · Bandura",
-   "titel": "Voraussetzung: kognitive Fähigkeiten",
+   "titel": "Erklärt: Voraussetzung – kognitive Fähigkeiten",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Albert Bandura betont in seiner **sozial-kognitiven Theorie** die zentrale Bedeutung kognitiver Prozesse für Erleben, Verhalten und Persönlichkeit. Drei Fähigkeiten bilden die Grundlage der Selbstregulation: **symbolische Repräsentation** (erlebte Ereignisse und Situationen vorstellen und mithilfe von Sprache darstellen), **vorausschauendes Denken** (zukünftige Situationen vorstellen und Vermutungen darüber anstellen) und **Selbstreflexion** (sich selbst und die eigenen Gedanken zum Gegenstand des Denkens machen)."
+    },
+    {
+     "typ": "text",
+     "text": "Anja erzählt ihrer Freundin von der letzten Mathe-Klausur (symbolische Repräsentation), überlegt, wie die Prüfung im Mai aussehen könnte (vorausschauendes Denken), und fragt sich: „Warum schiebe ich das Lernen vor mir her?“ (Selbstreflexion)."
+    },
+    {
+     "typ": "merke",
+     "text": "Voraussetzung: **symbolische Repräsentation – vorausschauendes Denken – Selbstreflexion.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Bandura",
+   "titel": "Erklärt: Was Selbstregulation ist",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Selbstregulation** bzw. Selbstregulierung bezeichnet die Fähigkeit von Menschen, sich selbst zu motivieren, sich bestimmte Ziele zu setzen, Strategien zu entwerfen sowie das fortlaufende Verhalten zu bewerten und entsprechend zu ändern. Teilaspekte sind: **Ziele setzen** („Ich will in Mathe mindestens 9 Punkte.“), **Kompetenzerwartung** (Einschätzung der eigenen Fähigkeiten, das Ziel zu erreichen: „Wenn ich übe, kann ich das.“), **Ergebniserwartung** (Abwägen der Wahrscheinlichkeit von Erfolg oder Misserfolg) und **Strategien entwerfen** (täglich 30 Minuten Aufgaben, Nachhilfe bei Brüchen)."
+    },
+    {
+     "typ": "merke",
+     "text": "Selbstregulation: **sich selbst motivieren – Ziele setzen – Strategien entwerfen – Verhalten bewerten und anpassen.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Bandura",
+   "titel": "Erklärt: Selbstwirksamkeit und Selbstevaluation",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Im Rahmen der Selbstregulation arbeiten zwei Mechanismen. **Selbstwirksamkeit** meint die subjektive Überzeugung einer Person, in der Zukunft liegende, anspruchsvolle Situationen bewältigen zu können. **Selbstevaluation** meint einen Vorgang, in dessen Verlauf ein Mensch sein eigenes Erleben und Verhalten bzw. seine eigenen Stärken und Schwächen bewertet, in der Regel auf der Grundlage eigener Ziele, Bedürfnisse und Wertmaßstäbe."
+    },
+    {
+     "typ": "text",
+     "text": "Dabei zählt weniger, wie eine Situation objektiv ist, sondern ob die Person glaubt, sie **kontrollieren und kompetent bewältigen** zu können. Wer sich wirksam erlebt, setzt sich höhere Ziele und bleibt bei Rückschlägen eher dran."
+    },
+    {
+     "typ": "merke",
+     "text": "Selbstwirksamkeit = **Überzeugung**, schwierige Situationen bewältigen zu können. Selbstevaluation = **eigenes Verhalten bewerten.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Bandura",
+   "titel": "Üben: Voraussetzung: kognitive Fähigkeiten",
    "bloecke": [
     {
      "typ": "text",
@@ -63,7 +116,7 @@
   },
   {
    "kicker": "LB 12.2 · Bandura",
-   "titel": "Was ist Selbstregulation?",
+   "titel": "Üben: Was ist Selbstregulation?",
    "bloecke": [
     {
      "typ": "merke",
@@ -117,7 +170,7 @@
   },
   {
    "kicker": "LB 12.2 · Bandura",
-   "titel": "Selbstwirksamkeit und Selbstevaluation",
+   "titel": "Üben: Selbstwirksamkeit und Selbstevaluation",
    "bloecke": [
     {
      "typ": "text",
@@ -321,5 +374,6 @@
  ],
  "themen": [
   "t12_2_10"
- ]
+ ],
+ "voranlegen": true
 }

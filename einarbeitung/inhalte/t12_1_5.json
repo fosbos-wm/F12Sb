@@ -2,7 +2,7 @@
  "titel": "Kritische Würdigung der Psychoanalyse: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 30 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.1 · Psychoanalyse",
@@ -31,7 +31,52 @@
   },
   {
    "kicker": "LB 12.1 · Psychoanalyse",
-   "titel": "Stärken der psychoanalytischen Theorie",
+   "titel": "Erklärt: Warum eine kritische Würdigung?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Kaum eine Theorie hat die Welt so gespalten wie die von Sigmund Freud: Die einen verehren sie, die anderen halten sie für unwissenschaftlich. Eine **kritische Würdigung** bewertet sachlich beides: was die Psychoanalyse leistet (**Stärken**) und wo ihre Grenzen liegen (**Kritik**). Wichtig ist die Begründung: Du sagst nicht „gut“ oder „schlecht“, sondern warum."
+    },
+    {
+     "typ": "merke",
+     "text": "Würdigung = **Stärken + Kritik, jeweils begründet,** und ein ausgewogenes Fazit.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Erklärt: Die Stärken in Kürze",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Umfassend:** Die Theorie erklärt eine Vielzahl von Verhaltensweisen und beachtet die gesamte Persönlichkeit – mehr als die meisten anderen Persönlichkeitstheorien. **Entdeckung des Unbewussten:** Sie lenkt den Blick darauf, dass unbewusste Wünsche und Gefühle Erleben und Verhalten beeinflussen. **Bedeutung der frühen Kindheit:** Frühe Erfahrungen und die Beziehung zu den Eltern prägen die spätere Persönlichkeit. **Praktischer Nutzen:** Erziehungsberatung, Kinder- und Jugendpsychiatrie, Therapie und Pädagogik. **Anstoß für Forschung und Kultur:** Sie hat unzählige empirische Untersuchungen angeregt und Kunst und Literatur beeinflusst."
+    },
+    {
+     "typ": "merke",
+     "text": "Stärken: **umfassend – Unbewusstes – frühe Kindheit – praktischer Nutzen – Anstoß für Forschung und Kultur.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Erklärt: Die Kritik – drei Gruppen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**a) Begriffe und Überprüfbarkeit:** vage Begriffe (Was genau sind „Es“ oder „Ich“?) und kaum überprüfbare Hypothesen. Wenn jedes Ergebnis passt – Hass oder Zuneigung gelten beide als „Reaktionsbildung“ –, kann die Theorie nicht widerlegt werden. **b) Allgemeingültigkeit:** Freud stützte sich vor allem auf kranke (neurotische) Patienten, wollte aber Aussagen für alle Menschen treffen (Verallgemeinerung); anthropologische Studien zeigen Kulturabhängigkeit, der „klassische“ Ödipuskonflikt ließ sich nicht überall nachweisen. **c) Empirische Befunde:** Für orale und anale Persönlichkeitsmerkmale gibt es teilweise Belege (der „anale Charakter“ gilt als klarer belegt), dass aber Erziehungspraktiken diese Eigenschaften verursachen, ist aus methodischen Gründen kaum belegt."
+    },
+    {
+     "typ": "merke",
+     "text": "Kritik: **vage Begriffe/kaum überprüfbar – Verallgemeinerung und Kulturabhängigkeit – empirisch nur teilweise bestätigt.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.1 · Psychoanalyse",
+   "titel": "Üben: Stärken der psychoanalytischen Theorie",
    "bloecke": [
     {
      "typ": "text",
@@ -78,7 +123,7 @@
   },
   {
    "kicker": "LB 12.1 · Psychoanalyse",
-   "titel": "Kritikpunkte der psychoanalytischen Theorie",
+   "titel": "Üben: Kritikpunkte der psychoanalytischen Theorie",
    "bloecke": [
     {
      "typ": "text",
@@ -286,5 +331,6 @@
  ],
  "themen": [
   "t12_1_5"
- ]
+ ],
+ "voranlegen": true
 }

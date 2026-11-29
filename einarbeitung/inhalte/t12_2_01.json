@@ -2,7 +2,7 @@
  "titel": "Begriff Persönlichkeit: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Persönlichkeit",
@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.2 · Persönlichkeit",
-   "titel": "Begriffe klären: Charakter, Temperament, Persönlichkeit",
+   "titel": "Erklärt: Von „Charakter“ und „Temperament“ zur „Persönlichkeit“",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Früher sprach man vom **Charakter** eines Menschen. Der Begriff betont aber zu sehr das Unveränderbare und wird im Alltag stark bewertet („guter“ oder „schlechter“ Charakter). Für die Wissenschaft ist er deshalb nicht mehr brauchbar. Auch das **Temperament** stammt aus der Antike: Man erklärte Erleben und Verhalten mit der Mischung von Körperflüssigkeiten. Heute gilt Temperament als ein Persönlichkeitsmerkmal, das durch Lebhaftigkeit, Schwung und Aktivität gekennzeichnet ist. Der neutrale Oberbegriff der Psychologie heißt **Persönlichkeit**."
+    },
+    {
+     "typ": "text",
+     "text": "Die **Persönlichkeitspsychologie** beschäftigt sich mit der wissenschaftlichen Erforschung des Aufbaus und der Entwicklung der Persönlichkeit eines Menschen. Wenn Lena über Mia sagt „Mia ist halt so“, meint sie genau das, was die Psychologie genauer beschreibt: relativ stabile Merkmale."
+    },
+    {
+     "typ": "merke",
+     "text": "Charakter → bewertend, unveränderlich gedacht. Temperament → Lebhaftigkeit, Aktivität. **Persönlichkeit** → neutraler Fachbegriff.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Erklärt: Die Bausteine des Persönlichkeitsbegriffs",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "In der Psychologie gibt es keine einheitliche Begriffsbestimmung, weil jede Theorie andere Grundannahmen macht. Die meisten neueren Definitionen enthalten aber dieselben **Bausteine**: **Persönlichkeitsmerkmale** (Wesenszüge, Eigenschaften, Verhaltensbereitschaften wie Gesprächigkeit oder Ängstlichkeit); **relativ zeitstabil und situationsübergreifend** (ähnlich über längere Zeit und in verschiedenen Situationen); **veränderbar** (durch Erfahrungen und Lernen); **unterschiedlich stark ausgeprägt** (Merkmalsausprägung); **Struktur** (Merkmale stehen in einer bestimmten Anordnung); **Einzigartigkeit** (Ausprägung und Zusammenspiel machen jeden Menschen unverwechselbar); **nicht direkt beobachtbar** (man sieht nur das Verhalten und schließt daraus auf die Persönlichkeit)."
+    },
+    {
+     "typ": "text",
+     "text": "Beispiel Lena und Mia: Lena sucht im Bus, in der Schule und im Verein Kontakt (situationsübergreifend), Mia ist überall eher zurückhaltend. Mia wird in der Theatergruppe nach und nach mutiger (veränderbar). Beide sind etwas ängstlich, Mia aber deutlich stärker (Ausprägung)."
+    },
+    {
+     "typ": "merke",
+     "text": "Die Persönlichkeit ist die einzigartige und nicht beobachtbare Struktur von relativ konstanten und doch sich verändernden Merkmalen einer Person, sogenannten Persönlichkeitsmerkmalen, die ein beständiges Verhaltens- und Erlebensmuster zur Folge hat.",
+     "label": "Definition"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Erklärt: Warum der Begriff nützlich ist – und ein Konstrukt bleibt",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Wird ein ängstlicher Mensch angegriffen, reagiert er mit großer Wahrscheinlichkeit zuerst mit Angst und Flucht. Weil sein Merkmal „Ängstlichkeit“ zeitstabil und situationsübergreifend ist, kann man sein Verhalten ein Stück weit **vorhersagen** – das ist der Nutzen des Persönlichkeitsbegriffs."
+    },
+    {
+     "typ": "text",
+     "text": "Weil man Persönlichkeit nicht sehen kann, ist sie ein **gedanklich konstruiertes Gefüge**. Verschiedene Forscher stellen darüber unterschiedliche Grundannahmen auf. Deshalb gibt es mehrere **Persönlichkeitstheorien**: das **Big-Five-Modell** (beschreibt Merkmale), die **personenzentrierte Theorie** nach Rogers und die **sozial-kognitive Theorie** nach Bandura (erklären, wie sich Persönlichkeit entwickelt)."
+    },
+    {
+     "typ": "merke",
+     "text": "Persönlichkeit ist ein **Konstrukt**: Man sieht das Verhalten und **schließt** darauf.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Persönlichkeit",
+   "titel": "Üben: Begriffe klären: Charakter, Temperament, Persönlichkeit",
    "bloecke": [
     {
      "typ": "text",
@@ -76,7 +133,7 @@
   },
   {
    "kicker": "LB 12.2 · Persönlichkeit",
-   "titel": "Theorie: Die Merkmale des Persönlichkeitsbegriffs",
+   "titel": "Üben: Theorie: Die Merkmale des Persönlichkeitsbegriffs",
    "bloecke": [
     {
      "typ": "text",
@@ -298,5 +355,6 @@
  ],
  "themen": [
   "t12_2_01"
- ]
+ ],
+ "voranlegen": true
 }

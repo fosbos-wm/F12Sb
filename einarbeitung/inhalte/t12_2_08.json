@@ -2,7 +2,7 @@
  "titel": "Das Selbstkonzept: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,7 +31,45 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Wie entsteht ein Selbstkonzept?",
+   "titel": "Erklärt: Phänomenales Feld und Selbstkonzept",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Rogers sieht den Menschen als bewusst handelndes Wesen, das von seinen **Erfahrungen** geleitet wird. Alle Erfahrungen verdichten sich zu einem **phänomenalen Feld**: Es ist das individuelle Bezugssystem eines Menschen, seine einzigartige Realität, die kein anderer ganz verstehen kann. Viele Erfahrungen betreffen die eigene Person und verdichten sich zu einer Gesamtheit von Sichtweisen auf sich selbst: dem **Selbstkonzept**."
+    },
+    {
+     "typ": "text",
+     "text": "Das Selbstkonzept ist die Gesamtheit aller Wahrnehmungen, Urteilsbildungen und Bewertungen über sich selbst. Es ist durch Erfahrungen gebildet, im Allgemeinen bewusst und relativ zeitstabil und situationsübergreifend – aber nicht unveränderbar. Rogers versteht das Selbst nicht wie Freud als innere Instanz, sondern als **Objekt** psychischer Prozesse wie Denken, Erinnern und Wahrnehmen."
+    },
+    {
+     "typ": "merke",
+     "text": "Selbstkonzept = **Gesamtheit aller Wahrnehmungen, Urteilsbildungen und Bewertungen über sich selbst.** Es entsteht durch Erfahrungen.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Real-Selbst, Ideal-Selbst und Diskrepanz",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Selbstkonzept besteht aus **zwei Teilen**: Das **Real-Selbst (Selbstbild)** ist das tatsächliche Bild einer Person über das, was sie ist und was sie kann („Ich bin eher still und lerne gründlich.“). Das **Ideal-Selbst (Selbstideal)** ist das Bild davon, was sie gern sein möchte – und wie andere sie haben möchten. Es enthält verinnerlichte Bewertungen anderer („Ich möchte mutig sein.“ – „Ich muss in der Schule gute Leistungen bringen.“)."
+    },
+    {
+     "typ": "text",
+     "text": "Menschen versuchen, den Abstand (die **Diskrepanz**) zwischen Real- und Ideal-Selbst gering zu halten. Sind beide weitgehend stimmig, erlebt sich die Person entspannt und ausgeglichen – das führt zu gesunder seelischer Entwicklung. Klaffen sie zu weit auseinander, zeigen sich innere Spannungen, Unruhe und Unausgeglichenheit. So kann nach der personenzentrierten Theorie eine **Depression** entstehen: ein „negatives“ Real-Selbst („Ich tauge zu nichts“) trifft auf ein überhöhtes, unrealistisches Ideal-Selbst."
+    },
+    {
+     "typ": "merke",
+     "text": "Kleine Diskrepanz → ausgeglichen, gesund. **Große Diskrepanz → Spannung, Unruhe, Risiko für Störungen.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Üben: Wie entsteht ein Selbstkonzept?",
    "bloecke": [
     {
      "typ": "text",
@@ -67,7 +105,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Real-Selbst und Ideal-Selbst",
+   "titel": "Üben: Real-Selbst und Ideal-Selbst",
    "bloecke": [
     {
      "typ": "text",
@@ -285,5 +323,6 @@
  ],
  "themen": [
   "t12_2_08"
- ]
+ ],
+ "voranlegen": true
 }

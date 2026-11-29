@@ -31,7 +31,64 @@
   },
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
-   "titel": "Aufbau des Fachaufsatzes",
+   "titel": "Erklärt: So ist ein Fachaufsatz aufgebaut",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ein **Fachaufsatz** ist ein strukturierter Text mit **Einleitung, Hauptteil und Schluss**. Er beantwortet eine Aufgabe, zum Beispiel: „Erläutern Sie ein Vorgehen nach dem verhaltensorientierten Konzept am Beispiel von Anne.“ Der Operator **Erläutern** bedeutet: Einen Sachverhalt mit Beispielen verständlich machen. Das heißt: Die Theorie muss immer **am Fall** gezeigt werden."
+    },
+    {
+     "typ": "text",
+     "text": "**Einleitung:** (1) ein ganz allgemeiner Einstiegssatz ins Thema, (2) die Eingrenzung in den Lernbereich, (3) die Überleitung zum Fall mit einem Ausblick auf den Hauptteil. **Hauptteil:** Jeden Inhalt gehst du in den Schritten **Nennen, Erklären, Verdeutlichen (Transfer)** durch. **Schluss:** ein passender abschließender Gedanke oder ein Ausblick."
+    },
+    {
+     "typ": "merke",
+     "text": "Fachaufsatz: **Einleitung – Hauptteil (Nennen, Erklären, Verdeutlichen) – Schluss.** Theorie immer am Fall zeigen.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Erklärt: Das verhaltensorientierte Konzept als Gerüst für den Hauptteil",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Beim verhaltensorientierten Konzept (Annahme: Verhalten ist erlernt und kann wieder verlernt werden) gehst du in vier Schritten vor: **Analyse, Planung, Handlung, Bewertung.** Diese vier Schritte sind das Gerüst deines Hauptteils. Jeder Schritt wird **genannt**, **erklärt** und **am Fall verdeutlicht**."
+    },
+    {
+     "typ": "text",
+     "text": "**Analyse:** Das Problemverhalten wird genau beschrieben (auf der Verhaltensebene, kognitiven und körperlichen Ebene), die Bedingungen werden geklärt und das Veränderungsziel wird festgelegt. **Planung:** Es wird eine Technik gewählt (klassisch oder operant). **Handlung:** Die Intervention wird durchgeführt. **Bewertung:** Es wird geprüft, ob das Ziel erreicht wurde; sonst ändert man das Vorgehen."
+    },
+    {
+     "typ": "merke",
+     "text": "Schrittfolge: **Analyse → Planung → Handlung → Bewertung.** Jeder Schritt: nennen, erklären, am Fall verdeutlichen.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Erklärt: Das Vorgehen am Fall Anne",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Fall:** Anne (17) hat Angst, zur Schule zu gehen, trifft keine Freunde mehr und hat Magenprobleme. Seit Wochen bleibt sie oft zu Hause. Ihre Mutter ist besorgt und erlaubt es, wenn sie über Bauchweh klagt."
+    },
+    {
+     "typ": "text",
+     "text": "**Analyse am Fall:** Verhaltensebene: Anne bleibt zu Hause, trifft keine Freunde. Körperliche Ebene: Magenprobleme. Kognitive Ebene: Angst, zur Schule zu gehen. Die Reaktion der Mutter (erlaubt das Zuhausebleiben) kann das Verhalten **aufrechterhalten**, weil Anne so der Angst entgeht. **Planung:** Hier bietet sich eine Technik zum Abbau der Angst an. **Handlung und Bewertung:** Die Technik wird umgesetzt; danach wird geprüft, ob Anne wieder in die Schule geht."
+    },
+    {
+     "typ": "merke",
+     "text": "Beim Fachaufsatz **Fallbezug** nicht vergessen: Nenne die Theorie, erkläre sie – und zeige sie dann an Annes Verhalten und Umfeld.",
+     "label": "Wichtig"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
+   "titel": "Üben: Aufbau des Fachaufsatzes",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -93,7 +150,7 @@
   },
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
-   "titel": "Der Fall Anne",
+   "titel": "Üben: Der Fall Anne",
    "bloecke": [
     {
      "typ": "situation",
@@ -137,7 +194,7 @@
   },
   {
    "kicker": "LB 12.3 · Verhaltensorientiertes Konzept",
-   "titel": "Vorgehen am Fall konkretisieren",
+   "titel": "Üben: Vorgehen am Fall konkretisieren",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -296,5 +353,6 @@
  ],
  "themen": [
   "t12_3_08"
- ]
+ ],
+ "voranlegen": true
 }

@@ -2,7 +2,7 @@
  "titel": "Kritische Würdigung des Life Models: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Life Model",
@@ -31,7 +31,75 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Erklärungswert",
+   "titel": "Erklärt: Wozu eine kritische Würdigung?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Jedes Modell hilft, Wirklichkeit zu ordnen – aber kein Modell erklärt alles. Eine **kritische Würdigung** prüft deshalb, **was** das Life Model leistet (Erklärungswert), **wo** es nicht mehr trägt (Grenzen) und **welche Schwächen** es hat (Kritik). Sie ist kein „Schlechtmachen“, sondern eine begründete Bewertung mit Stärken und Schwächen."
+    },
+    {
+     "typ": "merke",
+     "text": "Würdigung in drei Teilen: **Erklärungswert – Grenzen – Kritik.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Der Erklärungswert des Life Models",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ökologische Modelle in der Sozialen Arbeit haben einen relativ großen Erklärungswert: Menschliches Verhalten lässt sich aus dem Grad der Übereinstimmung zwischen den Bedürfnissen des Menschen und den Umweltgegebenheiten erklären. Das hat praktische Vorteile: Probleme werden im **sozialen Kontext** gesehen – nicht nur „im Kind“ oder „in der Mutter“. Außerdem werden **Umwelthilfen** erschlossen und koordiniert: Schule, Jugendamt, Verein, Nachbarschaft."
+    },
+    {
+     "typ": "text",
+     "text": "Beispiel: Ein Jugendlicher schwänzt die Schule. Das Life Model fragt nicht zuerst „Was stimmt mit ihm nicht?“, sondern: Wie passen seine Bedürfnisse und die Anforderungen in Schule und Familie zusammen? So entstehen Ansatzpunkte bei der Person und bei der Umwelt."
+    },
+    {
+     "typ": "merke",
+     "text": "Erklärungswert: Verhalten wird aus der **Person-Umwelt-Übereinstimmung** erklärt; Probleme werden im **sozialen Kontext** gesehen; **Umwelthilfen** werden erschlossen und koordiniert.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: Grenzen und Kritik",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Grenzen** – hier trägt das Modell nicht mehr: (1) Manche Probleme liegen **im Inneren der Person** (z. B. innere Konflikte, Traumata) und lassen sich nicht allein durch Umweltveränderung lösen. (2) Frühere Person-Umwelt-Beziehungen lassen sich **nicht ungeschehen machen**. (3) Menschen sind **nicht immer zum Engagement bereit**; Hilfe setzt Mitwirkung voraus. (4) Die gegenwärtige Umwelt lässt sich oft **nicht ändern** – etwa, wenn Geld fehlt oder die Politik nicht handelt."
+    },
+    {
+     "typ": "text",
+     "text": "**Kritik** – Schwächen des Modells selbst: Die zentralen **Begriffe** (Transaktion, Nische, Stress) sind zum Teil **unpräzise** und werden nicht korrekt verwendet (Begriffsunschärfe). Das erschwert die genaue Anwendung und Überprüfung."
+    },
+    {
+     "typ": "merke",
+     "text": "Grenzen: **Inneres der Person – Vergangenheit – fehlende Bereitschaft – starre Umwelt.** Kritik: **unpräzise Begriffe.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Erklärt: So baust du eine Würdigung auf",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Eine gute Würdigung folgt einem klaren Gerüst: **Zuerst** der Erklärungswert (mit Beispiel), **dann** Grenzen und Kritik (jeweils mit Begründung), **zum Schluss** ein abwägendes Fazit: Das Life Model ist hilfreich, um Probleme im Zusammenspiel von Person und Umwelt zu verstehen, ersetzt aber nicht andere Zugänge, wenn das Problem tief in der Person liegt."
+    },
+    {
+     "typ": "merke",
+     "text": "Würdigung: **Stärke nennen und begründen – Grenze/Kritik nennen und begründen – abwägendes Fazit.**",
+     "label": "Vorgehen"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Life Model",
+   "titel": "Üben: Erklärungswert",
    "bloecke": [
     {
      "typ": "merke",
@@ -58,7 +126,7 @@
   },
   {
    "kicker": "LB 12.3 · Life Model",
-   "titel": "Grenzen und Kritik",
+   "titel": "Üben: Grenzen und Kritik",
    "bloecke": [
     {
      "typ": "zuordnung",
@@ -275,5 +343,6 @@
  ],
  "themen": [
   "t12_3_15"
- ]
+ ],
+ "voranlegen": true
 }

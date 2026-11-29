@@ -2,7 +2,7 @@
  "titel": "Aufgabenbereiche der Sozialen Arbeit: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 3,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.3 · Soziale Arbeit",
@@ -31,12 +31,73 @@
   },
   {
    "kicker": "LB 12.3 · Soziale Arbeit",
-   "titel": "Die vier Aufgabenbereiche",
+   "titel": "Erklärt: Was die Soziale Arbeit leistet",
    "bloecke": [
     {
      "typ": "text",
-     "text": "Für die vier Aufgabenbereiche liegt kein wörtlicher Lehrtext vor; die Erläuterungen folgen dem LehrplanPLUS."
+     "text": "Soziale Arbeit unterstützt Menschen, die in einer **Problem- oder Notsituation** sind oder ihr Leben nicht allein bewältigen können. Sie ist nicht auf eine Altersgruppe oder ein einzelnes Problem begrenzt: Ein Kind braucht Förderung, ein Erwachsener Hilfe bei Schulden, eine ältere Frau Unterstützung bei der Pflege. Damit die Hilfe geordnet und verlässlich geleistet werden kann, gliedert sich die Soziale Arbeit in **vier Aufgabenbereiche**."
     },
+    {
+     "typ": "text",
+     "text": "Die Gliederung hilft dir in der Praxis und in der Prüfung bei einer einfachen Frage: Für wen oder wofür wird hier Hilfe geleistet? Daraus ergibt sich, in welchen Bereich eine Tätigkeit gehört."
+    },
+    {
+     "typ": "merke",
+     "text": "Vier Aufgabenbereiche der Sozialen Arbeit: **Kinder- und Jugendhilfe, Sozialhilfe, Gesundheitshilfe, Altenhilfe.**",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Erklärt: Die vier Aufgabenbereiche im Einzelnen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**1. Kinder- und Jugendhilfe (SGB VIII)** – Sie fördert junge Menschen in ihrer Entwicklung und wirkt sozialen Benachteiligungen entgegen. Hier geht es um das Aufwachsen: Kinder und Jugendliche sollen sich zu eigenverantwortlichen Persönlichkeiten entwickeln können. Typische Praxisfelder: Jugendarbeit, Schulsozialarbeit, Hilfen zur Erziehung, Kindertageseinrichtungen."
+    },
+    {
+     "typ": "text",
+     "text": "**2. Sozialhilfe** – Sie ist Hilfe zum Lebensunterhalt für Menschen in Not. Der Maßstab ist die Menschenwürde: Die Hilfe soll ein Leben ermöglichen, das der Würde des Menschen entspricht. Typische Praxisfelder: Wohnungslosenhilfe, Schuldnerberatung, Hilfe bei Anträgen auf Leistungen."
+    },
+    {
+     "typ": "text",
+     "text": "**3. Gesundheitshilfe** – Sie dient der Förderung, Erhaltung, Schutz und Wiederherstellung der Gesundheit. Soziale Arbeit ergänzt hier die Medizin: Sie berät, begleitet und organisiert, was nach der Behandlung oder neben ihr nötig ist. Typische Praxisfelder: Sozialdienst im Krankenhaus, Suchtberatung."
+    },
+    {
+     "typ": "text",
+     "text": "**4. Altenhilfe** – Sie soll altersbedingte Schwierigkeiten verhüten, überwinden oder mildern und älteren Menschen die Teilhabe am Leben in der Gemeinschaft ermöglichen. Ziel ist, dass Ältere möglichst selbstbestimmt leben und nicht vereinsamen. Typische Praxisfelder: offene Altenarbeit (z. B. Seniorentreff), Beratung zu Pflege im Alter, Vermittlung von Pflegediensten."
+    },
+    {
+     "typ": "merke",
+     "text": "Jeder Bereich hat einen eigenen **Schwerpunkt**: junge Menschen fördern – das Existenzminimum sichern – Gesundheit erhalten oder wiederherstellen – im Alter Teilhabe ermöglichen.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Erklärt: Überschneidungen in der Praxis",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "In der Wirklichkeit lassen sich Menschen nicht in vier Schubladen stecken. Ein älterer Mann ohne Wohnung kann gleichzeitig **Sozialhilfe** (Wohnung, Lebensunterhalt), **Gesundheitshilfe** (Krankheit, Sucht) und **Altenhilfe** (Pflegebedarf) brauchen. Deshalb **überschneiden sich die Bereiche häufig**."
+    },
+    {
+     "typ": "text",
+     "text": "Für Fachkräfte folgt daraus: Sie arbeiten **zusammen**, vermitteln an passende Stellen weiter und sehen den Menschen als Ganzes. Bei Jonas aus dem Einstieg war das so: Der Mann ohne Wohnung gehört zur Sozialhilfe, die Begleitung im Seniorenheim zur Altenhilfe – und beides gehört zur Sozialen Arbeit."
+    },
+    {
+     "typ": "merke",
+     "text": "**So gehst du bei einer Zuordnung vor:** 1. Wer braucht Hilfe (Alter, Lage)? 2. Was ist das Ziel der Hilfe? 3. Welcher Bereich passt am besten? 4. Gibt es Überschneidungen?",
+     "label": "Vorgehen"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.3 · Soziale Arbeit",
+   "titel": "Üben: Die vier Aufgabenbereiche",
+   "bloecke": [
     {
      "typ": "zuordnung",
      "titel": "Ordne dem Aufgabenbereich die Aufgabe zu.",
@@ -74,7 +135,7 @@
   },
   {
    "kicker": "LB 12.3 · Soziale Arbeit",
-   "titel": "Typische Praxisfelder",
+   "titel": "Üben: Typische Praxisfelder",
    "bloecke": [
     {
      "typ": "sortieren",
@@ -278,5 +339,6 @@
  ],
  "themen": [
   "t12_3_02"
- ]
+ ],
+ "voranlegen": true
 }

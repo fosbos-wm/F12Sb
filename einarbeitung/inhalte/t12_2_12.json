@@ -2,7 +2,7 @@
  "titel": "Flexibilität des Selbstkonzepts und Abwehr: Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 35 Minuten.",
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
  "abschnitte": [
   {
    "kicker": "LB 12.2 · Rogers",
@@ -31,7 +31,45 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Flexibles und starres Selbstkonzept",
+   "titel": "Erklärt: Flexibles und starres Selbstkonzept",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Menschen erleben ständig Dinge, die zu ihrem Selbstbild passen – oder nicht. Entscheidend ist, wie das Selbstkonzept damit umgeht. Das hängt nach Rogers von der **Selbstachtung** ab, und diese wieder davon, wie viel **bedingungslose positive Beachtung** ein Mensch von seinen Bezugspersonen erfahren hat."
+    },
+    {
+     "typ": "text",
+     "text": "Beim **flexiblen Selbstkonzept** gab es viel bedingungslose positive Beachtung; die Selbstachtung ist hoch, aktuelle Erfahrungen können integriert werden, das Selbstkonzept wird **erweitert** („Als liebevolle Ehefrau darf ich auch wütend sein.“). Beim **starren Selbstkonzept** gab es wenig oder keine bedingungslose positive Beachtung; die Selbstachtung ist gering, aktuelle Erfahrungen können nicht integriert werden, es folgt **Abwehr**."
+    },
+    {
+     "typ": "merke",
+     "text": "Bedingungslose positive Beachtung → hohe Selbstachtung → **flexibles** Selbstkonzept. Fehlt sie → geringe Selbstachtung → **starres** Selbstkonzept → Abwehr.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Erklärt: Die beiden Abwehrreaktionen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Erfahrungen, die im Widerspruch zu einem starren Selbstkonzept stehen, **bedrohen** es. Ein Mensch mit geringer Selbstachtung wehrt sie deshalb ab. **Wahrnehmungsverleugnung** ist in der personenzentrierten Theorie eine Abwehrreaktion, die bedrohliche Erfahrungen negiert und so vom Bewusstsein ausschließt. **Wahrnehmungsverzerrung** ist eine Abwehrreaktion, bei der die Bedeutung der Erfahrung so verändert und entstellt wird, dass sie mit dem Selbstkonzept wieder übereinstimmt."
+    },
+    {
+     "typ": "text",
+     "text": "Verleugnung: Eine Frau mit dem Selbstbild „Eine liebevolle Ehefrau darf keine negativen Gefühle haben“ spürt ihren Ärger auf den Mann gar nicht. Verzerrung: Moritz hält sich für nicht eifersüchtig; als seine Freundin mit anderen lacht, sagt er: „Mir ist das völlig egal – ich bin nur müde.“ Die Erfahrung wird umgedeutet."
+    },
+    {
+     "typ": "merke",
+     "text": "**Verleugnung** = Erfahrung wird nicht wahrgenommen. **Verzerrung** = Erfahrung wird umgedeutet.",
+     "label": "Merke"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.2 · Rogers",
+   "titel": "Üben: Flexibles und starres Selbstkonzept",
    "bloecke": [
     {
      "typ": "text",
@@ -60,7 +98,7 @@
   },
   {
    "kicker": "LB 12.2 · Rogers",
-   "titel": "Abwehr: Verleugnung und Verzerrung",
+   "titel": "Üben: Abwehr: Verleugnung und Verzerrung",
    "bloecke": [
     {
      "typ": "text",
@@ -290,5 +328,6 @@
  ],
  "themen": [
   "t12_2_12"
- ]
+ ],
+ "voranlegen": true
 }
