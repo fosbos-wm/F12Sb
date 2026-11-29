@@ -198,7 +198,7 @@ const hideBanner=()=>$("qban").classList.add("gone");
 let DATA=null,Q=[],c=[0,0],turn=0,names=["Team Rot","Team Blau"],answered=false,cur=null;
 const dotH=i=>`<span class="dot" style="background:${COL[i]}">${i+1}</span>`;
 const SEED=+QS.get("spiel")||0;
-function load(){fetch("../inhalte/"+SET+".json").then(r=>r.json()).then(d=>{DATA=d;$("t").textContent=d.titel;$("a").textContent=d.anleitung;$("cnt").textContent=d.fragen.length+" Fragen im Pool";$("go").disabled=d.fragen.length<20}).catch(()=>{$("a").innerHTML='<span class="err">Die Übung konnte nicht geladen werden.</span>'})}
+function load(){fetch("../inhalte/"+SET+".json").then(r=>r.json()).then(d=>{DATA=d;$("t").textContent=d.titel;$("a").textContent=d.anleitung;$("cnt").textContent=d.fragen.length+" Fragen im Pool";$("go").disabled=d.fragen.length<4}).catch(()=>{$("a").innerHTML='<span class="err">Die Übung konnte nicht geladen werden.</span>'})}
 function chips(){
  $("board").hidden=false;$("board").className="board"+(N>2?" many":"");
  $("board").innerHTML=[...Array(N).keys()].map(i=>`<div class="chip${mode==="alt"&&turn%N===i&&!over?" turn":""}">${dotH(i)}<b>${esc(names[i])}</b><span class="st">${Math.min(c[i],GOAL)} / ${GOAL}</span></div>`).join("");
@@ -209,6 +209,7 @@ function begin(){
  names=[...Array(N).keys()].map(i=>$("n"+i).value.trim()||"Team "+CNAME[i]);GOAL=+$("goal").value||(mode==="sim"?8:N<=2?8:N<=4?6:4);
  const r=rng((SEED||Math.floor(Math.random()*999)+1)*31+7);
  const seen=new Set();Q=sh(DATA.fragen,r).filter(q=>!seen.has(q.f)&&seen.add(q.f)).slice(0,mode==="sim"?40:Math.max(40,N*GOAL)).map(q=>{const idx=q.o.map((t,k)=>({t,ok:k===q.r}));return {c:q.c,f:q.f,o:sh(idx,r)}});
+ GOAL=Math.max(2,Math.min(GOAL,Math.ceil(Q.length*.6)));
  c=Array(N).fill(0);turn=0;over=false;for(let i=0;i<N;i++)setX(i,0);mode==="sim"?askSim():ask();
 }
 function ask(){
