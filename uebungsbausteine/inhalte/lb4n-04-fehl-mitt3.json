@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung zum ersten Axiom prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre das erste Axiom und nenne Störungen“ antwortet ein Schüler:",
+ "saetze": [
+  {
+   "t": "Das erste Axiom lautet: In einer sozialen Situation kann man nicht nicht kommunizieren.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Wer schweigt, kommuniziert nicht, weil er nichts sagt.",
+   "falsch": true,
+   "korr": "Auch Schweigen hat Mitteilungscharakter; man kann nicht nicht kommunizieren."
+  },
+  {
+   "t": "Eine Störung ist die Entwertung der Aussagen des Partners, z. B. durch häufigen Themenwechsel.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Wenn jemand sagt „Ich will davon nichts hören!“, ist das erfolgreiche Kommunikation.",
+   "falsch": true,
+   "korr": "Das ist eine einseitige Beendigung bzw. Abweisung, also eine Störung."
+  },
+  {
+   "t": "Zu den Störungen gehört die Flucht in vorgespielte oder echte Symptome.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Das Axiom gilt nur in Gesprächen, in denen gesprochen wird.",
+   "falsch": true,
+   "korr": "Es gilt in jeder sozialen Situation, auch für Nichthandeln und Schweigen."
+  },
+  {
+   "t": "Erfolgreiche Kommunikation bedeutet auch, Kommunikationsbereitschaft zu signalisieren.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

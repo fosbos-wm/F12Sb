@@ -1,0 +1,46 @@
+{
+ "titel": "Theorievergleich: Erfolg und Störung beim zweiten Axiom",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Erfolgreiche Kommunikation (2. Axiom)",
+  "Gestörte Kommunikation (2. Axiom)"
+ ],
+ "karten": [
+  {
+   "t": "Einigkeit auf Inhalts- und Beziehungsebene",
+   "s": 0
+  },
+  {
+   "t": "Positive emotionale Beziehung, in der Klarheit herrscht",
+   "s": 0
+  },
+  {
+   "t": "Sprechen über die Beziehung",
+   "s": 0
+  },
+  {
+   "t": "Den anderen akzeptieren und auf ihn eingehen",
+   "s": 0
+  },
+  {
+   "t": "Die Informationsebenen werden auseinandergehalten.",
+   "s": 0
+  },
+  {
+   "t": "Eine negative Beziehung wird auf der Inhaltsebene ausgetragen.",
+   "s": 1
+  },
+  {
+   "t": "Uneinigkeit über den Inhalt wirkt auf die Beziehung.",
+   "s": 1
+  },
+  {
+   "t": "Unklarheit über die Beziehung",
+   "s": 1
+  },
+  {
+   "t": "Vernachlässigung des Beziehungsaspekts",
+   "s": 1
+  }
+ ]
+}

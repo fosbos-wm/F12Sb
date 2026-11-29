@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Regelkreis, Interpunktion oder Störung",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Regelkreis / gleiche Interpunktion",
+  "Widersprüchliche Interpunktion",
+  "Zwang, Druck, Prophezeiung"
+ ],
+ "items": [
+  {
+   "t": "Wir streiten uns, weil wir uns beide zu wenig Zeit nehmen.",
+   "k": 0
+  },
+  {
+   "t": "Mein Verhalten beeinflusst dich, und dein Verhalten beeinflusst mich.",
+   "k": 0
+  },
+  {
+   "t": "Es gibt keinen Schuldigen, der den Anfang gemacht hat.",
+   "k": 0
+  },
+  {
+   "t": "„Ich bin so, weil du immer zu spät heimkommst!“ – „Ich komme spät, weil du so übellaunig bist!“",
+   "k": 1
+  },
+  {
+   "t": "„Du hast angefangen!“ – „Nein, du!“",
+   "k": 1
+  },
+  {
+   "t": "Jeder sieht nur den Fehler des anderen als Ursache.",
+   "k": 1
+  },
+  {
+   "t": "„Du wirst im Gefängnis landen!“",
+   "k": 2
+  },
+  {
+   "t": "Strenge Kontrolle der Hausaufgaben, damit der Sohn lernt",
+   "k": 2
+  },
+  {
+   "t": "„Du wirst bestimmt ein schwieriger Mensch.“",
+   "k": 2
+  },
+  {
+   "t": "Dem anderen wird ein Verhalten mehr oder weniger aufgezwungen.",
+   "k": 2
+  },
+  {
+   "t": "Beide besprechen, wie jeder den Ablauf erlebt hat.",
+   "k": 0
+  },
+  {
+   "t": "Der Partner wird als Entschuldigung für das eigene Verhalten benutzt.",
+   "k": 1
+  }
+ ]
+}

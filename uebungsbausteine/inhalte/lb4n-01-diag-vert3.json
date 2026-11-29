@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Welche Form liegt vor?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Ein Mann sitzt allein im Auto und bespricht laut mit sich selbst seine Entscheidung.",
+   "frage": "Welche Form liegt vor?",
+   "optionen": [
+    "soziale Kommunikation",
+    "intrapersonale Kommunikation",
+    "soziale Interaktion",
+    "Massenkommunikation"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Es ist nur eine Person beteiligt.",
+     "ok": true
+    },
+    {
+     "t": "Der Mann beeinflusst und steuert einen Partner.",
+     "ok": false
+    },
+    {
+     "t": "Es liegt keine soziale Situation vor.",
+     "ok": true
+    }
+   ],
+   "erkl": "Ein Selbstgespräch ist von der sozialen Kommunikation zu unterscheiden. Es heißt intrapersonale Kommunikation."
+  },
+  {
+   "fall": "Eine Moderatorin liest im Fernsehen die Nachrichten vor. Die Zuschauer können ihr nicht antworten und sie nicht beeinflussen.",
+   "frage": "Welche Form liegt vor?",
+   "optionen": [
+    "soziale Interaktion",
+    "soziale Kommunikation",
+    "intrapersonale Kommunikation",
+    "Massenkommunikation"
+   ],
+   "r": 3,
+   "belege": [
+    {
+     "t": "Die Beteiligten reagieren wechselseitig aufeinander.",
+     "ok": false
+    },
+    {
+     "t": "Gegenseitiger Informationsaustausch fehlt.",
+     "ok": true
+    },
+    {
+     "t": "Wechselseitige Beeinflussung und Steuerung fehlen.",
+     "ok": true
+    }
+   ],
+   "erkl": "Bei der Massenkommunikation fehlen der gegenseitige Informationsaustausch und die wechselseitige Beeinflussung und Steuerung."
+  },
+  {
+   "fall": "Ein Kleinkind streckt die Arme aus, die Mutter nimmt es hoch und lächelt. Das Kind lacht.",
+   "frage": "Was trifft zu?",
+   "optionen": [
+    "keine Kommunikation, weil kein Wort fällt",
+    "intrapersonale Kommunikation",
+    "nur soziale Interaktion, weil nicht gesprochen wird",
+    "soziale Interaktion und soziale Kommunikation zugleich"
+   ],
+   "r": 3,
+   "belege": [
+    {
+     "t": "Ohne Worte kann es keine Kommunikation geben.",
+     "ok": false
+    },
+    {
+     "t": "Das Verhalten ist wechselseitig aufeinander bezogen.",
+     "ok": true
+    },
+    {
+     "t": "Das Kind vermittelt einen Wunsch, die Mutter antwortet.",
+     "ok": true
+    }
+   ],
+   "erkl": "Wer interagiert, kommuniziert gleichzeitig. Informationen können auch Wünsche und Gefühle sein und ohne Worte vermittelt werden."
+  }
+ ]
+}

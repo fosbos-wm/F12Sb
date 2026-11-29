@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Welche Störung liegt vor?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Die Frau sagt: „Ich schweige, weil du mich ständig kritisierst.“ Der Mann sagt: „Ich kritisiere dich, weil du schweigst.“",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "widersprüchliche Interpunktion",
+    "Beziehungsblindheit",
+    "Flucht in Symptome",
+    "selbsterfüllende Prophezeiung"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Einer sagt dem anderen etwas voraus.",
+     "ok": false
+    },
+    {
+     "t": "Beide legen Ursache und Wirkung unterschiedlich fest.",
+     "ok": true
+    },
+    {
+     "t": "Jeder sieht das Verhalten des anderen als Ursache.",
+     "ok": true
+    }
+   ],
+   "erkl": "Typisches Merkmal: „Ich … weil du …“ auf beiden Seiten. Von außen ist der Ablauf kreisförmig."
+  },
+  {
+   "fall": "Eine Mutter sagt zu ihrem Sohn immer wieder: „Aus dir wird nie etwas.“ Der Sohn strengt sich irgendwann nicht mehr an und scheitert im Beruf.",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "selbsterfüllende Prophezeiung",
+    "Konfusion der Ebenen",
+    "symmetrische Eskalation",
+    "gleiche Interpunktion"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Die Behauptung muss nicht wahr sein.",
+     "ok": true
+    },
+    {
+     "t": "Sie erzeugt ein Verhalten, das der Behauptung entspricht.",
+     "ok": true
+    },
+    {
+     "t": "Beide legen Ursache und Wirkung gleich fest.",
+     "ok": false
+    }
+   ],
+   "erkl": "Eine Zuschreibung wird durch das erzeugte Verhalten scheinbar bestätigt."
+  },
+  {
+   "fall": "Eine Chefin kontrolliert ihre Mitarbeiter jede Stunde. Je mehr sie kontrolliert, desto weniger Eigeninitiative zeigen sie, was die Chefin als Beweis für die Notwendigkeit der Kontrolle sieht.",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Ungeschehen-Machen",
+    "Druck und Zwang im Regelkreis",
+    "Konfusion",
+    "Beziehungsblindheit"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Beide sind sich über Ursache und Wirkung einig.",
+     "ok": false
+    },
+    {
+     "t": "Das Verhalten der Mitarbeiter verstärkt das Verhalten der Chefin.",
+     "ok": true
+    },
+    {
+     "t": "Ein Anfangspunkt wird gesetzt (Kontrolle).",
+     "ok": true
+    }
+   ],
+   "erkl": "Druck und Zwang setzen einen Anfangspunkt; Gegenreaktion und Kontrolle verstärken sich."
+  }
+ ]
+}

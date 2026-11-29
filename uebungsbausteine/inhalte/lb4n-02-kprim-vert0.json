@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Ein Lehrer erwischt einen Schüler beim Abschreiben. Der Schüler spricht ihn an, um keine Sechs zu erhalten. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Das Ziel des Schülers ist es, den Lehrer zu beeinflussen.",
+     "richtig": true
+    },
+    {
+     "text": "Die Kommunikation ist erfolgreich, wenn der Schüler sein Ziel erreicht.",
+     "richtig": true
+    },
+    {
+     "text": "Ob die Kommunikation erfolgreich ist, hängt nicht vom Ziel ab.",
+     "richtig": false
+    },
+    {
+     "text": "Das Gespräch ist gestört, weil der Schüler überhaupt spricht.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Zwei Menschen wollen eine Spannung lösen, das Gespräch endet im Streit, sie meiden sich. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Die Kommunikation ist gestört, weil das Ziel verfehlt wurde.",
+     "richtig": true
+    },
+    {
+     "text": "Das Meiden ist eine soziale Folge.",
+     "richtig": true
+    },
+    {
+     "text": "Der Streit beweist, dass beide kein Ziel hatten.",
+     "richtig": false
+    },
+    {
+     "text": "Es liegt erfolgreiche Kommunikation vor, weil beide laut geredet haben.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Auch ein Streit kann zum Ziel passen und erfolgreich sein, wenn die Absicht erreicht wird.",
+     "richtig": true
+    },
+    {
+     "text": "Gestörte Kommunikation ist immer ein Zeichen von Böswilligkeit.",
+     "richtig": false
+    },
+    {
+     "text": "Erfolg wird an Absicht und Wirkung gemessen.",
+     "richtig": true
+    },
+    {
+     "text": "Gestörte Kommunikation hat immer nur individuelle Folgen.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

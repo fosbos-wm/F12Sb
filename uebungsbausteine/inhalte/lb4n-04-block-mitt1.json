@@ -1,0 +1,60 @@
+{
+ "titel": "Blockfall: Störungen erkennen",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Abweisung, Ignorieren, Beenden",
+  "widerwillige Annahme",
+  "Entwertung",
+  "Flucht / Ungeschehen-Machen"
+ ],
+ "items": [
+  {
+   "t": "B schaut zu Boden und schweigt auf die Frage.",
+   "k": 0
+  },
+  {
+   "t": "„Ich will jetzt meine Ruhe haben!“",
+   "k": 0
+  },
+  {
+   "t": "A wendet sich ab und geht in eine Seitengasse.",
+   "k": 0
+  },
+  {
+   "t": "„Gut.“ – „Alles Mögliche.“ – „Wie immer.“",
+   "k": 1
+  },
+  {
+   "t": "„Na, mal wieder als Hobby-Psychologe unterwegs?“",
+   "k": 1
+  },
+  {
+   "t": "„Das wird schon wieder!“",
+   "k": 2
+  },
+  {
+   "t": "Auf die Trennung des Freundespaares folgt: „Wollen wir nachher ins Kino?“",
+   "k": 2
+  },
+  {
+   "t": "„Genau! Richtig schön blöd!“ auf die Begeisterung über den Film",
+   "k": 2
+  },
+  {
+   "t": "„Mir brummt grad der Schädel.“ auf die Frage nach dem Film",
+   "k": 3
+  },
+  {
+   "t": "„Ach, was weiß ich, manchmal laber ich halt so daher.“",
+   "k": 3
+  },
+  {
+   "t": "„Mir ist so schlecht, ich muss mich hinlegen.“ mitten im Streit",
+   "k": 3
+  },
+  {
+   "t": "„Mir reicht es jetzt!“ und Türknallen",
+   "k": 0
+  }
+ ]
+}

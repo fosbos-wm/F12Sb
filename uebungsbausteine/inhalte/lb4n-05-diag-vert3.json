@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Welche Störung liegt vor?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Zwei Kollegen diskutieren über die Mittagspause. Sie sind uneinig, wollen die Lösung aber gemeinsam finden und schätzen sich weiterhin.",
+   "frage": "Wie ist die Kommunikation einzuordnen?",
+   "optionen": [
+    "erfolgreich, obwohl auf der Inhaltsebene Uneinigkeit besteht",
+    "gestört durch Beziehungsblindheit",
+    "gestört, weil sie uneinig sind",
+    "gestört durch Konfusion"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Die Ebenen werden verwechselt.",
+     "ok": false
+    },
+    {
+     "t": "Auf der Beziehungsebene herrscht Einigkeit.",
+     "ok": true
+    },
+    {
+     "t": "Die Beziehung wird nicht beeinträchtigt.",
+     "ok": true
+    }
+   ],
+   "erkl": "Erfolgreich ist Kommunikation auch bei Uneinigkeit auf der Inhaltsebene, wenn die Beziehung unbeeinträchtigt bleibt."
+  },
+  {
+   "fall": "Eine Mutter, die wütend auf ihren Sohn ist, kritisiert bei der Hausaufgabe jede Kleinigkeit, obwohl die Aufgabe richtig ist.",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Beziehungsblindheit",
+    "Flucht in Symptome",
+    "Eine negative Beziehung wird auf der Inhaltsebene ausgetragen",
+    "Uneinigkeit auf der Inhaltsebene wirkt auf die Beziehungsebene"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "Sie erkennt die Leistung ausdrücklich an.",
+     "ok": false
+    },
+    {
+     "t": "Der Anlass ist der Ärger auf den Sohn, nicht die Sache.",
+     "ok": true
+    },
+    {
+     "t": "Die Sache wird als Mittel zum Austragen der Wut genutzt.",
+     "ok": true
+    }
+   ],
+   "erkl": "Die Kritik an der Sache transportiert die negative Beziehungsbotschaft."
+  },
+  {
+   "fall": "Ein Teamleiter gibt täglich Anweisungen und Rückmeldungen zur Arbeit, nie ein Wort der Anerkennung oder nach dem Befinden.",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Beziehungsblindheit (Beschränkung auf die Inhaltsebene)",
+    "symmetrische Eskalation",
+    "Konfusion der Ebenen",
+    "Ungeschehen-Machen"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Es geht ausschließlich um die Sache.",
+     "ok": true
+    },
+    {
+     "t": "Die Ebenen werden verwechselt.",
+     "ok": false
+    },
+    {
+     "t": "Die Beziehungsebene wird vernachlässigt.",
+     "ok": true
+    }
+   ],
+   "erkl": "Beziehungsblindheit: Beschränkung auf die Inhaltsebene und Vernachlässigung der Beziehungsebene."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre erfolgreiche und gestörte Kommunikation“ antwortet ein Schüler:",
+ "saetze": [
+  {
+   "t": "Von erfolgreicher Kommunikation spricht man, wenn die Beteiligten ihr Ziel erreichen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Dabei tritt die gewünschte und beabsichtigte Wirkung ein.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Gestörte Kommunikation liegt vor, sobald zwei Menschen unterschiedlicher Meinung sind.",
+   "falsch": true,
+   "korr": "Gestört ist Kommunikation, wenn das Ziel nicht erreicht wird und die beabsichtigte Wirkung ausbleibt; Meinungsverschiedenheit allein genügt nicht."
+  },
+  {
+   "t": "Folgen können Konflikte, Streit und Einsamkeit sein.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Gestörte Kommunikation hat nur soziale, aber keine individuellen Folgen.",
+   "falsch": true,
+   "korr": "Es gibt individuelle und soziale Folgen, z. B. Unzufriedenheit, Unglücklichsein, Einsamkeit."
+  },
+  {
+   "t": "Menschen kommunizieren ohne Absicht, deshalb gibt es kein Ziel.",
+   "falsch": true,
+   "korr": "Menschen treten mit einer bestimmten Absicht in Beziehung und verfolgen ein Ziel."
+  },
+  {
+   "t": "Vorrangiges Ziel ist die Befriedigung der eigenen Bedürfnisse und die des anderen.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Wie lautet das erste Axiom?",
+   "o": [
+    "Man kann Kommunikation vermeiden, wenn man schweigt.",
+    "In einer sozialen Situation kann man nicht nicht kommunizieren.",
+    "Jede Kommunikation hat einen Inhalts- und Beziehungsaspekt.",
+    "Kommunikation ist immer symmetrisch."
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was ist ein Axiom?",
+   "o": [
+    "ein Grundsatz, der keines Beweises bedarf",
+    "eine wissenschaftliche Methode",
+    "ein Gesprächsstörer",
+    "eine Rückmeldung"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Warum kommuniziert jemand, der im Wartezimmer auf den Boden starrt?",
+   "o": [
+    "Er kommuniziert nur, wenn jemand antwortet.",
+    "Er kommuniziert nicht, weil er schweigt.",
+    "Jedes Verhalten in einer sozialen Situation hat Mitteilungscharakter.",
+    "Er kommuniziert nur mit Wörtern."
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welche Aussage ist eine Entwertung?",
+   "o": [
+    "„Das wird schon wieder!“",
+    "„Ich brauche jetzt Ruhe, wir reden später.“",
+    "„Erzähl mal, was war los?“",
+    "„Ich höre dir zu.“"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was ist eine einseitige Beendigung?",
+   "o": [
+    "„Wie meinst du das?“",
+    "„Erzähl mir mehr.“",
+    "„Ich will davon nichts hören!“",
+    "„Danke für die Rückmeldung.“"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was ist eine Flucht in Symptome?",
+   "o": [
+    "Fragen stellen",
+    "genau zuhören",
+    "Kopfschmerzen vorspielen, um nicht reden zu müssen",
+    "offen sagen, dass man später reden möchte"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was zeigt eine widerwillige Annahme?",
+   "o": [
+    "offene Fragen",
+    "aktives Zuhören",
+    "knappe, genervte Antworten",
+    "klare Begründungen"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welches Verhalten gehört zur erfolgreichen Kommunikation?",
+   "o": [
+    "ironisch antworten",
+    "ohne Antwort weggehen",
+    "Kommunikationsbereitschaft signalisieren",
+    "das Thema ständig wechseln"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was bedeutet Ungeschehen-Machen?",
+   "o": [
+    "Es wird besonders genau zugehört.",
+    "Eine Mitteilung wird wiederholt.",
+    "Es wird ein Konflikt gelöst.",
+    "Eine stattgefundene Kommunikation wird für bedeutungslos erklärt."
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wann wurde Watzlawick geboren?",
+   "o": [
+    "2007",
+    "1921",
+    "1879",
+    "1968"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wo arbeitete Watzlawick seit 1960?",
+   "o": [
+    "am Mental Research Institute in Palo Alto",
+    "an der FOSBOS Weilheim",
+    "an der Universität Wien",
+    "in einem Kindergarten"
+   ],
+   "r": 0
+  }
+ ]
+}

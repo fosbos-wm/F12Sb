@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Lena: „Alles gut, ich bin nicht sauer“ – mit verschränkten Armen und gepresster Stimme. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Digitale und analoge Modalität stimmen nicht überein.",
+     "richtig": true
+    },
+    {
+     "text": "Die analoge Botschaft zeigt Ärger.",
+     "richtig": true
+    },
+    {
+     "text": "Die Kommunikation ist eindeutig.",
+     "richtig": false
+    },
+    {
+     "text": "Es liegt Beziehungsblindheit vor.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Tim seufzt, schaut aufs Handy und sagt: „Ich habe doch gar nichts gesagt.“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Tim ist sich seiner analogen Kommunikation nicht bewusst.",
+     "richtig": true
+    },
+    {
+     "text": "Tim kommuniziert nicht, weil er nichts sagt.",
+     "richtig": false
+    },
+    {
+     "text": "Seufzen und Handy sind analoge Signale.",
+     "richtig": true
+    },
+    {
+     "text": "Es liegt eine widersprüchliche Interpunktion vor.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Eine Ich-Botschaft kann analoge Signale ins Digitale übersetzen.",
+     "richtig": true
+    },
+    {
+     "text": "Wenn die Worte stimmen, spielt der Ausdruck keine Rolle.",
+     "richtig": false
+    },
+    {
+     "text": "Wer nur Fakten nennt, überbetont die digitale Modalität.",
+     "richtig": true
+    },
+    {
+     "text": "Gefühle lassen sich nur analog vermitteln, nie digital.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

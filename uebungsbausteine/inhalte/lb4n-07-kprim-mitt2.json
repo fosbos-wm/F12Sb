@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Aussagen prüfen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zum vierten Axiom sind richtig?",
+   "statements": [
+    {
+     "text": "Menschliche Kommunikation nutzt digitale und analoge Modalitäten.",
+     "richtig": true
+    },
+    {
+     "text": "Die digitale Kommunikation ist eher mehrdeutig.",
+     "richtig": false
+    },
+    {
+     "text": "Die analoge Kommunikation eignet sich für Gefühle und Stimmungen.",
+     "richtig": true
+    },
+    {
+     "text": "Digital heißt, dass über das Internet kommuniziert wird.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur Zuordnung sind richtig?",
+   "statements": [
+    {
+     "text": "Die digitale Kommunikation vermittelt vor allem den Inhaltsaspekt.",
+     "richtig": true
+    },
+    {
+     "text": "Die analoge Kommunikation vermittelt vor allem den Beziehungsaspekt.",
+     "richtig": true
+    },
+    {
+     "text": "Die analoge Kommunikation ist immer eindeutig.",
+     "richtig": false
+    },
+    {
+     "text": "Digitale Kommunikation ist ausdruckshaft und nicht begriffssprachlich.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Störungen sind richtig?",
+   "statements": [
+    {
+     "text": "Bei Nichtübereinstimmung widersprechen sich Wort und Ausdruck.",
+     "richtig": true
+    },
+    {
+     "text": "Überwiegen einer Modalität ist ein Merkmal erfolgreicher Kommunikation.",
+     "richtig": false
+    },
+    {
+     "text": "Mehrdeutigkeit zeigt sich oft in Rückfragen wie „Wie meinst du das?“.",
+     "richtig": true
+    },
+    {
+     "text": "Wer seine analoge Kommunikation nicht wahrnimmt, kommuniziert nicht.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

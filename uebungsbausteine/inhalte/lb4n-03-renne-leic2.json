@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Was bedeutet „organon“?",
+   "o": [
+    "Stimme",
+    "Werkzeug, Hilfsmittel",
+    "Beziehung",
+    "Sprache"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wie nennt Bühler den Sender?",
+   "o": [
+    "„das Signal“",
+    "„der Eine“",
+    "„der Andere“",
+    "„die Dinge“"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wie nennt Bühler den Empfänger?",
+   "o": [
+    "„das Symbol“",
+    "„der Eine“",
+    "„die Dinge“",
+    "„der Andere“"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welche Funktion ist dem Sender zugeordnet?",
+   "o": [
+    "Darstellung",
+    "Appell",
+    "Ausdruck",
+    "Beziehung"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welche Funktion ist dem Empfänger zugeordnet?",
+   "o": [
+    "Metakommunikation",
+    "Appell",
+    "Darstellung",
+    "Ausdruck"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welche Funktion ist den Dingen zugeordnet?",
+   "o": [
+    "Ausdruck",
+    "Symptom",
+    "Appell",
+    "Darstellung"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wie hieß der Ausdruck in Bühlers früheren Schriften?",
+   "o": [
+    "Symbol",
+    "Signal",
+    "Symptom",
+    "Organon"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wie hieß der Appell früher?",
+   "o": [
+    "Symbol",
+    "Symptom",
+    "Axiom",
+    "Signal"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welches andere Wort steht für die Darstellung?",
+   "o": [
+    "Symbol",
+    "Signal",
+    "Symptom",
+    "Organon"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was ist das Organon-Modell im eigentlichen Sinn?",
+   "o": [
+    "eine Sprachtheorie",
+    "ein Lernmodell",
+    "ein vollständiges Kommunikationsmodell",
+    "ein Entwicklungsmodell"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Aus welchem Jahr stammt das Modell?",
+   "o": [
+    "1999",
+    "2007",
+    "1968",
+    "1934"
+   ],
+   "r": 3
+  }
+ ]
+}

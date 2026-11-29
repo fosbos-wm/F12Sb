@@ -1,0 +1,42 @@
+{
+ "titel": "Theorievergleich: Sprachtheorie und Kommunikationsmodell",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Sprachtheorie (Bühler)",
+  "Kommunikationsmodell"
+ ],
+ "karten": [
+  {
+   "t": "Veranschaulicht die Funktionen der Sprache.",
+   "s": 0
+  },
+  {
+   "t": "Im Mittelpunkt steht die Botschaft als Werkzeug.",
+   "s": 0
+  },
+  {
+   "t": "Ausdruck, Appell und Darstellung als drei Leistungen der Sprache",
+   "s": 0
+  },
+  {
+   "t": "Stammt von Karl Bühler (1934).",
+   "s": 0
+  },
+  {
+   "t": "Erklärt den wechselseitigen Ablauf mit Reaktion und Gegenreaktion.",
+   "s": 1
+  },
+  {
+   "t": "Beschreibt Störungen als Verstöße gegen Regeln.",
+   "s": 1
+  },
+  {
+   "t": "Berücksichtigt Beziehungsebene und Metakommunikation.",
+   "s": 1
+  },
+  {
+   "t": "Betrachtet den Regelkreis ohne Anfang und Ende.",
+   "s": 1
+  }
+ ]
+}

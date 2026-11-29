@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Aussagen prüfen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zum zweiten Axiom sind richtig?",
+   "statements": [
+    {
+     "text": "Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt.",
+     "richtig": true
+    },
+    {
+     "text": "Der Inhaltsaspekt bestimmt den Beziehungsaspekt.",
+     "richtig": false
+    },
+    {
+     "text": "Der Beziehungsaspekt ist eine Metakommunikation.",
+     "richtig": true
+    },
+    {
+     "text": "Der Beziehungsaspekt zeigt sich nur in den Wörtern.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Störungen sind richtig?",
+   "statements": [
+    {
+     "text": "Eine Störung liegt vor, wenn Inhalts- und Beziehungsebene verwechselt werden.",
+     "richtig": true
+    },
+    {
+     "text": "Uneinigkeit auf der Inhaltsebene ist immer eine Störung.",
+     "richtig": false
+    },
+    {
+     "text": "Konfusion bedeutet Unklarheit zwischen den Ebenen.",
+     "richtig": true
+    },
+    {
+     "text": "Beziehungsblindheit bedeutet, dass nur die Beziehungsebene beachtet wird.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur erfolgreichen Kommunikation sind richtig?",
+   "statements": [
+    {
+     "text": "Die Partner sind sich über Inhalt und Beziehung einig.",
+     "richtig": true
+    },
+    {
+     "text": "Über die Beziehung zu sprechen ist unnötig.",
+     "richtig": false
+    },
+    {
+     "text": "Auch bei Uneinigkeit über den Inhalt kann die Beziehung unbeeinträchtigt bleiben.",
+     "richtig": true
+    },
+    {
+     "text": "Man sollte die Informationsebenen vermischen, damit alles klarer wird.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

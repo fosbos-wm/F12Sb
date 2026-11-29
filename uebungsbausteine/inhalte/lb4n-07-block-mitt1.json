@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Digital, analog oder Störung",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Digital",
+  "Analog",
+  "Störung"
+ ],
+ "items": [
+  {
+   "t": "Die Besprechung beginnt um 9 Uhr.",
+   "k": 0
+  },
+  {
+   "t": "Der Vertrag enthält drei Paragraphen.",
+   "k": 0
+  },
+  {
+   "t": "Das Ergebnis lautet 42.",
+   "k": 0
+  },
+  {
+   "t": "Ein genervtes Seufzen",
+   "k": 1
+  },
+  {
+   "t": "Ein strahlendes Lächeln",
+   "k": 1
+  },
+  {
+   "t": "Verschränkte Arme",
+   "k": 1
+  },
+  {
+   "t": "Ein gepresster, lauter Tonfall",
+   "k": 1
+  },
+  {
+   "t": "„Alles gut“ mit finsterem Gesicht",
+   "k": 2
+  },
+  {
+   "t": "Grinsend: „Das hast du ja toll gemacht.“",
+   "k": 2
+  },
+  {
+   "t": "Schweigen und Türenknallen statt Worte",
+   "k": 2
+  },
+  {
+   "t": "Ein Mitarbeiter bestreitet, gelangweilt zu wirken, obwohl er gähnt.",
+   "k": 2
+  },
+  {
+   "t": "Die Aufgabe ist bis Freitag abzugeben.",
+   "k": 0
+  }
+ ]
+}

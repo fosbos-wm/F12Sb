@@ -1,0 +1,46 @@
+{
+ "titel": "Theorievergleich: Erfolg und Störung beim ersten Axiom",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Erfolgreiche Kommunikation (1. Axiom)",
+  "Gestörte Kommunikation (1. Axiom)"
+ ],
+ "karten": [
+  {
+   "t": "Kommunikationsbereitschaft wird signalisiert.",
+   "s": 0
+  },
+  {
+   "t": "Die Kommunikation wird angenommen.",
+   "s": 0
+  },
+  {
+   "t": "Es wird aktiv und hilfreich zugehört.",
+   "s": 0
+  },
+  {
+   "t": "Eine Verweigerung wird begründet.",
+   "s": 0
+  },
+  {
+   "t": "Aussagen des Partners werden entwertet.",
+   "s": 1
+  },
+  {
+   "t": "Der Partner wird ignoriert oder abgewiesen.",
+   "s": 1
+  },
+  {
+   "t": "Man flüchtet in Kopfschmerzen oder Müdigkeit.",
+   "s": 1
+  },
+  {
+   "t": "Eine stattgefundene Kommunikation wird ungeschehen gemacht.",
+   "s": 1
+  },
+  {
+   "t": "Man glaubt, nicht kommunizieren zu können.",
+   "s": 1
+  }
+ ]
+}

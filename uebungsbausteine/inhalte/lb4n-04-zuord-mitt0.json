@@ -1,0 +1,34 @@
+{
+ "titel": "Zuordnung: Beispiele erkennen",
+ "anleitung": "Ordne jedem Begriff die passende Erklärung zu.",
+ "paare": [
+  [
+   "A sieht B winken und auf sich zukommen. A wendet sich ab und geht schnell in eine Seitengasse.",
+   "Abweisung durch Abwenden und Weggehen"
+  ],
+  [
+   "A: „Hey, geht's dir gut?“ B: „Na, mal wieder als Hobby-Psychologe unterwegs?“",
+   "widerwillige Annahme mit spöttischem Ton"
+  ],
+  [
+   "A: „Mensch, war der Film toll!“ B: „Genau! Richtig schön blöd!“",
+   "Entwertung durch ironische Antwort"
+  ],
+  [
+   "A: „Wie geht's?“ B: „Gut!“ A: „Was hast du heute gemacht?“ B: „Alles Mögliche.“ A: „Wie war's in der Schule?“ B: „Wie immer.“",
+   "widerwillige Annahme durch einsilbige Antworten"
+  ],
+  [
+   "A sitzt mit geschlossenen Augen und verschränkten Armen da. A: „Lass mich in Ruhe!“ A steht auf und geht.",
+   "einseitige Beendigung der Kommunikation"
+  ],
+  [
+   "A: „Wie fandest du den Film?“ B: „Keine Ahnung, mir brummt grad der Schädel.“",
+   "Flucht in Symptome"
+  ],
+  [
+   "A: „Wie meinst du das, Antonia ist cool drauf?“ B: „Ach, was weiß ich, manchmal laber ich halt so daher.“",
+   "Ungeschehen-Machen der Aussage"
+  ]
+ ]
+}

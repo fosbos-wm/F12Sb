@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Interaktion, Kommunikation, Abgrenzung",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "soziale Interaktion",
+  "soziale Kommunikation",
+  "keine soziale Kommunikation"
+ ],
+ "items": [
+  {
+   "t": "Die Partner agieren und reagieren aufeinander.",
+   "k": 0
+  },
+  {
+   "t": "Sie beeinflussen und steuern sich gegenseitig.",
+   "k": 0
+  },
+  {
+   "t": "Die Äußerung des einen ist Ergebnis und Ursache der Äußerung des anderen.",
+   "k": 0
+  },
+  {
+   "t": "Sie bezieht sich auf alle Vorgänge zwischen Menschen.",
+   "k": 0
+  },
+  {
+   "t": "Vermittlung, Aufnahme und Austausch von Informationen",
+   "k": 1
+  },
+  {
+   "t": "Zu den Informationen zählen Gefühle, Wünsche und Bedürfnisse.",
+   "k": 1
+  },
+  {
+   "t": "Sie spielt sich immer in einer sozialen Situation ab.",
+   "k": 1
+  },
+  {
+   "t": "Ein Paar teilt durch Streicheln mit, dass es sich mag.",
+   "k": 1
+  },
+  {
+   "t": "Ein Selbstgespräch (intrapersonale Kommunikation)",
+   "k": 2
+  },
+  {
+   "t": "Fernsehnachrichten ohne Rückmeldung der Zuschauer",
+   "k": 2
+  },
+  {
+   "t": "Eine einzelne Mitteilung ohne wechselseitigen Ablauf",
+   "k": 2
+  },
+  {
+   "t": "Interaktion mit einem Computer, der „error“ anzeigt",
+   "k": 2
+  }
+ ]
+}

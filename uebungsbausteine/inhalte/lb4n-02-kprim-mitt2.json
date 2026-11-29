@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Aussagen prüfen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zur erfolgreichen Kommunikation sind richtig?",
+   "statements": [
+    {
+     "text": "Die Beteiligten erreichen ihr Ziel.",
+     "richtig": true
+    },
+    {
+     "text": "Sie liegt vor, wenn niemals gestritten wird.",
+     "richtig": false
+    },
+    {
+     "text": "Die gewünschte und beabsichtigte Wirkung tritt ein.",
+     "richtig": true
+    },
+    {
+     "text": "Sie hängt nicht vom Ziel der Beteiligten ab.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur gestörten Kommunikation sind richtig?",
+   "statements": [
+    {
+     "text": "Die beabsichtigte Wirkung bleibt aus.",
+     "richtig": true
+    },
+    {
+     "text": "Sie hat keine Folgen für die Beteiligten.",
+     "richtig": false
+    },
+    {
+     "text": "Folgen können Konflikte und Einsamkeit sein.",
+     "richtig": true
+    },
+    {
+     "text": "Sie liegt nur vor, wenn laut gesprochen wird.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Funktionen sind richtig?",
+   "statements": [
+    {
+     "text": "Kommunikation schafft und erhält Beziehungen.",
+     "richtig": true
+    },
+    {
+     "text": "Durch Kommunikation erfährt man, was von einem erwartet wird.",
+     "richtig": true
+    },
+    {
+     "text": "Kommunikation hat nichts mit Bedürfnisbefriedigung zu tun.",
+     "richtig": false
+    },
+    {
+     "text": "Nur durch Kommunikation lassen sich Konflikte bewältigen.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

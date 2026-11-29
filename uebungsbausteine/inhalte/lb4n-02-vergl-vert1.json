@@ -1,0 +1,46 @@
+{
+ "titel": "Theorievergleich: Erfolg und Störung",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Spricht für erfolgreiche Kommunikation",
+  "Spricht für gestörte Kommunikation"
+ ],
+ "karten": [
+  {
+   "t": "Beide erreichen ihr Ziel.",
+   "s": 0
+  },
+  {
+   "t": "Die Wirkung entspricht der Absicht.",
+   "s": 0
+  },
+  {
+   "t": "Ein Bedürfnis nach Zuwendung wird befriedigt.",
+   "s": 0
+  },
+  {
+   "t": "Ein Konflikt wird besprochen und gelöst.",
+   "s": 0
+  },
+  {
+   "t": "Die Beteiligten gehen auseinander, ohne ihre Absicht verwirklicht zu haben.",
+   "s": 1
+  },
+  {
+   "t": "Das Gespräch endet im Streit.",
+   "s": 1
+  },
+  {
+   "t": "Die Beteiligten fühlen sich einsam und unzufrieden.",
+   "s": 1
+  },
+  {
+   "t": "Die beabsichtigte Wirkung bleibt aus.",
+   "s": 1
+  },
+  {
+   "t": "Die Beziehung bricht auseinander.",
+   "s": 1
+  }
+ ]
+}

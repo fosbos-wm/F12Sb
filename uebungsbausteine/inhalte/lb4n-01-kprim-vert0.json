@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Fabian fragt Yuuki: „Willst du mit mir Baustelle spielen?“ Yuuki wedelt mit der Hand wie ein Scheibenwischer. Fabian zieht beleidigt ab. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Yuuki kommuniziert, obwohl er nichts sagt.",
+     "richtig": true
+    },
+    {
+     "text": "Fabians Rückzug ist eine Reaktion auf Yuukis Verhalten.",
+     "richtig": true
+    },
+    {
+     "text": "Es liegt keine soziale Interaktion vor, weil Yuuki nicht antwortet.",
+     "richtig": false
+    },
+    {
+     "text": "Yuukis Handbewegung ist keine Information, weil sie nicht sachlich ist.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Johanna zieht die Socken aus. Ihr Bruder Fabian hebt den Zeigefinger und schaut sie scharf an. Johanna zieht die Socken wieder an. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Fabian steuert Johannas Verhalten durch seine Mitteilung.",
+     "richtig": true
+    },
+    {
+     "text": "Es findet soziale Kommunikation ohne Worte statt.",
+     "richtig": true
+    },
+    {
+     "text": "Weil Fabian nichts sagt, liegt keine Kommunikation vor.",
+     "richtig": false
+    },
+    {
+     "text": "Da nur Fabian handelt, ist das ein Selbstgespräch.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Im Team wird diskutiert, wie die Kinder interagieren und kommunizieren. Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Kinder, die nicht sprechen, können trotzdem soziale Kommunikation betreiben.",
+     "richtig": true
+    },
+    {
+     "text": "Soziale Kommunikation setzt immer eine soziale Situation voraus.",
+     "richtig": true
+    },
+    {
+     "text": "Die Interaktion eines Kindes mit einem Spielzeug ist soziale Interaktion.",
+     "richtig": false
+    },
+    {
+     "text": "Wer Gefühle durch Mimik zeigt, vermittelt keine Information.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "titel": "Diagnose: Welche Störung liegt vor?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "A: „Hey, geht's dir gut?“ B: „Na, mal wieder als Hobby-Psychologe unterwegs?“",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Flucht in Symptome",
+    "widerwillige Annahme",
+    "einseitige Beendigung",
+    "erfolgreiche Kommunikation"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "B geht auf die Frage nicht offen ein.",
+     "ok": true
+    },
+    {
+     "t": "B steht auf und verlässt den Raum.",
+     "ok": false
+    },
+    {
+     "t": "B antwortet, aber spöttisch und ohne Bereitschaft.",
+     "ok": true
+    }
+   ],
+   "erkl": "B nimmt die Kommunikation an, aber widerwillig. Das ist ein Verstoß gegen das Signalisieren von Kommunikationsbereitschaft."
+  },
+  {
+   "fall": "A: „Martin und Karin haben sich getrennt, das ist schade.“ B: „Ja. Wollen wir nachher ins Kino?“ A: „Hör doch mal zu!“ B: „Nach dem Kino noch in die Kneipe.“",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Flucht in Symptome",
+    "Ungeschehen-Machen",
+    "Entwertung durch Themenwechsel",
+    "Abweisung durch Weggehen"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "B behauptet, Kopfschmerzen zu haben.",
+     "ok": false
+    },
+    {
+     "t": "B geht nicht auf die Aussage von A ein.",
+     "ok": true
+    },
+    {
+     "t": "B wechselt das Thema und ist nicht bei der Sache.",
+     "ok": true
+    }
+   ],
+   "erkl": "Häufiger Themenwechsel und Nicht-bei-der-Sache-Sein sind typische Formen der Entwertung."
+  },
+  {
+   "fall": "A: „Wie meinst du das, Antonia ist cool drauf?“ B: „Ach, was weiß ich, manchmal laber ich halt so daher.“",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Flucht in Symptome",
+    "Ungeschehen-Machen",
+    "einseitige Beendigung",
+    "erfolgreiche Kommunikation"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "B nimmt die Mitteilung nachträglich zurück.",
+     "ok": true
+    },
+    {
+     "t": "B beendet das Gespräch, indem er geht.",
+     "ok": false
+    },
+    {
+     "t": "B erklärt seine Aussage für bedeutungslos.",
+     "ok": true
+    }
+   ],
+   "erkl": "Beim Ungeschehen-Machen wird eine stattgefundene Kommunikation für wertlos erklärt."
+  },
+  {
+   "fall": "A fragt: „Erklär mir bitte, warum du das gemacht hast!“ B schaut zu Boden und schweigt.",
+   "frage": "Welche Aussage trifft zu?",
+   "optionen": [
+    "B kommuniziert nicht, weil er schweigt",
+    "B ignoriert die Frage und kommuniziert dennoch",
+    "B nimmt die Kommunikation erfolgreich an",
+    "Es liegt Massenkommunikation vor"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Wer schweigt, teilt nichts mit.",
+     "ok": false
+    },
+    {
+     "t": "B antwortet nicht auf das, was A gesagt hat.",
+     "ok": true
+    },
+    {
+     "t": "Schweigen und Wegsehen haben Mitteilungscharakter.",
+     "ok": true
+    }
+   ],
+   "erkl": "Man kann nicht nicht kommunizieren. Das Nicht-Antworten ist ein Ignorieren und eine Abweisung."
+  }
+ ]
+}

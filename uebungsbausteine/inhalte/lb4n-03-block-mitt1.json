@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Komponenten und Funktionen",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Ausdruck (Sender)",
+  "Appell (Empfänger)",
+  "Darstellung (Dinge)"
+ ],
+ "items": [
+  {
+   "t": "Ich bin richtig wütend!",
+   "k": 0
+  },
+  {
+   "t": "Ich freue mich so auf das Wochenende.",
+   "k": 0
+  },
+  {
+   "t": "Ich habe Angst vor der Prüfung.",
+   "k": 0
+  },
+  {
+   "t": "Komm bitte sofort her!",
+   "k": 1
+  },
+  {
+   "t": "Räum bitte dein Zimmer auf!",
+   "k": 1
+  },
+  {
+   "t": "Bleib stehen!",
+   "k": 1
+  },
+  {
+   "t": "Der Zug nach München fährt um 8 Uhr ab.",
+   "k": 2
+  },
+  {
+   "t": "Gestern war ich mit meiner Freundin am See.",
+   "k": 2
+  },
+  {
+   "t": "Die Ampel schaltet auf Rot.",
+   "k": 2
+  },
+  {
+   "t": "Hilf mir mal!",
+   "k": 1
+  },
+  {
+   "t": "Mir tut der Kopf weh.",
+   "k": 0
+  },
+  {
+   "t": "Die Klausur umfasst drei Aufgaben.",
+   "k": 2
+  }
+ ]
+}

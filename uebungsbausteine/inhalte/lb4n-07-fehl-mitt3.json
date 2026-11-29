@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung zum vierten Axiom prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre das vierte Axiom“ antwortet eine Schülerin:",
+ "saetze": [
+  {
+   "t": "Menschliche Kommunikation bedient sich digitaler und analoger Modalitäten.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Die digitale Kommunikation ist ausdruckshaft, die analoge sprachlich-begrifflich.",
+   "falsch": true,
+   "korr": "Digital ist sprachlich-begrifflich, analog ist ausdruckshaft."
+  },
+  {
+   "t": "Die analoge Kommunikation ist eher mehrdeutig.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Die digitale Kommunikation vermittelt vor allem den Beziehungsaspekt.",
+   "falsch": true,
+   "korr": "Sie vermittelt vor allem den Inhaltsaspekt."
+  },
+  {
+   "t": "Bei Nichtübereinstimmung widersprechen sich Wort und Ausdruck.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Erfolgreiche Kommunikation liegt vor, wenn eine Modalität deutlich überwiegt.",
+   "falsch": true,
+   "korr": "Erfolgreich ist sie bei Ausgeglichenheit beider Modalitäten."
+  },
+  {
+   "t": "Analoge Kommunikation eignet sich gut zur Vermittlung von Gefühlen und Stimmungen.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

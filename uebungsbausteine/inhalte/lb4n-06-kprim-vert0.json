@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Ehepaar beim Therapeuten: „Die Ehe ist schlecht, weil mein Mann nicht gut drauf ist.“ – „Ich bin nicht gut drauf, weil die Ehe schlecht ist.“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Es liegt eine widersprüchliche Interpunktion vor.",
+     "richtig": true
+    },
+    {
+     "text": "Jeder sieht das Verhalten des anderen als Ursache des eigenen.",
+     "richtig": true
+    },
+    {
+     "text": "Von außen betrachtet ist nur der Standpunkt der Frau stichhaltig.",
+     "richtig": false
+    },
+    {
+     "text": "Die Interaktion der beiden verläuft linear.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Benjamins Vater kontrolliert die Hausaufgaben, Benjamin lernt umso weniger. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Der Vater übt Druck und Kontrolle aus und setzt einen Anfangspunkt.",
+     "richtig": true
+    },
+    {
+     "text": "Mehr Kontrolle verstärkt Benjamins Verhalten im Regelkreis.",
+     "richtig": true
+    },
+    {
+     "text": "Beide haben die gleiche Interpunktion.",
+     "richtig": false
+    },
+    {
+     "text": "Es liegt Beziehungsblindheit vor.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Metakommunikation kann helfen, Interpunktionen anzugleichen.",
+     "richtig": true
+    },
+    {
+     "text": "In einem Streit liegt die Ursache immer bei dem, der angefangen hat.",
+     "richtig": false
+    },
+    {
+     "text": "„Du wirst es zu nichts bringen“ kann ein entsprechendes Verhalten erzeugen.",
+     "richtig": true
+    },
+    {
+     "text": "Wer sein Verhalten mit dem des anderen entschuldigt, trägt zur Lösung bei.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

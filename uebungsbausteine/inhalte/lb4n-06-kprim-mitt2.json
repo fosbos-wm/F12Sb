@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Aussagen prüfen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zum dritten Axiom sind richtig?",
+   "statements": [
+    {
+     "text": "Jedes Verhalten ist Reaktion auf das Verhalten des anderen.",
+     "richtig": true
+    },
+    {
+     "text": "Jedes Verhalten ist zugleich Reiz und Verstärkung für das Verhalten des anderen.",
+     "richtig": true
+    },
+    {
+     "text": "Es gibt immer einen eindeutigen Anfang der Kommunikation.",
+     "richtig": false
+    },
+    {
+     "text": "Soziale Kommunikation verläuft linear.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur Interpunktion sind richtig?",
+   "statements": [
+    {
+     "text": "Interpunktion ist die Gliederung des Kommunikationsablaufs.",
+     "richtig": true
+    },
+    {
+     "text": "Die Teilnehmer legen Ursache und Wirkung häufig unterschiedlich fest.",
+     "richtig": true
+    },
+    {
+     "text": "Sie bedeutet, dass beide den Anfangspunkt gleich sehen müssen.",
+     "richtig": false
+    },
+    {
+     "text": "Sie bezeichnet die Pausen im Gespräch.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Störungen sind richtig?",
+   "statements": [
+    {
+     "text": "Selbsterfüllende Prophezeiungen verstoßen gegen dieses Axiom.",
+     "richtig": true
+    },
+    {
+     "text": "Druck und Zwang setzen einen Anfangspunkt in der Kommunikation.",
+     "richtig": true
+    },
+    {
+     "text": "Je mehr jemand seine Interpunktion für die einzig richtige hält, desto erfolgreicher wird die Kommunikation.",
+     "richtig": false
+    },
+    {
+     "text": "Entschuldigung und Rechtfertigung mit dem Verhalten des anderen fördern die Kommunikation.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

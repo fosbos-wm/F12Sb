@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Erfolgreich oder gestört?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Ein Liebespaar spricht über den Tag, sie fühlen sich danach geborgen und nah.",
+   "frage": "Wie ist die Kommunikation einzuordnen?",
+   "optionen": [
+    "erfolgreich",
+    "Massenkommunikation",
+    "gestört",
+    "keine Kommunikation"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Die gewünschte Wirkung tritt ein.",
+     "ok": true
+    },
+    {
+     "t": "Es fehlt die Absicht.",
+     "ok": false
+    },
+    {
+     "t": "Das Ziel (Geborgenheit, Nähe) wird erreicht.",
+     "ok": true
+    }
+   ],
+   "erkl": "Das Paar erreicht sein Ziel nach Sicherheit, Wärme und Zuwendung."
+  },
+  {
+   "fall": "Eine Mutter will ihre Tochter beruhigen. Das Gespräch endet mit Türenknallen und beide sind wütend.",
+   "frage": "Wie ist die Kommunikation einzuordnen?",
+   "optionen": [
+    "erfolgreich",
+    "intrapersonale Kommunikation",
+    "gestört",
+    "nur Interaktion"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "Die beabsichtigte Wirkung bleibt aus.",
+     "ok": true
+    },
+    {
+     "t": "Es wurde viel gesprochen, also ist sie erfolgreich.",
+     "ok": false
+    },
+    {
+     "t": "Das Ziel der Mutter wird nicht erreicht.",
+     "ok": true
+    }
+   ],
+   "erkl": "Das Ziel Beruhigung wurde verfehlt, es entsteht sogar Ärger."
+  },
+  {
+   "fall": "Ein Schüler fragt nach Hilfe, bekommt sie und versteht die Aufgabe nun.",
+   "frage": "Wie ist die Kommunikation einzuordnen?",
+   "optionen": [
+    "ein Selbstgespräch",
+    "Massenkommunikation",
+    "gestört",
+    "erfolgreich"
+   ],
+   "r": 3,
+   "belege": [
+    {
+     "t": "Das Wissen wird erweitert.",
+     "ok": true
+    },
+    {
+     "t": "Das Ziel (Hilfe, Verstehen) wird erreicht.",
+     "ok": true
+    },
+    {
+     "t": "Eine Wirkung ist ausgeblieben.",
+     "ok": false
+    }
+   ],
+   "erkl": "Wissenserweiterung ist eine Funktion von Kommunikation; hier gelingt sie."
+  }
+ ]
+}

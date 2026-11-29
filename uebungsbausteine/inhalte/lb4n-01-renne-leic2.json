@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Was bedeutet das lateinische „inter“?",
+   "o": [
+    "verbinden",
+    "zwischen",
+    "das Handeln",
+    "gemeinsam"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was bezeichnet soziale Interaktion?",
+   "o": [
+    "ein Selbstgespräch",
+    "jede Mitteilung an viele Menschen",
+    "das wechselseitig aufeinander bezogene Verhalten zwischen Menschen",
+    "die Wirkung von Medien"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was umfasst der Begriff Information?",
+   "o": [
+    "nur gesprochene Sätze",
+    "nur schriftliche Mitteilungen",
+    "nur Nachrichten",
+    "Sachinhalte, aber auch Gefühle, Wünsche und Bedürfnisse"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welcher Satz stimmt?",
+   "o": [
+    "Wer interagiert, kommuniziert gleichzeitig.",
+    "Wer kommuniziert, interagiert nicht.",
+    "Interaktion gibt es nur bei Gegenständen.",
+    "Kommunikation ist nur mit Worten möglich."
+   ],
+   "r": 0
+  },
+  {
+   "f": "Warum ist ein Selbstgespräch keine soziale Kommunikation?",
+   "o": [
+    "Es hat keinen Inhalt.",
+    "Es ist zu leise.",
+    "Es findet nicht in einer sozialen Situation statt.",
+    "Es enthält keine Wörter."
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was fehlt bei der Massenkommunikation?",
+   "o": [
+    "der gegenseitige Informationsaustausch und die wechselseitige Beeinflussung",
+    "Sprache",
+    "Information",
+    "ein Sender"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was bedeutet „communico“?",
+   "o": [
+    "gemeinsam machen, sich mitteilen, sich besprechen",
+    "die Gemeinschaft betreffend",
+    "das Handeln",
+    "zwischen"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Wann spricht man von sozialer Kommunikation?",
+   "o": [
+    "wenn ein wechselseitiger Ablauf von Mitteilungen zwischen zwei oder mehreren Personen stattfindet",
+    "wenn eine Person eine einzelne Mitteilung sendet",
+    "wenn jemand allein nachdenkt",
+    "wenn nur Gegenstände reagieren"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Worin unterscheidet sich Interaktion von sozialer Interaktion?",
+   "o": [
+    "Interaktion ist immer ein Gespräch.",
+    "Soziale Interaktion braucht keine Menschen.",
+    "Es gibt keinen Unterschied.",
+    "Interaktion kann sich auch auf Gegenstände beziehen."
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was sagen Watzlawick und Beavin über Verhalten?",
+   "o": [
+    "Schweigen ist keine Mitteilung.",
+    "Nur Wörter sind Kommunikation.",
+    "Verhalten hat nur selten Wirkung.",
+    "Alles Verhalten ist Kommunikation."
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wofür sind Interaktion und Kommunikation die Grundlage?",
+   "o": [
+    "nur für die Schule",
+    "für jedes Zusammenleben, für Beziehungen und die Befriedigung von Bedürfnissen",
+    "nur für Medien",
+    "nur für die Familie"
+   ],
+   "r": 1
+  }
+ ]
+}

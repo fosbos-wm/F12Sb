@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Aussagen prüfen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zur sozialen Interaktion sind richtig?",
+   "statements": [
+    {
+     "text": "Sie meint das wechselseitig aufeinander bezogene Verhalten zwischen zwei oder mehreren Personen.",
+     "richtig": true
+    },
+    {
+     "text": "Sie bezieht sich nur auf Gespräche mit Worten.",
+     "richtig": false
+    },
+    {
+     "text": "Die Partner beeinflussen und steuern sich gegenseitig.",
+     "richtig": true
+    },
+    {
+     "text": "Sie ist von der Interaktion mit Gegenständen nicht zu unterscheiden.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur sozialen Kommunikation sind richtig?",
+   "statements": [
+    {
+     "text": "Information umfasst auch Gefühle, Wünsche und Bedürfnisse.",
+     "richtig": true
+    },
+    {
+     "text": "Ein Selbstgespräch ist soziale Kommunikation.",
+     "richtig": false
+    },
+    {
+     "text": "Wer interagiert, kommuniziert gleichzeitig.",
+     "richtig": true
+    },
+    {
+     "text": "Massenkommunikation ist soziale Kommunikation, weil viele Menschen erreicht werden.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur Bedeutung sind richtig?",
+   "statements": [
+    {
+     "text": "Ohne soziale Kommunikation wäre ein gesellschaftliches Zusammenleben nicht möglich.",
+     "richtig": true
+    },
+    {
+     "text": "Menschen kommunizieren miteinander, um eine bestimmte Absicht oder ein Ziel zu erreichen.",
+     "richtig": true
+    },
+    {
+     "text": "Soziale Kommunikation dient nur dem Austausch sachlicher Nachrichten.",
+     "richtig": false
+    },
+    {
+     "text": "Interaktion und Kommunikation sind ein Wesensmerkmal des Menschseins.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

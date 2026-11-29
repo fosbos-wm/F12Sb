@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Ein Mann sagt zu seiner Frau: „Ich bin total erschöpft.“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Der Satz hat vor allem Ausdrucksfunktion.",
+     "richtig": true
+    },
+    {
+     "text": "Er kann zugleich an die Frau appellieren, Rücksicht zu nehmen.",
+     "richtig": true
+    },
+    {
+     "text": "Der Satz hat keine Darstellungsfunktion, weil er nichts mitteilt.",
+     "richtig": false
+    },
+    {
+     "text": "Der Satz hat nur Appellfunktion.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Eine Lehrerin sagt: „Es ist schon 8:05 Uhr.“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Der Satz stellt einen Sachverhalt dar (Darstellung).",
+     "richtig": true
+    },
+    {
+     "text": "Er kann zugleich als Appell gemeint sein, pünktlich zu sein.",
+     "richtig": true
+    },
+    {
+     "text": "Der Satz kann nur eine Funktion haben.",
+     "richtig": false
+    },
+    {
+     "text": "Ein Ausdruck von Ärger ist ausgeschlossen.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Bühlers Modell veranschaulicht Sprachfunktionen.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Mitteilung kann gleichzeitig Ausdruck, Appell und Darstellung leisten.",
+     "richtig": true
+    },
+    {
+     "text": "Das Modell erklärt vollständig, wie Beziehungen Gespräche steuern.",
+     "richtig": false
+    },
+    {
+     "text": "Der Empfänger spielt im Modell keine Rolle.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

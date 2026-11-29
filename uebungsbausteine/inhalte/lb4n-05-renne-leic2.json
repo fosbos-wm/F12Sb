@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Wie lautet das zweite Axiom?",
+   "o": [
+    "Kommunikation bedient sich digitaler und analoger Modalitäten.",
+    "Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt, derart, dass letzterer den ersteren bestimmt.",
+    "Kommunikation ist immer symmetrisch.",
+    "Man kann nicht nicht kommunizieren."
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was ist der Inhaltsaspekt?",
+   "o": [
+    "die Lautstärke",
+    "das Wie einer Mitteilung",
+    "die Beziehung der Partner",
+    "das Was einer Mitteilung"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was ist der Beziehungsaspekt?",
+   "o": [
+    "die Informationsmenge",
+    "das Thema",
+    "das Wie einer Mitteilung",
+    "das Was einer Mitteilung"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welche Ebene bestimmt die andere?",
+   "o": [
+    "Beide sind unabhängig voneinander.",
+    "Der Beziehungsaspekt bestimmt den Inhaltsaspekt.",
+    "Der Inhaltsaspekt bestimmt den Beziehungsaspekt.",
+    "Keine"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wann sind Kommunikationsstörungen vor allem zu erwarten?",
+   "o": [
+    "wenn zu viel gelacht wird",
+    "wenn die Partner einig sind",
+    "wenn die beiden Ebenen miteinander verwechselt werden",
+    "wenn jemand laut spricht"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was bedeutet Konfusion?",
+   "o": [
+    "Eskalation",
+    "Ignorieren",
+    "Unklarheit zwischen Inhalts- und Beziehungsebene",
+    "Einigkeit auf beiden Ebenen"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was ist Beziehungsblindheit?",
+   "o": [
+    "Beschränkung auf die Inhaltsebene und Vernachlässigung der Beziehungsebene",
+    "ein Selbstgespräch",
+    "Beschränkung auf die Beziehungsebene",
+    "Zu viel Anerkennung"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Woran zeigt der Sender die Beziehungsbotschaft?",
+   "o": [
+    "nur an den Wörtern",
+    "nur am Thema",
+    "an Tonfall, Stimme, Mimik, Gestik und Haltung",
+    "an der Dauer des Gesprächs"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was ist der Idealfall erfolgreicher Kommunikation beim zweiten Axiom?",
+   "o": [
+    "ständiger Themenwechsel",
+    "Schweigen",
+    "Einigkeit über Inhalt und Beziehung",
+    "Uneinigkeit auf beiden Ebenen"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wann bleibt Kommunikation trotz Uneinigkeit auf der Inhaltsebene erfolgreich?",
+   "o": [
+    "wenn einer nachgibt",
+    "wenn niemand mehr spricht",
+    "wenn die Beziehung nicht beeinträchtigt wird",
+    "wenn laut gesprochen wird"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was drückt „Hast du das selbst gemacht?“ auf der Beziehungsebene aus?",
+   "o": [
+    "immer Misstrauen",
+    "immer Lob",
+    "je nach Tonfall Bewunderung, Ärger oder Misstrauen",
+    "nichts"
+   ],
+   "r": 2
+  }
+ ]
+}

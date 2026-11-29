@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Wie lautet das dritte Axiom sinngemäß?",
+   "o": [
+    "Jede Kommunikation hat einen Inhalts- und Beziehungsaspekt.",
+    "Man kann nicht nicht kommunizieren.",
+    "Kommunikation ist immer symmetrisch.",
+    "Das Verhalten ist Reaktion auf das Verhalten des anderen und zugleich Reiz und Verstärkung für dessen Verhalten."
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was bildet soziale Kommunikation nach dem dritten Axiom?",
+   "o": [
+    "eine Einbahnstraße",
+    "ein System bzw. einen Regelkreis",
+    "eine Kette mit eindeutigem Anfang",
+    "ein Selbstgespräch"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was bedeutet Interpunktion?",
+   "o": [
+    "eine Pause im Gespräch",
+    "ein Gesprächsabbruch",
+    "Satzzeichen im Gespräch",
+    "Gliederung des Ablaufs mit Festlegung von Ursache und Wirkung"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wann ist erfolglose Kommunikation sehr wahrscheinlich?",
+   "o": [
+    "wenn beide dieselbe Interpunktion haben",
+    "wenn über die Beziehung gesprochen wird",
+    "wenn Ursache und Wirkung unterschiedlich festgelegt werden",
+    "wenn beide ruhig bleiben"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was kennzeichnet gleiche Interpunktion?",
+   "o": [
+    "Beide reden gleichzeitig.",
+    "Beide schweigen.",
+    "Beide legen als Ursache und Wirkung die gleichen Sachverhalte fest.",
+    "Jeder sieht den anderen als Ursache."
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wie lautet der Gedanke „Ich bin so, weil du …“?",
+   "o": [
+    "Es ist eine Ich-Botschaft.",
+    "Beide Verhalten werden gleichgesetzt.",
+    "Das eigene Verhalten wird als Ursache gesehen.",
+    "Das eigene Verhalten wird als Reaktion auf das des anderen gesehen."
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was ist eine selbsterfüllende Prophezeiung?",
+   "o": [
+    "ein Gesprächsende",
+    "eine Behauptung über eine Person, die ein entsprechendes Verhalten erzeugt",
+    "eine Wettervorhersage",
+    "ein Lob"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welches Beispiel ist eine selbsterfüllende Prophezeiung?",
+   "o": [
+    "„Wie meinst du das?“",
+    "„Danke für deine Hilfe.“",
+    "„Ich bin enttäuscht, wenn du zu spät kommst.“",
+    "„Du wirst es in deinem Leben zu nichts bringen!“"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Warum kann Druck und Zwang Störungen hervorrufen?",
+   "o": [
+    "Er fördert die Freiheit der Reaktion.",
+    "Es wird ein Anfangspunkt gesetzt und ein Verhalten aufgezwungen.",
+    "Er beendet den Regelkreis.",
+    "Er schafft gleiche Interpunktion."
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was verhilft zu einer erfolgreichen Kommunikation beim dritten Axiom?",
+   "o": [
+    "Metakommunikation in positiver Atmosphäre",
+    "Masken des Partners",
+    "Schweigen",
+    "Festlegung des Schuldigen"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Wie sieht Watzlawick den Standpunkt der Partner, von außen betrachtet?",
+   "o": [
+    "Immer der zweite ist im Recht.",
+    "Der Lauteste hat recht.",
+    "Immer der erste ist im Recht.",
+    "Weder der eine noch der andere ist stichhaltig, die Interaktion ist kreisförmig."
+   ],
+   "r": 3
+  }
+ ]
+}

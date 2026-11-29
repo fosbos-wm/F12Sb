@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Welche Störung liegt vor?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Ein Schüler sagt: „Natürlich höre ich dir zu“, blickt dabei aber auf sein Handy und tippt.",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Beziehungsblindheit",
+    "Nichtübereinstimmung von digitaler und analoger Modalität",
+    "Überwiegen der digitalen Modalität",
+    "widersprüchliche Interpunktion"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Wort und Ausdruck widersprechen sich.",
+     "ok": true
+    },
+    {
+     "t": "Beide legen Ursache und Wirkung unterschiedlich fest.",
+     "ok": false
+    },
+    {
+     "t": "Das Verhalten (Handy) zeigt etwas anderes als der Satz.",
+     "ok": true
+    }
+   ],
+   "erkl": "Digital: „Ich höre zu“. Analog: Blick und Tippen aufs Handy. Das sind widersprüchliche Botschaften."
+  },
+  {
+   "fall": "Eine Mutter schweigt nach dem Streit, knallt Türen und räumt demonstrativ laut auf, ohne ein Wort zu sagen.",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Konfusion der Ebenen",
+    "selbsterfüllende Prophezeiung",
+    "Überwiegen der digitalen Modalität",
+    "Überwiegen der analogen Modalität"
+   ],
+   "r": 3,
+   "belege": [
+    {
+     "t": "Der Sachverhalt wird eindeutig benannt.",
+     "ok": false
+    },
+    {
+     "t": "Es werden keine Worte verwendet.",
+     "ok": true
+    },
+    {
+     "t": "Ausdruck und Verhalten tragen die ganze Botschaft.",
+     "ok": true
+    }
+   ],
+   "erkl": "Eine Modalität überwiegt: Der Ärger wird nur analog vermittelt, nicht in Worte gefasst."
+  },
+  {
+   "fall": "Ein Teamleiter nennt in Besprechungen nur Zahlen und Termine, ohne je Gefühle, Anerkennung oder persönliche Worte zu zeigen.",
+   "frage": "Welche Störung liegt vor?",
+   "optionen": [
+    "Überwiegen der digitalen Modalität",
+    "Druck und Zwang",
+    "Mehrdeutigkeit",
+    "Nichtbewusstsein analoger Kommunikation"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Wort und Ausdruck widersprechen sich.",
+     "ok": false
+    },
+    {
+     "t": "Es kommt nur Sachinformation vor.",
+     "ok": true
+    },
+    {
+     "t": "Analoge Signale und Gefühle fehlen.",
+     "ok": true
+    }
+   ],
+   "erkl": "Die digitale Modalität überwiegt, die analoge wird vernachlässigt."
+  }
+ ]
+}

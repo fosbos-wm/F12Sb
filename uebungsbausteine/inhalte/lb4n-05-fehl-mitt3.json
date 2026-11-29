@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung zum zweiten Axiom prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre das zweite Axiom“ antwortet eine Schülerin:",
+ "saetze": [
+  {
+   "t": "Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Der Inhaltsaspekt ist das Wie, der Beziehungsaspekt das Was.",
+   "falsch": true,
+   "korr": "Der Inhaltsaspekt ist das Was, der Beziehungsaspekt das Wie einer Mitteilung."
+  },
+  {
+   "t": "Der Beziehungsaspekt bestimmt den Inhaltsaspekt.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Der Beziehungsaspekt ist für die Verständigung unwichtig.",
+   "falsch": true,
+   "korr": "Er bestimmt den Inhaltsaspekt und ist daher eine Metakommunikation."
+  },
+  {
+   "t": "Störungen sind zu erwarten, wenn die Ebenen verwechselt werden.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Wenn die Partner inhaltlich uneinig sind, ist die Kommunikation immer gestört.",
+   "falsch": true,
+   "korr": "Sie kann erfolgreich bleiben, wenn die Beziehung nicht beeinträchtigt wird."
+  },
+  {
+   "t": "Der Beziehungsaspekt zeigt sich in Tonfall, Mimik und Gestik.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

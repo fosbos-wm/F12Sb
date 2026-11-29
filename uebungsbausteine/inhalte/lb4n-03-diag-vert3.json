@@ -1,0 +1,84 @@
+{
+ "titel": "Diagnose: Welche Funktion überwiegt?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Ein Kind ruft: „Ich habe solchen Hunger!“",
+   "frage": "Welche Funktion überwiegt?",
+   "optionen": [
+    "Appell",
+    "keine Funktion",
+    "Darstellung",
+    "Ausdruck"
+   ],
+   "r": 3,
+   "belege": [
+    {
+     "t": "Die Innerlichkeit des Senders wird ausgedrückt.",
+     "ok": true
+    },
+    {
+     "t": "Das Kind teilt etwas über sich selbst mit.",
+     "ok": true
+    },
+    {
+     "t": "Es wird ein Gegenstand sachlich beschrieben.",
+     "ok": false
+    }
+   ],
+   "erkl": "Die Mitteilung drückt die Innerlichkeit des Senders aus."
+  },
+  {
+   "fall": "Eine Erzieherin sagt: „Geht bitte alle in den Kreis!“",
+   "frage": "Welche Funktion überwiegt?",
+   "optionen": [
+    "Symbol",
+    "Darstellung",
+    "Ausdruck",
+    "Appell"
+   ],
+   "r": 3,
+   "belege": [
+    {
+     "t": "Es wird nur ein Sachverhalt beschrieben.",
+     "ok": false
+    },
+    {
+     "t": "Das Verhalten der Kinder soll gesteuert werden.",
+     "ok": true
+    },
+    {
+     "t": "Die Mitteilung richtet sich an den Empfänger.",
+     "ok": true
+    }
+   ],
+   "erkl": "Der Appell steuert Erleben und Verhalten des Empfängers."
+  },
+  {
+   "fall": "Ein Erzähler berichtet, wie der Zug heute um 8 Uhr den Bahnhof verlassen hat.",
+   "frage": "Welche Funktion überwiegt?",
+   "optionen": [
+    "Appell",
+    "Darstellung",
+    "Metakommunikation",
+    "Ausdruck"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Der Sender steuert das Verhalten des Empfängers.",
+     "ok": false
+    },
+    {
+     "t": "Es wird etwas über Dinge und Sachverhalte mitgeteilt.",
+     "ok": true
+    },
+    {
+     "t": "Das Ereignis steht im Mittelpunkt.",
+     "ok": true
+    }
+   ],
+   "erkl": "Die Darstellung teilt etwas über die Dinge mit."
+  }
+ ]
+}

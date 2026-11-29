@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre soziale Interaktion und soziale Kommunikation“ antwortet eine Schülerin:",
+ "saetze": [
+  {
+   "t": "Soziale Interaktion ist das wechselseitig aufeinander bezogene Verhalten zwischen Menschen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Interaktion kann sich nur auf Menschen beziehen, nie auf Gegenstände.",
+   "falsch": true,
+   "korr": "Interaktion kann sich auch auf Gegenstände beziehen (z. B. Computer); nur die soziale Interaktion bezieht sich auf Menschen."
+  },
+  {
+   "t": "Soziale Kommunikation ist die Vermittlung, Aufnahme und der Austausch von Informationen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Informationen sind ausschließlich sachliche Inhalte wie Nachrichten.",
+   "falsch": true,
+   "korr": "Informationen umfassen auch Gefühle, Empfindungen, Wünsche und Bedürfnisse."
+  },
+  {
+   "t": "Wer kommuniziert, interagiert gleichzeitig.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Ein Selbstgespräch ist ein typisches Beispiel für soziale Kommunikation.",
+   "falsch": true,
+   "korr": "Das Selbstgespräch ist intrapersonale Kommunikation; soziale Kommunikation findet in einer sozialen Situation statt."
+  },
+  {
+   "t": "Bei der Massenkommunikation fehlt die wechselseitige Beeinflussung.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "titel": "Theorievergleich: Erfolg und Störung beim dritten Axiom",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Erfolgreiche Kommunikation (3. Axiom)",
+  "Gestörte Kommunikation (3. Axiom)"
+ ],
+ "karten": [
+  {
+   "t": "Kommunikation wird als Regelkreis begriffen.",
+   "s": 0
+  },
+  {
+   "t": "Gleiche Interpunktion der Partner",
+   "s": 0
+  },
+  {
+   "t": "Freiheit der Reaktion",
+   "s": 0
+  },
+  {
+   "t": "Metakommunikation in positiver Atmosphäre",
+   "s": 0
+  },
+  {
+   "t": "Ursache und Wirkung werden nicht willkürlich festgelegt.",
+   "s": 0
+  },
+  {
+   "t": "Unterschiedliche, widersprüchliche Interpunktion",
+   "s": 1
+  },
+  {
+   "t": "Entschuldigung und Rechtfertigung mit dem Verhalten des anderen",
+   "s": 1
+  },
+  {
+   "t": "Selbsterfüllende Prophezeiung",
+   "s": 1
+  },
+  {
+   "t": "Druck und Zwang",
+   "s": 1
+  }
+ ]
+}

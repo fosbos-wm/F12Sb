@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung zum dritten Axiom prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre das dritte Axiom“ antwortet ein Schüler:",
+ "saetze": [
+  {
+   "t": "Das Verhalten ist Reaktion auf das Verhalten des anderen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Das Verhalten ist aber nie Reiz für den anderen.",
+   "falsch": true,
+   "korr": "Es ist zugleich Reiz und Verstärkung für das Verhalten des anderen."
+  },
+  {
+   "t": "Kommunikation bildet einen Regelkreis ohne Anfang und Ende.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Die Teilnehmer sehen den Ablauf immer gleich.",
+   "falsch": true,
+   "korr": "Jeder gliedert den Ablauf für sich und legt Ursache und Wirkung auf seine Art fest."
+  },
+  {
+   "t": "Die Gliederung des Ablaufs nennt man Interpunktion.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Je mehr einer seine Interpunktion für die einzig richtige hält, desto erfolgreicher wird die Kommunikation.",
+   "falsch": true,
+   "korr": "Die Kommunikation wird umso erfolgloser sein."
+  },
+  {
+   "t": "Selbsterfüllende Prophezeiungen verstoßen gegen das Axiom.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

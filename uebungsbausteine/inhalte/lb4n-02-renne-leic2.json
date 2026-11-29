@@ -1,0 +1,116 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Wann ist Kommunikation erfolgreich?",
+   "o": [
+    "wenn sie lange dauert",
+    "wenn niemand widerspricht",
+    "wenn die Beteiligten ihr Ziel erreichen und die gewünschte Wirkung eintritt",
+    "wenn viel gesprochen wird"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wann ist Kommunikation gestört?",
+   "o": [
+    "wenn Fachwörter vorkommen",
+    "wenn das Ziel nicht erreicht wird und die beabsichtigte Wirkung ausbleibt",
+    "wenn zwei Menschen streiten",
+    "wenn jemand schweigt"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was ist das vorrangige Ziel sozialer Kommunikation?",
+   "o": [
+    "den anderen verändern",
+    "Erwartungen erfüllen und eigene sowie fremde Bedürfnisse befriedigen",
+    "Recht behalten",
+    "möglichst viele Wörter austauschen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welche Folge kann gestörte Kommunikation haben?",
+   "o": [
+    "mehr Wissen",
+    "bessere Noten",
+    "Auseinanderbrechen von Beziehungen",
+    "automatische Einigung"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welche Funktion hat soziale Kommunikation?",
+   "o": [
+    "Wissen wird gelöscht",
+    "Beziehungen werden verhindert",
+    "Konflikte entstehen zwangsläufig",
+    "Beziehungen werden geschaffen und aufrechterhalten"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was erfährt der Einzelne durch den Informationsaustausch?",
+   "o": [
+    "wie alt andere sind",
+    "wie viel er verdient",
+    "wer recht hat",
+    "was von ihm erwartet wird"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was kann soziale Interaktion verhindern?",
+   "o": [
+    "Bedürfnisse",
+    "Freundschaften",
+    "Sprache",
+    "Angst und Unsicherheit"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welches Beispiel ist erfolgreiche Kommunikation?",
+   "o": [
+    "Ein Liebespaar verwirklicht seine Ziele nach Wärme und Zuwendung.",
+    "Eine Mitteilung bleibt unbeantwortet.",
+    "Ein Gespräch endet im bösen Streit.",
+    "Zwei Menschen gehen ohne Einigung auseinander."
+   ],
+   "r": 0
+  },
+  {
+   "f": "Woran wird der Erfolg einer Kommunikation gemessen?",
+   "o": [
+    "an der Dauer",
+    "an der Zahl der Sätze",
+    "am Ziel der Beteiligten",
+    "an der Lautstärke"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welche Bedürfnisse nennt der Lehrtext?",
+   "o": [
+    "Langeweile, Neid, Ärger",
+    "Hunger, Durst, Schlaf",
+    "Geselligkeit, Sicherheit, Wärme, Geborgenheit, Zuwendung, Anerkennung",
+    "Geld, Besitz, Macht"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was passiert ohne soziale Kommunikation?",
+   "o": [
+    "Es gäbe nur noch Massenkommunikation.",
+    "Es gäbe keine Kultur und kein gesellschaftliches Zusammenleben.",
+    "Nichts ändert sich.",
+    "Es gäbe mehr Beziehungen."
+   ],
+   "r": 1
+  }
+ ]
+}

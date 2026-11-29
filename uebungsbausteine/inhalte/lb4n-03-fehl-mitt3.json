@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Erklärung prüfen",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Auf die Frage „Erkläre das Organon-Modell nach Bühler“ antwortet eine Schülerin:",
+ "saetze": [
+  {
+   "t": "Karl Bühler schuf 1934 ein Grundmodell der sprachlichen Funktionen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Im Mittelpunkt steht das Organon, das Werkzeug bzw. die Botschaft.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Der Sender ist „der Andere“ und der Empfänger „der Eine“.",
+   "falsch": true,
+   "korr": "Der Sender ist „der Eine“, der Empfänger „der Andere“."
+  },
+  {
+   "t": "Dem Sender ist der Ausdruck zugeordnet, dem Empfänger der Appell.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Die Darstellung ist dem Empfänger zugeordnet.",
+   "falsch": true,
+   "korr": "Die Darstellung ist den Gegenständen und Sachverhalten („die Dinge“) zugeordnet."
+  },
+  {
+   "t": "Das Modell ist ein vollständiges Kommunikationsmodell.",
+   "falsch": true,
+   "korr": "Es ist im eigentlichen Sinn kein Kommunikationsmodell, sondern eine Sprachtheorie."
+  },
+  {
+   "t": "Der Appell steuert Erleben und Verhalten des Empfängers.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

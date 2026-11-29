@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Erfolg oder Störung",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "erfolgreich",
+  "gestört",
+  "Folge oder Funktion"
+ ],
+ "items": [
+  {
+   "t": "Das Ziel wird erreicht.",
+   "k": 0
+  },
+  {
+   "t": "Die gewünschte und beabsichtigte Wirkung tritt ein.",
+   "k": 0
+  },
+  {
+   "t": "Ein Liebespaar verwirklicht seine Ziele nach Wärme und Zuwendung.",
+   "k": 0
+  },
+  {
+   "t": "Das Gespräch zur Lösung einer Spannung endet in einem bösen Streit.",
+   "k": 1
+  },
+  {
+   "t": "Das Ziel wird nicht erreicht.",
+   "k": 1
+  },
+  {
+   "t": "Die beabsichtigte Wirkung bleibt aus.",
+   "k": 1
+  },
+  {
+   "t": "Beziehungen werden geschaffen und aufrechterhalten.",
+   "k": 2
+  },
+  {
+   "t": "Erwartungen werden bekannt, ein geordnetes Zusammenleben wird möglich.",
+   "k": 2
+  },
+  {
+   "t": "Auseinanderbrechen von Beziehungen",
+   "k": 2
+  },
+  {
+   "t": "Einsamkeit und Unzufriedenheit",
+   "k": 2
+  },
+  {
+   "t": "Konflikte werden vermieden und bewältigt.",
+   "k": 2
+  },
+  {
+   "t": "Schwierigkeiten im Umgang mit anderen",
+   "k": 2
+  }
+ ]
+}

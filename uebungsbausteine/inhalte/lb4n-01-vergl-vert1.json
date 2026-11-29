@@ -1,0 +1,46 @@
+{
+ "titel": "Theorievergleich: Mit und ohne Worte",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Spricht für Kommunikation auch ohne Worte",
+  "Spricht gegen soziale Kommunikation"
+ ],
+ "karten": [
+  {
+   "t": "Yuuki teilt durch seine Handbewegung einen Wunsch mit.",
+   "s": 0
+  },
+  {
+   "t": "Stefans strahlendes Lächeln erzielt Zustimmung.",
+   "s": 0
+  },
+  {
+   "t": "Stefan lässt die Schultern hängen, wenn er etwas nicht versteht.",
+   "s": 0
+  },
+  {
+   "t": "Fabians erhobener Zeigefinger lässt Johanna die Schuhe anziehen.",
+   "s": 0
+  },
+  {
+   "t": "Information umfasst auch Gefühle, Empfindungen und Wünsche.",
+   "s": 0
+  },
+  {
+   "t": "Ein Kind murmelt allein vor sich hin.",
+   "s": 1
+  },
+  {
+   "t": "Die Nachrichtensprecherin bekommt keine Antwort der Zuschauer.",
+   "s": 1
+  },
+  {
+   "t": "Der Computer zeigt nur „error“ an.",
+   "s": 1
+  },
+  {
+   "t": "Eine einzelne Durchsage ohne wechselseitigen Ablauf",
+   "s": 1
+  }
+ ]
+}

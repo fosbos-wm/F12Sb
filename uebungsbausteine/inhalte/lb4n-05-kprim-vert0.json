@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Susi findet Walter unsympathisch, weil er für konventionelle Tierhaltung eintritt. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Die Uneinigkeit auf der Inhaltsebene wirkt auf die Beziehungsebene.",
+     "richtig": true
+    },
+    {
+     "text": "Die Ebenen werden verwechselt.",
+     "richtig": true
+    },
+    {
+     "text": "Es liegt Beziehungsblindheit vor.",
+     "richtig": false
+    },
+    {
+     "text": "Susi und Walter sind sich auf der Beziehungsebene einig.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Walter wertet die Argumente von Susi ab, weil er wütend auf sie ist. Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Eine negative Beziehung wird auf der Inhaltsebene ausgetragen.",
+     "richtig": true
+    },
+    {
+     "text": "Der Anlass seines Verhaltens ist die Sache, nicht die Beziehung.",
+     "richtig": false
+    },
+    {
+     "text": "Das Abwerten der Argumente ist ein Merkmal dieser Störung.",
+     "richtig": true
+    },
+    {
+     "text": "Diese Störung liegt nur bei Konfusion der Ebenen vor.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Derselbe Satz kann je nach Beziehungsbotschaft Verschiedenes bedeuten.",
+     "richtig": true
+    },
+    {
+     "text": "Der Inhalt allein legt immer fest, wie eine Mitteilung ankommt.",
+     "richtig": false
+    },
+    {
+     "text": "Metakommunikation kann helfen, Unklarheit zwischen den Ebenen zu klären.",
+     "richtig": true
+    },
+    {
+     "text": "Wer nur sachlich bleibt, vermeidet automatisch Störungen.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

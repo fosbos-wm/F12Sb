@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: A: „Wie war's in der Schule?“ B: „Wie immer.“ A: „Was hast du heute gemacht?“ B: „Alles Mögliche.“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Es liegt eine widerwillige Annahme der Kommunikation vor.",
+     "richtig": true
+    },
+    {
+     "text": "B kommuniziert nicht, weil er kaum spricht.",
+     "richtig": false
+    },
+    {
+     "text": "Die Kürze der Antworten teilt A mit, dass B nicht reden möchte.",
+     "richtig": true
+    },
+    {
+     "text": "Es handelt sich um eine Abweisung, weil B gar nicht antwortet.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: A: „Wie fandest du den Film?“ B: „Keine Ahnung, mir brummt grad der Schädel.“ Welche Aussagen sind richtig?",
+   "statements": [
+    {
+     "text": "Es kann eine Flucht in Symptome vorliegen.",
+     "richtig": true
+    },
+    {
+     "text": "Selbst echte Kopfschmerzen können dazu dienen, die Kommunikation einseitig zu beenden.",
+     "richtig": true
+    },
+    {
+     "text": "B hat A nichts mitgeteilt.",
+     "richtig": false
+    },
+    {
+     "text": "Der Dialog ist ein Beispiel für erfolgreiche Kommunikation.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteilung: Welche Aussagen sind fachlich haltbar?",
+   "statements": [
+    {
+     "text": "Auch wer sich bewusst abwendet, kommuniziert.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Kommunikationsverweigerung kann begründet werden, um Störungen zu vermeiden.",
+     "richtig": true
+    },
+    {
+     "text": "Wer „Mit dir will ich nichts zu tun haben!“ sagt, beendet die Kommunikation vollständig.",
+     "richtig": false
+    },
+    {
+     "text": "Ignorieren ist ein neutrales Verhalten ohne Wirkung.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}
