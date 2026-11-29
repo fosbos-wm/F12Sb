@@ -1,0 +1,422 @@
+{
+ "titel": "Watzlawick: drittes Axiom: Selbstlernkurs",
+ "modulart": "selbstlern",
+ "lb": 4,
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Lernsituation ein, klärst die Begriffe, erarbeitest die Theorie ausführlich und wendest sie an. Etwa 60 Minuten.",
+ "abschnitte": [
+  {
+   "kicker": "LB 12.4 · Watzlawick: drittes Axiom",
+   "titel": "Einstieg: Wer hat angefangen?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Du erklärst **Reaktion, Reiz und Verstärkung** im Regelkreis.\n- Du definierst die **Interpunktion** und unterscheidest gleiche von widersprüchlicher.\n- Du nennst **erfolgreiche Kommunikation** und die **vier Störungen**.\n- Du **erkennst** Störungen an typischen Äußerungen und belegst sie am Fall."
+    },
+    {
+     "typ": "situation",
+     "text": "Zwei Geschwister streiten lautstark im Flur. Die Schwester ruft: „Ich schreie nur, weil du mich ständig ärgerst!“ Der Bruder ruft zurück: „Ich ärgere dich nur, weil du immer sofort losschreist!“ Eure Mutter kommt dazu und fragt: „Wer hat denn angefangen?“ – Beide antworten gleichzeitig: „Der andere!“",
+     "label": "Lernsituation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Warum kann die Mutter den Streit nicht einfach durch die Frage nach dem Anfang beenden? Was macht jeder der beiden mit dem Verhalten des anderen?",
+     "hinweis": "3–5 Sätze, vermute erst, bevor du weiterliest",
+     "muster": "Jeder sieht das Verhalten des anderen als Ursache des eigenen („weil du …“). Beide legen den Anfangspunkt an einer anderen Stelle fest. Das Verhalten ist Reaktion und zugleich Verstärkung: Je mehr er ärgert, desto mehr schreit sie, und umgekehrt. Es gibt keinen eindeutigen Anfang."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: drittes Axiom",
+   "titel": "Begriffe klären",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Soziale Kommunikation ist ein **System**: Jeder Beitrag ist **Reaktion** auf den vorherigen und zugleich **Reiz und Verstärkung** für den nächsten. Man spricht von einem **Regelkreis** ohne Anfang und Ende. Dennoch gliedert jeder Teilnehmer den Ablauf für sich und legt fest, was Ursache und was Wirkung ist. Diese Gliederung heißt **Interpunktion**. Stimmen die Interpunktionen der Partner nicht überein, liegt eine **widersprüchliche Interpunktion** vor."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Begriff die passende Erklärung zu.",
+     "paare": [
+      [
+       "Regelkreis",
+       "Kommunikation ohne Anfang und Ende"
+      ],
+      [
+       "Interpunktion",
+       "Festlegung von Ursache und Wirkung"
+      ],
+      [
+       "Reiz und Verstärkung",
+       "Wirkung des Verhaltens auf den anderen"
+      ],
+      [
+       "selbsterfüllende Prophezeiung",
+       "Behauptung, die ein entsprechendes Verhalten erzeugt"
+      ],
+      [
+       "Druck und Zwang",
+       "aufgezwungenes Verhalten durch einen Anfangspunkt"
+      ],
+      [
+       "Metakommunikation",
+       "Sprechen über die Kommunikation"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: drittes Axiom",
+   "titel": "Das dritte Axiom und der Regelkreis",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "„In einem Kommunikationsablauf ist das Verhalten des einzelnen Teilnehmers sowohl Reaktion auf das Verhalten des anderen, gleichzeitig aber auch Reiz und Verstärkung für das Verhalten des anderen.“",
+     "label": "3. Axiom"
+    },
+    {
+     "typ": "text",
+     "text": "**Beispiel (Hannah und Norbert):** Hannah stürmt ins Arbeitszimmer von Norbert, der konzentriert vor einer Aufgabe sitzt: „Wann kommst du denn jetzt endlich?“ Norbert, noch ganz vertieft, antwortet: „Sei bitte still!“ Diese Reaktion ist zugleich Ursache für Hannahs weiteres Verhalten und verstärkt es: „Ja, wie lange soll ich denn jetzt noch warten?“ Das wiederum verstärkt Norberts Reaktion: „Kannst du denn jetzt nicht wirklich still sein?“ Hannah geht lautstark und schlägt die Tür zu."
+    },
+    {
+     "typ": "text",
+     "text": "**So geht es Schritt für Schritt:** (1) Hannah fragt. (2) Norbert reagiert darauf (Reaktion) – und löst damit etwas bei Hannah aus (Reiz). (3) Hannah reagiert ärgerlicher (Verstärkung). Jedes Verhalten hat also zwei Seiten: Es ist **Antwort** und **Auslöser** zugleich."
+    },
+    {
+     "typ": "zitat",
+     "text": "Auf diese Weise bildet soziale Kommunikation immer ein System und stellt einen Regelkreis dar, in welchem es eigentlich keinen Anfang und kein Ende gibt.",
+     "quelle": "Hobmair, Band 2"
+    },
+    {
+     "typ": "mc",
+     "frage": "Was bedeutet es, dass Norberts „Sei bitte still!“ Reiz und Verstärkung ist?",
+     "optionen": [
+      "Es löst bei Hannah ein weiteres Verhalten aus und verstärkt es.",
+      "Es beendet das Gespräch.",
+      "Es hat keine Folgen."
+     ],
+     "richtig": 0,
+     "erklaerung": "Hannah reagiert noch ärgerlicher."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe den Regelkreis in die Reihenfolge, in der Hannah und Norbert ihn erleben.",
+     "hinweis": "Beginne mit Hannahs erster Frage.",
+     "absaetze": [
+      "Hannah fragt: „Wann kommst du denn endlich?“",
+      "Norbert: „Sei bitte still!“",
+      "Hannah fragt ärgerlicher.",
+      "Norbert: „Kannst du denn nicht still sein?“",
+      "Hannah schlägt die Tür zu."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: drittes Axiom",
+   "titel": "Interpunktion – wer legt wo den Anfang fest?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Obwohl es keinen eindeutigen Anfang gibt, neigen die Teilnehmer dazu, den Ablauf **eindeutig zu gliedern** und festzulegen, welche Information oder welches Verhalten welche Reaktion auslöst. Jeder gliedert den Ablauf **für sich** und legt die Ursache-Wirkungs-Folge **auf seine Art** fest. Watzlawick u. a. nennen das **Interpunktion**."
+    },
+    {
+     "typ": "merke",
+     "text": "„Mit Interpunktion wird in der Kommunikationspsychologie die Interpretation vorangegangener Verhaltensweisen bzw. Mitteilungen als Ursache für die Art und Weise der eigenen Kommunikation verstanden.“",
+     "label": "Definition"
+    },
+    {
+     "typ": "text",
+     "text": "**Beispiel Ehepaar beim Therapeuten:** Die Frau: „Unsere Ehe ist so schlecht, weil mein Mann einfach nicht gut drauf ist.“ Der Mann: „Ich bin deshalb nicht gut drauf, weil unsere Ehe so schlecht ist.“ Jeder sieht den Anfang beim anderen. **Typisch:** „Ich bin so, weil du …!“"
+    },
+    {
+     "typ": "zitat",
+     "text": "Von außen gesehen, ist weder der eine noch der andere Standpunkt stichhaltig, da die Interaktion der Partner nicht linear, sondern kreisförmig ist. In dieser Beziehungsform ist kein Verhalten Ursache des anderen; jedes Verhalten ist vielmehr sowohl Ursache als auch Wirkung.",
+     "quelle": "Watzlawick u. a., 2011, S. 109"
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Ordne zu: gleiche oder widersprüchliche Interpunktion?",
+     "kategorien": [
+      {
+       "name": "gleiche Interpunktion",
+       "items": [
+        "„Wir streiten, weil wir uns beide zu wenig Zeit nehmen.“",
+        "Beide sagen: „Wir haben uns in diesen Streit hineingesteigert.“"
+       ]
+      },
+      {
+       "name": "widersprüchliche Interpunktion",
+       "items": [
+        "„Ich schreie, weil du mich ärgerst.“ – „Ich ärgere dich, weil du schreist.“",
+        "„Ich trinke, weil du mich ermahnst.“ – „Ich ermahne dich, weil du trinkst.“"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: drittes Axiom",
+   "titel": "Erfolgreiche Kommunikation beim dritten Axiom",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Erfolgreich** ist die Kommunikation, wenn sie als **Regelkreis begriffen** wird, sodass eine **willkürliche Festlegung von Ursache und Wirkung nicht möglich** ist. Sie ist auch erfolgreich, wenn die Partner als Ursache und Wirkung die **gleichen Sachverhalte** festlegen (**gleiche Interpunktion**)."
+    },
+    {
+     "typ": "text",
+     "text": "Weiter verhilft **Metakommunikation** zu erfolgreicher Kommunikation. Sie setzt eine **positive Atmosphäre** voraus, die durch **Offenheit** gekennzeichnet ist; dann sind **Masken des Partners nicht mehr nötig**. Die Tabelle nennt zudem die **Freiheit der Reaktion**."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Beurteile die Aussagen.",
+     "aussagen": [
+      {
+       "text": "Erfolgreiche Kommunikation setzt voraus, dass wir den „Schuldigen“ finden.",
+       "richtig": false,
+       "erklaerung": "Gerade die Festlegung eines Anfangs macht Probleme."
+      },
+      {
+       "text": "Gleiche Interpunktion der Partner begünstigt erfolgreiche Kommunikation.",
+       "richtig": true,
+       "erklaerung": "Beide legen Ursache und Wirkung gleich fest."
+      },
+      {
+       "text": "Metakommunikation braucht eine offene, positive Atmosphäre.",
+       "richtig": true,
+       "erklaerung": "Offenheit macht Masken überflüssig."
+      },
+      {
+       "text": "Wer die Kommunikation als Regelkreis begreift, sucht den Fehler nur beim anderen.",
+       "richtig": false,
+       "erklaerung": "Er begreift, dass jedes Verhalten Ursache und Wirkung ist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: drittes Axiom",
+   "titel": "Die vier Störungen und woran du sie erkennst",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**1. Widersprüchliche Interpunktion.** Ursache und Wirkung werden von den Partnern **unterschiedlich** festgelegt. **Erkennungsmerkmale:** „Ich … weil du …“ auf beiden Seiten; Streit darüber, wer angefangen hat; keine befriedigende Lösung. *Beispiel: Herr Gernert (Alkoholiker): Seine Frau: „Weil er so viel trinkt, muss ich ihm ins Gewissen reden.“ Er: „Je mehr sie mir ins Gewissen redet, desto ärger wird es, ich muss zur Flasche greifen.“*"
+    },
+    {
+     "typ": "text",
+     "text": "**2. Entschuldigung oder Rechtfertigung.** Das Verhalten des anderen wird als Entschuldigung oder Rechtfertigung für das eigene Verhalten gesehen. **Erkennungsmerkmal:** „Ich muss ja, weil du …“ – der eigene Anteil wird nicht gesehen."
+    },
+    {
+     "typ": "text",
+     "text": "**3. Selbsterfüllende Prophezeiung.** Behauptungen über eine Person, die nicht wahr sein müssen, aber ein entsprechendes Verhalten erzeugen. **Erkennungsmerkmale:** Zuschreibungen wie „Du wirst …“, „Aus dir wird nie …“, die später scheinbar bestätigt werden. *„Du wirst es in deinem Leben zu nichts bringen!“, „Du wirst einmal im Gefängnis landen!“*"
+    },
+    {
+     "typ": "text",
+     "text": "**4. Druck und Zwang.** Der Sender setzt tatsächlich einen **Anfangspunkt**, indem er dem anderen ein Verhalten mehr oder weniger aufzwingt. **Erkennungsmerkmale:** Kontrolle, Ultimaten, Druck; je mehr Druck, desto mehr Gegenreaktion. *Benjamins Vater kontrolliert die Hausaufgaben, Benjamin lernt umso weniger.*"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Beispiel die Störung zu.",
+     "paare": [
+      [
+       "Beide sagen: „Ich bin so, weil du …!“",
+       "widersprüchliche Interpunktion"
+      ],
+      [
+       "„Ich habe nur getrunken, weil du mir ins Gewissen geredet hast.“",
+       "Entschuldigung und Rechtfertigung"
+      ],
+      [
+       "„Du wirst im Gefängnis landen!“",
+       "selbsterfüllende Prophezeiung"
+      ],
+      [
+       "Strenge Kontrolle erzwingt das Lernen.",
+       "Druck und Zwang"
+      ]
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Welches Merkmal weist eindeutig auf widersprüchliche Interpunktion hin?",
+     "optionen": [
+      "Beide begründen ihr Verhalten mit dem Verhalten des anderen und nennen unterschiedliche Anfänge.",
+      "Beide sprechen leise.",
+      "Beide sind sich über Ursache und Wirkung einig."
+     ],
+     "richtig": 0,
+     "erklaerung": "Typisch: „Ich … weil du …“ auf beiden Seiten."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: drittes Axiom",
+   "titel": "Anwenden: Benjamin und sein Vater",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Benjamin lernt nach Ansicht seines Vaters zu wenig. Der Vater kontrolliert deshalb die Hausaufgaben. Benjamin lernt umso weniger, je mehr der Vater kontrolliert. Der Vater: „Ich mache Druck, damit Benjamin lernt.“ Benjamin: „Je mehr Druck Vater macht, desto mehr verliere ich jegliche Lust am Lernen.“",
+     "label": "Fall"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Störung liegt vor, wenn der Vater und Benjamin Ursache und Wirkung unterschiedlich festlegen?",
+     "optionen": [
+      "widersprüchliche Interpunktion",
+      "Beziehungsblindheit",
+      "Konfusion der Ebenen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Beide legen den Anfang an einer anderen Stelle fest."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Der Vater sieht Benjamins Lernverhalten als Ursache seiner Kontrolle.",
+       "richtig": true,
+       "erklaerung": "„Ich mache Druck, damit …“"
+      },
+      {
+       "text": "Benjamin sieht die Kontrolle als Ursache für seinen Lustverlust.",
+       "richtig": true,
+       "erklaerung": "„Je mehr Druck, desto mehr verliere ich die Lust.“"
+      },
+      {
+       "text": "Beide haben die gleiche Interpunktion.",
+       "richtig": false,
+       "erklaerung": "Sie sehen Ursache und Wirkung gegensätzlich."
+      },
+      {
+       "text": "Der Vater übt Druck aus und setzt dadurch einen Anfangspunkt.",
+       "richtig": true,
+       "erklaerung": "Er erzwingt ein Verhalten."
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Erkläre in 5 bis 7 Sätzen, woran du die Störungen erkennst, und mache einen Vorschlag, wie Vater und Sohn die Kommunikation verbessern können.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Widersprüchliche Interpunktion: Beide begründen ihr Verhalten mit dem des anderen. Druck und Zwang: Der Vater kontrolliert. Im Regelkreis verstärken sich Kontrolle und Lernunlust. Verbesserung: Kommunikation als Regelkreis begreifen, in offener Atmosphäre metakommunizieren („Wie erlebst du die Kontrolle?“), Freiheit der Reaktion lassen und gemeinsam Vereinbarungen treffen.",
+     "kriterien": [
+      "Störungen genannt",
+      "Erkennungsmerkmale belegt",
+      "Verbesserung vorgeschlagen"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: drittes Axiom",
+   "titel": "Anwenden: Der Fall Lisa und Jan (drittes Axiom)",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Lisa ist immer enttäuscht, weil Jan zu spät kommt. Jan sagt: „Ich komme spät, weil du mich schon beim Hereinkommen anschaust, als hätte ich etwas verbrochen.“ Lisa antwortet: „Ich schaue so, weil du eben ständig zu spät kommst.“",
+     "label": "Fall"
+    },
+    {
+     "typ": "frei",
+     "frage": "Welche Störung des dritten Axioms liegt vor? Begründe und formuliere eine Metakommunikation, die den Kreis unterbricht.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Widersprüchliche Interpunktion: Jan sieht Lisas Blick als Ursache seiner Verspätung, Lisa sieht Jans Verspätung als Ursache ihres Blicks. Beide legen den Anfang unterschiedlich fest. Möglich wäre: „Mir fällt auf, dass wir uns gegenseitig die Schuld zuschieben. Wie erlebst du das, wenn ich zu spät komme? Ich fühle mich beobachtet und würde gern gemeinsam eine Lösung finden.“",
+     "kriterien": [
+      "Störung genannt",
+      "Merkmal belegt",
+      "Metakommunikation formuliert"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: drittes Axiom",
+   "titel": "Prüfung: Nennen – Erklären – Verdeutlichen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema kommt in Kurzarbeit, Schulaufgabe und Abschlussprüfung vor. Typische Aufträge: Erklären Sie das dritte Axiom nach Watzlawick. – Nennen Sie Störungen. – Verdeutlichen Sie am Fall, woran Sie die Störung erkennen."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Das dritte Axiom lautet: In einem Kommunikationsablauf ist das Verhalten des einzelnen Teilnehmers sowohl Reaktion auf das Verhalten des anderen, gleichzeitig aber auch Reiz und Verstärkung für das Verhalten des anderen. Störungen: widersprüchliche Interpunktion, Rechtfertigung, selbsterfüllende Prophezeiung, Druck und Zwang."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Kommunikation ist ein Regelkreis ohne eindeutigen Anfang. Die Teilnehmer legen Ursache und Wirkung für sich fest (Interpunktion); problematisch wird es, wenn sie dies unterschiedlich tun."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 5 bis 8) sagt Jan, er komme spät, weil Lisa ihn vorwurfsvoll anschaue; Lisa sagt, sie schaue so, weil er zu spät komme: widersprüchliche Interpunktion."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Typische Satzmuster („Ich … weil du …“, „Du wirst …“) und Kontrolle/Zwang als Erkennungsmerkmale zitieren; Zeilen angeben.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Lehrerin sagt: „Mit dir wird das nie etwas, du bist einfach faul.“ Der Schüler arbeitet danach kaum noch mit. Erkläre die Kommunikation mit dem dritten Axiom.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Selbsterfüllende Prophezeiung: Die Behauptung muss nicht wahr sein, sie erzeugt aber ein Verhalten (Rückzug, Faulheit), das ihr entspricht. Im Regelkreis sieht die Lehrerin das Verhalten als Bestätigung, der Schüler sieht die Äußerung als Ursache seiner Lustlosigkeit: Es ergibt sich eine widersprüchliche Interpunktion und eine Verstärkung des Verhaltens.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: drittes Axiom",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema von der Lernsituation über die Begriffe und die Theorie bis zur Anwendung bearbeitet. **Das kannst du jetzt:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Ich kann den Regelkreis erklären.\n- Ich erkenne widersprüchliche Interpunktion."
+    },
+    {
+     "typ": "text",
+     "text": "Prüfe dich mit den Übungen der Stufen AFB I bis III und mache den Check-out. Wenn dir noch etwas fehlt, lies den Infotext LB4-06 nach."
+    }
+   ]
+  }
+ ]
+}

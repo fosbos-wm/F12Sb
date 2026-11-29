@@ -4837,5 +4837,434 @@
    "Ich kann Maßnahmen zuordnen."
   ],
   "kw": "t12_3_17"
+ },
+ {
+  "id": "f12-kom-interaktion-kommunikation",
+  "thema": "Soziale Interaktion und soziale Kommunikation",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Wie hängen soziale Interaktion und soziale Kommunikation zusammen?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "SOZIALE INTERAKTION\nwechselseitig aufeinander bezogenes Verhalten"
+   },
+   {
+    "c": "blau",
+    "text": "SOZIALE KOMMUNIKATION\nVermittlung, Aufnahme und Austausch von Informationen"
+   },
+   {
+    "c": "gruen",
+    "text": "ABGRENZUNG\nIntrapersonale Kommunikation\nMassenkommunikation"
+   }
+  ],
+  "mitte": "Gleichzeitig",
+  "begriffe": [
+   "agieren und reagieren",
+   "Information",
+   "soziale Situation"
+  ],
+  "zusammen": "Wer interagiert, kommuniziert – und wer kommuniziert, interagiert.",
+  "fall": "Yuuki wedelt mit der Hand, Fabian zieht ab: Interaktion und Kommunikation ohne ein Wort.",
+  "anker": [
+   "Ich kann beide Begriffe definieren.",
+   "Ich kann sie von Selbstgespräch und Massenkommunikation abgrenzen."
+  ],
+  "kw": "t12_4_01"
+ },
+ {
+  "id": "f12-kom-erfolgreich-gestoert",
+  "thema": "Erfolgreiche und gestörte Kommunikation",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Wann gelingt Kommunikation und wann ist sie gestört?",
+  "wissen": [
+   {
+    "c": "gruen",
+    "text": "ERFOLGREICH\nZiel erreicht\nWirkung tritt ein"
+   },
+   {
+    "c": "rosa",
+    "text": "GESTÖRT\nZiel nicht erreicht\nWirkung bleibt aus"
+   },
+   {
+    "c": "gelb",
+    "text": "FOLGEN\nindividuelle und soziale Probleme"
+   }
+  ],
+  "mitte": "Ziel und Wirkung",
+  "begriffe": [
+   "Absicht",
+   "Bedürfnisse",
+   "Erwartungen"
+  ],
+  "zusammen": "Erfolg misst man an Ziel und Wirkung der Beteiligten.",
+  "fall": "Gespräch zur Spannungslösung endet im Streit: Ziel verfehlt, Kommunikation gestört.",
+  "anker": [
+   "Ich kann beide Begriffe definieren.",
+   "Ich kann Funktionen und Folgen nennen."
+  ],
+  "kw": "t12_4_02"
+ },
+ {
+  "id": "f12-kom-organon",
+  "thema": "Das Organon-Modell nach Bühler",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Welche drei Leistungen hat jede sprachliche Mitteilung nach Bühler?",
+  "wissen": [
+   {
+    "c": "orange",
+    "text": "AUSDRUCK\nSender\nInnerlichkeit"
+   },
+   {
+    "c": "blau",
+    "text": "APPELL\nEmpfänger\nsteuert Verhalten"
+   },
+   {
+    "c": "gruen",
+    "text": "DARSTELLUNG\ndie Dinge\nSachverhalte"
+   }
+  ],
+  "mitte": "Organon",
+  "begriffe": [
+   "Botschaft",
+   "Sprachtheorie",
+   "Symptom – Signal – Symbol"
+  ],
+  "zusammen": "Eine Mitteilung drückt aus, appelliert und stellt dar.",
+  "fall": "Kurt fragt Paul, ob er mit weggeht: Paul sagt, er habe Hunger und nennt den Italiener.",
+  "anker": [
+   "Ich kann Sender, Empfänger und Dinge benennen.",
+   "Ich kann Ausdruck, Appell und Darstellung unterscheiden."
+  ],
+  "kw": "t12_4_03"
+ },
+ {
+  "id": "f12-kom-watzlawick-axiom1",
+  "thema": "Watzlawick: Person und erstes Axiom",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Warum kann man nicht nicht kommunizieren – und woran erkennt man Störungen?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "1. AXIOM\nIn einer sozialen Situation kann man nicht nicht kommunizieren."
+   },
+   {
+    "c": "gruen",
+    "text": "ERFOLGREICH\nBereitschaft signalisieren\nAnnahme\nAktives Zuhören"
+   },
+   {
+    "c": "rosa",
+    "text": "GESTÖRT\nWiderwillige Annahme\nAbweisung\nEntwertung\nFlucht in Symptome"
+   }
+  ],
+  "mitte": "Mitteilungscharakter",
+  "begriffe": [
+   "Axiom",
+   "Ignorieren",
+   "Entwertung"
+  ],
+  "zusammen": "Jedes Verhalten teilt etwas mit – Störungen erkennt man an Verweigerung, Abwertung und Flucht.",
+  "fall": "Im Wartezimmer: Auf den Boden starren und „Ich will meine Ruhe“ sind Mitteilungen.",
+  "anker": [
+   "Ich kann das erste Axiom erklären.",
+   "Ich kann Störungen erkennen und am Fall belegen."
+  ],
+  "kw": "t12_4_04"
+ },
+ {
+  "id": "f12-kom-watzlawick-axiom2",
+  "thema": "Watzlawick: zweites Axiom",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Was sagt eine Mitteilung – und wie? Wie hängen beide Ebenen zusammen?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "2. AXIOM\nInhalts- und Beziehungsaspekt"
+   },
+   {
+    "c": "gruen",
+    "text": "ERFOLGREICH\nEinigkeit auf beiden Ebenen\nSprechen über die Beziehung"
+   },
+   {
+    "c": "rosa",
+    "text": "GESTÖRT\nUneinigkeit wirkt auf Beziehung\nNegative Beziehung auf Inhaltsebene\nKonfusion\nBeziehungsblindheit"
+   }
+  ],
+  "mitte": "Was und Wie",
+  "begriffe": [
+   "Inhaltsaspekt",
+   "Beziehungsaspekt",
+   "Metakommunikation"
+  ],
+  "zusammen": "Das Wie bestimmt, wie das Was verstanden wird.",
+  "fall": "„Hast du das selbst gemacht?“ – Bewunderung, Ärger oder Misstrauen?",
+  "anker": [
+   "Ich kann Inhalts- und Beziehungsaspekt unterscheiden.",
+   "Ich kann die vier Störungen erkennen."
+  ],
+  "kw": "t12_4_05"
+ },
+ {
+  "id": "f12-kom-watzlawick-axiom3",
+  "thema": "Watzlawick: drittes Axiom",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Wer hat angefangen? Wie hängen Verhalten und Reaktion zusammen?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "3. AXIOM\nVerhalten = Reaktion und Reiz/Verstärkung\nRegelkreis ohne Anfang"
+   },
+   {
+    "c": "gruen",
+    "text": "ERFOLGREICH\nRegelkreis begreifen\ngleiche Interpunktion\nMetakommunikation"
+   },
+   {
+    "c": "rosa",
+    "text": "GESTÖRT\nwidersprüchliche Interpunktion\nRechtfertigung\nProphezeiung\nDruck und Zwang"
+   }
+  ],
+  "mitte": "Regelkreis",
+  "begriffe": [
+   "Interpunktion",
+   "Regelkreis",
+   "Prophezeiung"
+  ],
+  "zusammen": "Verhalten ist Reaktion und Reiz zugleich.",
+  "fall": "„Ich bin so, weil du …!“",
+  "anker": [
+   "Ich kann den Regelkreis erklären.",
+   "Ich erkenne widersprüchliche Interpunktion."
+  ],
+  "kw": "t12_4_06"
+ },
+ {
+  "id": "f12-kom-watzlawick-axiom4",
+  "thema": "Watzlawick: viertes Axiom",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Worte oder Körper – welcher Botschaft glauben wir?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "4. AXIOM\ndigital: Worte, eindeutig (Inhalt)\nanalog: Ausdruck, mehrdeutig (Beziehung)"
+   },
+   {
+    "c": "gruen",
+    "text": "ERFOLGREICH\neindeutig\nübereinstimmend\nausgeglichen"
+   },
+   {
+    "c": "rosa",
+    "text": "GESTÖRT\nMehrdeutigkeit\nÜberwiegen einer Modalität\nNichtübereinstimmung\nNichtbewusstsein"
+   }
+  ],
+  "mitte": "Wort und Ausdruck",
+  "begriffe": [
+   "digital",
+   "analog",
+   "Nichtübereinstimmung"
+  ],
+  "zusammen": "Wir senden immer auf zwei Wegen: Worte und Ausdruck.",
+  "fall": "„Alles gut!“ – mit verschränkten Armen.",
+  "anker": [
+   "Ich kann digitale und analoge Kommunikation unterscheiden.",
+   "Ich erkenne die vier Störungen."
+  ],
+  "kw": "t12_4_07"
+ },
+ {
+  "id": "f12-kom-watzlawick-axiom5",
+  "thema": "Watzlawick: fünftes Axiom",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Auf Augenhöhe oder von oben nach unten? Wie sind Gespräche aufgebaut?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "5. AXIOM\nsymmetrisch (gleichwertig)\nkomplementär (ergänzend)"
+   },
+   {
+    "c": "gruen",
+    "text": "ERFOLGREICH\nbeide Abläufe vorhanden\nAusgeglichenheit"
+   },
+   {
+    "c": "rosa",
+    "text": "GESTÖRT\nsymmetrische Eskalation\nstarre Komplementarität"
+   }
+  ],
+  "mitte": "gleich oder ergänzend",
+  "begriffe": [
+   "symmetrisch",
+   "komplementär",
+   "Eskalation"
+  ],
+  "zusammen": "Gesund ist der Wechsel beider Formen.",
+  "fall": "„Meins ist neuer!“ – „Meins ist schneller!“",
+  "anker": [
+   "Ich kann symmetrisch und komplementär unterscheiden.",
+   "Ich erkenne Eskalation und starre Komplementarität."
+  ],
+  "kw": "t12_4_08"
+ },
+ {
+  "id": "f12-kom-axiome-anwenden",
+  "thema": "Die fünf Axiome anwenden: Lisa und Jan",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Wie analysiere ich ein Gespräch mit den fünf Axiomen?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "1./2. AXIOM\nEntwertung\nInhaltsebene"
+   },
+   {
+    "c": "orange",
+    "text": "3./4. AXIOM\nInterpunktion, Druck\nNichtübereinstimmung"
+   },
+   {
+    "c": "rosa",
+    "text": "5. AXIOM\nsymmetrische Eskalation\nstarre Komplementarität"
+   }
+  ],
+  "mitte": "Fallanalyse",
+  "begriffe": [
+   "Prüffrage",
+   "Beleg",
+   "Störung"
+  ],
+  "zusammen": "Pro Axiom prüfen, Störung benennen, am Fall belegen.",
+  "fall": "Lisa und Jan: „Können wir nicht einfach einen schönen Abend haben?“",
+  "anker": [
+   "Ich kann Störungen allen fünf Axiomen zuordnen.",
+   "Ich kann sie am Fall belegen."
+  ],
+  "kw": "t12_4_09"
+ },
+ {
+  "id": "f12-kom-ich-botschaften-metakommunikation",
+  "thema": "Ich-Botschaften und Metakommunikation",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Wie sage ich, was mich stört – ohne Angriff?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "DU-BOTSCHAFT\nklagt an, wertet\nVerteidigung"
+   },
+   {
+    "c": "gruen",
+    "text": "ICH-BOTSCHAFT\nGefühl\nSituation\nGrund\nWunsch"
+   },
+   {
+    "c": "blau",
+    "text": "METAKOMMUNIKATION\nüber die Beziehung und das Gespräch sprechen"
+   }
+  ],
+  "mitte": "Kommunikationstechniken",
+  "begriffe": [
+   "Ich-Botschaft",
+   "Du-Botschaft",
+   "Metakommunikation"
+  ],
+  "zusammen": "Beschreiben statt anklagen.",
+  "fall": "„Ich bin enttäuscht, wenn du absagst, weil …“",
+  "anker": [
+   "Ich kann eine Ich-Botschaft mit vier Teilen formulieren.",
+   "Ich kann Metakommunikation erklären."
+  ],
+  "kw": "t12_4_10"
+ },
+ {
+  "id": "f12-kom-aktives-zuhoeren-feedback",
+  "thema": "Aktives Zuhören und Feedback",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Wie zeige ich, dass ich verstanden habe – und wie gebe ich Rückmeldung?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "AKTIVES ZUHÖREN\nParaphrasieren (Inhalt)\nVerbalisieren (Gefühl)"
+   },
+   {
+    "c": "gruen",
+    "text": "FEEDBACK\nRückmeldung zur Wirkung"
+   },
+   {
+    "c": "blau",
+    "text": "REGELN\nIch-Form, beobachtbar\nVier-Augen, Dialog"
+   }
+  ],
+  "mitte": "Verstehen zeigen",
+  "begriffe": [
+   "Paraphrasieren",
+   "Verbalisieren",
+   "Feedback"
+  ],
+  "zusammen": "Verstehen zeigen und geschickt rückmelden.",
+  "fall": "„Das hat dich aber geärgert!“",
+  "anker": [
+   "Ich kann Paraphrasieren und Verbalisieren unterscheiden.",
+   "Ich kenne die Feedback-Regeln."
+  ],
+  "kw": "t12_4_11"
+ },
+ {
+  "id": "f12-kom-kulturelle-unterschiede",
+  "thema": "Kulturelle Unterschiede in der Kommunikation",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Warum verstehen wir uns über Kulturen hinweg oft falsch?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "KULTUR\nWerte, Normen\nverbale und nonverbale Codes"
+   },
+   {
+    "c": "rosa",
+    "text": "MISSVERSTÄNDNISSE\nFehldeutung\nEthnozentrismus\nStereotype"
+   },
+   {
+    "c": "gruen",
+    "text": "GELINGT DURCH\nPerspektivwechsel\nNachfragen\nMetakommunikation"
+   }
+  ],
+  "mitte": "Kulturelle Prägung",
+  "begriffe": [
+   "Werte und Normen",
+   "Codes",
+   "Perspektivwechsel"
+  ],
+  "zusammen": "Gleiche Signale, andere Bedeutung.",
+  "fall": "Gesenkter Blick: Respekt oder Unaufmerksamkeit?",
+  "anker": [
+   "Ich kann kulturelle Unterschiede in Codes benennen.",
+   "Ich kann Missverständnisse erklären und lösen."
+  ],
+  "kw": "t12_4_12"
+ },
+ {
+  "id": "f12-kom-kommunikation-digitale-medien",
+  "thema": "Kommunikation in digitalen Medien",
+  "unter": "LB 12.4 · Kommunikation",
+  "frage": "Was ist im Chat anders als im Gespräch von Angesicht zu Angesicht?",
+  "wissen": [
+   {
+    "c": "gelb",
+    "text": "BESONDERHEITEN\nkeine Mimik, Gestik, Tonfall\nReichweite, Tempo, Anonymität"
+   },
+   {
+    "c": "rosa",
+    "text": "GEFÄHRDUNGEN\nDatenmissbrauch\nCybermobbing\nVernachlässigung realer Beziehungen"
+   },
+   {
+    "c": "gruen",
+    "text": "UMGANG\nIch-Botschaften\nRückfragen, Metakommunikation\nDatenschutz"
+   }
+  ],
+  "mitte": "Digitale Kommunikation",
+  "begriffe": [
+   "Cybermobbing",
+   "Datenmissbrauch",
+   "Reichweite"
+  ],
+  "zusammen": "Weniger Signale, mehr Reichweite: bewusst kommunizieren.",
+  "fall": "„Ok.“ – genervt oder neutral?",
+  "anker": [
+   "Ich kann Besonderheiten benennen.",
+   "Ich kann Gefährdungen erkennen und Maßnahmen nennen."
+  ],
+  "kw": "t12_4_13"
  }
 ]

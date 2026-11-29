@@ -5571,6 +5571,1694 @@
    "url": "aufgaben/LB1-10_Praxis_Kompass-Jugendalter.pdf",
    "ord": 20,
    "bib": true
+  },
+  {
+   "id": "lb4-info-01",
+   "wocheId": "t12_4_01",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Soziale Interaktion und soziale Kommunikation",
+   "url": "infotexte/LB4-01_Soziale-Interaktion-und-soziale-Kommunikation.pdf",
+   "ord": 1
+  },
+  {
+   "id": "lb4-ueb-01b",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Soziale Interaktion und soziale Kommunikation",
+   "url": "aufgaben/LB4-01_Basis_Soziale-Interaktion-und-soziale-Kommunikation.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-01p",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Soziale Interaktion und soziale Kommunikation",
+   "url": "aufgaben/LB4-01_Plus_Soziale-Interaktion-und-soziale-Kommunikation.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-01v",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Soziale Interaktion und soziale Kommunikation",
+   "url": "aufgaben/LB4-01_Vertieft_Soziale-Interaktion-und-soziale-Kommunikation.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-01-zuord-leic0",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-01-lueck-leic1",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-01-renne-leic2",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-01-zuord-mitt0",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-01-block-mitt1",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Interaktion, Kommunikation, Abgrenzung",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-01-kprim-mitt2",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-01-kprim-vert0",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-01-vergl-vert1",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Mit und ohne Worte",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-01-lueck-vert2",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-01-fehl-mitt3",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-01-diag-vert3",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welche Form liegt vor?",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-01-folg-leic3",
+   "wocheId": "t12_4_01",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Streit im Kindergarten",
+   "url": "uebungsbausteine/station.html?s=lb4n-01-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-02",
+   "wocheId": "t12_4_02",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Erfolgreiche und gestörte Kommunikation",
+   "url": "infotexte/LB4-02_Erfolgreiche-und-gestoerte-Kommunikation.pdf",
+   "ord": 2
+  },
+  {
+   "id": "lb4-ueb-02b",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Erfolgreiche und gestörte Kommunikation",
+   "url": "aufgaben/LB4-02_Basis_Erfolgreiche-und-gestoerte-Kommunikation.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-02p",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Erfolgreiche und gestörte Kommunikation",
+   "url": "aufgaben/LB4-02_Plus_Erfolgreiche-und-gestoerte-Kommunikation.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-02v",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Erfolgreiche und gestörte Kommunikation",
+   "url": "aufgaben/LB4-02_Vertieft_Erfolgreiche-und-gestoerte-Kommunikation.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-02-zuord-leic0",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-02-lueck-leic1",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-02-renne-leic2",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-02-zuord-mitt0",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-02-block-mitt1",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Erfolg oder Störung",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-02-kprim-mitt2",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-02-kprim-vert0",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-02-vergl-vert1",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Erfolg und Störung",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-02-lueck-vert2",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-02-fehl-mitt3",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-02-diag-vert3",
+   "wocheId": "t12_4_02",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Erfolgreich oder gestört?",
+   "url": "uebungsbausteine/station.html?s=lb4n-02-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-info-03",
+   "wocheId": "t12_4_03",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Das Organon-Modell nach Bühler",
+   "url": "infotexte/LB4-03_Das-Organon-Modell-nach-Buehler.pdf",
+   "ord": 3
+  },
+  {
+   "id": "lb4-ueb-03b",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Das Organon-Modell nach Bühler",
+   "url": "aufgaben/LB4-03_Basis_Das-Organon-Modell-nach-Buehler.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-03p",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Das Organon-Modell nach Bühler",
+   "url": "aufgaben/LB4-03_Plus_Das-Organon-Modell-nach-Buehler.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-03v",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Das Organon-Modell nach Bühler",
+   "url": "aufgaben/LB4-03_Vertieft_Das-Organon-Modell-nach-Buehler.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-03-zuord-leic0",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-03-lueck-leic1",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-03-renne-leic2",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-03-zuord-mitt0",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-03-block-mitt1",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Komponenten und Funktionen",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-03-kprim-mitt2",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-03-kprim-vert0",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-03-vergl-vert1",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Sprachtheorie und Kommunikationsmodell",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-03-lueck-vert2",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-03-fehl-mitt3",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-03-diag-vert3",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welche Funktion überwiegt?",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-03-folg-leic3",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Ablauf",
+   "url": "uebungsbausteine/station.html?s=lb4n-03-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-04",
+   "wocheId": "t12_4_04",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Watzlawick: Person und erstes Axiom",
+   "url": "infotexte/LB4-04_Watzlawick-Person-und-erstes-Axiom.pdf",
+   "ord": 4
+  },
+  {
+   "id": "lb4-ueb-04b",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Watzlawick: Person und erstes Axiom",
+   "url": "aufgaben/LB4-04_Basis_Watzlawick-Person-und-erstes-Axiom.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-04p",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Watzlawick: Person und erstes Axiom",
+   "url": "aufgaben/LB4-04_Plus_Watzlawick-Person-und-erstes-Axiom.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-04v",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Watzlawick: Person und erstes Axiom",
+   "url": "aufgaben/LB4-04_Vertieft_Watzlawick-Person-und-erstes-Axiom.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-04-zuord-leic0",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-04-lueck-leic1",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-04-renne-leic2",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-04-zuord-mitt0",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-04-block-mitt1",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Störungen erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-04-kprim-mitt2",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-04-kprim-vert0",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-04-vergl-vert1",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Erfolg und Störung beim ersten Axiom",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-04-lueck-vert2",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-04-fehl-mitt3",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung zum ersten Axiom prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-04-diag-vert3",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welche Störung liegt vor?",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-04-folg-leic3",
+   "wocheId": "t12_4_04",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Eine Störung erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-04-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-05",
+   "wocheId": "t12_4_05",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Watzlawick: zweites Axiom",
+   "url": "infotexte/LB4-05_Watzlawick-zweites-Axiom.pdf",
+   "ord": 5
+  },
+  {
+   "id": "lb4-ueb-05b",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Watzlawick: zweites Axiom",
+   "url": "aufgaben/LB4-05_Basis_Watzlawick-zweites-Axiom.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-05p",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Watzlawick: zweites Axiom",
+   "url": "aufgaben/LB4-05_Plus_Watzlawick-zweites-Axiom.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-05v",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Watzlawick: zweites Axiom",
+   "url": "aufgaben/LB4-05_Vertieft_Watzlawick-zweites-Axiom.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-05-zuord-leic0",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-05-lueck-leic1",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-05-renne-leic2",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-05-zuord-mitt0",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-05-block-mitt1",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Inhalt, Beziehung oder Störung",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-05-kprim-mitt2",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-05-kprim-vert0",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-05-vergl-vert1",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Erfolg und Störung beim zweiten Axiom",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-05-lueck-vert2",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-05-fehl-mitt3",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung zum zweiten Axiom prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-05-diag-vert3",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welche Störung liegt vor?",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-05-folg-leic3",
+   "wocheId": "t12_4_05",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Eine Mitteilung auf zwei Ebenen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-05-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-06",
+   "wocheId": "t12_4_06",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Watzlawick: drittes Axiom",
+   "url": "infotexte/LB4-06_Watzlawick-drittes-Axiom.pdf",
+   "ord": 6
+  },
+  {
+   "id": "lb4-ueb-06b",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Watzlawick: drittes Axiom",
+   "url": "aufgaben/LB4-06_Basis_Watzlawick-drittes-Axiom.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-06p",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Watzlawick: drittes Axiom",
+   "url": "aufgaben/LB4-06_Plus_Watzlawick-drittes-Axiom.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-06v",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Watzlawick: drittes Axiom",
+   "url": "aufgaben/LB4-06_Vertieft_Watzlawick-drittes-Axiom.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-06-zuord-leic0",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-06-lueck-leic1",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-06-renne-leic2",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-06-zuord-mitt0",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-06-block-mitt1",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Regelkreis, Interpunktion oder Störung",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-06-kprim-mitt2",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-06-kprim-vert0",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-06-vergl-vert1",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Erfolg und Störung beim dritten Axiom",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-06-lueck-vert2",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-06-fehl-mitt3",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung zum dritten Axiom prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-06-diag-vert3",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welche Störung liegt vor?",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-06-folg-leic3",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Eine Interpunktion erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-06-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-07",
+   "wocheId": "t12_4_07",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Watzlawick: viertes Axiom",
+   "url": "infotexte/LB4-07_Watzlawick-viertes-Axiom.pdf",
+   "ord": 7
+  },
+  {
+   "id": "lb4-ueb-07b",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Watzlawick: viertes Axiom",
+   "url": "aufgaben/LB4-07_Basis_Watzlawick-viertes-Axiom.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-07p",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Watzlawick: viertes Axiom",
+   "url": "aufgaben/LB4-07_Plus_Watzlawick-viertes-Axiom.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-07v",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Watzlawick: viertes Axiom",
+   "url": "aufgaben/LB4-07_Vertieft_Watzlawick-viertes-Axiom.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-07-zuord-leic0",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-07-lueck-leic1",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-07-renne-leic2",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-07-zuord-mitt0",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-07-block-mitt1",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Digital, analog oder Störung",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-07-kprim-mitt2",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-07-kprim-vert0",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-07-vergl-vert1",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Erfolg und Störung beim vierten Axiom",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-07-lueck-vert2",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-07-fehl-mitt3",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung zum vierten Axiom prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-07-diag-vert3",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welche Störung liegt vor?",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-07-folg-leic3",
+   "wocheId": "t12_4_07",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Wort und Ausdruck prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-07-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-08",
+   "wocheId": "t12_4_08",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Watzlawick: fünftes Axiom",
+   "url": "infotexte/LB4-08_Watzlawick-fuenftes-Axiom.pdf",
+   "ord": 8
+  },
+  {
+   "id": "lb4-ueb-08b",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Watzlawick: fünftes Axiom",
+   "url": "aufgaben/LB4-08_Basis_Watzlawick-fuenftes-Axiom.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-08p",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Watzlawick: fünftes Axiom",
+   "url": "aufgaben/LB4-08_Plus_Watzlawick-fuenftes-Axiom.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-08v",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Watzlawick: fünftes Axiom",
+   "url": "aufgaben/LB4-08_Vertieft_Watzlawick-fuenftes-Axiom.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-08-zuord-leic0",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-08-lueck-leic1",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-08-renne-leic2",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-08-zuord-mitt0",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-08-block-mitt1",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Symmetrisch, komplementär oder Störung",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-08-kprim-mitt2",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-08-kprim-vert0",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-08-vergl-vert1",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Erfolg und Störung beim fünften Axiom",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-08-lueck-vert2",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-08-fehl-mitt3",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung zum fünften Axiom prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-08-diag-vert3",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welche Störung liegt vor?",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-08-folg-leic3",
+   "wocheId": "t12_4_08",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Eine Beziehungsform erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-08-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-09",
+   "wocheId": "t12_4_09",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Die fünf Axiome anwenden: Lisa und Jan",
+   "url": "infotexte/LB4-09_Die-fuenf-Axiome-anwenden-Lisa-und-Jan.pdf",
+   "ord": 9
+  },
+  {
+   "id": "lb4-ueb-09b",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Die fünf Axiome anwenden: Lisa und Jan",
+   "url": "aufgaben/LB4-09_Basis_Die-fuenf-Axiome-anwenden-Lisa-und-Jan.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-09p",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Die fünf Axiome anwenden: Lisa und Jan",
+   "url": "aufgaben/LB4-09_Plus_Die-fuenf-Axiome-anwenden-Lisa-und-Jan.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-09v",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Die fünf Axiome anwenden: Lisa und Jan",
+   "url": "aufgaben/LB4-09_Vertieft_Die-fuenf-Axiome-anwenden-Lisa-und-Jan.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-09-zuord-leic0",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-09-lueck-leic1",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-09-renne-leic2",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-09-zuord-mitt0",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-09-block-mitt1",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Welches Axiom ist betroffen?",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-09-kprim-mitt2",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-09-kprim-vert0",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-09-vergl-vert1",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Die Axiome im Vergleich",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-09-lueck-vert2",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-09-fehl-mitt3",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Lisa und Jan: Zuordnung prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-09-diag-vert3",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welches Axiom ist gestört?",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-09-folg-leic3",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Eine Fallanalyse durchführen",
+   "url": "uebungsbausteine/station.html?s=lb4n-09-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-10",
+   "wocheId": "t12_4_10",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Ich-Botschaften und Metakommunikation",
+   "url": "infotexte/LB4-10_Ich-Botschaften-und-Metakommunikation.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-10b",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Ich-Botschaften und Metakommunikation",
+   "url": "aufgaben/LB4-10_Basis_Ich-Botschaften-und-Metakommunikation.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-10p",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Ich-Botschaften und Metakommunikation",
+   "url": "aufgaben/LB4-10_Plus_Ich-Botschaften-und-Metakommunikation.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-10v",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Ich-Botschaften und Metakommunikation",
+   "url": "aufgaben/LB4-10_Vertieft_Ich-Botschaften-und-Metakommunikation.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-10-zuord-leic0",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-10-lueck-leic1",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-10-renne-leic2",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-10-zuord-mitt0",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-10-block-mitt1",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Du-Botschaft, Ich-Botschaft oder Metakommunikation",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-10-kprim-mitt2",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-10-kprim-vert0",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-10-vergl-vert1",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Du-Botschaft und Ich-Botschaft",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-10-lueck-vert2",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-10-fehl-mitt3",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung zu Ich-Botschaften prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-10-diag-vert3",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welcher Teil fehlt oder was ist der Fehler?",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-10-folg-leic3",
+   "wocheId": "t12_4_10",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Eine Ich-Botschaft aufbauen",
+   "url": "uebungsbausteine/station.html?s=lb4n-10-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-11",
+   "wocheId": "t12_4_11",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Aktives Zuhören und Feedback",
+   "url": "infotexte/LB4-11_Aktives-Zuhoeren-und-Feedback.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-11b",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Aktives Zuhören und Feedback",
+   "url": "aufgaben/LB4-11_Basis_Aktives-Zuhoeren-und-Feedback.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-11p",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Aktives Zuhören und Feedback",
+   "url": "aufgaben/LB4-11_Plus_Aktives-Zuhoeren-und-Feedback.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-11v",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Aktives Zuhören und Feedback",
+   "url": "aufgaben/LB4-11_Vertieft_Aktives-Zuhoeren-und-Feedback.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-11-zuord-leic0",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-11-lueck-leic1",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-11-renne-leic2",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-11-zuord-mitt0",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-11-block-mitt1",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Paraphrasieren, Verbalisieren oder Feedback",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-11-kprim-mitt2",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-11-kprim-vert0",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-11-vergl-vert1",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Paraphrasieren und Verbalisieren",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-11-lueck-vert2",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-11-fehl-mitt3",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung zum Feedback prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-11-diag-vert3",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Was liegt vor?",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-11-folg-leic3",
+   "wocheId": "t12_4_11",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Feedback geben",
+   "url": "uebungsbausteine/station.html?s=lb4n-11-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-12",
+   "wocheId": "t12_4_12",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Kulturelle Unterschiede in der Kommunikation",
+   "url": "infotexte/LB4-12_Kulturelle-Unterschiede-in-der-Kommunikation.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-ueb-12b",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Kulturelle Unterschiede in der Kommunikation",
+   "url": "aufgaben/LB4-12_Basis_Kulturelle-Unterschiede-in-der-Kommunikation.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-12p",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Kulturelle Unterschiede in der Kommunikation",
+   "url": "aufgaben/LB4-12_Plus_Kulturelle-Unterschiede-in-der-Kommunikation.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-12v",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Kulturelle Unterschiede in der Kommunikation",
+   "url": "aufgaben/LB4-12_Vertieft_Kulturelle-Unterschiede-in-der-Kommunikation.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-12-zuord-leic0",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-12-lueck-leic1",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-12-renne-leic2",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-12-zuord-mitt0",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-12-block-mitt1",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Wert, Norm oder Code",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-12-kprim-mitt2",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-12-kprim-vert0",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-12-vergl-vert1",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Missverständnis und gelungene Verständigung",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-12-lueck-vert2",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-12-fehl-mitt3",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung zur interkulturellen Kommunikation prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-12-diag-vert3",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welches Problem liegt vor?",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-12-folg-leic3",
+   "wocheId": "t12_4_12",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Ein interkulturelles Missverständnis klären",
+   "url": "uebungsbausteine/station.html?s=lb4n-12-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-info-13",
+   "wocheId": "t12_4_13",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Kommunikation in digitalen Medien",
+   "url": "infotexte/LB4-13_Kommunikation-in-digitalen-Medien.pdf",
+   "ord": 13
+  },
+  {
+   "id": "lb4-ueb-13b",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung1",
+   "titel": "AFB I: Kommunikation in digitalen Medien",
+   "url": "aufgaben/LB4-13_Basis_Kommunikation-in-digitalen-Medien.pdf",
+   "ord": 10
+  },
+  {
+   "id": "lb4-ueb-13p",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung2",
+   "titel": "AFB II: Kommunikation in digitalen Medien",
+   "url": "aufgaben/LB4-13_Plus_Kommunikation-in-digitalen-Medien.pdf",
+   "ord": 11
+  },
+  {
+   "id": "lb4-ueb-13v",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung3",
+   "titel": "AFB III: Kommunikation in digitalen Medien",
+   "url": "aufgaben/LB4-13_Vertieft_Kommunikation-in-digitalen-Medien.pdf",
+   "ord": 12
+  },
+  {
+   "id": "lb4-st-13-zuord-leic0",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung1",
+   "titel": "Zuordnung: Fachbegriffe und Erklärungen",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-zuord-leic0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-13-lueck-leic1",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung1",
+   "titel": "Lückentext: Kernwissen",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-lueck-leic1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-13-renne-leic2",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung1",
+   "titel": "Rennen: Wissensfragen",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-renne-leic2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-13-zuord-mitt0",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung2",
+   "titel": "Zuordnung: Beispiele erkennen",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-zuord-mitt0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-13-block-mitt1",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung2",
+   "titel": "Blockfall: Besonderheit, Gefährdung oder Umgang",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-block-mitt1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-13-kprim-mitt2",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung2",
+   "titel": "K-Prim: Aussagen prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-kprim-mitt2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-13-kprim-vert0",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim: Fall und Beurteilung",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-kprim-vert0",
+   "ord": 30
+  },
+  {
+   "id": "lb4-st-13-vergl-vert1",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung3",
+   "titel": "Theorievergleich: Chat und persönliches Gespräch",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-vergl-vert1",
+   "ord": 31
+  },
+  {
+   "id": "lb4-st-13-lueck-vert2",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung3",
+   "titel": "Lückentext: Begründetes Urteil",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-lueck-vert2",
+   "ord": 32
+  },
+  {
+   "id": "lb4-st-13-fehl-mitt3",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Erklärung zu digitalen Medien prüfen",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-fehl-mitt3",
+   "ord": 50
+  },
+  {
+   "id": "lb4-st-13-diag-vert3",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung3",
+   "titel": "Diagnose: Welche Gefährdung liegt vor?",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-diag-vert3",
+   "ord": 51
+  },
+  {
+   "id": "lb4-st-13-folg-leic3",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung1",
+   "titel": "Folgen ordnen: Ein Missverständnis im Chat klären",
+   "url": "uebungsbausteine/station.html?s=lb4n-13-folg-leic3",
+   "ord": 52
+  },
+  {
+   "id": "lb4-test-1",
+   "wocheId": "t12_4_03",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim-Test 1: Stunden 1 bis 3",
+   "url": "uebungsbausteine/station.html?s=lb4n-kprim-test1",
+   "ord": 40
+  },
+  {
+   "id": "lb4-test-2",
+   "wocheId": "t12_4_06",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim-Test 2: Stunden 4 bis 6",
+   "url": "uebungsbausteine/station.html?s=lb4n-kprim-test2",
+   "ord": 40
+  },
+  {
+   "id": "lb4-test-3",
+   "wocheId": "t12_4_09",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim-Test 3: Stunden 7 bis 9",
+   "url": "uebungsbausteine/station.html?s=lb4n-kprim-test3",
+   "ord": 40
+  },
+  {
+   "id": "lb4-test-4",
+   "wocheId": "t12_4_13",
+   "kategorie": "vertiefung3",
+   "titel": "K-Prim-Test 4: Stunden 10 bis 13",
+   "url": "uebungsbausteine/station.html?s=lb4n-kprim-test4",
+   "ord": 40
   }
  ]
 }

@@ -1,0 +1,380 @@
+{
+ "titel": "Die fünf Axiome anwenden: Lisa und Jan: Selbstlernkurs",
+ "modulart": "selbstlern",
+ "lb": 4,
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Lernsituation ein, klärst die Begriffe, erarbeitest die Theorie ausführlich und wendest sie an. Etwa 60 Minuten.",
+ "abschnitte": [
+  {
+   "kicker": "LB 12.4 · Die fünf Axiome anwenden",
+   "titel": "Einstieg: Können wir nicht einfach einen schönen Abend haben?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Du wendest die **fünf Axiome** auf einen Fall an.\n- Du **ordnest** Störungen dem passenden Axiom zu.\n- Du **belegst** sie mit Zeilenangabe, Zitat oder Verhalten.\n- Du machst **Verbesserungsvorschläge** mit Kommunikationstechniken."
+    },
+    {
+     "typ": "situation",
+     "text": "Ihre beste Freundin Lisa hat sich mit ihrem Partner Jan zum Essen verabredet, zur Feier ihres Jahrestags. Jan kommt eine Viertelstunde zu spät. Sie sitzen am Nebentisch und beobachten das Gespräch:\nLisa (mit wütender Miene): „Hallo Schatz, schön, dass du auch endlich da bist!“\nJan: „Sorry, ich hab‘ den Bus verpasst und dann stand der nächste auch noch fünf Minuten an einer Baustelle. Voll nervig.“\nLisa (mit beleidigtem Tonfall): „Hm. Schon klar. Gibt immer einen Grund. Ist ja nur unser Jahrestag, also auch nicht weiter wichtig.“\nJan: „Jetzt reg‘ dich aber mal wieder ab, du bist gerade schon etwas hysterisch!“\nLisa: „Hysterisch? Eher enttäuscht, dass du es nicht einmal heute schaffst, pünktlich zu sein! Ich hingegen bin immer pünktlich, wenn mir etwas wichtig ist.“\nJan: „Ach, du warst aber letztens auch zu spät, als wir im Kino waren. Das war dir dann wohl auch nicht wichtig genug?“\nLisa: „So ein Quatsch. Da war ich nur zu spät, weil du im letzten Moment doch die frühere Vorstellung ausgewählt hast. Dann entscheide dich doch einfach rechtzeitig.“\nJan (verdreht die Augen): „Können wir uns jetzt einfach friedlich unterhalten, wie zwei erwachsene Menschen?“\nLisa: „Meinetwegen, lassen wir es jetzt gut sein. Aber ich werde nächstes Mal auch zu spät sein, damit ich nicht warten muss. Ich bin doch hier nicht der Idiot.“\nJan (mit genervtem Tonfall): „Ja, wie du meinst, dann werde ich aber auch später kommen, sonst sitze ich da und warte auf dich.“\nSie haben nicht den Eindruck, dass sich Lisas Wut gelegt hat. Im Gegenteil: Sie wirkt fast noch wütender als zuvor. Lisa fragt Sie am Ende des Tages, ob Sie ihr nicht helfen können.",
+     "label": "Lernsituation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Was ist bei den beiden schiefgelaufen? Sammle mindestens drei Stellen im Gespräch, die dir auffallen, und notiere, warum.",
+     "hinweis": "3–5 Sätze, vermute erst, bevor du weiterliest",
+     "muster": "Zum Beispiel: Lisas wütende Miene bei „schön, dass du da bist“ (Wort und Miene passen nicht), „Gibt immer einen Grund“ (Entwertung), Jans Augenverdrehen bei der Bitte um Frieden, „Ich bin immer pünktlich“ (Druck), das Hochschaukeln am Schluss (beide wollen später kommen)."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Die fünf Axiome anwenden",
+   "titel": "Begriffe klären",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Mit den **fünf Axiomen** lassen sich Störungen genau benennen. **1. Axiom:** Entwertung, Abweisung u. a. **2. Axiom:** Beschränkung auf die Inhaltsebene, Konfusion u. a. **3. Axiom:** widersprüchliche Interpunktion, Druck und Zwang u. a. **4. Axiom:** Mehrdeutigkeit, Nichtübereinstimmung u. a. **5. Axiom:** symmetrische Eskalation, starre Komplementarität. Pro Axiom stellst du eine **Prüffrage** und belegst die Störung am Fall."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Begriff die passende Erklärung zu.",
+     "paare": [
+      [
+       "Axiom",
+       "Grundsatz der Kommunikationstheorie"
+      ],
+      [
+       "Prüffrage",
+       "Leitfrage zum Erkennen einer Störung"
+      ],
+      [
+       "Entwertung",
+       "Abwertung der Aussage des anderen"
+      ],
+      [
+       "Nichtübereinstimmung",
+       "Wort und Ausdruck widersprechen sich"
+      ],
+      [
+       "symmetrische Eskalation",
+       "Hochschaukeln"
+      ],
+      [
+       "Metakommunikation",
+       "Sprechen über die Kommunikation"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Die fünf Axiome anwenden",
+   "titel": "Die fünf Axiome auf einen Blick",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**1. Axiom:** „In einer sozialen Situation kann man nicht nicht kommunizieren.“ **Prüffrage:** Wird die Mitteilung angenommen, oder wird abgewiesen, entwertet, ignoriert?"
+    },
+    {
+     "typ": "text",
+     "text": "**2. Axiom:** „Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt …“ **Prüffrage:** Wird die Beziehungsebene beachtet? Werden die Ebenen vermischt?"
+    },
+    {
+     "typ": "text",
+     "text": "**3. Axiom:** „In einem Kommunikationsablauf ist das Verhalten … Reaktion … gleichzeitig aber auch Reiz und Verstärkung …“ **Prüffrage:** Wer legt wo den Anfang fest („Ich … weil du …“)? Gibt es Druck, Zwang, Zuschreibungen?"
+    },
+    {
+     "typ": "text",
+     "text": "**4. Axiom:** „Menschliche Kommunikation bedient sich digitaler und analoger Modalitäten.“ **Prüffrage:** Passen Wort und Ausdruck (Mimik, Tonfall) zusammen? Ist die Botschaft eindeutig?"
+    },
+    {
+     "typ": "text",
+     "text": "**5. Axiom:** „Zwischenmenschliche Kommunikationsabläufe können symmetrisch und/ oder komplementär sein.“ **Prüffrage:** Wie stehen die Partner zueinander? Schaukeln sie sich hoch, oder führt immer einer?"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jedem Axiom die Prüffrage zu.",
+     "paare": [
+      [
+       "1. Axiom",
+       "Wird die Mitteilung angenommen oder entwertet?"
+      ],
+      [
+       "2. Axiom",
+       "Wird die Beziehungsebene beachtet?"
+      ],
+      [
+       "3. Axiom",
+       "Wer legt wo den Anfang fest?"
+      ],
+      [
+       "4. Axiom",
+       "Passen Wort und Ausdruck zusammen?"
+      ],
+      [
+       "5. Axiom",
+       "Schaukeln sich die Partner hoch?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Die fünf Axiome anwenden",
+   "titel": "Vorgehen in fünf Schritten",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**1.** Fall lesen und Äußerungen sowie Verhalten (Tonfall, Mimik) markieren.\n**2.** Pro Axiom die Prüffrage stellen.\n**3.** Die Störung benennen und dem Axiom zuordnen.\n**4.** Am Fall belegen: Zeilenangabe, Zitat, Verhalten.\n**5.** Eine Verbesserung vorschlagen (Ich-Botschaft, Aktives Zuhören, Metakommunikation)."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Schritte der Fallanalyse in die richtige Reihenfolge.",
+     "hinweis": "Beginne mit dem Lesen des Falls.",
+     "absaetze": [
+      "Fall lesen und markieren",
+      "Pro Axiom die Prüffrage stellen",
+      "Störung benennen und zuordnen",
+      "Am Fall belegen (Zeile, Zitat)",
+      "Verbesserung vorschlagen"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Die fünf Axiome anwenden",
+   "titel": "Anwenden: 1. und 2. Axiom",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Lisa (beleidigt): „Hm. Schon klar. Gibt immer einen Grund. Ist ja nur unser Jahrestag, also auch nicht weiter wichtig.“ – Jan hatte zuvor gesagt: „Sorry, ich hab‘ den Bus verpasst und dann stand der nächste auch noch fünf Minuten an einer Baustelle. Voll nervig.“",
+     "label": "Ausschnitt"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Störung liegt in Lisas Antwort vor?",
+     "optionen": [
+      "Entwertung (1. Axiom)",
+      "Beschränkung auf die Inhaltsebene (2. Axiom)",
+      "symmetrische Eskalation (5. Axiom)"
+     ],
+     "richtig": 0,
+     "erklaerung": "Lisa wertet Jans Erklärung ab: „Gibt immer einen Grund.“"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Störung liegt in Jans Aussage vor?",
+     "optionen": [
+      "Beschränkung auf die Inhaltsebene (2. Axiom)",
+      "Entwertung (1. Axiom)",
+      "Druck und Zwang (3. Axiom)"
+     ],
+     "richtig": 0,
+     "erklaerung": "Jan berichtet nur sachlich und geht auf die Beziehungsebene kaum ein."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Jan hätte auf der Beziehungsebene sagen können: „Heute hätte mir das nicht passieren dürfen.“",
+       "richtig": true,
+       "erklaerung": "So würde er die Beziehungsebene beachten."
+      },
+      {
+       "text": "Jans Äußerung ist eine Ich-Botschaft über seine Gefühle.",
+       "richtig": false,
+       "erklaerung": "Er berichtet über Fakten (Bus, Baustelle)."
+      },
+      {
+       "text": "Lisa nimmt Jans Mitteilung ernst.",
+       "richtig": false,
+       "erklaerung": "Sie wertet sie ab."
+      },
+      {
+       "text": "Die Entwertung gehört zum ersten Axiom.",
+       "richtig": true,
+       "erklaerung": "Sie ist eine Störung des ersten Axioms."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Die fünf Axiome anwenden",
+   "titel": "Anwenden: 3., 4. und 5. Axiom",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Lisa: „… Ich hingegen bin immer pünktlich, wenn mir etwas wichtig ist.“ Jan: „Ach, du warst aber letztens auch zu spät …“ Lisa: „So ein Quatsch. Da war ich nur zu spät, weil du im letzten Moment doch die frühere Vorstellung ausgewählt hast.“ Jan (verdreht die Augen): „Können wir uns jetzt einfach friedlich unterhalten?“ Lisa: „… ich werde nächstes Mal auch zu spät sein.“ Jan (genervt): „Dann werde ich aber auch später kommen.“",
+     "label": "Ausschnitt"
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Ordne die Beobachtungen dem Axiom zu.",
+     "kategorien": [
+      {
+       "name": "3. Axiom",
+       "items": [
+        "„Ich bin immer pünktlich“ (Druck)",
+        "Rechtfertigung mit Jans Filmwahl"
+       ]
+      },
+      {
+       "name": "4. Axiom",
+       "items": [
+        "Augenverdrehen bei der Bitte um Frieden",
+        "wütende Miene bei „schön, dass du da bist“"
+       ]
+      },
+      {
+       "name": "5. Axiom",
+       "items": [
+        "Lisa: „Ich werde auch zu spät sein“",
+        "Jan: „Dann komme ich auch später“"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Beurteile die Aussagen.",
+     "aussagen": [
+      {
+       "text": "Lisas Rechtfertigung ist eine widersprüchliche Interpunktion.",
+       "richtig": true,
+       "erklaerung": "Ursache und Wirkung werden unterschiedlich festgelegt."
+      },
+      {
+       "text": "Jans Augenverdrehen passt zu seiner Bitte um Frieden.",
+       "richtig": false,
+       "erklaerung": "Es widerspricht der Bitte."
+      },
+      {
+       "text": "Das Ankündigen von Zuspätkommen auf beiden Seiten ist eine symmetrische Eskalation.",
+       "richtig": true,
+       "erklaerung": "Beide wollen gleicher sein."
+      },
+      {
+       "text": "Hier liegt starre Komplementarität vor.",
+       "richtig": false,
+       "erklaerung": "Die Partner sind gleichrangig und schaukeln sich hoch."
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Analysiere die Axiome 3 bis 5 im Ausschnitt in 6 bis 8 Sätzen (Störung, Erkennungsmerkmal, Beleg).",
+     "hinweis": "6–8 Sätze",
+     "muster": "3. Axiom: widersprüchliche Interpunktion (Z. 37–40): Lisa sieht ihr Zuspätkommen als Reaktion auf Jans Filmwahl; Druck und Zwang (Z. 28–31): „Ich bin immer pünktlich“. 4. Axiom: Nichtübereinstimmung (Z. 42–45): Jan bittet um Frieden und verdreht die Augen. 5. Axiom: symmetrische Eskalation (Z. 46–53): Lisa kündigt Zuspätkommen an, Jan kündigt an, ebenfalls später zu kommen; beide wollen nicht unterlegen sein.",
+     "kriterien": [
+      "Störungen genannt",
+      "Erkennungsmerkmale belegt",
+      "Zeilen/Zitate"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Die fünf Axiome anwenden",
+   "titel": "Lösungsvorschläge für Lisa",
+   "bloecke": [
+    {
+     "typ": "frei",
+     "frage": "Lisa bittet dich um Hilfe. Welche Kommunikationstechniken würdest du ihr und Jan empfehlen? Formuliere in 5 bis 7 Sätzen und gib je einen Beispielsatz.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Ich-Botschaft: „Ich bin enttäuscht, wenn du so spät kommst, weil mir der Abend wichtig ist. Ich wünsche mir, dass du Bescheid sagst.“ Aktives Zuhören/Verbalisieren (Jan): „Du bist enttäuscht, weil dir der Jahrestag wichtig ist.“ Metakommunikation: „Mir fällt auf, dass wir uns hochschaukeln. Wie erlebst du das?“ Dadurch werden Entwertung, Eskalation und Nichtübereinstimmung reduziert.",
+     "kriterien": [
+      "mindestens zwei Techniken",
+      "Beispielsätze",
+      "Begründung"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Die fünf Axiome anwenden",
+   "titel": "Prüfung: Nennen – Erklären – Verdeutlichen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema kommt in Kurzarbeit, Schulaufgabe und Abschlussprüfung vor. Typische Aufträge: Analysieren Sie den Fall mit den fünf Axiomen. – Nennen Sie Störungen. – Verdeutlichen Sie am Fall, woran Sie sie erkennen. – Beurteilen Sie Verbesserungen."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Axiom 1: Entwertung; Axiom 2: Beschränkung auf die Inhaltsebene; Axiom 3: widersprüchliche Interpunktion, Druck und Zwang; Axiom 4: Nichtübereinstimmung, Mehrdeutigkeit; Axiom 5: symmetrische Eskalation."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Jedes Axiom wird mit seiner Definition und Prüffrage eingeführt; Störungen sind Verstöße gegen das jeweilige Axiom."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 18 bis 23) entwertet Lisa Jans Erklärung („Gibt immer einen Grund“); in Z. 46 bis 53 schaukeln sich beide hoch."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Zu jedem Axiom mindestens eine Störung mit Zeile und Zitat nennen; am Schluss Verbesserungsvorschläge mit Technik und Beispielsatz.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Teamleiter sagt in freundlichem Ton: „Das haben Sie ja wieder prima hingekriegt“ und verdreht dabei die Augen. Die Mitarbeiterin antwortet: „Sie sind ja auch nicht besser.“ Analysiere mit mindestens zwei Axiomen.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "4. Axiom: Nichtübereinstimmung: Der Satz lobt (digital), das Augenverdrehen zeigt das Gegenteil (analog); mehrdeutig. 1. Axiom: Entwertung durch das Augenverdrehen. 5. Axiom: symmetrische Eskalation: Die Mitarbeiterin erwidert mit „Sie sind auch nicht besser“, beide wollen nicht unterlegen sein.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Die fünf Axiome anwenden",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema von der Lernsituation über die Begriffe und die Theorie bis zur Anwendung bearbeitet. **Das kannst du jetzt:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Ich kann Störungen allen fünf Axiomen zuordnen.\n- Ich kann sie am Fall belegen."
+    },
+    {
+     "typ": "text",
+     "text": "Prüfe dich mit den Übungen der Stufen AFB I bis III und mache den Check-out. Wenn dir noch etwas fehlt, lies den Infotext LB4-09 nach."
+    }
+   ]
+  }
+ ]
+}

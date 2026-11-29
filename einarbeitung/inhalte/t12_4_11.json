@@ -1,0 +1,357 @@
+{
+ "titel": "Aktives Zuhören und Feedback: Selbstlernkurs",
+ "modulart": "selbstlern",
+ "lb": 4,
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Lernsituation ein, klärst die Begriffe, erarbeitest die Theorie ausführlich und wendest sie an. Etwa 60 Minuten.",
+ "abschnitte": [
+  {
+   "kicker": "LB 12.4 · Aktives Zuhören und Feedback",
+   "titel": "Einstieg: „Ich kann das einfach nicht!“",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Du erklärst **Aktives Zuhören**, **Paraphrasieren** und **Verbalisieren**.\n- Du erklärst **Feedback** und nennst die **Regeln**.\n- Du erkennst **Fehler** im Zuhören und Feedback.\n- Du formulierst **gelungene Beispiele**."
+    },
+    {
+     "typ": "situation",
+     "text": "Ein Schüler sagt zu seinem Mathematiklehrer: „Ich kann das einfach nicht, ich bin dazu unbegabt. Mein Bruder war in Mathematik genauso schlecht.“ Der Lehrer antwortet: „Sie glauben, dass Sie in Mathematik unbegabt sind.“",
+     "label": "Lernsituation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Was macht der Lehrer anders als jemand, der sofort einen Ratschlag gibt? Wie könnte der Schüler sich dabei fühlen?",
+     "hinweis": "3–5 Sätze, vermute erst, bevor du weiterliest",
+     "muster": "Der Lehrer wiederholt die Aussage mit eigenen Worten (Paraphrasieren), ohne zu bewerten oder zu beraten. Der Schüler merkt, dass er verstanden wird und kann weitersprechen."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Aktives Zuhören und Feedback",
+   "titel": "Begriffe klären",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Aktives Zuhören** bedeutet, sich als Zuhörer aktiv am Gespräch zu beteiligen, ohne das Gespräch an sich zu reißen. Dazu gehören **Paraphrasieren** (Inhalte mit eigenen Worten wiederholen) und **Verbalisieren** (indirekt ausgedrückte Gefühle direkt ansprechen). **Feedback** ist die Rückmeldung über die Wirkung der eigenen Person und des Verhaltens auf andere."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Begriff die passende Erklärung zu.",
+     "paare": [
+      [
+       "Aktives Zuhören",
+       "aktiv beteiligen, ohne zu übernehmen"
+      ],
+      [
+       "Paraphrasieren",
+       "Inhalt mit eigenen Worten wiederholen"
+      ],
+      [
+       "Verbalisieren",
+       "Gefühle direkt ansprechen"
+      ],
+      [
+       "Feedback",
+       "Rückmeldung zur Wirkung"
+      ],
+      [
+       "Vier-Augen-Prinzip",
+       "nur die Beteiligten sind anwesend"
+      ],
+      [
+       "Ich-Formulierung",
+       "persönlicher Eindruck"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Aktives Zuhören und Feedback",
+   "titel": "Aktives Zuhören",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "„… man sollte sich als Zuhörer aktiv am Gespräch beteiligen, ohne das Gespräch an sich zu reißen.“",
+     "label": "Aktives Zuhören"
+    },
+    {
+     "typ": "text",
+     "text": "**Paraphrasieren:** „Das Wiederholen der Aussagen des Gesprächspartners mit eigenen Worten wird in der Psychologie als Paraphrasieren bezeichnet.“ *Beispiel:* Schüler: „Ich kann das einfach nicht, ich bin dazu unbegabt.“ Lehrer: „Sie glauben, dass Sie in Mathematik unbegabt sind.“"
+    },
+    {
+     "typ": "text",
+     "text": "**Verbalisieren emotionaler Erlebnisinhalte:** „Anders als beim Paraphrasieren wird hier nicht der Inhalt wiederholt, sondern es werden die Gefühle, die der Kommunikationspartner nur indirekt ausdrückt, direkt angesprochen.“ *Beispiel:* Kind: „Anton hat mir das Spielzeug weggenommen!“ Mutter: „Das hat dich aber geärgert!“ **Wirkung:** Der Sender fühlt sich besser verstanden und weiß, dass seine Gefühle akzeptiert werden."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Ordne die Antworten der Technik zu.",
+     "kategorien": [
+      {
+       "name": "Paraphrasieren",
+       "items": [
+        "„Du meinst, die Aufgabe ist zu schwer.“",
+        "„Sie glauben, dass Sie unbegabt sind.“"
+       ]
+      },
+      {
+       "name": "Verbalisieren",
+       "items": [
+        "„Das macht dich wohl traurig.“",
+        "„Das hat dich aber geärgert!“"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Aktives Zuhören und Feedback",
+   "titel": "Feedback und seine Regeln",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "„Als Feedback bezeichnet man die Rückmeldung bezüglich der Wirkung der eigenen Person und des eigenen Verhaltens auf andere Menschen.“",
+     "label": "Definition"
+    },
+    {
+     "typ": "zitat",
+     "text": "Feedback hilft uns, uns selbst und die Umwelt realistisch wahrzunehmen. Ob das Feedback hilfreich ist oder schadet, hängt aber von der sprachlichen Form ab, von der Art und Weise, wie wir es ausdrücken.",
+     "quelle": "Schwäbisch/Siems, 1997, S. 71"
+    },
+    {
+     "typ": "text",
+     "text": "**Regeln:** nur wenn der andere es hören kann und will; positive, entspannte Atmosphäre; persönlicher Eindruck in Ich-Formulierung; beobachtbares bzw. messbares Verhalten, kein Analysieren und Interpretieren; beschreibende und bewertende Rückmeldung auseinanderhalten; positive und negative Elemente; Vier-Augen-Prinzip; dialogische Gespräche, Zuhören-Können; Information geben, nicht ändern wollen."
+    },
+    {
+     "typ": "text",
+     "text": "Kommunikationsforscher empfehlen, nach jeder empfangenen Botschaft **zu prüfen, ob man das Gesagte richtig verstanden hat**, und dem Sender mitzuteilen, **wie das Geäußerte gewirkt hat**. So werden viele Missverständnisse von vornherein ausgeschlossen."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Beurteile die Aussagen.",
+     "aussagen": [
+      {
+       "text": "Feedback darf auf Vermutungen über die Persönlichkeit beruhen.",
+       "richtig": false,
+       "erklaerung": "Es soll auf beobachtbarem Verhalten beruhen."
+      },
+      {
+       "text": "Feedback gehört in eine positive, entspannte Atmosphäre.",
+       "richtig": true,
+       "erklaerung": "So ist es als Regel genannt."
+      },
+      {
+       "text": "Feedback vor allen Kollegen ist besonders wirksam.",
+       "richtig": false,
+       "erklaerung": "Es gilt das Vier-Augen-Prinzip."
+      },
+      {
+       "text": "Feedback soll Information geben und nicht ändern wollen.",
+       "richtig": true,
+       "erklaerung": "Das ist eine Regel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Aktives Zuhören und Feedback",
+   "titel": "Woran erkenne ich Fehler?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Fehler beim Zuhören:** Der Zuhörer unterbricht, gibt sofort Ratschläge oder erzählt von sich (Gespräch an sich reißen).\n**Fehler beim Feedback:** Du-Formulierung, Interpretieren und Werten statt Beschreiben, nur Negatives, vor Publikum, Monolog, Ändern-Wollen."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Fehler die bessere Variante zu.",
+     "paare": [
+      [
+       "„Du bist faul.“ (Wertung)",
+       "„Mir ist aufgefallen, dass du dreimal nicht abgegeben hast.“"
+      ],
+      [
+       "Feedback vor dem ganzen Team",
+       "Feedback unter vier Augen"
+      ],
+      [
+       "Nur Kritik",
+       "positive und negative Elemente"
+      ],
+      [
+       "Monolog",
+       "dialogisches Gespräch"
+      ]
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Rückmeldung entspricht den Regeln?",
+     "optionen": [
+      "„Mir ist aufgefallen, dass deine Berichte nach dem Termin kamen. Wie siehst du das?“",
+      "„Du bist faul und musst dich ändern.“",
+      "„Alle im Team sehen, dass du schlecht arbeitest.“"
+     ],
+     "richtig": 0,
+     "erklaerung": "Beobachtbares Verhalten, Ich-Formulierung und Dialog."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Aktives Zuhören und Feedback",
+   "titel": "Anwenden: Zuhören",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Mia sagt zu ihrer Freundin: „Ich schaff das nie, die Prüfung ist viel zu schwer.“",
+     "label": "Fall"
+    },
+    {
+     "typ": "frei",
+     "frage": "Formuliere eine Paraphrase und eine Verbalisierung auf Mias Aussage und erkläre den Unterschied.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Paraphrase: „Du meinst, die Prüfung ist so schwer, dass du sie nicht schaffst.“ Verbalisierung: „Du hast Angst, durchzufallen.“ Die Paraphrase gibt den Inhalt mit eigenen Worten wieder, die Verbalisierung spricht das indirekt ausgedrückte Gefühl direkt an.",
+     "kriterien": [
+      "Paraphrase",
+      "Verbalisierung",
+      "Unterschied"
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Eine Paraphrase wiederholt den Inhalt mit eigenen Worten.",
+       "richtig": true,
+       "erklaerung": "Das ist die Definition."
+      },
+      {
+       "text": "Eine Verbalisierung spricht Gefühle direkt an.",
+       "richtig": true,
+       "erklaerung": "Das ist die Definition."
+      },
+      {
+       "text": "Zuhören heißt, sofort Ratschläge zu geben.",
+       "richtig": false,
+       "erklaerung": "Aktives Zuhören beteiligt, ohne zu übernehmen."
+      },
+      {
+       "text": "Eine Verbalisierung wiederholt den Inhalt wörtlich.",
+       "richtig": false,
+       "erklaerung": "Sie spricht Gefühle an."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Aktives Zuhören und Feedback",
+   "titel": "Anwenden: Feedback",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Der Teamleiter ruft Anna vor dem ganzen Team auf: „Du bist total unorganisiert und faul. Deine Berichte sind ständig schlampig. Du musst dich endlich ändern!“ Anna verlässt wortlos den Raum.",
+     "label": "Fall"
+    },
+    {
+     "typ": "frei",
+     "frage": "Analysiere die Regelverstöße des Teamleiters und formuliere ein besseres Feedback.",
+     "hinweis": "6–8 Sätze",
+     "muster": "Verstöße: Feedback vor dem ganzen Team (Vier-Augen-Prinzip), Du-Formulierung, Interpretation und Wertung („faul“), nur Negatives, Monolog, Ändern-Wollen. Besser: unter vier Augen, z. B.: „Mir ist aufgefallen, dass die letzten zwei Berichte nach dem Termin kamen. Ich fand deine Zusammenfassung zuletzt sehr klar. Ich wünsche mir, dass wir die Termine besprechen. Wie siehst du das?“",
+     "kriterien": [
+      "Regelverstöße genannt",
+      "Verbesserung formuliert",
+      "Ich-Formulierung und Dialog"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Aktives Zuhören und Feedback",
+   "titel": "Prüfung: Nennen – Erklären – Verdeutlichen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema kommt in Kurzarbeit, Schulaufgabe und Abschlussprüfung vor. Typische Aufträge: Erklären Sie Aktives Zuhören und Feedback. – Nennen Sie Regeln. – Verdeutlichen Sie am Fall."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Aktives Zuhören bedeutet, sich aktiv am Gespräch zu beteiligen, ohne es an sich zu reißen: Paraphrasieren und Verbalisieren. Feedback ist die Rückmeldung bezüglich der Wirkung der eigenen Person und des Verhaltens auf andere Menschen."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Paraphrasieren gibt den Inhalt wieder, Verbalisieren spricht Gefühle an; Feedback-Regeln sind u. a. Ich-Formulierung, beobachtbares Verhalten, positive und negative Elemente, Vier-Augen-Prinzip."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall gibt der Teamleiter Feedback vor dem Team in Du-Form und wertet; besser wäre „Mir ist aufgefallen, dass … Wie siehst du das?“ unter vier Augen."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Zu jeder Technik Definition, Beispielsatz und Wirkung nennen; beim Feedback Regelverstöße einzeln benennen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Kind sagt: „Alle haben beim Spielen mitgemacht, nur ich nicht.“ Formuliere eine Paraphrase und eine Verbalisierung der Betreuerin und erkläre den Unterschied.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Paraphrase: „Du meinst, dass alle mitgespielt haben und du nicht.“ Verbalisierung: „Das hat dich traurig gemacht.“ Die Paraphrase wiederholt den Inhalt, die Verbalisierung spricht das indirekt ausgedrückte Gefühl direkt an; das Kind fühlt sich verstanden.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Aktives Zuhören und Feedback",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema von der Lernsituation über die Begriffe und die Theorie bis zur Anwendung bearbeitet. **Das kannst du jetzt:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Ich kann Paraphrasieren und Verbalisieren unterscheiden.\n- Ich kenne die Feedback-Regeln."
+    },
+    {
+     "typ": "text",
+     "text": "Prüfe dich mit den Übungen der Stufen AFB I bis III und mache den Check-out. Wenn dir noch etwas fehlt, lies den Infotext LB4-11 nach."
+    }
+   ]
+  }
+ ]
+}

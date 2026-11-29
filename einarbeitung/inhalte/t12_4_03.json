@@ -1,0 +1,406 @@
+{
+ "titel": "Das Organon-Modell nach Bühler: Selbstlernkurs",
+ "modulart": "selbstlern",
+ "lb": 4,
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Lernsituation ein, klärst die Begriffe, erarbeitest die Theorie ausführlich und wendest sie an. Etwa 45 Minuten.",
+ "abschnitte": [
+  {
+   "kicker": "LB 12.4 · Organon-Modell nach Bühler",
+   "titel": "Einstieg: Beziehungsstreit",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Du beschreibst das **Organon-Modell** nach Bühler mit seinen drei Komponenten.\n- Du unterscheidest **Ausdruck, Appell und Darstellung**.\n- Du erkennst die drei Funktionen in **Beispielsätzen** und Fällen.\n- Du ordnest das Modell als **Sprachtheorie** ein."
+    },
+    {
+     "typ": "situation",
+     "text": "Du bist seit einem Jahr mit deinem Partner oder deiner Partnerin zusammen, es kommt häufiger zum Streit. Eines Tages sagst du: „Ich werde am Wochenende mit Freunden zum Campen an den Kolarsee fahren. Das wird sicher schön.“ Dein Partner reagiert empört: „Was? Und das erzählst du mir erst jetzt? Wir hatten doch ausgemacht, dass wir ins Kino gehen!“ Du verstehst nicht, warum dein harmloser Satz einen Streit auslöst.",
+     "label": "Lernsituation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Was könnte dein Partner an deinem Satz „Ich fahre am Wochenende mit Freunden zum Campen“ alles herausgehört haben? Sammle mindestens drei Möglichkeiten.",
+     "hinweis": "3–5 Sätze, vermute erst, bevor du weiterliest",
+     "muster": "Er hört eine Information (Wochenende Camping), er hört, dass du dich auf etwas ohne ihn freust (Gefühl), und er hört eine Art Ankündigung bzw. Aufforderung, das zu akzeptieren. Eine Mitteilung hat also mehrere Seiten."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Organon-Modell nach Bühler",
+   "titel": "Begriffe klären",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Wort **Organon** kommt aus dem Griechischen und bedeutet **Werkzeug**. Bühler sieht Sprache als Werkzeug, mit dem ein Mensch einem anderen etwas über die Dinge mitteilt. In seinem Modell stehen drei **Komponenten** in Beziehung zur Botschaft: der **Sender** („der Eine“), der **Empfänger** („der Andere“) und die **Gegenstände und Sachverhalte** („die Dinge“). Jeder Komponente entspricht eine **Funktion**: Ausdruck, Appell, Darstellung. Merke die älteren Bezeichnungen: Symptom – Signal – Symbol."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Begriff die passende Erklärung zu.",
+     "paare": [
+      [
+       "Organon",
+       "Werkzeug, Hilfsmittel: die Botschaft"
+      ],
+      [
+       "Ausdruck",
+       "Funktion des Senders, drückt Innerlichkeit aus"
+      ],
+      [
+       "Appell",
+       "Funktion für den Empfänger, steuert Verhalten"
+      ],
+      [
+       "Darstellung",
+       "Funktion für die Dinge, teilt etwas darüber mit"
+      ],
+      [
+       "„die Dinge“",
+       "Gegenstände und Sachverhalte"
+      ],
+      [
+       "Sprachtheorie",
+       "veranschaulicht Sprachfunktionen, kein Kommunikationsmodell"
+      ]
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Reihenfolge von Funktion und älterem Begriff ist richtig?",
+     "optionen": [
+      "Ausdruck = Symptom, Appell = Signal, Darstellung = Symbol",
+      "Ausdruck = Symbol, Appell = Symptom, Darstellung = Signal",
+      "Ausdruck = Signal, Appell = Symbol, Darstellung = Symptom"
+     ],
+     "richtig": 0,
+     "erklaerung": "Ausdruck (Symptom), Appell (Signal), Darstellung (Symbol)."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Organon-Modell nach Bühler",
+   "titel": "Das Modell: Sender, Empfänger, Dinge",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Karl Bühler (1879–1963) war Mediziner und Psychologe und schuf **1934** ein Grundmodell der **sprachlichen Funktionen** in der Kommunikation. Er stützt sich auf den Gedanken, den Platon im *Kratylos* vorführt: Sprache ist ein **Werkzeug**."
+    },
+    {
+     "typ": "merke",
+     "text": "„Im Mittelpunkt des Modells steht die Botschaft, die Information, die er organon (griech.: das Werkzeug, das Hilfsmittel) nennt.“ (Hobmair, Band 2)",
+     "label": "Organon"
+    },
+    {
+     "typ": "text",
+     "text": "Das Organon steht in Beziehung zu drei Komponenten: dem **Sender** („der Eine“), dem **Empfänger** („der Andere“) und den **Gegenständen und Sachverhalten** („die Dinge“). Der Sender erzeugt ein Signal, das auf den Empfänger einwirkt. Die Dinge sind die Ereignisse, um die es bei der Kommunikation geht."
+    },
+    {
+     "typ": "text",
+     "text": "Beispiel: Kurt fragt seinen Freund Paul, ob er mit ihm weggehen will, weil er heute Abend nicht alleine sein will. Kurt ist der Sender, Paul der Empfänger, die Frage nach dem Weggehen steht für „die Dinge“."
+    },
+    {
+     "typ": "mc",
+     "frage": "Wer ist bei Bühler „der Andere“?",
+     "optionen": [
+      "der Sender",
+      "der Empfänger",
+      "die Dinge"
+     ],
+     "richtig": 1,
+     "erklaerung": "Der Empfänger ist „der Andere“, der Sender „der Eine“."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Organon-Modell nach Bühler",
+   "titel": "Die drei Funktionen der Sprache",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Jeder der drei Komponenten hat Bühler eine **Funktion** zugeordnet. Eine Mitteilung leistet nämlich immer mehr als nur das, was sie sachlich sagt:"
+    },
+    {
+     "typ": "text",
+     "text": "**1. Ausdruck (früher: Symptom).** Er ist dem **Sender** zugeordnet und drückt dessen **Innerlichkeit** aus. Der Sender teilt etwas über sich selbst oder über etwas anderes mit. Beispiel: Paul sagt: „Du, ich habe einen Riesenhunger!“ Er drückt etwas über sich aus. Er kann auch sagen, der Italiener sei ein gutes Restaurant – dann drückt er etwas über den Italiener aus."
+    },
+    {
+     "typ": "text",
+     "text": "**2. Appell (früher: Signal).** Er ist dem **Empfänger** zugeordnet. Dessen **Erleben und Verhalten** wird durch das gesteuert, was der Sender mitteilt. Beispiel: „Du, bleib mal stehen!“ – der Sender steuert den Empfänger so, dass dieser anhält."
+    },
+    {
+     "typ": "text",
+     "text": "**3. Darstellung (früher: Symbol).** Sie ist den **Dingen** zugeordnet und teilt etwas über sie mit. Beispiel: Kurt erzählt Paul von einem Ausflug mit seiner Freundin – er stellt etwas dar."
+    },
+    {
+     "typ": "merke",
+     "text": "„Nach Bühler ist also die Kommunikation ein Organon mit den drei Funktionen des Ausdrucks, des Appells und der Darstellung.“ (Hobmair, Band 2)",
+     "label": "Drei Funktionen"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Sätze der überwiegenden Funktion zu.",
+     "paare": [
+      [
+       "Ich bin so enttäuscht.",
+       "Ausdruck"
+      ],
+      [
+       "Hör bitte auf damit!",
+       "Appell"
+      ],
+      [
+       "Der Bus fährt um 7:30 Uhr.",
+       "Darstellung"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Organon-Modell nach Bühler",
+   "titel": "Alle drei Funktionen zugleich",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Wichtig für das Verständnis: Eine Mitteilung hat **in der Regel alle drei Funktionen gleichzeitig**, nur mit unterschiedlichem Gewicht. Der Satz „Es ist schon 8:05 Uhr“ **stellt** einen Sachverhalt dar (Darstellung), er kann zugleich **Ärger ausdrücken** (Ausdruck) und **appellieren**, endlich anzufangen (Appell). Bühler fasst es so: Dreifach ist die Leistung der menschlichen Sprache – Ausdruck, Appell und Darstellung (Bühler, 1999, S. 18)."
+    },
+    {
+     "typ": "schema",
+     "links": "Sender\nAusdruck",
+     "rechts": "Empfänger\nAppell",
+     "mitte": "Botschaft (Organon)\nDarstellung der Dinge",
+     "beschriftung": "Das Organon-Modell in drei Teilen"
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Eine Mitteilung kann gleichzeitig Ausdruck, Appell und Darstellung leisten.",
+       "richtig": true,
+       "erklaerung": "Die drei Funktionen treten gemeinsam auf."
+      },
+      {
+       "text": "Die Darstellung ist dem Empfänger zugeordnet.",
+       "richtig": false,
+       "erklaerung": "Sie ist den Dingen zugeordnet."
+      },
+      {
+       "text": "Der Appell steuert Erleben und Verhalten des Empfängers.",
+       "richtig": true,
+       "erklaerung": "So lautet die Definition."
+      },
+      {
+       "text": "Der Ausdruck teilt nur Sachinformationen über Dinge mit.",
+       "richtig": false,
+       "erklaerung": "Er drückt die Innerlichkeit des Senders aus."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Organon-Modell nach Bühler",
+   "titel": "Einordnung: Sprachtheorie, kein Kommunikationsmodell",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Bühler hat sein Modell auf die **Sprache** bezogen. Es stellt **im eigentlichen Sinn kein Kommunikationsmodell** dar, sondern eine **Sprachtheorie** und veranschaulicht die Sprachfunktionen. Es sagt zum Beispiel nichts darüber, wie sich Partner wechselseitig beeinflussen, wie Beziehungen gestaltet sind oder wann Kommunikation gestört wird. Dafür brauchst du die **Kommunikationstheorie von Watzlawick** (Themen 4 bis 9)."
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze.",
+     "text": "Bühlers Modell veranschaulicht die {{Sprachfunktionen}}. Es ist eine {{Sprachtheorie}} und im eigentlichen Sinn kein {{Kommunikationsmodell}}.",
+     "woerter": [
+      "Sprachfunktionen",
+      "Sprachtheorie",
+      "Kommunikationsmodell",
+      "Lerntheorie",
+      "Axiom"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Organon-Modell nach Bühler",
+   "titel": "Anwenden: Kurt, Paul und der Italiener",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Kurt fragt seinen Freund Paul, ob er mit ihm weggehen will, weil Kurt heute Abend nicht alleine sein will. Paul sagt: „Du, ich habe einen Riesenhunger! Der Italiener um die Ecke ist ein sehr gutes Restaurant.“ Kurt antwortet: „Dann bleib mal da, ich hole nur meine Jacke!“",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Kurt",
+       "Sender (am Anfang)"
+      ],
+      [
+       "Paul",
+       "Empfänger (am Anfang)"
+      ],
+      [
+       "„Ich habe einen Riesenhunger“",
+       "Ausdruck"
+      ],
+      [
+       "„Der Italiener ist ein sehr gutes Restaurant“",
+       "Darstellung/Ausdruck über etwas anderes"
+      ],
+      [
+       "„Bleib mal da“",
+       "Appell"
+      ]
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Erkläre in 5 bis 7 Sätzen, wie im Fall Ausdruck, Appell und Darstellung vorkommen.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Pauls Satz „Ich habe einen Riesenhunger“ drückt seine Innerlichkeit aus (Ausdruck, Sender). Mit dem Hinweis auf den Italiener teilt er etwas über eine Sache mit (Darstellung) und steuert damit Kurts Verhalten, Kurt soll mitkommen (Appell, Empfänger). Kurts „Bleib mal da“ ist ein Appell an Paul, der darauf warten soll. Dabei werden Rollen wechselseitig getauscht: Aus dem Empfänger wird ein Sender.",
+     "kriterien": [
+      "Ausdruck",
+      "Appell",
+      "Darstellung"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Organon-Modell nach Bühler",
+   "titel": "Anwenden: Beziehungsstreit",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Sie: „Ich werde am Wochenende mit Freunden zum Campen an den Kolarsee fahren. Das wird sicher schön.“ Er: „Was? Und das erzählst du mir erst jetzt? Wir hatten doch ausgemacht, dass wir ins Kino gehen!“ Sie: „Was heißt hier ausgemacht? Du hast mal so nebenbei etwas gesagt.“ Er: „Siehst du: Du gehst einfach nicht auf mich ein, ich bin dir egal!“",
+     "label": "Fall"
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Sortiere die Satzteile nach der überwiegenden Funktion.",
+     "kategorien": [
+      {
+       "name": "Ausdruck",
+       "items": [
+        "Das wird sicher schön.",
+        "Ich bin dir egal!"
+       ]
+      },
+      {
+       "name": "Appell",
+       "items": [
+        "Wir hatten doch ausgemacht, dass wir ins Kino gehen!",
+        "Du gehst einfach nicht auf mich ein!"
+       ]
+      },
+      {
+       "name": "Darstellung",
+       "items": [
+        "Ich werde am Wochenende zum Campen an den Kolarsee fahren."
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Beurteile, wie Bühlers Modell dazu beiträgt, das Missverständnis zu erklären, und wo seine Grenzen liegen.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Das Modell zeigt, dass der Satz der Frau nicht nur sachlich informiert (Darstellung), sondern auch Gefühle ausdrückt (Ausdruck) und den Partner beeinflusst (Appell). Der Partner hört vor allem den Appell und eine Ablehnung heraus. Grenze: Das Modell ist eine Sprachtheorie und erklärt nicht, wie sich die beiden wechselseitig hochschaukeln oder wie die Beziehung die Bedeutung bestimmt; dafür sind die Axiome von Watzlawick nötig.",
+     "kriterien": [
+      "Funktionen am Fall",
+      "Wirkung erklärt",
+      "Grenze benannt"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Organon-Modell nach Bühler",
+   "titel": "Prüfung: Nennen – Erklären – Verdeutlichen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema kommt in Kurzarbeit, Schulaufgabe und Abschlussprüfung vor. Typische Aufträge: Beschreiben Sie das Organon-Modell nach Bühler. – Erklären Sie die Funktionen Ausdruck, Appell und Darstellung. – Verdeutlichen Sie die drei Funktionen am Fall."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Bühler schuf 1934 das Organon-Modell. Die Botschaft (Organon) steht in Beziehung zu Sender, Empfänger und Dingen; ihnen sind Ausdruck, Appell und Darstellung zugeordnet."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Der Ausdruck drückt die Innerlichkeit des Senders aus, der Appell steuert Erleben und Verhalten des Empfängers, die Darstellung teilt etwas über die Dinge mit. Das Modell ist eine Sprachtheorie."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 2 bis 3) sagt Paul: „Ich habe einen Riesenhunger“ (Ausdruck); der Hinweis auf den Italiener appelliert an Kurt mitzukommen (Appell) und stellt einen Sachverhalt dar (Darstellung)."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Jede Funktion mit dem Satz aus dem Fall belegen und die Zeilenangabe nennen. Nicht vergessen: Das Modell ist eine Sprachtheorie.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Erzieherin sagt zu einem Kind: „Der Tisch ist schon wieder voller Farbe! Hol bitte einen Lappen.“ Erkläre mit dem Organon-Modell, welche Funktionen die Äußerung hat.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Darstellung: Der Satz teilt einen Sachverhalt mit (Tisch voller Farbe). Ausdruck: Er drückt vermutlich Ärger oder Verärgerung der Erzieherin aus. Appell: „Hol bitte einen Lappen“ steuert das Verhalten des Kindes. Alle drei Funktionen treten gleichzeitig auf.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Organon-Modell nach Bühler",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema von der Lernsituation über die Begriffe und die Theorie bis zur Anwendung bearbeitet. **Das kannst du jetzt:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Ich kann Sender, Empfänger und Dinge benennen.\n- Ich kann Ausdruck, Appell und Darstellung unterscheiden."
+    },
+    {
+     "typ": "text",
+     "text": "Prüfe dich mit den Übungen der Stufen AFB I bis III und mache den Check-out. Wenn dir noch etwas fehlt, lies den Infotext LB4-03 nach."
+    }
+   ]
+  }
+ ]
+}

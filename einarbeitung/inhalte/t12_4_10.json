@@ -1,0 +1,359 @@
+{
+ "titel": "Ich-Botschaften und Metakommunikation: Selbstlernkurs",
+ "modulart": "selbstlern",
+ "lb": 4,
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Lernsituation ein, klärst die Begriffe, erarbeitest die Theorie ausführlich und wendest sie an. Etwa 60 Minuten.",
+ "abschnitte": [
+  {
+   "kicker": "LB 12.4 · Ich-Botschaften und Metakommunikation",
+   "titel": "Einstieg: „Du hörst mir nie zu!“",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Du erklärst den Unterschied zwischen **Du- und Ich-Botschaft**.\n- Du formulierst eine **Ich-Botschaft mit vier Teilen**.\n- Du erklärst **Metakommunikation** und wendest die Tipps an.\n- Du erkennst **Fehler** in Botschaften und verbesserst sie."
+    },
+    {
+     "typ": "situation",
+     "text": "Deine Freundin Sarah hat zum dritten Mal in zwei Wochen kurzfristig euer Treffen abgesagt. Du bist verletzt und schreibst: „Du bist so unzuverlässig! Immer sagst du ab, du hörst mir nie zu!“ Sarah antwortet gereizt: „Stell dich nicht so an.“",
+     "label": "Lernsituation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Warum hat Sarah so reagiert? Wie hättest du deine Enttäuschung ausdrücken können, ohne Sarah anzugreifen?",
+     "hinweis": "3–5 Sätze, vermute erst, bevor du weiterliest",
+     "muster": "Mias Nachricht klagt an („unzuverlässig“), verallgemeinert („immer“, „nie“) und wertet; Sarah muss sich verteidigen. Besser wäre, eigene Gefühle und Wünsche zu beschreiben: „Ich bin enttäuscht, wenn du absagst, weil mir die Treffen wichtig sind. Ich wünsche mir, dass wir besser absprechen.“"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Ich-Botschaften und Metakommunikation",
+   "titel": "Begriffe klären",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Du-Botschaften** klagen den Gesprächspartner an, urteilen und werten und versetzen ihn in eine **Verteidigungshaltung**. **Ich-Botschaften** drücken **Gefühle und Bedürfnisse** aus, ohne andere anzugreifen. Die **Metakommunikation** macht die Kommunikationssituation selbst zum Thema des Gesprächs."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Begriff die passende Erklärung zu.",
+     "paare": [
+      [
+       "Du-Botschaft",
+       "klagt an und wertet"
+      ],
+      [
+       "Ich-Botschaft",
+       "drückt Gefühle und Bedürfnisse aus"
+      ],
+      [
+       "Verbalisieren",
+       "Gefühle in Worte fassen"
+      ],
+      [
+       "Metakommunikation",
+       "Sprechen über die Kommunikation"
+      ],
+      [
+       "Verallgemeinerung",
+       "„immer“ oder „nie“"
+      ],
+      [
+       "Verteidigungshaltung",
+       "Reaktion auf Anklage"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Ich-Botschaften und Metakommunikation",
+   "titel": "Du-Botschaften und ihre Wirkung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "„Du hörst mir ja nie zu!“ „Du redest vielleicht einen Unsinn!“ Solche **Du-Botschaften** klagen den Gesprächspartner an und versetzen ihn in eine **Verteidigungshaltung**. Du-Botschaften sind häufig Mitteilungen, die **urteilen, werten oder den Kommunikationspartner herabsetzen**. Sie sollten daher vermieden werden."
+    },
+    {
+     "typ": "text",
+     "text": "**Zusammenhang mit den Axiomen:** Du-Botschaften fördern Entwertung (1. Axiom), Vorwurf und Rechtfertigung (3. Axiom) und das Hochschaukeln (5. Axiom). Sie transportieren eine negative Beziehungsbotschaft (2. Axiom)."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Wirkung haben Du-Botschaften häufig?",
+     "optionen": [
+      "Der andere geht in Verteidigung.",
+      "Der andere fühlt sich verstanden.",
+      "Das Gespräch wird sofort beendet."
+     ],
+     "richtig": 0,
+     "erklaerung": "Sie klagen an und lösen Verteidigung aus."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Ich-Botschaften und Metakommunikation",
+   "titel": "Ich-Botschaften: vier Teile",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "„Ich-Botschaften sind eine Kommunikationsmethode, mit der du deine Gefühle und Bedürfnisse ausdrücken kannst, ohne andere anzugreifen.“",
+     "label": "Definition"
+    },
+    {
+     "typ": "text",
+     "text": "Die Methode stammt aus der Kommunikationspsychologie, insbesondere von **Thomas Gordon**. Eine Ich-Botschaft besteht aus **vier Teilen**:\n**1. Gefühl:** „Ich bin enttäuscht …“\n**2. Situation ohne Vorwürfe:** „… wenn du unsere Treffen kurzfristig absagst.“\n**3. Grund:** „… weil ich mich dann nicht ernst genommen fühle.“\n**4. Wunsch:** „Ich würde mir wünschen, dass wir uns besser absprechen.“"
+    },
+    {
+     "typ": "text",
+     "text": "**Merkformel:** „Ich fühle mich …, wenn …, weil … . Ich wünsche mir …“ Wichtig ist, **ehrlich** zu bleiben, **keine Verallgemeinerungen** wie „immer“ oder „nie“ zu verwenden und **respektvoll** zu sprechen."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Teile der Ich-Botschaft in die richtige Reihenfolge.",
+     "hinweis": "Beginne mit dem Gefühl.",
+     "absaetze": [
+      "Gefühl benennen: „Ich bin enttäuscht …“",
+      "Situation ohne Vorwurf beschreiben: „… wenn du absagst.“",
+      "Grund erklären: „… weil ich mich dann nicht ernst genommen fühle.“",
+      "Wunsch äußern: „Ich wünsche mir bessere Absprache.“"
+     ]
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Satzteil den Baustein zu.",
+     "paare": [
+      [
+       "„Ich bin enttäuscht …“",
+       "Gefühl"
+      ],
+      [
+       "„… wenn du kurzfristig absagst.“",
+       "Situation"
+      ],
+      [
+       "„… weil mir die Treffen wichtig sind.“",
+       "Grund"
+      ],
+      [
+       "„Ich wünsche mir, dass wir besser absprechen.“",
+       "Wunsch"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Ich-Botschaften und Metakommunikation",
+   "titel": "Metakommunikation",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "„Die Metakommunikation macht die Kommunikationssituation selbst zum Thema des Gesprächs.“",
+     "label": "Definition"
+    },
+    {
+     "typ": "text",
+     "text": "Kommunikationsforscher halten es für das Wichtigste, dass man laufend **über die Beziehung** zwischen den Partnern spricht, nicht nur, um Klarheit darüber zu bekommen, sondern um **Kommunikationsstörungen vorzubeugen**. Viele Störungen liegen in der Unfähigkeit der Partner begründet, über die Art ihrer Beziehung zu sprechen. Zudem ist es förderlich, über die **abgelaufene Kommunikation** zu sprechen."
+    },
+    {
+     "typ": "text",
+     "text": "**Tipps zur Metakommunikation:**\n- Beschreiben, was während des Gesprächs **in einem selbst** vorgegangen ist.\n- Verdeutlichen, **wie man das Gegenüber erlebt** hat.\n- Zum Ausdruck bringen, **wie man zueinander steht**.\n- Verbalisieren, **ob das eigene Anliegen durch die Botschaft vermittelt werden konnte**."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Beurteile die Aussagen.",
+     "aussagen": [
+      {
+       "text": "Metakommunikation heißt, über die Kommunikation zu sprechen.",
+       "richtig": true,
+       "erklaerung": "Sie macht die Kommunikationssituation zum Thema."
+      },
+      {
+       "text": "Metakommunikation ist nur über Sachthemen möglich.",
+       "richtig": false,
+       "erklaerung": "Sie betrifft Beziehung und Kommunikation."
+      },
+      {
+       "text": "Sie kann Kommunikationsstörungen vorbeugen.",
+       "richtig": true,
+       "erklaerung": "Das ist ein Hauptgrund für ihren Einsatz."
+      },
+      {
+       "text": "Man soll nur dann über die Beziehung sprechen, wenn es schon gekracht hat.",
+       "richtig": false,
+       "erklaerung": "Es soll laufend geschehen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Ich-Botschaften und Metakommunikation",
+   "titel": "Anwenden: Botschaften verbessern",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Fall: Lea kommt erschöpft heim und sieht das Geschirr im Spülbecken. Sie sagt: „Typisch! Nie machst du etwas im Haushalt!“ Tom: „Du bist ständig am Meckern.“",
+     "label": "Fall"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Störung zeigt Leas Satz?",
+     "optionen": [
+      "Du-Botschaft mit Verallgemeinerung",
+      "vollständige Ich-Botschaft",
+      "Metakommunikation"
+     ],
+     "richtig": 0,
+     "erklaerung": "Anklage und „nie“."
+    },
+    {
+     "typ": "frei",
+     "frage": "Formuliere Leas Anliegen als vollständige Ich-Botschaft (Gefühl, Situation, Grund, Wunsch).",
+     "hinweis": "3–4 Sätze",
+     "muster": "„Ich bin erschöpft, wenn ich nach der Arbeit das Geschirr im Spülbecken sehe, weil ich mich dann allein verantwortlich fühle. Ich wünsche mir, dass wir die Aufgaben aufteilen.“",
+     "kriterien": [
+      "Gefühl",
+      "Situation ohne Vorwurf",
+      "Grund",
+      "Wunsch"
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Toms Antwort ist eine Reaktion in Verteidigung.",
+       "richtig": true,
+       "erklaerung": "Er geht in Gegenangriff."
+      },
+      {
+       "text": "Eine Ich-Botschaft hätte den Streit entschärfen können.",
+       "richtig": true,
+       "erklaerung": "Sie enthält keinen Angriff."
+      },
+      {
+       "text": "„Ich finde, du bist faul“ ist eine vollständige Ich-Botschaft.",
+       "richtig": false,
+       "erklaerung": "Es ist ein Urteil über den anderen."
+      },
+      {
+       "text": "Zum Schluss einer Ich-Botschaft steht der Vorwurf.",
+       "richtig": false,
+       "erklaerung": "Am Ende steht ein Wunsch."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Ich-Botschaften und Metakommunikation",
+   "titel": "Anwenden: Metakommunikation und Lisa/Jan",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Im Fall Lisa und Jan schaukeln sich beide hoch (Lisa: „Ich werde nächstes Mal auch zu spät sein.“ – Jan: „Dann werde ich auch später kommen.“). Du willst den Kreis unterbrechen.",
+     "label": "Fall"
+    },
+    {
+     "typ": "frei",
+     "frage": "Formuliere zwei Sätze Metakommunikation, die Lisa oder Jan sagen könnten, und erkläre, wie sie den Kreis unterbrechen.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Z. B.: „Mir fällt auf, dass wir uns hochschaukeln. Wie erlebst du das Gespräch gerade?“ – „Ich habe das Gefühl, dass mein Anliegen nicht bei dir ankommt. Ist es bei dir angekommen?“ Sie machen das Gespräch zum Thema, beschreiben das eigene Erleben und bringen zum Ausdruck, wie man zueinander steht. Dadurch wird die Eskalation unterbrochen.",
+     "kriterien": [
+      "zwei Sätze",
+      "Bezug zu den Tipps",
+      "Wirkung erklärt"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Ich-Botschaften und Metakommunikation",
+   "titel": "Prüfung: Nennen – Erklären – Verdeutlichen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema kommt in Kurzarbeit, Schulaufgabe und Abschlussprüfung vor. Typische Aufträge: Erklären Sie Ich-Botschaften und Metakommunikation. – Nennen Sie Kennzeichen von Du-Botschaften. – Verdeutlichen Sie am Fall, wie die Techniken Störungen vorbeugen."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Ich-Botschaften sind eine Kommunikationsmethode, mit der man Gefühle und Bedürfnisse ausdrückt, ohne andere anzugreifen; sie bestehen aus Gefühl, Situation, Grund und Wunsch. Metakommunikation macht die Kommunikationssituation selbst zum Thema."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Du-Botschaften klagen an, werten und lösen Verteidigung aus; Ich-Botschaften beschreiben und fördern Verständnis; Metakommunikation klärt Beziehung und abgelaufene Kommunikation."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Lea und Tom) wäre „Ich bin erschöpft, wenn ich das Geschirr sehe, weil ich mich allein verantwortlich fühle. Ich wünsche mir, dass wir aufteilen“ eine Ich-Botschaft; danach kann Metakommunikation klären, wie beide das Gespräch erleben."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Beispielsätze vollständig mit den vier Teilen formulieren und an Axiome (Entwertung, Eskalation) anbinden.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Kollegin sagt zu ihrem Teamleiter: „Sie hören mir nie zu und lassen mich immer hängen!“ Beurteile die Aussage und formuliere sie als Ich-Botschaft um.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Es handelt sich um eine Du-Botschaft: Sie klagt an, verallgemeinert („nie“, „immer“) und löst Verteidigung aus. Ich-Botschaft: „Ich bin enttäuscht, wenn mein Vorschlag in der Besprechung nicht beachtet wird, weil ich mich dann nicht ernst genommen fühle. Ich wünsche mir, dass Sie mir kurz Zeit zum Erklären geben.“",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Ich-Botschaften und Metakommunikation",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema von der Lernsituation über die Begriffe und die Theorie bis zur Anwendung bearbeitet. **Das kannst du jetzt:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Ich kann eine Ich-Botschaft mit vier Teilen formulieren.\n- Ich kann Metakommunikation erklären."
+    },
+    {
+     "typ": "text",
+     "text": "Prüfe dich mit den Übungen der Stufen AFB I bis III und mache den Check-out. Wenn dir noch etwas fehlt, lies den Infotext LB4-10 nach."
+    }
+   ]
+  }
+ ]
+}

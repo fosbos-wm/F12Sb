@@ -1,0 +1,379 @@
+{
+ "titel": "Watzlawick: fünftes Axiom: Selbstlernkurs",
+ "modulart": "selbstlern",
+ "lb": 4,
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Lernsituation ein, klärst die Begriffe, erarbeitest die Theorie ausführlich und wendest sie an. Etwa 60 Minuten.",
+ "abschnitte": [
+  {
+   "kicker": "LB 12.4 · Watzlawick: fünftes Axiom",
+   "titel": "Einstieg: Überbieten oder Führen?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Du unterscheidest **symmetrische und komplementäre** Kommunikation.\n- Du erklärst, warum keine der beiden Formen „gut“ oder „schlecht“ ist.\n- Du nennst **gelungene Kommunikation** und die **Störungen**.\n- Du **erkennst** Eskalation und starre Komplementarität an typischen Merkmalen."
+    },
+    {
+     "typ": "situation",
+     "text": "In der Pause streiten zwei Mitschüler: „Mein Handy ist neuer!“ – „Aber meins ist schneller!“ – „Meins hat die bessere Kamera!“ – „Meins ist teurer!“ Die Stimmen werden lauter. Kurz darauf fragt dieselbe Schülerin die Lehrerin ruhig: „Darf ich bitte das Fenster öffnen?“ Die Lehrerin antwortet freundlich: „Ja, gern.“",
+     "label": "Lernsituation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Beschreibe den Unterschied zwischen den beiden Gesprächen. Wie stehen die Partner jeweils zueinander?",
+     "hinweis": "3–5 Sätze, vermute erst, bevor du weiterliest",
+     "muster": "Im ersten Gespräch sind die Partner gleichrangig und erwidern alles in gleicher Weise, es wird immer lauter (Eskalation). Im zweiten Gespräch gibt es ein Über- und Unterordnungsverhältnis (Lehrerin–Schülerin), die Unterschiede werden akzeptiert (komplementär)."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: fünftes Axiom",
+   "titel": "Begriffe klären",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das fünfte Axiom beschreibt die **Form** von Kommunikationsabläufen. Sie können **symmetrisch** (gleichwertig) und/oder **komplementär** (ergänzend) sein. Beide Formen sind weder gut noch schlecht. Gefährlich wird es nur, wenn die Beziehung **starr** wird: bei der **symmetrischen Eskalation** oder der **starren Komplementarität**."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Begriff die passende Erklärung zu.",
+     "paare": [
+      [
+       "symmetrisch",
+       "gleichwertig, ebenbürtig"
+      ],
+      [
+       "komplementär",
+       "ergänzend, über- und untergeordnet"
+      ],
+      [
+       "symmetrische Eskalation",
+       "gegenseitiges Hochschaukeln"
+      ],
+      [
+       "starre Komplementarität",
+       "dauerhaftes Führen und Folgen"
+      ],
+      [
+       "Primärposition",
+       "übergeordnete Rolle"
+      ],
+      [
+       "Sekundärposition",
+       "untergeordnete Rolle"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: fünftes Axiom",
+   "titel": "Symmetrisch und komplementär",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "„Zwischenmenschliche Kommunikationsabläufe können symmetrisch und/ oder komplementär sein.“",
+     "label": "5. Axiom"
+    },
+    {
+     "typ": "text",
+     "text": "**Symmetrisch:** „In symmetrischen Beziehungen streben die Kommunikationspartner nach Gleichheit und versuchen, Unterschiede zwischen sich zu vermindern. Beide Partner nehmen gleichrangige Positionen ein, sie sind ebenbürtig und gleichberechtigt.“ Die Kommunikation ist **ausgewogen und umkehrbar**: Komplimente werden zurückgegeben, Schimpfworte unter Umständen auch. Typisch: Partnerbeziehung, Kindergruppen, Schulklassen."
+    },
+    {
+     "typ": "text",
+     "text": "**Komplementär:** „Komplementäre Beziehungen beruhen auf Unterschieden, beide Partner haben hierarchisch unterschiedliche Positionen inne.“ Einer nimmt die **Primärposition** (Führender), der andere die **Sekundärposition** (Geführter) ein. Das beruht auf einer privaten oder gesellschaftlichen Übereinkunft. Beispiele: Arzt–Patient, Eltern–Kind, Lehrer–Schüler. Schimpfworte gibt man nicht zurück."
+    },
+    {
+     "typ": "zitat",
+     "text": "Um einem häufigen Missverständnis vorzubeugen, kann nicht eindrücklich genug darauf verwiesen werden, dass Symmetrie und Komplementarität nichts mit Werturteilen wie ‚gut‘ oder ‚schlecht‘, ‚normal‘ oder ‚abnormal‘ und dergleichen zu tun haben.",
+     "quelle": "Watzlawick et al., 2000, S. 103"
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Ordne den Beziehungsformen zu.",
+     "kategorien": [
+      {
+       "name": "symmetrisch",
+       "items": [
+        "Freunde auf Augenhöhe",
+        "Komplimente werden zurückgegeben"
+       ]
+      },
+      {
+       "name": "komplementär",
+       "items": [
+        "Arzt und Patient",
+        "Lehrerin und Schüler",
+        "Eltern und kleines Kind"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: fünftes Axiom",
+   "titel": "Erfolgreiche Kommunikation beim fünften Axiom",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "„Eine gelungene Kommunikation ist dann zu erwarten, wenn in einer Beziehung beide Kommunikationsabläufe – die symmetrischen und die komplementären – vorhanden sind.“ Entscheidend ist in beiden Beziehungsarten, dass sich die Verhaltensweisen **gegenseitig bedingen und ergänzen**. Ein Beispiel: Partner A ist aufbrausend, Partner B „die Ruhe selbst“ – beide ergänzen sich, wenn sie die Verschiedenheit annehmen und anerkennen."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Beurteile die Aussagen.",
+     "aussagen": [
+      {
+       "text": "Eine gelungene Beziehung kennt beide Abläufe.",
+       "richtig": true,
+       "erklaerung": "Symmetrische und komplementäre Abläufe sind vorhanden."
+      },
+      {
+       "text": "Ein gutes Paar sollte nur symmetrisch kommunizieren.",
+       "richtig": false,
+       "erklaerung": "Auch die Ergänzung gehört dazu."
+      },
+      {
+       "text": "Komplementär heißt, dass einer dem anderen sein Verhalten aufzwingt.",
+       "richtig": false,
+       "erklaerung": "Keiner zwingt dem anderen die Beziehungsform auf."
+      },
+      {
+       "text": "Unterschiede werden in komplementären Beziehungen angenommen und anerkannt.",
+       "richtig": true,
+       "erklaerung": "So steht es in der Definition."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: fünftes Axiom",
+   "titel": "Die Störungen und woran du sie erkennst",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "„Störungen ergeben sich dann, wenn eine Beziehung entweder nur symmetrisch oder nur komplementär verläuft.“"
+    },
+    {
+     "typ": "text",
+     "text": "**1. Symmetrische Eskalation.** In einer symmetrischen Beziehung besteht die Gefahr, dass ein Partner „etwas gleicher“ als der andere sein will. Dadurch entstehen bei den „Ungleichen“ Bestrebungen, die Symmetrie wiederherzustellen – die Partner **schaukeln sich** im Kampf „Jeder will etwas gleicher sein“ **hoch**. **Erkennungsmerkmale:** Wettstreit, Überbieten, „Und du erst!“, Äußerungen werden lauter und schärfer, gleiche Reaktion mit höherer Intensität."
+    },
+    {
+     "typ": "text",
+     "text": "**2. Starre Komplementarität.** Eine Abhängigkeit vom anderen bleibt bestehen, **Unselbständigkeit, Unmündigkeit und Fremdbestimmung** entstehen. **Erkennungsmerkmale:** Einer führt immer, der andere folgt immer; Entscheidungen werden nie gemeinsam getroffen; der Geführte fragt bei jeder Kleinigkeit nach; Sätze wie „Mach du das, du weißt es besser.“"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Beispiel die Störung zu.",
+     "paare": [
+      [
+       "Jeder überbietet den anderen, der Streit wird immer lauter.",
+       "symmetrische Eskalation"
+      ],
+      [
+       "Die Mutter entscheidet alles, die erwachsene Tochter fragt immer nach.",
+       "starre Komplementarität"
+      ],
+      [
+       "Zwei Kollegen reden auf Augenhöhe und wechseln sich bei Entscheidungen ab.",
+       "gelungene Kommunikation"
+      ],
+      [
+       "Der Chef lässt nie Rückfragen oder Mitsprache zu.",
+       "nur komplementär (Gefahr starrer Komplementarität)"
+      ]
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Welches Merkmal weist eindeutig auf symmetrische Eskalation hin?",
+     "optionen": [
+      "Beide überbieten sich und werden immer schärfer.",
+      "Einer führt dauerhaft, der andere folgt.",
+      "Beide wechseln die Rollen."
+     ],
+     "richtig": 0,
+     "erklaerung": "Typisch: Überbieten, Hochschaukeln."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: fünftes Axiom",
+   "titel": "Anwenden: Zwei Fälle",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Fall A: Paul: „Mein Handy ist neuer.“ Max: „Meins ist schneller!“ Paul: „Dafür hat meins die bessere Kamera.“ Max: „Meins ist teurer.“ Paul (laut): „Du gibst doch bloß an!“ Max: „Und du hast doch keine Ahnung!“\nFall B: Die 20-jährige Anna lässt ihre Mutter alles entscheiden: Kleidung, Ausbildung, Freunde. „Das muss Mama entscheiden“, sagt sie, als eine Freundin sie zu einer Reise einlädt.",
+     "label": "Fälle"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Störung liegt in Fall A vor?",
+     "optionen": [
+      "symmetrische Eskalation",
+      "starre Komplementarität",
+      "Überwiegen der analogen Modalität"
+     ],
+     "richtig": 0,
+     "erklaerung": "Jeder will überlegen sein, die Äußerungen werden schärfer."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Störung liegt in Fall B vor?",
+     "optionen": [
+      "starre Komplementarität",
+      "symmetrische Eskalation",
+      "Beziehungsblindheit"
+     ],
+     "richtig": 0,
+     "erklaerung": "Anna ist abhängig, die Mutter bestimmt alles."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "In Fall A verläuft die Kommunikation symmetrisch.",
+       "richtig": true,
+       "erklaerung": "Beide sind gleichrangig."
+      },
+      {
+       "text": "In Fall B beruht die Beziehung auf Über- und Unterordnung.",
+       "richtig": true,
+       "erklaerung": "Mutter in Primärposition, Anna in Sekundärposition."
+      },
+      {
+       "text": "In Fall B liegt eine symmetrische Eskalation vor.",
+       "richtig": false,
+       "erklaerung": "Es liegt starre Komplementarität vor."
+      },
+      {
+       "text": "Beide Fälle zeigen gelungene Kommunikation.",
+       "richtig": false,
+       "erklaerung": "Beide sind gestört."
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Erkläre in 5 bis 7 Sätzen, woran du die Störungen in beiden Fällen erkennst, und mache einen Vorschlag, wie jeweils eine gelungene Kommunikation aussehen könnte.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Fall A: symmetrische Eskalation, erkennbar an Überbieten und steigender Schärfe. Besser wäre, die Unterschiede stehen zu lassen oder eine Rollenverteilung (z. B. eines von beiden darf das Gespräch beenden) zu vereinbaren. Fall B: starre Komplementarität, erkennbar an der Entscheidungsgewalt der Mutter und Annas Abhängigkeit. Besser wäre, dass Anna zunehmend selbst entscheidet (mehr Symmetrie), die Mutter loslässt und beide über ihre Rollen sprechen.",
+     "kriterien": [
+      "Störungen genannt",
+      "Erkennungsmerkmale belegt",
+      "Verbesserung vorgeschlagen"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: fünftes Axiom",
+   "titel": "Anwenden: Der Fall Lisa und Jan (fünftes Axiom)",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Lisa: „Schön, dass du auch endlich da bist!“ Jan: „Sorry, ich habe den Bus verpasst.“ Lisa: „Du verpasst immer etwas!“ Jan: „Und du bist immer gleich beleidigt!“ Lisa: „Das ist ja wohl die Höhe!“",
+     "label": "Fall"
+    },
+    {
+     "typ": "frei",
+     "frage": "Welche Störung des fünften Axioms zeigt sich im weiteren Verlauf? Begründe und schlage vor, wie Lisa und Jan den Kreis unterbrechen können.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Symmetrische Eskalation: Lisa und Jan erwidern Vorwürfe mit Vorwürfen („Du verpasst immer …“ – „Und du bist immer beleidigt“) und werden schärfer. Beide wollen nicht unterlegen sein. Möglich wäre, dass einer aus dem Wettstreit aussteigt (Ich-Botschaft, Entschuldigung) und über das Gespräch spricht (Metakommunikation).",
+     "kriterien": [
+      "Störung genannt",
+      "Merkmal belegt",
+      "Ausstieg vorgeschlagen"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: fünftes Axiom",
+   "titel": "Prüfung: Nennen – Erklären – Verdeutlichen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema kommt in Kurzarbeit, Schulaufgabe und Abschlussprüfung vor. Typische Aufträge: Erklären Sie das fünfte Axiom nach Watzlawick. – Nennen Sie Störungen. – Verdeutlichen Sie am Fall, woran Sie die Störung erkennen."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Das fünfte Axiom lautet: Zwischenmenschliche Kommunikationsabläufe können symmetrisch und/oder komplementär sein. Störungen: symmetrische Eskalation, starre Komplementarität."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Symmetrisch bedeutet gleichwertig, komplementär ergänzend mit Über- und Unterordnung. Gelungen ist Kommunikation, wenn beide Abläufe vorhanden sind; Störungen entstehen, wenn eine Beziehung nur symmetrisch oder nur komplementär verläuft."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 3 bis 5) erwidern Lisa und Jan Vorwürfe mit Vorwürfen („Du verpasst immer …“ – „Und du bist immer beleidigt“) und werden schärfer: symmetrische Eskalation."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Beziehungsform bestimmen (gleich/über-unter), dann prüfen, ob sie starr oder eskalierend wird; mit Zeilenangaben belegen.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Lehrer trifft stets alle Entscheidungen im Unterricht, die Schüler dürfen nie mitbestimmen und fragen bei Kleinigkeiten nach. Erkläre mit dem fünften Axiom.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Es liegt eine komplementäre Beziehung vor (Lehrer in Primär-, Schüler in Sekundärposition). Weil der Lehrer immer entscheidet und die Schüler nicht mitbestimmen dürfen, zeigt sich starre Komplementarität mit Abhängigkeit, Unselbständigkeit und Fremdbestimmung. Gelungener wäre ein Wechsel mit symmetrischen Anteilen (Mitbestimmung).",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: fünftes Axiom",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema von der Lernsituation über die Begriffe und die Theorie bis zur Anwendung bearbeitet. **Das kannst du jetzt:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Ich kann symmetrisch und komplementär unterscheiden.\n- Ich erkenne Eskalation und starre Komplementarität."
+    },
+    {
+     "typ": "text",
+     "text": "Prüfe dich mit den Übungen der Stufen AFB I bis III und mache den Check-out. Wenn dir noch etwas fehlt, lies den Infotext LB4-08 nach."
+    }
+   ]
+  }
+ ]
+}

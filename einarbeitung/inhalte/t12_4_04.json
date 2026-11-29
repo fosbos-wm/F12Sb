@@ -1,0 +1,422 @@
+{
+ "titel": "Watzlawick: Person und erstes Axiom: Selbstlernkurs",
+ "modulart": "selbstlern",
+ "lb": 4,
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Lernsituation ein, klärst die Begriffe, erarbeitest die Theorie ausführlich und wendest sie an. Etwa 60 Minuten.",
+ "abschnitte": [
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Einstieg: Ich sage doch gar nichts!",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Du erklärst **Watzlawicks Axiome** als Regeln der Kommunikation.\n- Du erklärst das **erste Axiom** und seinen Mitteilungscharakter.\n- Du nennst **Merkmale erfolgreicher** Kommunikation.\n- Du **erkennst Störungen** des ersten Axioms an konkreten Anzeichen und belegst sie am Fall."
+    },
+    {
+     "typ": "situation",
+     "text": "Du sitzt im Wartezimmer einer Arztpraxis. Neben dir sitzt ein Mann, der auf den Boden starrt. Du fragst ihn: „Müssen Sie auch schon lange warten?“ Er antwortet nicht und blättert in einer Zeitschrift. Du fragst noch einmal. Er murmelt: „Ich will jetzt meine Ruhe haben!“ Du fühlst dich seltsam abgewiesen – obwohl er „gar nichts gesagt“ hat.",
+     "label": "Lernsituation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Hat der Mann dir etwas mitgeteilt, obwohl er kaum gesprochen hat? Was genau und woran hast du es gemerkt?",
+     "hinweis": "3–5 Sätze, vermute erst, bevor du weiterliest",
+     "muster": "Ja: Er teilt durch Wegsehen, Schweigen und Zeitschriftenblättern mit, dass er nicht reden möchte, und beendet das Gespräch mit seiner Aussage einseitig. Auch ohne Worte hat sein Verhalten Mitteilungscharakter."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Begriffe klären",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Axiom** bedeutet: Grundsatz, der keines Beweises bedarf. **Mitteilungscharakter** meint: Jedes Verhalten in einer sozialen Situation teilt dem anderen etwas mit, ob gewollt oder nicht. **Verhalten** umfasst Worte, aber auch Schweigen, Mimik, Körperhaltung, Handeln und Nichthandeln. Für die Störungen gilt: Sie sind **Verstöße gegen das Axiom**, weil jemand so tut, als könne er nicht kommunizieren, oder weil er die Kommunikation nicht richtig annimmt."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Begriff die passende Erklärung zu.",
+     "paare": [
+      [
+       "Axiom",
+       "Grundsatz, der keines Beweises bedarf"
+      ],
+      [
+       "Mitteilungscharakter",
+       "jedes Verhalten teilt etwas mit"
+      ],
+      [
+       "widerwillige Annahme",
+       "Antwort ohne Bereitschaft"
+      ],
+      [
+       "Abweisung / Ignorieren",
+       "Ablehnen oder Nicht-Antworten"
+      ],
+      [
+       "Entwertung",
+       "Aussagen werden abgewertet"
+      ],
+      [
+       "Flucht in Symptome",
+       "Krankheit als Ausweg aus dem Gespräch"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Wer war Paul Watzlawick? Die fünf Axiome",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Paul Watzlawick wurde 1921 in Villach (Kärnten) geboren, studierte Philosophie, Philologie und Psychologie und promovierte 1949. Von 1957 bis 1960 war er Professor in El Salvador, seit 1960 forschte er am **Mental Research Institute in Palo Alto** (Kalifornien), ab 1976 lehrte er auch an der Stanford University. Er starb 2007. Bekannt wurde er durch das Buch **„Menschliche Kommunikation“** (deutsch erstmals 1968), in dem er sich dem **pragmatischen Aspekt** widmet: den Auswirkungen von Kommunikation auf das Verhalten der Partner."
+    },
+    {
+     "typ": "text",
+     "text": "Watzlawick und seine Mitarbeiter formulierten **fünf Axiome**. Menschliche Interaktion versteht er als ein **System, das auf Regeln beruht**. Bei **erfolgreicher** Kommunikation werden diese Regeln berücksichtigt, bei **gestörter** werden sie nicht eingehalten. Der Mensch lernt die Regeln vom ersten Lebenstag an, ohne dass sie ihm kaum je bewusst werden."
+    },
+    {
+     "typ": "text",
+     "text": "Die Axiome gewann Watzlawick bei der **therapeutischen Arbeit mit Patientengruppen**, insbesondere mit Familien, in denen eine schwere psychische Erkrankung mehrfach auftrat. Sie zeigen, dass Alltagskommunikation bestimmte Formen braucht, damit Menschen nicht in ausweglose Situationen geraten."
+    },
+    {
+     "typ": "mc",
+     "frage": "Was bedeutet „Axiom“?",
+     "optionen": [
+      "ein Grundsatz, der keines Beweises bedarf",
+      "eine therapeutische Methode",
+      "eine Störung der Kommunikation"
+     ],
+     "richtig": 0,
+     "erklaerung": "So wird es im Lehrtext definiert."
+    },
+    {
+     "typ": "notizen",
+     "items": [
+      "1. Man kann nicht nicht kommunizieren.",
+      "2. Inhalts- und Beziehungsaspekt",
+      "3. Interpunktion von Ereignisfolgen",
+      "4. Digitale und analoge Modalitäten",
+      "5. Symmetrische und komplementäre Abläufe"
+     ],
+     "beschriftung": "Die fünf Axiome im Überblick (Themen 4 bis 8)"
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Das erste Axiom: Man kann nicht nicht kommunizieren",
+   "bloecke": [
+    {
+     "typ": "merke",
+     "text": "„In einer sozialen Situation kann man nicht nicht kommunizieren.“",
+     "label": "1. Axiom"
+    },
+    {
+     "typ": "text",
+     "text": "**Erklärung:** In Gegenwart eines oder mehrerer Menschen ist alles Verhalten kommunikativ, jedes Verhalten in einer sozialen Situation hat **Mitteilungscharakter**. Auch wer sich abwendet oder im Wartezimmer auf den Boden starrt, teilt dem anderen etwas mit."
+    },
+    {
+     "typ": "zitat",
+     "text": "Man kann sich nicht nicht verhalten. Wenn man also akzeptiert, dass alles Verhalten in einer zwischenpersönlichen Situation Mitteilungscharakter hat, d. h. Kommunikation ist, so folgt daraus, dass man, wie immer man es auch versuchen mag, nicht nicht kommunizieren kann. Handeln oder Nichthandeln, Worte oder Schweigen haben alle Mitteilungscharakter.",
+     "quelle": "Watzlawick et al., 2000, S. 51"
+    },
+    {
+     "typ": "text",
+     "text": "**Merke den Gedankengang:** Es gibt kein Nicht-Verhalten. Verhalten ist Kommunikation. Also gibt es auch keine Nicht-Kommunikation. Wer glaubt, er könne in einer sozialen Situation „nichts sagen“ und damit nichts mitteilen, irrt: Das Schweigen selbst ist die Mitteilung."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Auch Schweigen hat Mitteilungscharakter.",
+       "richtig": true,
+       "erklaerung": "Handeln oder Nichthandeln, Worte oder Schweigen."
+      },
+      {
+       "text": "Wer sich abwendet, kommuniziert nicht mehr.",
+       "richtig": false,
+       "erklaerung": "Auch das Abwenden teilt etwas mit."
+      },
+      {
+       "text": "Das Axiom gilt in sozialen Situationen.",
+       "richtig": true,
+       "erklaerung": "Es setzt die Gegenwart eines oder mehrerer Menschen voraus."
+      },
+      {
+       "text": "Wenn man will, kann man vollständig auf Kommunikation verzichten.",
+       "richtig": false,
+       "erklaerung": "Man kann es nicht, „wie immer man es auch versuchen mag“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Erfolgreiche Kommunikation beim ersten Axiom",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Wird der Grundsatz des Nicht-Nicht-Kommunizieren-Könnens beachtet, ist eine **erfolgreiche Kommunikation** zu erwarten. Erkennbar ist das an diesen Merkmalen:"
+    },
+    {
+     "typ": "text",
+     "text": "- **Bewusstsein**, dass in jeder sozialen Situation kommuniziert wird und alles Verhalten Mitteilungscharakter hat\n- **Signalisieren der Kommunikationsbereitschaft**\n- **Annahme der Kommunikation**\n- **Aktives und hilfreiches Zuhören**\n- **Kommunikationsverweigerung begründen**: Wer nicht sprechen möchte, sagt das offen und begründet es („Ich brauche jetzt Ruhe, wir reden heute Abend darüber.“)"
+    },
+    {
+     "typ": "text",
+     "text": "**Wichtig:** Das erste Axiom verlangt nicht, dass man immer reden muss. Es verlangt, dass man sich **bewusst** ist, was das eigene Verhalten mitteilt, und dass man die Verweigerung klar kommuniziert, statt sie zu „verstecken“."
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze.",
+     "text": "Erfolgreich ist Kommunikation, wenn man Kommunikations{{bereitschaft}} signalisiert, die Kommunikation {{annimmt}} und eine Verweigerung {{begründet}}.",
+     "woerter": [
+      "bereitschaft",
+      "annimmt",
+      "begründet",
+      "entwertet",
+      "ignoriert"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Störungen des ersten Axioms im Überblick",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Wer gegen den Grundsatz verstößt und glaubt, nicht kommunizieren zu können (oder zu müssen), ruft **Störungen** hervor. Aus dem Lehrtext lassen sich diese ableiten:"
+    },
+    {
+     "typ": "text",
+     "text": "- Eine **widerwillige Annahme** der Kommunikation wirkt sich problematisch aus.\n- **Abweisung** („Mit dir will ich nichts zu tun haben!“) ist in sich widersprüchlich. Auch das **Ignorieren** (Nicht-Antworten, Nicht-Eingehen auf das Gesagte) entspricht einer Abweisung. Ebenso problematisch ist die **einseitige Beendigung**: „Ich will jetzt meine Ruhe haben!“, „Ich will davon nichts hören!“, „Mir reicht es jetzt!“\n- **Entwertung** der Aussagen des Partners: häufiger Themenwechsel, Nicht-bei-der-Sache-Sein, Bagatellisierung durch Ratschläge („Das wird schon wieder!“).\n- **Flucht in vorgespielte oder echte Symptome** (Müdigkeit, Kopfschmerzen, Magenverstimmung, Krankheit), um eine Kommunikation einseitig zu beenden.\n- **Ungeschehen-Machen** einer stattgefundenen Kommunikation (Hobmair-Tabelle)."
+    },
+    {
+     "typ": "text",
+     "text": "Warum ist die **Abweisung „in sich widersprüchlich“**? Wer sagt: „Mit dir will ich nichts zu tun haben!“, kommuniziert gerade mit dem anderen. Er will keine Kommunikation, aber er führt sie."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Woran erkenne ich die Störung? – Erkennungsmerkmale",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "In der Prüfung genügt es nicht, die Störung zu **benennen**. Du musst sie am Fall **erkennen und belegen**. Gehe in drei Schritten vor: **(1)** Was teilt das Verhalten mit? **(2)** Wird die Kommunikation angenommen und beantwortet? **(3)** Wie wird sie verweigert, beendet oder abgewertet?"
+    },
+    {
+     "typ": "text",
+     "text": "**Erkennungsmerkmale auf einen Blick:**\n- **Widerwillige Annahme:** Es kommt eine Antwort, aber einsilbig, genervt oder spöttisch („Gut.“ „Wie immer.“). Es fehlt erkennbare Bereitschaft.\n- **Abweisung / Ignorieren:** Es gibt **keine Reaktion auf das Gesagte** (Schweigen, Wegsehen, Abwenden, Weggehen) oder eine offene Ablehnung.\n- **Einseitige Beendigung:** Ein Partner beendet das Gespräch **allein** („Ich will davon nichts hören!“).\n- **Entwertung:** Das Gesagte wird **nicht ernst genommen**: Themenwechsel, abgewandte Aufmerksamkeit, Ironie, Trost-Floskeln.\n- **Ungeschehen-Machen:** Die Aussage wird **zurückgenommen** oder als unwichtig erklärt („Ach, was weiß ich, vergiss es.“).\n- **Flucht in Symptome:** **Körperliche Beschwerden** werden genannt, **wenn es unangenehm wird**."
+    },
+    {
+     "typ": "text",
+     "text": "**Unterscheide ähnliche Störungen:** *Ignorieren* heißt, dass **gar nicht** auf das Gesagte eingegangen wird. *Widerwillige Annahme* heißt, dass **geantwortet** wird, aber ohne Bereitschaft. *Entwertung* heißt, dass auf das Gesagte **eingegangen** wird, aber so, dass es abgewertet wird (Ironie, Themenwechsel, Bagatellisieren)."
+    },
+    {
+     "typ": "mc",
+     "frage": "A: „Mir geht's heute nicht gut.“ B: „Ach, das wird schon wieder! Wollen wir was essen?“ Welche Störung liegt vor?",
+     "optionen": [
+      "Entwertung (Bagatellisieren und Themenwechsel)",
+      "Flucht in Symptome",
+      "einseitige Beendigung durch Weggehen"
+     ],
+     "richtig": 0,
+     "erklaerung": "B nimmt das Gesagte nicht ernst, bagatellisiert („Das wird schon wieder“) und wechselt das Thema."
+    },
+    {
+     "typ": "mc",
+     "frage": "A: „Wie fandest du den Film?“ B: „Keine Ahnung, mir brummt grad der Schädel.“ Woran erkennst du die Störung?",
+     "optionen": [
+      "B nennt Kopfschmerzen, um nicht antworten zu müssen: Flucht in Symptome.",
+      "B geht ohne ein Wort weg: einseitige Beendigung.",
+      "B stimmt ironisch zu: Entwertung."
+     ],
+     "richtig": 0,
+     "erklaerung": "Die körperliche Beschwerde wird als Ausweg aus der Frage genutzt."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Anwenden: Neun Gesprächssituationen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du kennst jetzt die Merkmale. Sortiere nun Gesprächssituationen den Störungen zu. Achte jeweils auf das **Erkennungsmerkmal**."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Sortiere die Situationen.",
+     "kategorien": [
+      {
+       "name": "Abweisung, Ignorieren, einseitige Beendigung",
+       "items": [
+        "A wendet sich ab und geht schnell in eine Seitengasse.",
+        "B schaut zu Boden und schweigt auf die Frage „Warum hast du das gemacht?“",
+        "A sagt „Lass mich in Ruhe!“ und geht."
+       ]
+      },
+      {
+       "name": "widerwillige Annahme",
+       "items": [
+        "„Hey, geht's dir gut?“ – „Na, mal wieder als Hobby-Psychologe unterwegs?“",
+        "„Wie war's in der Schule?“ – „Wie immer.“"
+       ]
+      },
+      {
+       "name": "Entwertung",
+       "items": [
+        "„Mensch, war der Film toll!“ – „Genau! Richtig schön blöd!“",
+        "„Martin und Karin haben sich getrennt.“ – „Wollen wir nachher ins Kino?“"
+       ]
+      },
+      {
+       "name": "Flucht in Symptome / Ungeschehen-Machen",
+       "items": [
+        "„Wie fandest du den Film?“ – „Mir brummt grad der Schädel.“",
+        "„Wie meinst du das?“ – „Ach, manchmal laber ich halt so daher.“"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Wähle zwei der Situationen. Nenne jeweils die Störung und das Erkennungsmerkmal, an dem du sie erkannt hast.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Beispiel: „Genau! Richtig schön blöd!“ ist eine Entwertung: B stimmt scheinbar zu, wertet aber die Begeisterung von A ironisch ab. – „Lass mich in Ruhe!“ und Weggehen ist eine einseitige Beendigung: A beendet das Gespräch allein, ohne dass B zustimmt, und teilt dabei etwas mit.",
+     "kriterien": [
+      "Störung genannt",
+      "Erkennungsmerkmal genannt",
+      "am Beispiel belegt"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Anwenden: Der Fall Lisa und Jan (erstes Axiom)",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Lisa wartet im Restaurant auf ihren Freund Jan, der eine Viertelstunde zu spät kommt. Jan: „Sorry, ich hab den Bus verpasst, und dann stand der nächste auch noch an einer Baustelle. Voll nervig.“ Lisa (mit beleidigtem Tonfall): „Hm. Schon klar. Gibt immer einen Grund. Ist ja nur unser Jahrestag, also auch nicht weiter wichtig.“ Später sagt Lisa: „So ein Quatsch.“ Jan verdreht die Augen.",
+     "label": "Fall"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Störung des ersten Axioms liegt vor, wenn Lisa sagt: „Gibt immer einen Grund.“?",
+     "optionen": [
+      "Entwertung der Aussage des Partners",
+      "Flucht in Symptome",
+      "Ungeschehen-Machen"
+     ],
+     "richtig": 0,
+     "erklaerung": "Lisa nimmt Jans Erklärung nicht ernst und wertet sie ab."
+    },
+    {
+     "typ": "frei",
+     "frage": "Erkläre, woran man erkennt, dass Jan die Aussage von Lisa mit dem Augenverdrehen entwertet, und erläutere, was er damit mitteilt.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Jan verdreht die Augen, während Lisa spricht. Das ist ein nonverbales Verhalten, das Missachtung zeigt und Lisas Aussage nicht ernst nimmt: Entwertung. Er teilt ihr damit mit, dass er sie für übertrieben oder unwichtig hält. Nach dem ersten Axiom hat auch dieses Verhalten Mitteilungscharakter.",
+     "kriterien": [
+      "Störung genannt",
+      "Verhalten beschrieben",
+      "Mitteilungscharakter erklärt"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Prüfung: Nennen – Erklären – Verdeutlichen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema kommt in Kurzarbeit, Schulaufgabe und Abschlussprüfung vor. Typische Aufträge: Erklären Sie das erste Axiom nach Watzlawick. – Nennen Sie Störungen des ersten Axioms. – Verdeutlichen Sie am Fall, woran die Störung zu erkennen ist."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Das erste Axiom lautet: In einer sozialen Situation kann man nicht nicht kommunizieren. Störungen sind u. a. Abweisung, Entwertung und Flucht in Symptome."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Alles Verhalten hat Mitteilungscharakter, auch Schweigen. Wer glaubt, nicht kommunizieren zu können, ruft Störungen hervor, indem er etwa Aussagen entwertet oder die Kommunikation einseitig beendet."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 3) verdreht Jan die Augen und entwertet Lisas Aussage; er teilt ihr damit mit, dass er sie nicht ernst nimmt."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Nenne die Störung, beschreibe das Erkennungsmerkmal (Was genau sagt oder tut die Person?) und belege es mit Zeilenangabe. Erkläre dann den Mitteilungscharakter.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Schüler antwortet auf die Frage der Lehrerin, ob er seine Hausaufgaben gemacht hat, nicht und schaut aus dem Fenster. Als sie nachfragt, sagt er: „Ich hab Bauchweh.“ Erkläre mit dem ersten Axiom.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das Nicht-Antworten und aus dem Fenster Schauen ist ein Ignorieren, die Kommunikation wird nicht angenommen; es hat dennoch Mitteilungscharakter (er will nicht darüber reden). „Ich hab Bauchweh“ kann eine Flucht in Symptome sein, mit der er die Kommunikation einseitig beendet. Nach dem ersten Axiom kommuniziert er trotzdem.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Watzlawick: erstes Axiom",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema von der Lernsituation über die Begriffe und die Theorie bis zur Anwendung bearbeitet. **Das kannst du jetzt:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Ich kann das erste Axiom erklären.\n- Ich kann Störungen erkennen und am Fall belegen."
+    },
+    {
+     "typ": "text",
+     "text": "Prüfe dich mit den Übungen der Stufen AFB I bis III und mache den Check-out. Wenn dir noch etwas fehlt, lies den Infotext LB4-04 nach."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "titel": "Soziale Interaktion und soziale Kommunikation: Selbstlernkurs",
+ "modulart": "selbstlern",
+ "lb": 4,
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Lernsituation ein, klärst die Begriffe, erarbeitest die Theorie ausführlich und wendest sie an. Etwa 50 Minuten.",
+ "abschnitte": [
+  {
+   "kicker": "LB 12.4 · Soziale Interaktion und Kommunikation",
+   "titel": "Einstieg: Was will Yuuki eigentlich?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Du erklärst, was **soziale Interaktion** und **soziale Kommunikation** bedeuten.\n- Du erkennst, dass beides **immer gleichzeitig** abläuft.\n- Du grenzt **Selbstgespräch, Massenkommunikation** und die **Interaktion mit Gegenständen** davon ab.\n- Du wendest die Begriffe auf Situationen im Kindergarten an."
+    },
+    {
+     "typ": "situation",
+     "text": "Du machst deine fachpraktische Ausbildung in einem Kindergarten. Dort beobachtest du Kinder mit Beobachtungsbögen. Dir fällt auf: Die Kinder verständigen sich auch ohne Worte. Stefan lächelt strahlend, um Zustimmung zu bekommen, und lässt die Schultern hängen, wenn er etwas nicht versteht. Fabian fragt Yuuki: „Willst du mit mir Baustelle spielen?“ Yuuki wedelt mit der Hand wie ein Scheibenwischer. Fabian zieht beleidigt ab. Praktikant Hans seufzt: „Manchmal frag' ich mich wirklich, was Yuuki eigentlich will!“ Euer Team beschließt, das Thema „soziale Interaktion und soziale Kommunikation“ zu behandeln.",
+     "label": "Lernsituation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Was haben Stefan, Yuuki und Fabian gemeinsam, obwohl kaum Worte fallen? Notiere, was zwischen den Kindern passiert.",
+     "hinweis": "3–5 Sätze, vermute erst, bevor du weiterliest",
+     "muster": "Die Kinder beziehen sich aufeinander, reagieren auf das Verhalten des anderen und beeinflussen sich (Interaktion). Sie teilen sich Wünsche und Gefühle mit, auch ohne Worte (Kommunikation)."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Soziale Interaktion und Kommunikation",
+   "titel": "Begriffe klären",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Fachbegriffe lassen sich oft aus ihren Wortteilen ableiten. **sozial** kommt von lat. *socio* (verbinden, vereinigen, teilen) und meint: die menschliche Gemeinschaft betreffend. **Interaktion** setzt sich aus *inter* (zwischen) und *actio* (das Handeln) zusammen: Handeln zwischen Menschen. **Kommunikation** geht auf *communico* zurück: gemeinsam machen, sich mitteilen, sich besprechen. Mit diesen Wortbedeutungen kannst du die beiden Begriffe schon grob unterscheiden: Bei der Interaktion geht es um das **Handeln**, bei der Kommunikation um das **Mitteilen**."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Begriff die passende Erklärung zu.",
+     "paare": [
+      [
+       "soziale Interaktion",
+       "wechselseitig aufeinander bezogenes Verhalten zwischen Menschen"
+      ],
+      [
+       "soziale Kommunikation",
+       "Vermittlung, Aufnahme und Austausch von Informationen"
+      ],
+      [
+       "Interaktion",
+       "kann sich auch auf Gegenstände beziehen"
+      ],
+      [
+       "intrapersonale Kommunikation",
+       "Selbstgespräch"
+      ],
+      [
+       "Massenkommunikation",
+       "Austausch und wechselseitige Beeinflussung fehlen"
+      ],
+      [
+       "Information",
+       "Sachinhalte, Gefühle, Empfindungen, Wünsche, Bedürfnisse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Soziale Interaktion und Kommunikation",
+   "titel": "Soziale Interaktion",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Der Begriff **soziale Interaktion** bezieht sich auf alle Vorgänge, die sich **zwischen Menschen** abspielen. Gemeint ist das **wechselseitig aufeinander bezogene Verhalten** zwischen zwei oder mehreren Personen. Am Beispiel eines Gesprächs: Die Gesprächspartner gehen aufeinander ein, orientieren sich aneinander und jeder reagiert auf den anderen. Die Äußerung des einen ist oft zugleich **Ergebnis und Ursache** der Äußerung des anderen. In dem Moment, in dem Menschen miteinander in Beziehung treten, **beeinflussen und steuern** sie sich gegenseitig."
+    },
+    {
+     "typ": "merke",
+     "text": "„Soziale Interaktion gilt als Bezeichnung für das wechselseitig aufeinander bezogene Verhalten zwischen Menschen, für das Geschehen zwischen Personen, die agieren und wechselseitig aufeinander reagieren, sich gegenseitig beeinflussen und steuern.“ (Hobmair, Band 2)",
+     "label": "Definition: soziale Interaktion"
+    },
+    {
+     "typ": "text",
+     "text": "**Wichtig:** Der Begriff *Interaktion* ohne den Zusatz „sozial“ ist weiter. Er kann sich auch auf **Gegenstände** beziehen. Wer an einem Computer einen Befehl eingibt und die Meldung „error“ erhält, interagiert mit dem Computer – das ist aber keine *soziale* Interaktion, weil kein Mensch antwortet. Merke: **sozial** heißt, dass mindestens ein anderer Mensch beteiligt ist."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welches Beispiel ist soziale Interaktion?",
+     "optionen": [
+      "Ein Mädchen gibt am Tablet einen Befehl ein, das Tablet reagiert.",
+      "Zwei Kinder bauen gemeinsam einen Turm und reagieren dabei ständig aufeinander.",
+      "Ein Kind summt ein Lied, während es allein malt."
+     ],
+     "richtig": 1,
+     "erklaerung": "Soziale Interaktion setzt wechselseitig aufeinander bezogenes Verhalten zwischen Menschen voraus. Beim Tablet reagiert kein Mensch, beim Summen ist nur eine Person beteiligt."
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition.",
+     "text": "Soziale Interaktion ist das {{wechselseitig}} aufeinander bezogene Verhalten zwischen {{Menschen}}. Die Personen {{agieren}} und reagieren und {{beeinflussen}} und steuern sich gegenseitig.",
+     "woerter": [
+      "wechselseitig",
+      "Menschen",
+      "agieren",
+      "beeinflussen",
+      "Gegenstände",
+      "einseitig"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Soziale Interaktion und Kommunikation",
+   "titel": "Soziale Kommunikation",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Wer einen anderen Menschen beeinflusst und steuert, teilt ihm zugleich etwas mit. Bei jedem zwischenmenschlichen Kontakt werden **Informationen vermittelt** und von der anderen Person **aufgenommen**. Jede Botschaft löst beim Empfänger eine Reaktion aus, zum Beispiel eine Antwort – so entsteht ein **Austausch** von Informationen."
+    },
+    {
+     "typ": "merke",
+     "text": "„Unter sozialer Kommunikation versteht man die Vermittlung, die Aufnahme und den Austausch von Informationen zwischen zwei oder mehreren Personen.“ (Hobmair, Band 2)",
+     "label": "Definition: soziale Kommunikation"
+    },
+    {
+     "typ": "text",
+     "text": "Der Begriff **Information** ist dabei weit gefasst. Er umfasst nicht nur **sachliche Inhalte** wie Nachrichten, sondern auch **Gefühle, Empfindungen, Wünsche und Bedürfnisse**. Ein Paar kann sich zum Beispiel durch Streicheln mitteilen, dass es sich mag. Deshalb ist Kommunikation nicht an Worte gebunden: Auch Yuukis Handbewegung enthält eine Information – er wünscht sich etwas. Dass Hans sie nicht richtig versteht, macht sie nicht weniger zur Kommunikation."
+    },
+    {
+     "typ": "text",
+     "text": "Eine **einzelne Mitteilung** an eine oder mehrere Personen kann zwar Kommunikation sein. Von **sozialer** Kommunikation spricht man aber nur, wenn es sich um einen **wechselseitigen Ablauf von Mitteilungen** zwischen zwei oder mehreren Personen handelt."
+    },
+    {
+     "typ": "mc",
+     "frage": "Was zählt nach dem Lehrtext zu den Informationen?",
+     "optionen": [
+      "nur sachliche Nachrichten",
+      "sachliche Inhalte sowie Gefühle, Empfindungen, Wünsche und Bedürfnisse",
+      "nur das, was gesprochen wird"
+     ],
+     "richtig": 1,
+     "erklaerung": "Der Begriff Information umfasst sachliche Inhalte, aber auch Gefühle, Empfindungen, Wünsche oder Bedürfnisse."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Soziale Interaktion und Kommunikation",
+   "titel": "Der Zusammenhang: nie das eine ohne das andere",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Soziale Interaktion ist **ohne** soziale Kommunikation nicht denkbar: Wer mit dem anderen in Beziehung tritt, übermittelt ihm zugleich Informationen. Ebenso ist soziale Kommunikation **ohne** soziale Interaktion unmöglich: Wer dem anderen Informationen mitteilt, beeinflusst und steuert ihn zugleich."
+    },
+    {
+     "typ": "schema",
+     "links": "Soziale Interaktion\nHandeln, Beeinflussen",
+     "rechts": "Soziale Kommunikation\nInformationen austauschen",
+     "mitte": "Wer interagiert, kommuniziert gleichzeitig.\nWer kommuniziert, interagiert gleichzeitig.",
+     "beschriftung": "Zwei Seiten desselben Geschehens"
+    },
+    {
+     "typ": "zitat",
+     "text": "Alles Verhalten ist Kommunikation. Alles Verhalten hat eine Wirkung als Kommunikation, manchmal eine sehr starke.",
+     "quelle": "P. Watzlawick/J. Beavin (sinngemäß aus dem Lehrtext)"
+    },
+    {
+     "typ": "text",
+     "text": "Daraus folgt: In dem Moment, in dem eine oder mehrere Personen **anwesend** sind, ist alles Verhalten kommunikativ. Diesen Gedanken wirst du beim **ersten Axiom** von Watzlawick wiedertreffen (Thema 4)."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen zum Zusammenhang sind richtig?",
+     "aussagen": [
+      {
+       "text": "Wer interagiert, kommuniziert gleichzeitig.",
+       "richtig": true,
+       "erklaerung": "So steht es im Lehrtext."
+      },
+      {
+       "text": "Soziale Kommunikation ist möglich, ohne dass sich die Beteiligten beeinflussen.",
+       "richtig": false,
+       "erklaerung": "Wer dem anderen Informationen mitteilt, beeinflusst und steuert ihn zugleich."
+      },
+      {
+       "text": "Wer kommuniziert, interagiert gleichzeitig.",
+       "richtig": true,
+       "erklaerung": "Beides ist nicht trennbar."
+      },
+      {
+       "text": "Soziale Interaktion braucht keine Informationen.",
+       "richtig": false,
+       "erklaerung": "Wer in Beziehung tritt, übermittelt zugleich Informationen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Soziale Interaktion und Kommunikation",
+   "titel": "Abgrenzungen: Was ist nicht soziale Kommunikation?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Drei Begriffe musst du von der sozialen Kommunikation **abgrenzen**:"
+    },
+    {
+     "typ": "text",
+     "text": "- **Intrapersonale Kommunikation:** das Selbstgespräch. Es findet nicht in einer sozialen Situation statt.\n- **Massenkommunikation:** Hier fehlen der **gegenseitige Informationsaustausch** und die **wechselseitige Beeinflussung und Steuerung**, etwa bei Fernsehnachrichten.\n- **Interaktion mit Gegenständen:** keine *soziale* Interaktion."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Sortiere die Beispiele.",
+     "kategorien": [
+      {
+       "name": "soziale Interaktion und Kommunikation",
+       "items": [
+        "Zwei Freunde diskutieren über Politik.",
+        "Eine Mutter belehrt ihr Kind, dass es nicht auf die Straße darf."
+       ]
+      },
+      {
+       "name": "keine soziale Kommunikation",
+       "items": [
+        "Jemand spricht beim Wandern laut mit sich selbst.",
+        "Eine Sprecherin liest im Fernsehen die Nachrichten.",
+        "Ein Schüler gibt am Computer einen Befehl ein."
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Wozu kommunizieren wir überhaupt?** Menschen treten mit anderen in Beziehung, um eine bestimmte **Absicht** oder ein **Ziel** zu erreichen: Die Mutter belehrt ihr Kind, damit es nicht auf die Straße läuft; ein Mensch diskutiert, um jemanden zu überzeugen; Jugendliche singen gemeinsam, weil sie Geselligkeit wünschen. Damit verfolgen sie das Ziel, **Erwartungen zu erfüllen** und **Bedürfnisse zu befriedigen** (Sicherheit, Wärme, Geborgenheit, Zuwendung, Anerkennung). Ohne soziale Kommunikation gäbe es keine Kultur und kein gesellschaftliches Zusammenleben – Kommunikation ist ein **Wesensmerkmal des Menschseins**."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Soziale Interaktion und Kommunikation",
+   "titel": "Anwenden: Yuuki, Hans und Fabian",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Letzte Woche kam Yuuki zu Praktikant Hans. Er hielt ständig seine linke Hand nach oben geöffnet vor den Mund und machte mit Zeige- und Mittelfinger Bewegungen, die dem Schneiden mit einer Schere ähneln. Hans ging mit ihm in die Bastelecke, was Yuuki wenig zufrieden stellte. Als Hans ihm eine Schere gab, schmiss Yuuki sie zu Boden. Verärgert verdrehte Hans die Augen.",
+     "label": "Fall"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Yuuki zeigt mit den Fingern Schneidebewegungen",
+       "Mitteilung eines Wunsches ohne Worte"
+      ],
+      [
+       "Hans geht in die Bastelecke",
+       "Reaktion auf die aufgenommene Information"
+      ],
+      [
+       "Yuuki wirft die Schere zu Boden",
+       "Reaktion, die Hans beeinflusst"
+      ],
+      [
+       "Hans verdreht die Augen",
+       "Mitteilung von Ärger ohne Worte"
+      ]
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen zum Fall sind richtig?",
+     "aussagen": [
+      {
+       "text": "Zwischen Yuuki und Hans findet soziale Interaktion statt.",
+       "richtig": true,
+       "erklaerung": "Beide verhalten sich wechselseitig aufeinander bezogen."
+      },
+      {
+       "text": "Yuuki kommuniziert nicht, weil er nicht spricht.",
+       "richtig": false,
+       "erklaerung": "Informationen können auch Wünsche sein und ohne Worte vermittelt werden."
+      },
+      {
+       "text": "Dass Hans den Wunsch missversteht, zeigt, dass die Kommunikation nicht stattgefunden hat.",
+       "richtig": false,
+       "erklaerung": "Die Kommunikation hat stattgefunden, sie verlief aber gestört."
+      },
+      {
+       "text": "Hans' verdrehte Augen sind eine Mitteilung an Yuuki.",
+       "richtig": true,
+       "erklaerung": "Auch Mimik hat Mitteilungscharakter."
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Erkläre in 4 bis 6 Sätzen, warum im Fall zugleich soziale Interaktion und soziale Kommunikation vorliegen. Verwende die Fachbegriffe.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Yuuki und Hans verhalten sich wechselseitig aufeinander bezogen: Yuukis Gesten lösen Hans' Handeln aus, Hans' Angebot löst Yuukis Reaktion aus, diese wiederum Hans' Ärger. Sie agieren und reagieren und beeinflussen und steuern sich gegenseitig (soziale Interaktion). Dabei vermittelt Yuuki einen Wunsch (Information), Hans nimmt sie auf und antwortet durch sein Handeln und seine Mimik (soziale Kommunikation). Wer interagiert, kommuniziert gleichzeitig.",
+     "kriterien": [
+      "Fachbegriffe genannt",
+      "wechselseitig begründet",
+      "am Fall belegt"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Soziale Interaktion und Kommunikation",
+   "titel": "Anwenden: Johanna und Fabian – und die Abgrenzung",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Johanna zieht nach dem Morgenkreis, wie fast jeden Tag, Schuhe und Socken aus. Ihr Bruder Fabian beobachtet das, hebt den Zeigefinger und schaut sie scharf an. Johanna zieht schnurstracks Socken und Hausschuhe wieder an.",
+     "label": "Fall"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Aussage trifft am besten zu?",
+     "optionen": [
+      "Es liegt keine Kommunikation vor, weil Fabian nichts sagt.",
+      "Fabian steuert Johannas Verhalten durch seine Mitteilung; es liegt soziale Kommunikation und Interaktion vor.",
+      "Es handelt sich um Massenkommunikation."
+     ],
+     "richtig": 1,
+     "erklaerung": "Fabian vermittelt ohne Worte eine Information (Aufforderung) und beeinflusst so Johanna. Beide beziehen sich aufeinander."
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Kollege sagt: „Wenn ein Kind nicht redet, findet keine Kommunikation statt.“ Widerlege die Aussage mit Hilfe der Definition der sozialen Kommunikation und einem Beispiel aus dem Kindergarten.",
+     "hinweis": "4–6 Sätze",
+     "muster": "Soziale Kommunikation ist die Vermittlung, Aufnahme und der Austausch von Informationen. Informationen sind auch Gefühle und Wünsche und können ohne Worte vermittelt werden. Fabian teilt Johanna durch Zeigefinger und Blick eine Aufforderung mit, Johanna nimmt sie auf und zieht sich wieder an. Also liegt Kommunikation vor, obwohl nichts gesagt wird.",
+     "kriterien": [
+      "Definition genannt",
+      "Beispiel aus dem Fall",
+      "Schluss gezogen"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Soziale Interaktion und Kommunikation",
+   "titel": "Prüfung: Nennen – Erklären – Verdeutlichen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema kommt in Kurzarbeit, Schulaufgabe und Abschlussprüfung vor. Typische Aufträge: Erklären Sie die Begriffe soziale Interaktion und soziale Kommunikation. – Grenzen Sie soziale Kommunikation von Massenkommunikation und intrapersonaler Kommunikation ab. – Verdeutlichen Sie am Fall, dass Interaktion und Kommunikation gleichzeitig ablaufen."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Soziale Interaktion ist das wechselseitig aufeinander bezogene Verhalten zwischen Menschen. Soziale Kommunikation ist die Vermittlung, Aufnahme und der Austausch von Informationen."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Wer in Beziehung tritt und sich gegenseitig beeinflusst und steuert (Interaktion), übermittelt zugleich Informationen (Kommunikation) und umgekehrt. Informationen sind auch Gefühle, Wünsche und Bedürfnisse."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall (Z. 5 bis 8) wedelt Yuuki mit der Hand, woraufhin Fabian beleidigt abzieht. Yuuki teilt ohne Worte seine Ablehnung mit und steuert Fabians Verhalten."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Beide Begriffe mit eigenen Worten definieren und im Fall mit Zeilenangabe belegen. Der Satz „Wer interagiert, kommuniziert gleichzeitig“ verbindet beides.",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Erzieherin und ein Kind malen gemeinsam. Das Kind zeigt auf einen Pinsel, die Erzieherin reicht ihn und lächelt, das Kind strahlt. Erkläre mit den Fachbegriffen dieser Stunde, was hier geschieht.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Das Kind und die Erzieherin verhalten sich wechselseitig aufeinander bezogen und beeinflussen sich: soziale Interaktion. Das Kind vermittelt einen Wunsch (Information) durch Zeigen, die Erzieherin nimmt ihn auf und antwortet durch Handeln und Lächeln; das Strahlen des Kindes ist die Rückmeldung: soziale Kommunikation. Beides läuft gleichzeitig ab, auch ohne Worte.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Soziale Interaktion und Kommunikation",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema von der Lernsituation über die Begriffe und die Theorie bis zur Anwendung bearbeitet. **Das kannst du jetzt:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Ich kann beide Begriffe definieren.\n- Ich kann sie von Selbstgespräch und Massenkommunikation abgrenzen."
+    },
+    {
+     "typ": "text",
+     "text": "Prüfe dich mit den Übungen der Stufen AFB I bis III und mache den Check-out. Wenn dir noch etwas fehlt, lies den Infotext LB4-01 nach."
+    }
+   ]
+  }
+ ]
+}

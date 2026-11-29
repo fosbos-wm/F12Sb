@@ -1,0 +1,357 @@
+{
+ "titel": "Kommunikation in digitalen Medien: Selbstlernkurs",
+ "modulart": "selbstlern",
+ "lb": 4,
+ "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Lernsituation ein, klärst die Begriffe, erarbeitest die Theorie ausführlich und wendest sie an. Etwa 60 Minuten.",
+ "abschnitte": [
+  {
+   "kicker": "LB 12.4 · Kommunikation in digitalen Medien",
+   "titel": "Einstieg: „Ok.“ – genervt oder neutral?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Das lernst du in diesem Kurs:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Du nennst **Besonderheiten** der Kommunikation in digitalen Medien.\n- Du erklärst **Gefährdungen** und erkennst sie am Fall.\n- Du ordnest Probleme den **Axiomen** zu.\n- Du nennst **Möglichkeiten gelingender Kommunikation** und Schutzmaßnahmen."
+    },
+    {
+     "typ": "situation",
+     "text": "Jonas schreibt Lea: „Kannst du morgen den Vortrag allein vorbereiten?“ Lea antwortet nur: „Ok.“ Jonas denkt, Lea sei genervt, und schreibt: „Dann halt nicht.“ Lea: „Was soll das?“",
+     "label": "Lernsituation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Warum kommt es zum Streit? Was fehlt der Nachricht „Ok.“?",
+     "hinweis": "3–5 Sätze, vermute erst, bevor du weiterliest",
+     "muster": "Die Nachricht ist kurz, Tonfall, Mimik und Emojis fehlen: Sie ist mehrdeutig. Jonas deutet sie negativ, Lea versteht sein „Dann halt nicht“ nicht. Beide schaukeln sich hoch."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Kommunikation in digitalen Medien",
+   "titel": "Begriffe klären",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Digitale Medien** (Messenger, soziale Netzwerke, Videotelefonie) verändern Kommunikation: **analoge Signale fehlen** oder sind reduziert, Nachrichten haben **Reichweite** und sind **dauerhaft**, Antworten erfolgen **zeitversetzt**, **Anonymität** kann Hemmungen senken. Das führt zu **Missverständnissen**, **Cybermobbing**, **Datenmissbrauch** und der **Vernachlässigung realer Beziehungen**. *Hinweis: „digital“ bei Watzlawick bedeutet sprachlich-begrifflich, nicht „im Internet“.*"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Begriff die passende Erklärung zu.",
+     "paare": [
+      [
+       "digitale Medien",
+       "Messenger, soziale Netzwerke, Videotelefonie"
+      ],
+      [
+       "Cybermobbing",
+       "wiederholtes Bloßstellen im Netz"
+      ],
+      [
+       "Datenmissbrauch",
+       "unbefugte Datennutzung"
+      ],
+      [
+       "Reichweite",
+       "Verbreitung einer Nachricht"
+      ],
+      [
+       "Anonymität",
+       "Unbekanntsein"
+      ],
+      [
+       "Netiquette",
+       "Verhaltensregeln im Netz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Kommunikation in digitalen Medien",
+   "titel": "Besonderheiten digitaler Kommunikation",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**1. Fehlende nonverbale Signale:** Mimik, Gestik, Tonfall, Blickkontakt fehlen oder werden nur durch Emojis ersetzt. Das ist das vierte Axiom: analoge Kommunikation ist mehrdeutig – und sie fehlt zum Teil.\n**2. Zeitversatz und ständige Erreichbarkeit:** Auch Nichtantworten wird gedeutet (1. Axiom).\n**3. Reichweite und Dauerhaftigkeit:** Nachrichten und Bilder verbreiten sich schnell und lassen sich schwer löschen.\n**4. Anonymität und Distanz:** Hemmungen sinken, Beleidigungen werden leichter geschrieben.\n**5. Schnelligkeit:** Impulsive Antworten fördern Eskalation (3. und 5. Axiom)."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Ordne zu: Besonderheit oder Gefährdung?",
+     "kategorien": [
+      {
+       "name": "Besonderheit",
+       "items": [
+        "Mimik und Tonfall fehlen",
+        "Große Reichweite"
+       ]
+      },
+      {
+       "name": "Gefährdung",
+       "items": [
+        "Cybermobbing",
+        "Datenmissbrauch"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Warum sind Chat-Nachrichten oft mehrdeutig?",
+     "optionen": [
+      "Weil analoge Signale fehlen.",
+      "Weil sie immer lang sind.",
+      "Weil sie immer anonym sind."
+     ],
+     "richtig": 0,
+     "erklaerung": "Tonfall und Mimik fehlen."
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Kommunikation in digitalen Medien",
+   "titel": "Gefährdungen und Erkennungsmerkmale",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Datenmissbrauch:** unbefugte Nutzung oder Weitergabe personenbezogener Daten. *Erkennbar:* Fotos oder Daten werden ohne Zustimmung geteilt.\n**Cybermobbing:** absichtliches, wiederholtes Beleidigen, Bedrohen, Bloßstellen mit digitalen Medien über einen längeren Zeitraum. *Erkennbar:* Wiederholung, Publikum, Dauerbelastung, Rückzug der Betroffenen.\n**Vernachlässigung realer Beziehungen:** Gespräche werden vom Smartphone verdrängt. *Erkennbar:* Handy am Tisch, weniger persönliche Kontakte.\n**Missverständnisse durch fehlende Signale:** *Erkennbar:* Nachrichten werden unfreundlich gedeutet, Rückfragen fehlen."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne dem Beispiel die Gefährdung zu.",
+     "paare": [
+      [
+       "Ein Foto wird ohne Erlaubnis in der Klassengruppe geteilt.",
+       "Datenmissbrauch"
+      ],
+      [
+       "Täglich neue Beleidigungen in der Gruppe",
+       "Cybermobbing"
+      ],
+      [
+       "Beim Essen schaut jeder aufs Handy.",
+       "Vernachlässigung realer Beziehungen"
+      ],
+      [
+       "„Ok.“ wird als genervt verstanden.",
+       "Missverständnis durch fehlende Signale"
+      ]
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Beurteile die Aussagen.",
+     "aussagen": [
+      {
+       "text": "Cybermobbing ist ein einmaliger Streit.",
+       "richtig": false,
+       "erklaerung": "Es ist wiederholt und dauerhaft."
+      },
+      {
+       "text": "Datenmissbrauch ist die unbefugte Nutzung personenbezogener Daten.",
+       "richtig": true,
+       "erklaerung": "Das ist die Arbeitsdefinition."
+      },
+      {
+       "text": "Nichtantwort im Chat teilt nichts mit.",
+       "richtig": false,
+       "erklaerung": "Man kann nicht nicht kommunizieren."
+      },
+      {
+       "text": "Anonymität kann Hemmungen senken.",
+       "richtig": true,
+       "erklaerung": "Beleidigungen fallen leichter."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Kommunikation in digitalen Medien",
+   "titel": "Umgang: Gelingende Kommunikation",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Klarheit:** Ton und Absicht benennen, Emojis bewusst einsetzen. **Ich-Botschaften** statt Vorwürfe. **Rückfragen** und **Metakommunikation**, bei Konflikten telefonieren oder persönlich sprechen. **Datenschutz:** Privatsphäre-Einstellungen, Daten sparsam, keine Fotos ohne Erlaubnis. **Netiquette:** respektvoll, nicht im Affekt antworten. Bei Cybermobbing: **Beweise sichern, melden, Hilfe holen**."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe das Vorgehen bei einem Missverständnis im Chat in die richtige Reihenfolge.",
+     "hinweis": "Beginne mit dem Merken der Mehrdeutigkeit.",
+     "absaetze": [
+      "merken, dass die Nachricht mehrdeutig sein kann",
+      "nachfragen: „Wie hast du das gemeint?“",
+      "eine Ich-Botschaft formulieren",
+      "bei Bedarf telefonieren oder persönlich sprechen",
+      "Regeln für künftige Kommunikation vereinbaren"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Kommunikation in digitalen Medien",
+   "titel": "Anwenden: „Ok.“",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "Jonas: „Kannst du morgen den Vortrag allein vorbereiten?“ Lea: „Ok.“ Jonas: „Dann halt nicht.“ Lea: „Was soll das?“",
+     "label": "Fall"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Axiome sind besonders betroffen?",
+     "optionen": [
+      "4. Axiom (Mehrdeutigkeit) und 2. Axiom (Beziehungsbotschaft)",
+      "nur das 5. Axiom",
+      "kein Axiom"
+     ],
+     "richtig": 0,
+     "erklaerung": "Fehlende analoge Signale und unklare Beziehungsbotschaft."
+    },
+    {
+     "typ": "frei",
+     "frage": "Formuliere eine Ich-Botschaft und eine Rückfrage, die das Missverständnis klären.",
+     "hinweis": "3–5 Sätze",
+     "muster": "Ich-Botschaft: „Ich bin unsicher, wie dein ‚Ok.‘ gemeint war, weil ich dein Gesicht nicht sehe. Ich wünsche mir, dass wir kurz telefonieren.“ Rückfrage: „Wie hast du das gemeint?“",
+     "kriterien": [
+      "Ich-Botschaft vollständig",
+      "Rückfrage",
+      "Vorschlag Telefonat"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Kommunikation in digitalen Medien",
+   "titel": "Anwenden: Klassengruppe",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "text": "In der Klassengruppe wird ein peinliches Foto von Mira ohne ihre Erlaubnis geteilt. Täglich kommen neue Beleidigungen. Mira zieht sich zurück.",
+     "label": "Fall"
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Es liegt Datenmissbrauch vor.",
+       "richtig": true,
+       "erklaerung": "Das Foto wurde ohne Erlaubnis weitergegeben."
+      },
+      {
+       "text": "Es liegt Cybermobbing vor.",
+       "richtig": true,
+       "erklaerung": "Wiederholt, öffentlich, dauerhaft."
+      },
+      {
+       "text": "Mira sollte die Beweise sofort löschen.",
+       "richtig": false,
+       "erklaerung": "Beweise sichern."
+      },
+      {
+       "text": "Hilfe von Vertrauenspersonen ist sinnvoll.",
+       "richtig": true,
+       "erklaerung": "Sie können unterstützen und eingreifen."
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Beurteile, welche Maßnahmen Mira und die Klasse ergreifen sollten, und begründe in 5 bis 7 Sätzen.",
+     "hinweis": "5–7 Sätze",
+     "muster": "Beweise sichern (Screenshots), Lehrkräfte oder Vertrauenspersonen einbeziehen, melden und blockieren, Löschung des Fotos verlangen, Klassenregeln und Netiquette vereinbaren. Begründung: Cybermobbing ist dauerhaft und öffentlich; Hilfe von außen und klare Regeln beenden den Kreislauf.",
+     "kriterien": [
+      "mehrere Maßnahmen",
+      "Begründung",
+      "Datenschutz"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Kommunikation in digitalen Medien",
+   "titel": "Prüfung: Nennen – Erklären – Verdeutlichen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Dieses Thema kommt in Kurzarbeit, Schulaufgabe und Abschlussprüfung vor. Typische Aufträge: Erklären Sie Besonderheiten der Kommunikation in digitalen Medien. – Nennen Sie Gefährdungen. – Verdeutlichen Sie am Fall."
+    },
+    {
+     "typ": "text",
+     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Nennen",
+       "farbe": "pfirsich",
+       "text": "Besonderheiten: fehlende nonverbale Signale, Zeitversatz, Reichweite und Dauerhaftigkeit, Anonymität. Gefährdungen: Datenmissbrauch, Cybermobbing, Vernachlässigung realer Beziehungen, Missverständnisse."
+      },
+      {
+       "label": "Erklären",
+       "farbe": "blau",
+       "text": "Fehlende analoge Signale machen Nachrichten mehrdeutig (4. Axiom); Cybermobbing ist wiederholtes, öffentliches Bloßstellen; Datenmissbrauch ist unbefugte Datennutzung."
+      },
+      {
+       "label": "Verdeutlichen (Transfer)",
+       "farbe": "gruen",
+       "text": "Im Fall wird Leas „Ok.“ mehrdeutig verstanden; mit Rückfrage und Ich-Botschaft bzw. Telefonat lässt sich das Missverständnis klären."
+      }
+     ],
+     "legende": [
+      {
+       "name": "Nennen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Erklären",
+       "farbe": "blau"
+      },
+      {
+       "name": "Verdeutlichen (Transfer)",
+       "farbe": "gruen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Fachbegriffe mit Axiomen verbinden und konkrete Maßnahmen nennen (Beweise sichern, Hilfe holen, Datenschutz).",
+     "label": "Prüfungstipp"
+    },
+    {
+     "typ": "frei",
+     "frage": "Eine Schülerin erhält in einer Gruppe wiederholt spöttische Kommentare zu ihren Fotos. Erkläre die Gefährdung und nenne zwei Maßnahmen.",
+     "hinweis": "4–6 Sätze, Dreischritt beachten",
+     "muster": "Es handelt sich um Cybermobbing: wiederholtes Bloßstellen über digitale Medien, öffentlich und dauerhaft. Maßnahmen: Beweise sichern (Screenshots), Vertrauenspersonen/Lehrkräfte einbeziehen, melden oder blockieren, gemeinsame Regeln vereinbaren.",
+     "kriterien": [
+      "Fachbegriff genannt",
+      "fachlich erklärt",
+      "am Fall verdeutlicht (Transfer)"
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "LB 12.4 · Kommunikation in digitalen Medien",
+   "titel": "Abschluss: Und jetzt?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du hast das Thema von der Lernsituation über die Begriffe und die Theorie bis zur Anwendung bearbeitet. **Das kannst du jetzt:**"
+    },
+    {
+     "typ": "text",
+     "text": "- Ich kann Besonderheiten benennen.\n- Ich kann Gefährdungen erkennen und Maßnahmen nennen."
+    },
+    {
+     "typ": "text",
+     "text": "Prüfe dich mit den Übungen der Stufen AFB I bis III und mache den Check-out. Wenn dir noch etwas fehlt, lies den Infotext LB4-13 nach."
+    }
+   ]
+  }
+ ]
+}
