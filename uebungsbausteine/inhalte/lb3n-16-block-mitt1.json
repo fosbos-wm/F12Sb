@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Dimensionen zuordnen",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "erfahrene Zeit / erfahrener Raum",
+  "soziale Bezüge",
+  "Bewältigungsaufgaben / gesellschaftliche Bedingungen"
+ ],
+ "items": [
+  {
+   "t": "Die Zukunft erscheint ohne Ausweg",
+   "k": 0
+  },
+  {
+   "t": "Die Vergangenheit wird als Scheitern erlebt",
+   "k": 0
+  },
+  {
+   "t": "Das Viertel wird abends gemieden",
+   "k": 0
+  },
+  {
+   "t": "Die Wohnung wird als eng erlebt",
+   "k": 0
+  },
+  {
+   "t": "Kein Kontakt zu Verwandten",
+   "k": 1
+  },
+  {
+   "t": "Beziehungen zu Nachbarn",
+   "k": 1
+  },
+  {
+   "t": "Freundschaften sind abgebrochen",
+   "k": 1
+  },
+  {
+   "t": "Familie als Rückhalt",
+   "k": 1
+  },
+  {
+   "t": "Schulden abbauen",
+   "k": 2
+  },
+  {
+   "t": "Kinder versorgen",
+   "k": 2
+  },
+  {
+   "t": "Arbeitslosigkeit",
+   "k": 2
+  },
+  {
+   "t": "Wohnungsmarkt und Armut",
+   "k": 2
+  }
+ ]
+}

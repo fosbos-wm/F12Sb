@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Begründet würdigen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zur Kritik an den Begriffen treffen zu?",
+   "statements": [
+    {
+     "text": "Transaktion wird teils im wirtschaftlichen Sinn verwendet, obwohl Interaktion gemeint ist.",
+     "richtig": true
+    },
+    {
+     "text": "Nische wird teils als Rückzugswinkel missverstanden, obwohl ein Handlungsfeld gemeint ist.",
+     "richtig": true
+    },
+    {
+     "text": "Stress wird nach Selye verwendet und ist daher völlig unproblematisch.",
+     "richtig": false
+    },
+    {
+     "text": "Unpräzise Begriffe erschweren die Anwendung des Modells.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Beurteile: „Wenn die Umwelt starr bleibt, ist das Life Model nutzlos.“",
+   "statements": [
+    {
+     "text": "Die Umwelt lässt sich oft nicht ändern, das ist eine Grenze.",
+     "richtig": true
+    },
+    {
+     "text": "Trotzdem können Person und Coping gestärkt werden.",
+     "richtig": true
+    },
+    {
+     "text": "Das Modell macht ohne Umweltveränderung keinerlei Aussagen.",
+     "richtig": false
+    },
+    {
+     "text": "Umwelthilfen können auch dann erschlossen werden, wenn die Umwelt insgesamt nicht veränderbar ist.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Eine Klientin zeigt ein tiefsitzendes Problem, das nicht aus der aktuellen Umwelt erklärbar ist. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Hier stößt der ökologische Ansatz an eine Grenze.",
+     "richtig": true
+    },
+    {
+     "text": "Das Problem liegt im Inneren der Person.",
+     "richtig": true
+    },
+    {
+     "text": "Der Ansatz erklärt in diesem Fall alles.",
+     "richtig": false
+    },
+    {
+     "text": "Ergänzende Sichtweisen können sinnvoll sein.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "titel": "Diagnose: Problembereiche und Ziele erkennen",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Herr Weber (58) ist seit acht Monaten arbeitslos. Er schläft schlecht, zieht sich zurück und sagt: „Ich werde nicht mehr gebraucht.“",
+   "frage": "Welchem Problembereich ist der Fall am ehesten zuzuordnen?",
+   "optionen": [
+    "Kommunikations- und Beziehungsproblem",
+    "belastende physische Umweltbedingung",
+    "kritisches Lebensereignis"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "Der Fall beschreibt eine Veränderung der Rolle und des Status der Person.",
+     "ok": true
+    },
+    {
+     "t": "Es wird ein Streit zwischen zwei Personen geschildert.",
+     "ok": false
+    },
+    {
+     "t": "Arbeitslosigkeit gehört zu den genannten kritischen Lebensereignissen.",
+     "ok": true
+    }
+   ],
+   "erkl": "Arbeitslosigkeit ist ein typisches kritisches Lebensereignis mit Rollen- und Statusproblemen."
+  },
+  {
+   "fall": "Familie Kaya wohnt in einem feuchten Altbau an einer Hauptverkehrsstraße. Die Kinder sind häufig krank und gereizt.",
+   "frage": "Welchem Problembereich ist der Fall am ehesten zuzuordnen?",
+   "optionen": [
+    "Kommunikations- und Beziehungsproblem",
+    "kritisches Lebensereignis",
+    "belastende Umweltbedingung"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "Wohnverhältnisse zählen zu den physischen Umweltbedingungen.",
+     "ok": true
+    },
+    {
+     "t": "Die Belastung geht von der Umgebung der Familie aus.",
+     "ok": true
+    },
+    {
+     "t": "Es wird ein Entwicklungsproblem in der Pubertät beschrieben.",
+     "ok": false
+    }
+   ],
+   "erkl": "Feuchte, laute Wohnverhältnisse sind belastende physische Umweltbedingungen."
+  },
+  {
+   "fall": "Seit der Geburt des dritten Kindes sprechen Herr und Frau Lang kaum noch miteinander. Gespräche enden in Vorwürfen.",
+   "frage": "Welchem Problembereich ist der Fall am ehesten zuzuordnen?",
+   "optionen": [
+    "Kommunikations- und Beziehungsproblem",
+    "belastende Umweltbedingung",
+    "kritisches Lebensereignis"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Das Miteinander des Paares ist gestört, das ist ein Beziehungsproblem in der Ehe.",
+     "ok": true
+    },
+    {
+     "t": "Die Vorwürfe zeigen eine gestörte Kommunikation.",
+     "ok": true
+    },
+    {
+     "t": "Der Fall beschreibt eine Naturkatastrophe.",
+     "ok": false
+    }
+   ],
+   "erkl": "Gestörte Kommunikation und Beziehung in Ehe und Familie bilden den dritten Problembereich. Die Geburt kann zusätzlich ein Lebensereignis sein, im Zentrum steht aber die Beziehungsstörung."
+  },
+  {
+   "fall": "Die Sozialarbeiterin begleitet Frau S. (70, verwitwet): Sie führt Gespräche zur Stärkung ihres Selbstbildes, vermittelt einen Seniorentreff und verhandelt mit dem Vermieter über den Einbau eines Aufzugs.",
+   "frage": "Welche Zielsetzung des Life Models zeigt sich?",
+   "optionen": [
+    "Doppelte Zielsetzung: Person stärken und Umwelt gestalten",
+    "Ausschließliche Veränderung der Umwelt",
+    "Einordnung der Klientin in bestehende Verhältnisse",
+    "Ausschließliche Hilfe für die Person"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Der Aufzug verbessert die Umwelt im Sinne der Klientin.",
+     "ok": true
+    },
+    {
+     "t": "Gespräche und Seniorentreff stärken das Anpassungspotenzial der Person.",
+     "ok": true
+    },
+    {
+     "t": "Die Sozialarbeiterin trifft alle Entscheidungen für Frau S.",
+     "ok": false
+    }
+   ],
+   "erkl": "Hilfe für die Person (Selbstbild, Kontakte) und Gestaltung der Umwelt (Aufzug) zusammen ergeben die doppelte Zielsetzung."
+  }
+ ]
+}

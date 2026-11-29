@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Begriffe auf den Fall anwenden",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Wähle die zutreffenden Zuordnungen im Fall Müller/Sebastian.",
+   "statements": [
+    {
+     "text": "Die Fortschritte im Wohnheim sind Ausdruck anpassungsfördernder Transaktionen.",
+     "richtig": true
+    },
+    {
+     "text": "Dass die Kinder oft sich selbst überlassen waren, ist eine anpassungsfeindliche Transaktion.",
+     "richtig": true
+    },
+    {
+     "text": "Das Wohnheim ist Sebastians Nische im Sinne der Rückzugswinkel.",
+     "richtig": false
+    },
+    {
+     "text": "Die Familienhelferin ist eine Ressource für die Mutter.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Beurteile die Zielableitung.",
+   "statements": [
+    {
+     "text": "Ziele nur für Sebastian würden Mutter, Familie und Schule ausblenden.",
+     "richtig": true
+    },
+    {
+     "text": "Ziele sollten Person und Umwelt berücksichtigen.",
+     "richtig": true
+    },
+    {
+     "text": "Ziele leiten sich allein aus der Meinung der Schule ab.",
+     "richtig": false
+    },
+    {
+     "text": "Die Ziele ergeben sich aus der vorherigen Analyse.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Die Schule beschreibt Sebastian als „kaum tragbar“. Welche Aussagen aus Sicht des Life Models treffen zu?",
+   "statements": [
+    {
+     "text": "Das Verhalten kann als Missverhältnis zwischen Sebastian und seiner Umwelt gedeutet werden.",
+     "richtig": true
+    },
+    {
+     "text": "Das Problem ist ausschließlich ein Charakterfehler des Kindes.",
+     "richtig": false
+    },
+    {
+     "text": "Die Transaktionen zwischen Sebastian, Familie und Schule müssen betrachtet werden.",
+     "richtig": true
+    },
+    {
+     "text": "Veränderungen in der Umwelt können das Verhalten des Kindes beeinflussen.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "titel": "Theorievergleich: Lebens-Stress und Coping gegenüberstellen",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "positiver Lebens-Stress",
+  "negativer Lebens-Stress",
+  "positives Coping",
+  "negatives Coping"
+ ],
+ "karten": [
+  {
+   "t": "Die Anforderung wird als Herausforderung gesehen, ihre Bewältigung wird erwartet",
+   "s": 0
+  },
+  {
+   "t": "Gefühle von Neugier und Hoffnung auf Erfolg, Selbstachtung bleibt erhalten",
+   "s": 0
+  },
+  {
+   "t": "Auch wenn zeitweise körperlicher Stress empfunden wird, überwiegt das Zutrauen in die eigenen Kräfte",
+   "s": 0
+  },
+  {
+   "t": "Anforderungen übersteigen die tatsächlichen oder vermuteten Fähigkeiten",
+   "s": 1
+  },
+  {
+   "t": "Begleitet von Angst, Hilflosigkeit, Schuld und Minderwertigkeitsgefühlen",
+   "s": 1
+  },
+  {
+   "t": "Der Verlust einer nahestehenden Person wird als nicht zu bewältigen erlebt",
+   "s": 1
+  },
+  {
+   "t": "Die Umweltanforderungen werden beseitigt, gemindert oder gemeistert",
+   "s": 2
+  },
+  {
+   "t": "Führt zu einem Gefühl von Kompetenz und langfristig zu hohem Selbstwertgefühl",
+   "s": 2
+  },
+  {
+   "t": "Die Problemlösung führt zu persönlichem Wachstum und stärkt das Selbstkonzept",
+   "s": 2
+  },
+  {
+   "t": "Die Bewältigungsversuche bleiben erfolglos",
+   "s": 3
+  },
+  {
+   "t": "Der Lebens-Stress besteht weiter oder verstärkt sich sogar",
+   "s": 3
+  },
+  {
+   "t": "Kann zu körperlichen Symptomen und zur sozialen Desorganisation der Familie führen",
+   "s": 3
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Lebenswelt begründet anwenden",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Beurteile die Haltung der Sozialarbeiterin („Erzählen Sie mir einen normalen Tag“).",
+   "statements": [
+    {
+     "text": "Sie knüpft an den Alltag der Klientin an.",
+     "richtig": true
+    },
+    {
+     "text": "Sie vermeidet eine vorschnelle Problemzuschreibung.",
+     "richtig": true
+    },
+    {
+     "text": "Sie schließt damit die Analyse gesellschaftlicher Bedingungen aus.",
+     "richtig": false
+    },
+    {
+     "text": "Sie dient dem Ziel der Hilfe zur Selbsthilfe.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu gesellschaftlichen Bedingungen treffen zu?",
+   "statements": [
+    {
+     "text": "Arbeit, Wohnen und Armut prägen den Alltag.",
+     "richtig": true
+    },
+    {
+     "text": "Sie gehören zusätzlich zu den Dimensionen der Analyse.",
+     "richtig": true
+    },
+    {
+     "text": "Sie spielen in der Lebensweltorientierung keine Rolle.",
+     "richtig": false
+    },
+    {
+     "text": "Probleme im Alltag haben auch strukturelle Ursachen.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Eine Sozialarbeiterin löst Frau Kayas Schulden allein per Behörden-Antrag, ohne Frau Kaya zu beteiligen. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Das kann entlasten, widerspricht aber dem Ziel der Hilfe zur Selbsthilfe, wenn Frau Kaya nicht befähigt wird.",
+     "richtig": true
+    },
+    {
+     "text": "Die Maßnahme erfüllt Hilfe zur Selbsthilfe automatisch.",
+     "richtig": false
+    },
+    {
+     "text": "Besser wäre, Frau Kaya einzubeziehen und ihre Kompetenzen zu stärken.",
+     "richtig": true
+    },
+    {
+     "text": "Der Alltag von Frau Kaya sollte weiterhin Ausgangspunkt bleiben.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

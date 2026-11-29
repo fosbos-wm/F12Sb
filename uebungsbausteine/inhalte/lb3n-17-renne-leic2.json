@@ -1,0 +1,166 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Wozu dienen die Struktur- und Handlungsmaximen nach Thiersch?",
+   "o": [
+    "Sie bestimmen die Diagnose",
+    "Sie legen Gehälter fest",
+    "Sie ersetzen Gesetze",
+    "Sie geben vor, wie Soziale Arbeit organisiert und gestaltet sein soll"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was bedeutet Prävention?",
+   "o": [
+    "Probleme sanktionieren",
+    "Probleme verschweigen",
+    "Probleme verwalten",
+    "Probleme vorbeugen, bevor sie entstehen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was bedeutet Alltagsnähe?",
+   "o": [
+    "Hilfe orientiert sich am Alltag der Menschen",
+    "Hilfe folgt starren Zeiten",
+    "Hilfe ist anonym",
+    "Hilfe findet nur im Amt statt"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was bedeutet Regionalisierung/Dezentralisierung?",
+   "o": [
+    "Hilfen ausschließlich online",
+    "Hilfen nur zentral in der Stadtverwaltung",
+    "Hilfen wohnortnah im Stadtteil",
+    "Hilfen nur für Zugezogene"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was bedeutet Integration?",
+   "o": [
+    "Menschen an Normen anpassen",
+    "Menschen nicht ausgrenzen, Zugehörigkeit ermöglichen",
+    "Menschen sortieren",
+    "Menschen trennen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was bedeutet Partizipation?",
+   "o": [
+    "Betroffene werden beteiligt",
+    "Betroffene werden vertreten",
+    "Betroffene werden kontrolliert",
+    "Betroffene werden informiert, aber nicht gehört"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was bedeutet Vernetzung?",
+   "o": [
+    "Zusammenarbeit der Hilfen und Einrichtungen",
+    "Ein Hilfsangebot für alle",
+    "Internetzugang für Klienten",
+    "Konkurrenz der Einrichtungen"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welches Ziel verfolgen die Maximen?",
+   "o": [
+    "Verwaltung der Klienten",
+    "Hilfe zur Selbsthilfe",
+    "Gewinnerzielung",
+    "Dauerhafte Betreuung"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was zeigt die Sprechstunde im Park im Fall Stadtteil?",
+   "o": [
+    "Integration",
+    "Vernetzung",
+    "Alltagsnähe",
+    "Prävention"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was zeigt der Jugendbeirat?",
+   "o": [
+    "Partizipation",
+    "Vernetzung",
+    "Prävention",
+    "Regionalisierung"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was zeigt die Abstimmung mit Schule, Verein und Jugendamt?",
+   "o": [
+    "Integration",
+    "Alltagsnähe",
+    "Partizipation",
+    "Vernetzung"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was zeigt der Elterntreff im Mehrgenerationenhaus im Stadtteil?",
+   "o": [
+    "Regionalisierung (wohnortnahes Angebot)",
+    "Vernetzung",
+    "Prävention",
+    "Ausgrenzung"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was sagt die Sozialarbeiterin im Park?",
+   "o": [
+    "„Hier sind die Leute – dann gehe ich dorthin.“",
+    "„Kommen Sie ins Amt.“",
+    "„Sie müssen sich anmelden.“",
+    "„Ich bin nicht zuständig.“"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Wer ist im Fall Stadtteil die Sozialarbeiterin?",
+   "o": [
+    "Frau Müller",
+    "Frau Dorn",
+    "Frau Luber",
+    "Frau Kaya"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welche Maxime verlangt, Ausgrenzung zu vermeiden?",
+   "o": [
+    "Partizipation",
+    "Prävention",
+    "Integration",
+    "Vernetzung"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welche Maxime verlangt, früh anzusetzen, bevor Probleme entstehen?",
+   "o": [
+    "Regionalisierung",
+    "Alltagsnähe",
+    "Integration",
+    "Prävention"
+   ],
+   "r": 3
+  }
+ ]
+}

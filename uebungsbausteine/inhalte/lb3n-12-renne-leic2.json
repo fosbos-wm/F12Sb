@@ -1,0 +1,166 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Was kennzeichnet Lebens-Stress im Life Model?",
+   "o": [
+    "Eine psychische Erkrankung des Individuums",
+    "Ein rein körperlicher Erregungszustand ohne Bezug zur Umwelt",
+    "Ein Belastungs- und Spannungszustand durch eine Störung der Abgestimmtheit von Person und Umwelt",
+    "Jede Form von Arbeitsüberlastung"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wann liegt positiver Lebens-Stress vor?",
+   "o": [
+    "Wenn körperlicher Stress vollständig ausbleibt",
+    "Wenn an die Person keinerlei Anforderungen gestellt werden",
+    "Wenn die Person die Anforderung bewusst ignoriert",
+    "Wenn das Individuum eine Umweltanforderung als Herausforderung betrachtet und ihre Bewältigung erwartet"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wann spricht man von negativem Lebens-Stress?",
+   "o": [
+    "Nur dann, wenn eine objektiv messbare Bedrohung vorliegt",
+    "Wenn die Umwelt nur sehr geringe Anforderungen stellt",
+    "Wenn reale oder vermutete Umweltanforderungen die tatsächlichen oder vermuteten Fähigkeiten zur Bewältigung übersteigen",
+    "Wenn die Person zu viele Ressourcen besitzt"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Warum ist „Lebens-Stress“ kein rein negativer Begriff?",
+   "o": [
+    "Er bezeichnet ausschließlich Überforderung",
+    "Er meint nur körperliche Beschwerden",
+    "Er ist ein anderes Wort für Krankheit",
+    "Er beschreibt sowohl positive als auch negative Person-Umwelt-Beziehungen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was versteht das Life Model unter Ressourcen?",
+   "o": [
+    "Geldleistungen, die ein Sozialamt bereitstellt",
+    "Hilfen, die ausschließlich Fachkräfte erbringen",
+    "Nur die Fähigkeiten, die in der Person selbst liegen",
+    "Die Kräfte, die einem Individuum zur Bewältigung einer bestimmten Situation zur Verfügung stehen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welches Beispiel ist eine personale Ressource?",
+   "o": [
+    "Eine Jugendliche weiß aus früheren Krisen, wie sie Probleme in Teilschritte zerlegt",
+    "Die Beratungsstelle bietet einen Termin an",
+    "Der Freundeskreis lädt zu einem Treffen ein",
+    "Eine Nachbarin bringt Essen vorbei"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welches Beispiel ist eine soziale Ressource?",
+   "o": [
+    "Die Fähigkeit zur Problemlösung",
+    "Hilfe durch Verwandte, Freunde, Kollegen, Nachbarn oder eine Beratungsstelle",
+    "Die eigene Motivation zur Veränderung",
+    "Eine hoffnungsvolle Perspektive"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was ist Coping?",
+   "o": [
+    "Ein therapeutisches Verfahren der Sozialen Arbeit",
+    "Nur die erfolgreiche Bewältigung von Stress",
+    "Das Vermeiden jeder Belastung",
+    "Jeder Versuch, stressreiche Situationen zu bewältigen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wann spricht man von positivem Coping?",
+   "o": [
+    "Wenn es gelingt, die Umweltanforderungen, die den Lebens-Stress hervorgerufen haben, zu beseitigen, zu mindern oder die Situation zu meistern",
+    "Wenn eine Fachkraft die Verantwortung übernimmt",
+    "Wenn die Person nicht mehr über das Problem spricht",
+    "Wenn die Person die belastende Situation sofort verlässt"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was kennzeichnet negatives Coping?",
+   "o": [
+    "Der Stress verschwindet, aber das Selbstwertgefühl sinkt",
+    "Die Person lehnt jede Hilfe grundsätzlich ab",
+    "Die Bewältigungsversuche bleiben erfolglos, sodass der Lebens-Stress weiter besteht oder sich verstärkt",
+    "Es wurde gar kein Bewältigungsversuch unternommen"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wie hängen Stress und Bewältigung zusammen?",
+   "o": [
+    "Nur der Stress beeinflusst die Bewältigung, nicht umgekehrt",
+    "Sie beeinflussen sich wechselseitig",
+    "Allein die Ressourcen entscheiden, der Stress spielt keine Rolle",
+    "Bewältigung ist unabhängig vom Stress"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wozu führen erfolgreiche Handlungen und positive Erfahrungen im Lebenslauf?",
+   "o": [
+    "Dazu, dass künftig keine Belastungen mehr auftreten",
+    "Dazu, dass Ressourcen überflüssig werden",
+    "Zu einem Gefühl von Kompetenz und langfristig zu einem hohen Selbstwertgefühl",
+    "Zu einer geringeren Selbststeuerung"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welche Folge kann die Nicht-Bewältigung eines Problems haben?",
+   "o": [
+    "Körperliche Symptome und unter Umständen die soziale Desorganisation der Familie oder Gruppe",
+    "Ein höheres Selbstwertgefühl durch Abhärtung",
+    "Eine bessere Passung von Person und Umwelt",
+    "Mehr Selbststeuerung"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was bezeichnet Selbststeuerung?",
+   "o": [
+    "Vollständige Unabhängigkeit von anderen Menschen",
+    "Das Durchsetzen der eigenen Interessen ohne Rücksicht auf andere",
+    "Die Anpassung an alle Erwartungen der Umwelt",
+    "Das Gefühl, in gewissem Ausmaß Kontrolle über das eigene Leben zu haben und Verantwortung zu tragen, ohne die Rechte und Bedürfnisse anderer aus dem Blick zu verlieren"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Anna blockt Gespräche ab, obwohl ihre Tante täglich anruft und die Lehrerin Hilfe anbietet. Welche Einschätzung passt?",
+   "o": [
+    "Annas Verhalten ist positives Coping, weil sie den Stress gelöst hat",
+    "Soziale Ressourcen sind vorhanden, werden aber nicht genutzt; die Fachkraft kann Annas Zugang dazu stärken",
+    "Die Unterstützung der Tante ist schädlich, weil sie Selbststeuerung verhindert",
+    "Anna hat keine Ressourcen, weil sie abblockt"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wie unterstützt Soziale Arbeit Klienten bei der Selbststeuerung?",
+   "o": [
+    "Sie sucht Ressourcen ausschließlich bei der Person",
+    "Sie hilft, Gelegenheiten für eigene Entscheidungen und angemessenes Handeln aufzusuchen",
+    "Sie trifft Entscheidungen stellvertretend, um Stress zu vermeiden",
+    "Sie entlastet die Person von allen Anforderungen"
+   ],
+   "r": 1
+  }
+ ]
+}

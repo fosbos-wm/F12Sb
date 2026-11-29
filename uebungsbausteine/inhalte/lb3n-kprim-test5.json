@@ -1,0 +1,111 @@
+{
+ "titel": "K-Prim-Test 5: Stunde 14 bis 17",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht. Die letzte Aufgabe ist eine Fallvignette.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zur Fallbearbeitung nach dem Life Model treffen zu?",
+   "statements": [
+    {
+     "text": "Anpassungsfördernde Transaktionen führen zur Übereinstimmung von Person und Umwelt.",
+     "richtig": true
+    },
+    {
+     "text": "Die Familienhelferin kann eine Ressource sein.",
+     "richtig": true
+    },
+    {
+     "text": "Die Nische ist der unmittelbare Lebensraum.",
+     "richtig": false
+    },
+    {
+     "text": "Probleme zeigen sich im Zusammenspiel von Person, Familie, Schule und Gesellschaft.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur Würdigung des Life Models treffen zu?",
+   "statements": [
+    {
+     "text": "Umwelthilfen werden erschlossen und koordiniert.",
+     "richtig": true
+    },
+    {
+     "text": "Die gegenwärtige Umwelt lässt sich oft nicht ändern, z. B. wegen fehlender Finanzen.",
+     "richtig": true
+    },
+    {
+     "text": "Frühere Person-Umwelt-Beziehungen lassen sich problemlos ungeschehen machen.",
+     "richtig": false
+    },
+    {
+     "text": "Begriffsunschärfe gilt als Kritikpunkt.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Dimensionen der Lebenswelt treffen zu?",
+   "statements": [
+    {
+     "text": "Erfahrene Zeit meint, wie Menschen Vergangenheit, Gegenwart und Zukunft erleben.",
+     "richtig": true
+    },
+    {
+     "text": "Erfahrener Raum meint, wie Menschen ihre Umgebung erleben.",
+     "richtig": true
+    },
+    {
+     "text": "Soziale Bezüge sind Beziehungen zu Familie, Freunden und Nachbarn.",
+     "richtig": true
+    },
+    {
+     "text": "Bewältigungsaufgaben sind Aufgaben, die nur Fachkräfte lösen.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Maximen nach Thiersch treffen zu?",
+   "statements": [
+    {
+     "text": "Prävention bedeutet, Probleme vorzubeugen, bevor sie entstehen.",
+     "richtig": true
+    },
+    {
+     "text": "Partizipation heißt, dass Betroffene beteiligt werden.",
+     "richtig": true
+    },
+    {
+     "text": "Integration bedeutet, Menschen an den Rand zu verweisen.",
+     "richtig": false
+    },
+    {
+     "text": "Vernetzung meint die Zusammenarbeit der Hilfen.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Frau Dorn hält im Stadtteil eine Sprechstunde im Park, gründet einen Jugendbeirat und stimmt sich mit Schule, Verein und Jugendamt ab. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Die Sprechstunde im Park zeigt Alltagsnähe.",
+     "richtig": true
+    },
+    {
+     "text": "Der Jugendbeirat zeigt Partizipation.",
+     "richtig": true
+    },
+    {
+     "text": "Die Abstimmung mit Schule, Verein und Jugendamt zeigt Vernetzung.",
+     "richtig": true
+    },
+    {
+     "text": "Das Angebot im Stadtteil widerspricht der Regionalisierung.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

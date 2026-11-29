@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Struktur- und Handlungsmaximen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zu den Maximen treffen zu?",
+   "statements": [
+    {
+     "text": "Prävention bedeutet, Probleme vorzubeugen, bevor sie entstehen.",
+     "richtig": true
+    },
+    {
+     "text": "Alltagsnähe bedeutet, dass sich Hilfe am Alltag orientiert.",
+     "richtig": true
+    },
+    {
+     "text": "Partizipation bedeutet, dass Fachkräfte allein entscheiden.",
+     "richtig": false
+    },
+    {
+     "text": "Vernetzung bedeutet Zusammenarbeit der Hilfen.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu Regionalisierung und Integration treffen zu?",
+   "statements": [
+    {
+     "text": "Regionalisierung/Dezentralisierung heißt, Hilfen wohnortnah anzubieten.",
+     "richtig": true
+    },
+    {
+     "text": "Integration will Ausgrenzung vermeiden.",
+     "richtig": true
+    },
+    {
+     "text": "Integration verlangt, Unterschiede zu beseitigen.",
+     "richtig": false
+    },
+    {
+     "text": "Beide Maximen dienen der Hilfe zur Selbsthilfe.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Frau Dorn gründet im Stadtteil eine Sprechstunde im Park, einen Elterntreff und einen Jugendbeirat und stimmt sich mit Schule, Verein und Jugendamt ab. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Die Sprechstunde im Park zeigt Alltagsnähe.",
+     "richtig": true
+    },
+    {
+     "text": "Der Jugendbeirat zeigt Partizipation.",
+     "richtig": true
+    },
+    {
+     "text": "Die Abstimmung mit dem Jugendamt zeigt Prävention.",
+     "richtig": false
+    },
+    {
+     "text": "Die Abstimmung mit Schule und Verein ist Vernetzung.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

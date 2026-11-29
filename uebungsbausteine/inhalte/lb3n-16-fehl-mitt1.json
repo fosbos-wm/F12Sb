@@ -1,0 +1,37 @@
+{
+ "titel": "Fehler-Detektiv: Lebenswelt nach Thiersch",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Aufgabe: Erkläre die lebensweltorientierte Soziale Arbeit am Fall Kaya.",
+ "saetze": [
+  {
+   "t": "Die lebensweltorientierte Soziale Arbeit nach Thiersch geht vom Alltag der Menschen aus.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Die Lebenswelt bezeichnet vor allem die Stadtverwaltung eines Wohnorts.",
+   "falsch": true,
+   "korr": "Die Lebenswelt ist der Alltag, in dem Menschen ihr Leben erfahren, deuten und bewältigen."
+  },
+  {
+   "t": "Erfahrene Zeit meint, wie Menschen Vergangenheit, Gegenwart und Zukunft erleben.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Soziale Bezüge sind ausschließlich die finanziellen Leistungen des Staates.",
+   "falsch": true,
+   "korr": "Soziale Bezüge sind Beziehungen zu Familie, Freunden und Nachbarn."
+  },
+  {
+   "t": "Gesellschaftliche Bedingungen wie Arbeit, Wohnen und Armut prägen den Alltag zusätzlich.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Ziel ist, dass Fachkräfte den Alltag der Klienten dauerhaft für sie übernehmen.",
+   "falsch": true,
+   "korr": "Ziel ist Hilfe zur Selbsthilfe: Menschen sollen befähigt werden, ihren Alltag selbst zu bewältigen."
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "titel": "K-Prim-Test 1: Stunde 1 bis 4",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht. Die letzte Aufgabe ist eine Fallvignette.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zum Begriff Soziale Arbeit treffen zu?",
+   "statements": [
+    {
+     "text": "Soziale Arbeit fasst Sozialarbeit und Sozialpädagogik zusammen.",
+     "richtig": true
+    },
+    {
+     "text": "Soziale Arbeit ist eine berufsmäßige, wissenschaftlich fundierte Hilfeleistung an Menschen aller Altersgruppen.",
+     "richtig": true
+    },
+    {
+     "text": "Sozialpädagogik ist ein Teilbereich der Sozialen Arbeit.",
+     "richtig": true
+    },
+    {
+     "text": "Freie Träger arbeiten in der Verantwortung des Staates.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Aufgabenbereichen treffen zu?",
+   "statements": [
+    {
+     "text": "Die Kinder- und Jugendhilfe ist im SGB VIII geregelt.",
+     "richtig": true
+    },
+    {
+     "text": "Sozialhilfe bedeutet Hilfe zum Lebensunterhalt für Menschen in Not.",
+     "richtig": true
+    },
+    {
+     "text": "Die Wohnungslosenhilfe ist ein Praxisfeld der Altenhilfe.",
+     "richtig": false
+    },
+    {
+     "text": "Gesundheitshilfe dient Förderung, Erhaltung, Schutz und Wiederherstellung der Gesundheit.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Handlungskonzepten treffen zu?",
+   "statements": [
+    {
+     "text": "Ein Handlungskonzept ist ein Entwurf zum beruflichen Umgang mit sozialen Problemen.",
+     "richtig": true
+    },
+    {
+     "text": "Man unterscheidet soziale Einzelhilfe, Gruppenarbeit und Gemeinwesenarbeit.",
+     "richtig": true
+    },
+    {
+     "text": "In der Einzelhilfe geht man meist in den Schritten Analyse, Planung, Handlung und Bewertung vor.",
+     "richtig": true
+    },
+    {
+     "text": "Hilfe zur Selbsthilfe bedeutet, dass die Fachkraft das Problem allein löst.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zum verhaltensorientierten Konzept treffen zu?",
+   "statements": [
+    {
+     "text": "Verhalten wird als erlernt angesehen und kann wieder verlernt werden.",
+     "richtig": true
+    },
+    {
+     "text": "Zum Verhalten zählen heute auch Gedanken und körperliche Reaktionen.",
+     "richtig": true
+    },
+    {
+     "text": "Ziel ist, erwünschtes Verhalten abzubauen und unerwünschtes aufzubauen.",
+     "richtig": false
+    },
+    {
+     "text": "Die Verhaltensanalyse klärt auslösende und aufrechterhaltende Bedingungen.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Der Sozialarbeiter Tim arbeitet für das Jugendamt und berät Leon (15), der aus Angst die Schule meidet. Er beschreibt das Problemverhalten genau und klärt, wann es auftritt. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Das Jugendamt ist ein öffentlicher Träger.",
+     "richtig": true
+    },
+    {
+     "text": "Tim wendet mit der Beratung eine Form sozialer Einzelhilfe an.",
+     "richtig": true
+    },
+    {
+     "text": "Mit der genauen Beschreibung beginnt er die Verhaltensanalyse.",
+     "richtig": true
+    },
+    {
+     "text": "Das Meiden der Schule gehört nicht zum Verhalten, weil es nicht beobachtbar sei.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

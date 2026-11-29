@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall und Beurteilung",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Fall: Jana (16) wohnt mit ihrer Familie in einer Zwei-Zimmer-Wohnung an einer lauten Straße. Seit dem Umzug streiten die Eltern ständig, Jana zieht sich zurück und schwänzt. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Die Wohnverhältnisse sind eine belastende physische Umweltbedingung.",
+     "richtig": true
+    },
+    {
+     "text": "Der Dauerstreit der Eltern ist ein Kommunikations- und Beziehungsproblem.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Hilfe, die nur Janas Schwänzen bearbeitet, würde die Umwelt der Familie vernachlässigen.",
+     "richtig": true
+    },
+    {
+     "text": "Das Life Model schließt aus, mit den Eltern zu arbeiten.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Beurteile: „Ökologische Sozialarbeit heißt, Menschen in bestehende Verhältnisse einzupassen.“",
+   "statements": [
+    {
+     "text": "Anpassung meint im Life Model die Herstellung von Übereinstimmung durch Veränderung von Person und Umwelt.",
+     "richtig": true
+    },
+    {
+     "text": "Das Life Model fordert auch, die Umwelt im Sinne des Klienten zu verbessern.",
+     "richtig": true
+    },
+    {
+     "text": "Die Aussage trifft zu, weil die Person immer der veränderbare Teil ist.",
+     "richtig": false
+    },
+    {
+     "text": "Ziel sind Selbstbestimmung und Sinngewissheit der Klienten.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Beurteile die Maßnahme: Ein Sozialarbeiter vermittelt Herrn K. an eine Tagesstätte, ohne sich um dessen Wohnung und Nachbarschaft zu kümmern.",
+   "statements": [
+    {
+     "text": "Die Maßnahme kann das Anpassungspotenzial der Person stärken.",
+     "richtig": true
+    },
+    {
+     "text": "Sie erfüllt allein die doppelte Zielsetzung vollständig.",
+     "richtig": false
+    },
+    {
+     "text": "Es fehlt die Beeinflussung und Gestaltung der Umwelt, etwa der Wohnbedingungen.",
+     "richtig": true
+    },
+    {
+     "text": "Persönliche und soziale Ressourcen zu mobilisieren, gehört zur ökologischen Sozialarbeit.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

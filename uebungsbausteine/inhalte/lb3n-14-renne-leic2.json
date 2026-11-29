@@ -1,0 +1,166 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Wie lautet die Merkformel der Fallbearbeitung mit dem Life Model?",
+   "o": [
+    "Verhalten – Reiz – Konsequenz",
+    "Person – Umwelten – Transaktionen – Habitat/Nische – Stress/Coping/Ressourcen – Ziele",
+    "Ziele – Maßnahmen – Evaluation",
+    "Anamnese – Diagnose – Therapie"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was bedeutet Transaktion?",
+   "o": [
+    "finanzielle Leistung des Staates",
+    "Beziehung zwischen zwei Personen ohne Umwelt",
+    "gegenseitige Beeinflussung von Person und Umwelt",
+    "einseitige Wirkung der Umwelt auf die Person"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was bedeutet anpassungsfördernd?",
+   "o": [
+    "führt zu Missverhältnis",
+    "führt zu Übereinstimmung von Person und Umwelt",
+    "bedeutet, dass die Person sich unterordnet",
+    "führt zu Stress ohne Folgen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was bedeutet anpassungsfeindlich?",
+   "o": [
+    "führt zu Übereinstimmung von Person und Umwelt",
+    "führt zu Missverhältnis",
+    "meint eine Strafe für die Person",
+    "stärkt die Ressourcen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was ist das Habitat?",
+   "o": [
+    "Kraft zur Bewältigung",
+    "unmittelbarer Lebensraum",
+    "Handlungsfeld und Einfluss einer Person",
+    "gegenseitige Beeinflussung von Person und Umwelt"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was ist die Nische?",
+   "o": [
+    "Rückzugswinkel der Person",
+    "Kraft zur Bewältigung",
+    "Handlungsfeld und Einfluss einer Person",
+    "unmittelbarer Lebensraum"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was ist eine Ressource?",
+   "o": [
+    "unmittelbarer Lebensraum",
+    "Kraft zur Bewältigung",
+    "Handlungsfeld und Einfluss einer Person",
+    "Missverhältnis zwischen Person und Umwelt"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wie viele Kinder hat Frau Müller und von wie vielen Männern?",
+   "o": [
+    "Zwei Kinder von zwei Männern",
+    "Drei Kinder von vier Männern",
+    "Vier Kinder von drei Männern",
+    "Vier Kinder von einem Mann"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wie alt ist Sebastian und wo lebt er jetzt?",
+   "o": [
+    "Sechs Jahre, bei den Großeltern",
+    "Zehn Jahre, bei seinem Vater",
+    "Fünfzehn Jahre, bei der Mutter",
+    "Zehn Jahre, im Wohnheim"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welchen Satz sagt Frau Müller in der Beratung?",
+   "o": [
+    "„Sebastian ist das Problem.“",
+    "„Die Schule ist an allem schuld.“",
+    "„Ich kann nicht mehr. Alle sagen, ich bin schuld.“",
+    "„Ich brauche keine Hilfe.“"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wo werden die Probleme im Fall Müller/Sebastian verortet?",
+   "o": [
+    "Im Zusammenspiel von Person, Familie, Schule und Gesellschaft",
+    "Nur in der Mutter",
+    "Nur im Kind",
+    "Nur in der Schule"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Wer unterstützt Frau Müller?",
+   "o": [
+    "Die Väter der Kinder",
+    "Niemand",
+    "Eine Familienhelferin",
+    "Ein Schulpsychologe allein"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was gilt für Sebastian im Wohnheim?",
+   "o": [
+    "Er wird nach kurzer Zeit zur Mutter zurückgeführt",
+    "Er verweigert den Kontakt",
+    "Sein Verhalten verschlechtert sich",
+    "Er macht Fortschritte"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wohin wurde Sebastian von der Schule verwiesen?",
+   "o": [
+    "An eine Schule zur Erziehungshilfe",
+    "An ein Gymnasium",
+    "In eine Förderklasse für Hochbegabte",
+    "An eine Berufsschule"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Woraus leitet man am Ende der Fallbearbeitung Ziele ab?",
+   "o": [
+    "Aus der Strafakte",
+    "Aus der Meinung der Nachbarn",
+    "Aus dem Wunsch der Schule",
+    "Aus der Analyse von Person, Umwelten, Transaktionen, Habitat/Nische, Stress, Coping und Ressourcen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Für wen werden bei der Fallbearbeitung Ziele abgeleitet?",
+   "o": [
+    "Nur für die Schule",
+    "Nur für die Mutter",
+    "Nur für das Kind",
+    "Für die Person und für die Umwelt"
+   ],
+   "r": 3
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Maximen zuordnen",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Prävention / Alltagsnähe",
+  "Regionalisierung / Integration",
+  "Partizipation / Vernetzung"
+ ],
+ "items": [
+  {
+   "t": "Elternabend zur Vorbeugung von Konflikten",
+   "k": 0
+  },
+  {
+   "t": "Sprechstunde im Park",
+   "k": 0
+  },
+  {
+   "t": "Frühzeitige Beratung vor Eskalation",
+   "k": 0
+  },
+  {
+   "t": "Gespräch am Küchentisch statt im Amt",
+   "k": 0
+  },
+  {
+   "t": "Treff im Mehrgenerationenhaus im Stadtteil",
+   "k": 1
+  },
+  {
+   "t": "Beratung im Quartier statt in der Zentrale",
+   "k": 1
+  },
+  {
+   "t": "Alle Jugendlichen dürfen zum Treff",
+   "k": 1
+  },
+  {
+   "t": "Ausgrenzung von Randgruppen vermeiden",
+   "k": 1
+  },
+  {
+   "t": "Jugendbeirat entscheidet mit",
+   "k": 2
+  },
+  {
+   "t": "Klienten planen das Angebot mit",
+   "k": 2
+  },
+  {
+   "t": "Abstimmung mit Schule und Jugendamt",
+   "k": 2
+  },
+  {
+   "t": "Runder Tisch der Einrichtungen",
+   "k": 2
+  }
+ ]
+}

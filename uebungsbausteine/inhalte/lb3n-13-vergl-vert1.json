@@ -1,0 +1,50 @@
+{
+ "titel": "Theorievergleich: Hilfe für die Person und Gestaltung der Umwelt",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Hilfe für die Person",
+  "Gestaltung der Umwelt"
+ ],
+ "karten": [
+  {
+   "t": "Anpassungspotenzial stärken",
+   "s": 0
+  },
+  {
+   "t": "Probleme und Lebensaufgaben meistern lernen",
+   "s": 0
+  },
+  {
+   "t": "Selbstbild stabilisieren",
+   "s": 0
+  },
+  {
+   "t": "Persönliche und soziale Ressourcen mobilisieren",
+   "s": 0
+  },
+  {
+   "t": "Coping-Fähigkeiten erweitern",
+   "s": 0
+  },
+  {
+   "t": "Situationen verändern, damit sie menschlichen Bedürfnissen entsprechen",
+   "s": 1
+  },
+  {
+   "t": "Gesellschaftliche Bedingungen beeinflussen",
+   "s": 1
+  },
+  {
+   "t": "Wohnverhältnisse bedürfnisgerechter gestalten",
+   "s": 1
+  },
+  {
+   "t": "Kontakte zu Nachbarn und Vereinen ausbauen helfen",
+   "s": 1
+  },
+  {
+   "t": "Umwelthilfen erschließen und koordinieren",
+   "s": 1
+  }
+ ]
+}

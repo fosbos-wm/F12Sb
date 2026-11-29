@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Maximen begründet anwenden",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Beurteile: Ein Jugendtreff wird nur in der Stadtmitte angeboten, am Rand des Stadtteils gibt es nichts.",
+   "statements": [
+    {
+     "text": "Dies widerspricht der Regionalisierung/Dezentralisierung.",
+     "richtig": true
+    },
+    {
+     "text": "Die Erreichbarkeit im Alltag ist eingeschränkt.",
+     "richtig": true
+    },
+    {
+     "text": "Das Angebot erfüllt Alltagsnähe vollständig.",
+     "richtig": false
+    },
+    {
+     "text": "Ein Außenangebot im Stadtteil wäre ein Lösungsansatz.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Beurteile: Die Verwaltung plant ein Programm für Jugendliche, ohne sie zu fragen.",
+   "statements": [
+    {
+     "text": "Es fehlt Partizipation.",
+     "richtig": true
+    },
+    {
+     "text": "Betroffene sollen beteiligt werden.",
+     "richtig": true
+    },
+    {
+     "text": "Das Programm ist automatisch passend, weil Fachleute es planen.",
+     "richtig": false
+    },
+    {
+     "text": "Ein Jugendbeirat könnte helfen.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Schule, Jugendamt und Sportverein arbeiten nebeneinander, ohne sich auszutauschen. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Es fehlt Vernetzung.",
+     "richtig": true
+    },
+    {
+     "text": "Abstimmung kann Doppelstrukturen vermeiden.",
+     "richtig": true
+    },
+    {
+     "text": "Vernetzung ist für die Maximen unwichtig.",
+     "richtig": false
+    },
+    {
+     "text": "Gemeinsame Absprachen dienen der Hilfe zur Selbsthilfe.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

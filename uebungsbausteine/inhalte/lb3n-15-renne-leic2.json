@@ -1,0 +1,166 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Worin liegt der Erklärungswert ökologischer Modelle?",
+   "o": [
+    "Verhalten lässt sich aus dem Grad der Übereinstimmung zwischen Bedürfnissen und Umweltgegebenheiten erklären",
+    "Verhalten lässt sich aus früheren Belohnungen ableiten",
+    "Verhalten ist allein durch Vererbung erklärbar",
+    "Verhalten hängt nur vom Willen der Person ab"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welche Grenze nennt die kritische Würdigung?",
+   "o": [
+    "Manche Probleme liegen im Inneren der Person",
+    "Die Umwelt lässt sich stets verändern",
+    "Probleme liegen immer in der Umwelt",
+    "Menschen sind stets zum Engagement bereit"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welche Grenze betrifft die Vergangenheit?",
+   "o": [
+    "Die Vergangenheit wird im Modell durch Hilfe gelöscht",
+    "Frühere Person-Umwelt-Beziehungen lassen sich nicht ungeschehen machen",
+    "Die Vergangenheit ist unwichtig",
+    "Frühere Beziehungen sind immer positiv"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welche Grenze betrifft die Klienten?",
+   "o": [
+    "Menschen sind nicht immer zum Engagement bereit",
+    "Klienten wollen immer alles ändern",
+    "Klienten bestimmen die Umwelt allein",
+    "Klienten sind nie beteiligt"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welche Grenze betrifft die Umwelt?",
+   "o": [
+    "Die gegenwärtige Umwelt lässt sich oft nicht ändern",
+    "Die Umwelt ist stets veränderbar",
+    "Die Umwelt ändert sich ohne Zutun",
+    "Die Umwelt spielt keine Rolle"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was wird am Life Model kritisiert?",
+   "o": [
+    "Begriffe wie Transaktion, Nische und Stress sind zum Teil unpräzise und werden nicht korrekt verwendet",
+    "Es berücksichtigt die Umwelt nicht",
+    "Es verbietet Beratung",
+    "Es erklärt nur Vererbung"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was ist mit „Individuumsorientierung“ gemeint?",
+   "o": [
+    "Das Problem liegt allein in der Gesellschaft",
+    "Das Problem wird ignoriert",
+    "Das Problem liegt immer in der Umwelt",
+    "Das Problem wird im Inneren der Person gesehen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was bedeutet Begriffsunschärfe?",
+   "o": [
+    "Begriffe werden zu genau definiert",
+    "Begriffe werden immer korrekt genutzt",
+    "Begriffe wie Transaktion oder Nische werden unpräzise verwendet",
+    "Es gibt keine Begriffe"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was ist mit „Transaktion“ im Life Model gemeint, nicht aber in der Kritik an der Verwendung?",
+   "o": [
+    "Ein Kaufvertrag",
+    "gegenseitige Beeinflussung von Person und Umwelt – nicht eine wirtschaftliche Transaktion",
+    "Eine Strafe",
+    "Eine Geldüberweisung"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wie wird „Nische“ im Life Model richtig verstanden, im Unterschied zur häufigen falschen Verwendung?",
+   "o": [
+    "Als Handlungsfeld und Einfluss einer Person, nicht als Rückzugswinkel",
+    "Als Wohnung",
+    "Als Gruppe von Freunden",
+    "Als Rückzugswinkel der Person"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Warum lehnt der Gemeinderat im Fall Jugendtreff ab?",
+   "o": [
+    "Weil die Sozialarbeiterin fehlt",
+    "Weil es schon einen Treff gibt",
+    "Weil das Geld fehlt",
+    "Weil die Jugendlichen zu laut sind"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was sagen die Jugendlichen im Fall Jugendtreff?",
+   "o": [
+    "„Der Treff ist zu klein.“",
+    "„Das hat sowieso keinen Sinn.“",
+    "„Wir bezahlen alles selbst.“",
+    "„Wir wollen sofort starten.“"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was zeigt der Satz „Manchmal ändern Politiker einfach nichts“?",
+   "o": [
+    "Eine Individuumsorientierung",
+    "Eine Grenze: Die Umwelt lässt sich oft nicht ändern",
+    "Eine Begriffsunschärfe",
+    "Einen Erklärungswert"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welche Stärke hat die ökologische Sicht für die Praxis?",
+   "o": [
+    "Probleme werden individualisiert",
+    "Die Person trägt allein die Schuld",
+    "Hilfen sind nicht nötig",
+    "Probleme werden im sozialen Kontext gesehen und Umwelthilfen erschlossen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was zeigt der Satz „Manchmal liegt das Problem tiefer“?",
+   "o": [
+    "Eine Grenze: Das Problem liegt im Inneren der Person",
+    "Eine Stärke der Umwelthilfen",
+    "Einen Erklärungswert",
+    "Eine Begriffsunschärfe"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welche Aussage fasst die Würdigung zusammen?",
+   "o": [
+    "Nur Stärken, keine Grenzen",
+    "Erklärungswert (Person-Umwelt), Grenzen (Inneres, Vergangenheit, Bereitschaft, Umwelt starr), Kritik (Begriffe)",
+    "Nur Kritik an der Umwelt",
+    "Nur Schwächen, kein Erklärungswert"
+   ],
+   "r": 1
+  }
+ ]
+}

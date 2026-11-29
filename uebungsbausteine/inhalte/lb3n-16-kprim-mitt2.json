@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Lebenswelt und Dimensionen",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zur Lebensweltorientierung nach Thiersch treffen zu?",
+   "statements": [
+    {
+     "text": "Sie geht vom Alltag der Menschen aus.",
+     "richtig": true
+    },
+    {
+     "text": "Hilfe soll Hilfe zur Selbsthilfe sein.",
+     "richtig": true
+    },
+    {
+     "text": "Sie beginnt immer mit der Diagnose einer Störung.",
+     "richtig": false
+    },
+    {
+     "text": "Die Lebenswelt ist der Alltag, in dem Menschen ihr Leben erfahren, deuten und bewältigen.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Dimensionen gehören zur Analyse?",
+   "statements": [
+    {
+     "text": "erfahrene Zeit",
+     "richtig": true
+    },
+    {
+     "text": "erfahrener Raum",
+     "richtig": true
+    },
+    {
+     "text": "soziale Bezüge",
+     "richtig": true
+    },
+    {
+     "text": "Intelligenzquotient",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Frau Kaya (34) lebt mit zwei Kindern in einer Zwei-Zimmer-Wohnung, ist arbeitslos, hat Schulden und keinen Kontakt zu Verwandten. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Die enge Wohnung betrifft den erfahrenen Raum.",
+     "richtig": true
+    },
+    {
+     "text": "Der fehlende Kontakt zu Verwandten betrifft die sozialen Bezüge.",
+     "richtig": true
+    },
+    {
+     "text": "Die Arbeitslosigkeit ist ausschließlich ein persönliches Versagen.",
+     "richtig": false
+    },
+    {
+     "text": "Schulden sind Bewältigungsaufgaben im Alltag.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "titel": "Vergleich: anpassungsfördernd und anpassungsfeindlich im Fall Müller",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "anpassungsfördernd",
+  "anpassungsfeindlich"
+ ],
+ "karten": [
+  {
+   "t": "Fortschritte im Wohnheim",
+   "s": 0
+  },
+  {
+   "t": "Unterstützung durch die Familienhelferin",
+   "s": 0
+  },
+  {
+   "t": "Beratungsgespräch, in dem Frau Müller Hilfe sucht",
+   "s": 0
+  },
+  {
+   "t": "Klare Strukturen und Betreuung in der Erziehungshilfe",
+   "s": 0
+  },
+  {
+   "t": "Kinder waren oft sich selbst überlassen",
+   "s": 1
+  },
+  {
+   "t": "Überforderung der alleinerziehenden Mutter",
+   "s": 1
+  },
+  {
+   "t": "Schuldzuweisungen gegenüber Frau Müller",
+   "s": 1
+  },
+  {
+   "t": "Ausschluss aus der Regelschule wegen aggressiven Verhaltens",
+   "s": 1
+  },
+  {
+   "t": "Kaum Kontakt zu den Vätern",
+   "s": 1
+  },
+  {
+   "t": "Zusammenarbeit von Wohnheim und Mutter",
+   "s": 0
+  }
+ ]
+}

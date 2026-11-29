@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Kritische Würdigung",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Aufgabe: Würdige das Life Model kritisch.",
+ "saetze": [
+  {
+   "t": "Ökologische Modelle haben einen relativ großen Erklärungswert.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Menschliches Verhalten lässt sich allein aus inneren Eigenschaften der Person erklären.",
+   "falsch": true,
+   "korr": "Es lässt sich aus dem Grad der Übereinstimmung zwischen den Bedürfnissen des Menschen und den Umweltgegebenheiten erklären."
+  },
+  {
+   "t": "Manche Probleme liegen im Inneren der Person.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Frühere Person-Umwelt-Beziehungen lassen sich durch Soziale Arbeit problemlos ungeschehen machen.",
+   "falsch": true,
+   "korr": "Frühere Beziehungen lassen sich nicht ungeschehen machen."
+  },
+  {
+   "t": "Die gegenwärtige Umwelt lässt sich oft nicht ändern, z. B. bei Politikern oder Finanzen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Alle Menschen sind jederzeit zum Engagement bereit.",
+   "falsch": true,
+   "korr": "Menschen sind nicht immer zum Engagement bereit."
+  },
+  {
+   "t": "Kritik: Begriffe wie Transaktion, Nische und Stress werden zum Teil unpräzise verwendet.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

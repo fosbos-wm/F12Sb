@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Maximen nach Thiersch",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Aufgabe: Erläutere die Struktur- und Handlungsmaximen.",
+ "saetze": [
+  {
+   "t": "Prävention bedeutet, Probleme vorzubeugen, bevor sie entstehen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Alltagsnähe heißt, dass Hilfe vor allem in zentralen Ämtern stattfindet.",
+   "falsch": true,
+   "korr": "Alltagsnähe heißt, dass sich Hilfe am Alltag der Menschen orientiert."
+  },
+  {
+   "t": "Regionalisierung/Dezentralisierung bedeutet wohnortnahe Hilfe im Stadtteil.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Integration bedeutet, dass Randgruppen getrennt untergebracht werden.",
+   "falsch": true,
+   "korr": "Integration bedeutet, Menschen nicht auszugrenzen und Zugehörigkeit zu ermöglichen."
+  },
+  {
+   "t": "Partizipation heißt, dass Betroffene beteiligt werden.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Vernetzung meint, dass jede Einrichtung allein und unabhängig arbeitet.",
+   "falsch": true,
+   "korr": "Vernetzung meint die Zusammenarbeit der Hilfen und Einrichtungen."
+  },
+  {
+   "t": "Ziel der Maximen ist die Hilfe zur Selbsthilfe.",
+   "falsch": false,
+   "korr": ""
+  }
+ ]
+}

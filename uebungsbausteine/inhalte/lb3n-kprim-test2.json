@@ -1,0 +1,111 @@
+{
+ "titel": "K-Prim-Test 2: Stunde 5 bis 8",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht. Die letzte Aufgabe ist eine Fallvignette.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zur Verhaltensmodifikation durch klassisches Konditionieren treffen zu?",
+   "statements": [
+    {
+     "text": "Gegenkonditionierung koppelt einen unangenehmen Reiz mit einem unvereinbaren, angenehmen Reiz.",
+     "richtig": true
+    },
+    {
+     "text": "Systematische Desensibilisierung nähert sich schrittweise dem Angstreiz an.",
+     "richtig": true
+    },
+    {
+     "text": "Reizüberflutung führt langsam und mit Pausen an den Angstreiz heran.",
+     "richtig": false
+    },
+    {
+     "text": "Die Aversionstherapie koppelt einen anziehenden mit einem unangenehmen Reiz.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur systematischen Desensibilisierung treffen zu?",
+   "statements": [
+    {
+     "text": "Sie wurde von Joseph Wolpe entwickelt.",
+     "richtig": true
+    },
+    {
+     "text": "Zu ihr gehören Entspannungstraining, Angsthierarchie und Konfrontation.",
+     "richtig": true
+    },
+    {
+     "text": "Angst und Entspannung können nicht gleichzeitig vorhanden sein.",
+     "richtig": true
+    },
+    {
+     "text": "Die Konfrontation geschieht ausschließlich in der Realität.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zum operanten Konditionieren in der Praxis treffen zu?",
+   "statements": [
+    {
+     "text": "Differentielle Verstärkung heißt, unerwünschtes Verhalten zu ignorieren und erwünschtes zu verstärken.",
+     "richtig": true
+    },
+    {
+     "text": "Verhaltensformung (Shaping) verstärkt kleine Schritte in Richtung Endverhalten.",
+     "richtig": true
+    },
+    {
+     "text": "Beim Shaping wird nur das Endverhalten verstärkt.",
+     "richtig": false
+    },
+    {
+     "text": "Voraussetzung ist die Bereitschaft des Klienten (Gesetz der Bereitschaft).",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zum Fachaufsatz treffen zu?",
+   "statements": [
+    {
+     "text": "Er besteht aus Einleitung, Hauptteil und Schluss.",
+     "richtig": true
+    },
+    {
+     "text": "Der Hauptteil folgt den Schritten Nennen, Erklären, Verdeutlichen (Transfer).",
+     "richtig": true
+    },
+    {
+     "text": "Die Einleitung beginnt mit der Fallanalyse.",
+     "richtig": false
+    },
+    {
+     "text": "Der Schluss enthält einen passenden Gedanken oder Ausblick.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Anne (17) hat Angst vor der Schule, trifft keine Freunde mehr und klagt über Magenprobleme. Die Sozialarbeiterin plant, sich in kleinen Schritten dem Schulgebäude zu nähern und dabei Entspannung einzuüben. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Das Vorgehen entspricht einer systematischen Desensibilisierung.",
+     "richtig": true
+    },
+    {
+     "text": "Die Magenprobleme gehören zur physiologischen Ebene.",
+     "richtig": true
+    },
+    {
+     "text": "Eine sofortige Konfrontation mit starken Reizen wäre Reizüberflutung.",
+     "richtig": true
+    },
+    {
+     "text": "Das Vorgehen ist eine Aversionstherapie.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Fallinformationen den Analyseschritten zuordnen",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Person",
+  "Umwelt",
+  "Transaktion / Coping / Ressourcen"
+ ],
+ "items": [
+  {
+   "t": "Sebastian (10) zeigt aggressives Verhalten",
+   "k": 0
+  },
+  {
+   "t": "Frau Müller (35) ist überfordert",
+   "k": 0
+  },
+  {
+   "t": "Frau Müllers Satz „Ich kann nicht mehr“",
+   "k": 0
+  },
+  {
+   "t": "Sebastians Alter von zehn Jahren",
+   "k": 0
+  },
+  {
+   "t": "Schule zur Erziehungshilfe",
+   "k": 1
+  },
+  {
+   "t": "Wohnheim",
+   "k": 1
+  },
+  {
+   "t": "Kaum Kontakt zu den drei Vätern",
+   "k": 1
+  },
+  {
+   "t": "Alleinerziehenden-Familie mit vier Kindern",
+   "k": 1
+  },
+  {
+   "t": "Kinder waren oft sich selbst überlassen (anpassungsfeindlich)",
+   "k": 2
+  },
+  {
+   "t": "Fortschritte im Wohnheim (anpassungsfördernd)",
+   "k": 2
+  },
+  {
+   "t": "Unterstützung durch die Familienhelferin",
+   "k": 2
+  },
+  {
+   "t": "Bewältigungsversuch: Beratung aufsuchen",
+   "k": 2
+  }
+ ]
+}

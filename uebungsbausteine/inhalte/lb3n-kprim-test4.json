@@ -1,0 +1,111 @@
+{
+ "titel": "K-Prim-Test 4: Stunde 13 bis 16",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht. Die letzte Aufgabe ist eine Fallvignette.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zum Life Model als Methode für die Praxis treffen zu?",
+   "statements": [
+    {
+     "text": "Es nennt drei Problembereiche des Lebens-Stresses.",
+     "richtig": true
+    },
+    {
+     "text": "Kritische Lebensereignisse können z. B. Pubertät, Alter oder Arbeitslosigkeit sein.",
+     "richtig": true
+    },
+    {
+     "text": "Ökologische Sozialarbeit setzt ausschließlich bei der Person an.",
+     "richtig": false
+    },
+    {
+     "text": "Ziel sind Selbstbestimmung und Sinngewissheit.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur Fallbearbeitung Frau Müller treffen zu?",
+   "statements": [
+    {
+     "text": "Man beschreibt Person und Umwelten und prüft die Transaktionen.",
+     "richtig": true
+    },
+    {
+     "text": "Danach werden Habitat, Nische, Stress, Coping und Ressourcen analysiert.",
+     "richtig": true
+    },
+    {
+     "text": "Probleme werden nur im Kind verortet.",
+     "richtig": false
+    },
+    {
+     "text": "Aus der Analyse werden Ziele für Person und Umwelt abgeleitet.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur kritischen Würdigung treffen zu?",
+   "statements": [
+    {
+     "text": "Der Erklärungswert liegt im Grad der Übereinstimmung zwischen Bedürfnissen und Umwelt.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Grenze ist, dass manche Probleme im Inneren der Person liegen.",
+     "richtig": true
+    },
+    {
+     "text": "Alle Menschen sind stets zum Engagement bereit.",
+     "richtig": false
+    },
+    {
+     "text": "Kritisiert wird die unpräzise Verwendung von Begriffen wie Transaktion und Nische.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur Lebensweltorientierung nach Thiersch treffen zu?",
+   "statements": [
+    {
+     "text": "Sie geht vom Alltag der Menschen aus.",
+     "richtig": true
+    },
+    {
+     "text": "Zu den Dimensionen gehören erfahrene Zeit, erfahrener Raum, soziale Bezüge und Bewältigungsaufgaben.",
+     "richtig": true
+    },
+    {
+     "text": "Gesellschaftliche Bedingungen spielen keine Rolle.",
+     "richtig": false
+    },
+    {
+     "text": "Ziel ist Hilfe zur Selbsthilfe.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Frau Kaya (34) ist arbeitslos, hat Schulden, keinen Kontakt zu Verwandten und meidet abends das Viertel. Die Sozialarbeiterin fragt: „Erzählen Sie mir einen normalen Tag.“ Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Das Meiden des Viertels betrifft den erfahrenen Raum.",
+     "richtig": true
+    },
+    {
+     "text": "Der fehlende Kontakt zu Verwandten betrifft die sozialen Bezüge.",
+     "richtig": true
+    },
+    {
+     "text": "Die Frage knüpft an die Lebenswelt von Frau Kaya an.",
+     "richtig": true
+    },
+    {
+     "text": "Die Arbeitslosigkeit wird allein als persönliches Versagen gesehen.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

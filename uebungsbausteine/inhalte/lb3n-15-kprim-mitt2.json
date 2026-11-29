@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Würdigung des Life Models",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zum Erklärungswert treffen zu?",
+   "statements": [
+    {
+     "text": "Menschliches Verhalten lässt sich aus der Übereinstimmung von Bedürfnissen und Umweltgegebenheiten erklären.",
+     "richtig": true
+    },
+    {
+     "text": "Probleme werden im sozialen Kontext gesehen.",
+     "richtig": true
+    },
+    {
+     "text": "Das Life Model erklärt Verhalten ausschließlich durch innere Eigenschaften.",
+     "richtig": false
+    },
+    {
+     "text": "Umwelthilfen werden erschlossen und koordiniert.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Grenzen treffen zu?",
+   "statements": [
+    {
+     "text": "Manche Probleme liegen im Inneren der Person.",
+     "richtig": true
+    },
+    {
+     "text": "Frühere Person-Umwelt-Beziehungen lassen sich nicht ungeschehen machen.",
+     "richtig": true
+    },
+    {
+     "text": "Alle Klienten sind stets zum Engagement bereit.",
+     "richtig": false
+    },
+    {
+     "text": "Die gegenwärtige Umwelt lässt sich oft nicht verändern.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Jugendtreff. Die Sozialarbeiterin will einen Treff gründen, der Gemeinderat lehnt wegen fehlenden Geldes ab, die Jugendlichen sagen: „Das hat sowieso keinen Sinn.“ Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Die Ablehnung zeigt, dass sich die Umwelt nicht immer ändern lässt.",
+     "richtig": true
+    },
+    {
+     "text": "Die Haltung der Jugendlichen zeigt fehlende Bereitschaft zum Engagement.",
+     "richtig": true
+    },
+    {
+     "text": "Der Fall widerlegt den Erklärungswert des Life Models vollständig.",
+     "richtig": false
+    },
+    {
+     "text": "Die Sozialarbeiterin betrachtet das Problem im sozialen Kontext.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

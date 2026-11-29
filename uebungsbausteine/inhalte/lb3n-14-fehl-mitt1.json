@@ -1,0 +1,42 @@
+{
+ "titel": "Fehler-Detektiv: Fallbearbeitung Frau Müller",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Aufgabe: Wende das Life Model auf den Fall Müller/Sebastian an.",
+ "saetze": [
+  {
+   "t": "Frau Müller hat vier Kinder von drei Vätern und ist überfordert.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Sebastian (10) lebt im Wohnheim und macht dort Fortschritte.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Das Problem liegt ausschließlich im Kind Sebastian, deshalb müssen nur seine Verhaltensweisen verändert werden.",
+   "falsch": true,
+   "korr": "Probleme sind im Zusammenspiel von Person, Familie, Schule und Gesellschaft verortet; Ziele gelten für Person und Umwelt."
+  },
+  {
+   "t": "Anpassungsfeindliche Transaktionen führen zu einem Missverhältnis von Person und Umwelt.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Das Habitat ist das Handlungsfeld und der Einfluss der Person.",
+   "falsch": true,
+   "korr": "Das Habitat ist der unmittelbare Lebensraum; das Handlungsfeld und der Einfluss der Person ist die Nische."
+  },
+  {
+   "t": "Die Familienhelferin ist eine Ressource für Frau Müller.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Bei der Fallbearbeitung beginnt man mit der Maßnahmenplanung und beschreibt danach die Person.",
+   "falsch": true,
+   "korr": "Man beginnt mit der Person und ihren Umwelten; am Ende stehen die Ziele."
+  }
+ ]
+}

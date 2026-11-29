@@ -1,0 +1,59 @@
+{
+ "titel": "Blockfall: Erklärungswert, Grenzen oder Kritik?",
+ "anleitung": "Ordne jede Aussage der passenden Kategorie zu, bevor der Block unten ankommt.",
+ "kategorien": [
+  "Erklärungswert",
+  "Grenzen",
+  "Kritik"
+ ],
+ "items": [
+  {
+   "t": "Verhalten aus der Übereinstimmung von Bedürfnissen und Umwelt erklären",
+   "k": 0
+  },
+  {
+   "t": "Probleme im sozialen Kontext sehen",
+   "k": 0
+  },
+  {
+   "t": "Umwelthilfen erschließen und koordinieren",
+   "k": 0
+  },
+  {
+   "t": "Ökologische Modelle erklären relativ viel",
+   "k": 0
+  },
+  {
+   "t": "Problem liegt im Inneren der Person",
+   "k": 1
+  },
+  {
+   "t": "Vergangene Beziehungen lassen sich nicht ungeschehen machen",
+   "k": 1
+  },
+  {
+   "t": "Menschen sind nicht immer zum Engagement bereit",
+   "k": 1
+  },
+  {
+   "t": "Die Umwelt lässt sich oft nicht ändern (Politiker, Finanzen)",
+   "k": 1
+  },
+  {
+   "t": "Transaktion wird wie eine wirtschaftliche Transaktion verwendet",
+   "k": 2
+  },
+  {
+   "t": "Nische wird als Rückzugswinkel statt als Handlungsfeld verstanden",
+   "k": 2
+  },
+  {
+   "t": "Stress wird nicht korrekt nach Selye verwendet",
+   "k": 2
+  },
+  {
+   "t": "Begriffe sind zum Teil unpräzise",
+   "k": 2
+  }
+ ]
+}

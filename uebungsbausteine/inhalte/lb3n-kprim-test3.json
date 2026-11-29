@@ -1,0 +1,111 @@
+{
+ "titel": "K-Prim-Test 3: Stunde 9 bis 12",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht. Die letzte Aufgabe ist eine Fallvignette.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zu Ökologie und Transaktion treffen zu?",
+   "statements": [
+    {
+     "text": "Das Life Model wurde 1980 von Germain und Gitterman entwickelt.",
+     "richtig": true
+    },
+    {
+     "text": "Ökologie ist die Lehre von den Beziehungen zwischen Organismen und Umwelten.",
+     "richtig": true
+    },
+    {
+     "text": "Probleme entstehen als Folge einer fehlgelaufenen Beziehung zwischen Person und Umwelt.",
+     "richtig": true
+    },
+    {
+     "text": "Transaktion meint die einseitige Wirkung der Umwelt auf die Person.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur Anpassung treffen zu?",
+   "statements": [
+    {
+     "text": "Anpassung stellt eine Übereinstimmung zwischen Individuum und Umwelt her.",
+     "richtig": true
+    },
+    {
+     "text": "Anpassung kann durch Veränderung der Person und der Umwelt geschehen.",
+     "richtig": true
+    },
+    {
+     "text": "Anpassung meint die Einordnung in bestehende Verhältnisse.",
+     "richtig": false
+    },
+    {
+     "text": "Anpassungsfeindliche Transaktionen führen zu Missverhältnissen.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu Habitat und Nische treffen zu?",
+   "statements": [
+    {
+     "text": "Habitat ist der unmittelbare Lebensraum.",
+     "richtig": true
+    },
+    {
+     "text": "Die Nische ist das gesellschaftlich zugestandene Handlungsfeld einer Person.",
+     "richtig": true
+    },
+    {
+     "text": "Eine gute Nische bedeutet geringe Einflussmöglichkeiten.",
+     "richtig": false
+    },
+    {
+     "text": "Ein unpassendes Habitat kann zu Desorientierung und Verstimmung führen.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu Lebens-Stress, Coping und Ressourcen treffen zu?",
+   "statements": [
+    {
+     "text": "Lebens-Stress entsteht durch eine Störung der Abgestimmtheit von Person und Umwelt.",
+     "richtig": true
+    },
+    {
+     "text": "Coping ist jeder Versuch, stressreiche Situationen zu bewältigen.",
+     "richtig": true
+    },
+    {
+     "text": "Ressourcen sind Kräfte, die zur Bewältigung zur Verfügung stehen.",
+     "richtig": true
+    },
+    {
+     "text": "Coping bedeutet, Stress zu vermeiden, indem man jede Situation meidet.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Familie Kaya wohnt in einer feuchten Zwei-Zimmer-Wohnung. Der Vater ist arbeitslos und wird im Viertel wenig beachtet. Die Mutter hat eine Freundin, die ihr zuhört. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Die feuchte Wohnung gehört zum Habitat.",
+     "richtig": true
+    },
+    {
+     "text": "Dass der Vater im Viertel wenig beachtet wird, kann auf eine schlechte Nische hinweisen.",
+     "richtig": true
+    },
+    {
+     "text": "Die Freundin ist eine soziale Ressource der Mutter.",
+     "richtig": true
+    },
+    {
+     "text": "Die Arbeitslosigkeit zählt zur natürlichen Umwelt.",
+     "richtig": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "titel": "K-Prim: Bindung vertieft",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zu Bindung und Bindungsperson treffen zu?",
+   "statements": [
+    {
+     "text": "Eine Bindungsperson dient dem Kind als sicherer Hafen und Sicherheitsbasis.",
+     "richtig": true
+    },
+    {
+     "text": "Bindung ist eine enge emotionale Beziehung zwischen Kind und Bezugsperson.",
+     "richtig": true
+    },
+    {
+     "text": "Jede Person, die das Kind betreut, ist automatisch eine Bindungsperson.",
+     "richtig": false
+    },
+    {
+     "text": "Ein Kind kann mehrere Bindungspersonen haben.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Phasen der Bindungsentwicklung treffen zu?",
+   "statements": [
+    {
+     "text": "In der Vor-Bindung (0 bis ca. 2 Monate) unterscheidet das Kind noch nicht deutlich zwischen Personen.",
+     "richtig": true
+    },
+    {
+     "text": "Die beginnende Bindung liegt etwa bei 3 bis 6 Monaten.",
+     "richtig": true
+    },
+    {
+     "text": "Die eigentliche Bindung beginnt etwa ab 7 Monaten.",
+     "richtig": true
+    },
+    {
+     "text": "Die zielkorrigierte Partnerschaft entsteht bereits im ersten Lebensmonat.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu den Bindungstypen nach Ainsworth treffen zu?",
+   "statements": [
+    {
+     "text": "Typ B ist sicher gebunden.",
+     "richtig": true
+    },
+    {
+     "text": "Typ A ist unsicher-vermeidend.",
+     "richtig": true
+    },
+    {
+     "text": "Typ C ist unsicher-ambivalent.",
+     "richtig": true
+    },
+    {
+     "text": "Typ D bedeutet besonders sichere Bindung.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zur Fremden Situation treffen zu?",
+   "statements": [
+    {
+     "text": "Sie wurde von Mary Ainsworth entwickelt.",
+     "richtig": true
+    },
+    {
+     "text": "Sie wird mit Kindern im Alter von etwa 12 bis 18 Monaten durchgeführt.",
+     "richtig": true
+    },
+    {
+     "text": "Beobachtet wird vor allem das Verhalten des Kindes bei Trennung und Wiedervereinigung.",
+     "richtig": true
+    },
+    {
+     "text": "Sie misst die Intelligenz des Kindes.",
+     "richtig": false
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Der 14 Monate alte Ben weint heftig, wenn die Mutter geht, lässt sich bei ihrer Rückkehr schnell trösten und spielt dann weiter. Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Das Verhalten spricht für eine sichere Bindung (Typ B).",
+     "richtig": true
+    },
+    {
+     "text": "Die Mutter dient als Sicherheitsbasis.",
+     "richtig": true
+    },
+    {
+     "text": "Ben zeigt ein unsicher-vermeidendes Verhalten.",
+     "richtig": false
+    },
+    {
+     "text": "Die Trennungsreaktion ist bei sicher gebundenen Kindern normal.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}

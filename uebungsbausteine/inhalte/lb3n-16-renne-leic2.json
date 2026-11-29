@@ -1,0 +1,166 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Wovon geht die lebensweltorientierte Soziale Arbeit nach Thiersch aus?",
+   "o": [
+    "Von Defiziten der Person",
+    "Vom Alltag der Menschen",
+    "Von Gesetzen",
+    "Von der Vererbung"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was ist die Lebenswelt?",
+   "o": [
+    "Die Arbeitsstelle",
+    "Der Alltag, in dem Menschen ihr Leben erfahren, deuten und bewältigen",
+    "Die Gesamtheit aller Hilfsangebote",
+    "Ein Verwaltungsbezirk"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welches Ziel hat die Hilfe nach Thiersch?",
+   "o": [
+    "Kontrolle",
+    "Hilfe zur Selbsthilfe",
+    "Ersatz der Familie",
+    "Dauerhafte Betreuung"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was bedeutet erfahrene Zeit?",
+   "o": [
+    "Die Dauer eines Beratungsgesprächs",
+    "Wie Menschen Vergangenheit, Gegenwart und Zukunft erleben",
+    "Die Öffnungszeiten der Ämter",
+    "Die Lebenserwartung"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was bedeutet erfahrener Raum?",
+   "o": [
+    "Der Internetzugang",
+    "Die Fläche der Stadt",
+    "Die Größe des Büros der Sozialarbeiterin",
+    "Wie Menschen ihre Umgebung (Wohnung, Viertel) erleben"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was sind soziale Bezüge?",
+   "o": [
+    "Sozialleistungen",
+    "Beziehungen zu Familie, Freunden, Nachbarn",
+    "Vereinsmitgliedschaften allein",
+    "Das Einkommen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was sind Bewältigungsaufgaben?",
+   "o": [
+    "Behördenbescheide",
+    "Aufgaben des Alltags, die gemeistert werden müssen",
+    "Prüfungen in der Schule",
+    "Strafen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Was prägt zusätzlich den Alltag der Menschen?",
+   "o": [
+    "Nur die Familie",
+    "Nur die Vererbung",
+    "Gesellschaftliche Bedingungen wie Arbeit, Wohnen, Armut",
+    "Nur die Persönlichkeit"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wie reagiert die Sozialarbeiterin auf Frau Kaya?",
+   "o": [
+    "Sie fragt nach einem normalen Tag",
+    "Sie sagt: „Sie haben ein Problem.“",
+    "Sie verweist sofort an das Jugendamt",
+    "Sie rät zum Umzug"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Wie viele Kinder hat Frau Kaya (34), die bei ihr leben?",
+   "o": [
+    "Vier",
+    "Eines",
+    "Drei",
+    "Zwei"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Wie wohnt Familie Kaya?",
+   "o": [
+    "In einer Zwei-Zimmer-Wohnung",
+    "In einem Einfamilienhaus",
+    "In einem Wohnheim",
+    "Bei den Verwandten"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welche Dimension betrifft „Das Viertel meidet sie abends“?",
+   "o": [
+    "Erfahrener Raum",
+    "Erfahrene Zeit",
+    "Bewältigungsaufgaben",
+    "Soziale Bezüge"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welche Dimension betrifft „Kein Kontakt zu Verwandten“?",
+   "o": [
+    "Soziale Bezüge",
+    "Erfahrener Raum",
+    "Gesellschaftliche Bedingungen",
+    "Erfahrene Zeit"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welche Dimension betrifft „Ich sehe keinen Ausweg“?",
+   "o": [
+    "Soziale Bezüge",
+    "Erfahrener Raum",
+    "Erfahrene Zeit (Zukunft)",
+    "Bewältigungsaufgaben"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was ist eine gesellschaftliche Bedingung im Fall Kaya?",
+   "o": [
+    "Arbeitslosigkeit",
+    "Der Kontaktabbruch",
+    "Eine Zwei-Zimmer-Wohnung",
+    "Ein Gespräch"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welche Haltung drückt „Erzählen Sie mir einen normalen Tag“ aus?",
+   "o": [
+    "Diagnose",
+    "Desinteresse",
+    "Kontrolle",
+    "Interesse an der Lebenswelt statt Problemzuschreibung"
+   ],
+   "r": 3
+  }
+ ]
+}

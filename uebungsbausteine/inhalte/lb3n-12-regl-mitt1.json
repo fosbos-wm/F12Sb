@@ -1,0 +1,43 @@
+{
+ "titel": "Regler: Personale oder soziale Ressource?",
+ "anleitung": "Schiebe den Regler für jede Aussage an die passende Stelle zwischen den beiden Polen.",
+ "links": "rein personale Ressource",
+ "rechts": "rein soziale Ressource",
+ "items": [
+  {
+   "t": "Eine hoffnungsvolle Perspektive auf die eigene Zukunft",
+   "w": 5,
+   "e": "Personale Ressource: Sie liegt in der Person selbst."
+  },
+  {
+   "t": "Hilfe durch Nachbarn und Kollegen",
+   "w": 95,
+   "e": "Soziale Ressource: Sie stammt aus dem sozialen Umfeld."
+  },
+  {
+   "t": "Eine Beratungsstelle vermittelt Frau K. eine Strategie, die sie danach selbst anwendet.",
+   "w": 50,
+   "e": "Beides: Die Strategie wird sozial vermittelt, steht danach aber als personale Ressource zur Verfügung."
+  },
+  {
+   "t": "Die Fähigkeit, Probleme Schritt für Schritt zu lösen",
+   "w": 8,
+   "e": "Personale Ressource."
+  },
+  {
+   "t": "Ein Freundeskreis, der Mut macht und zuhört",
+   "w": 88,
+   "e": "Soziale Ressource."
+  },
+  {
+   "t": "Ein Jugendlicher nutzt seine Motivation, um das Hilfsangebot seiner Tante anzunehmen.",
+   "w": 45,
+   "e": "Personale Motivation macht die soziale Ressource überhaupt erst nutzbar."
+  },
+  {
+   "t": "Ein Talent für Musik, das in einer Band ausgelebt wird",
+   "w": 38,
+   "e": "Das Talent ist personal, die Band als Umfeld ist sozial: überwiegend personal."
+  }
+ ]
+}

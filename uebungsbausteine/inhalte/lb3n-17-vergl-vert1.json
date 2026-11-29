@@ -1,0 +1,51 @@
+{
+ "titel": "Vergleich: Maximen im Überblick",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Prävention / Alltagsnähe",
+  "Regionalisierung / Integration",
+  "Partizipation / Vernetzung"
+ ],
+ "karten": [
+  {
+   "t": "Probleme vorbeugen",
+   "s": 0
+  },
+  {
+   "t": "Hilfe am Alltag orientieren",
+   "s": 0
+  },
+  {
+   "t": "Sprechstunde dort, wo die Leute sind",
+   "s": 0
+  },
+  {
+   "t": "Hilfen wohnortnah im Stadtteil",
+   "s": 1
+  },
+  {
+   "t": "Zugehörigkeit ermöglichen",
+   "s": 1
+  },
+  {
+   "t": "Ausgrenzung vermeiden",
+   "s": 1
+  },
+  {
+   "t": "Betroffene beteiligen",
+   "s": 2
+  },
+  {
+   "t": "Jugendbeirat",
+   "s": 2
+  },
+  {
+   "t": "Zusammenarbeit der Einrichtungen",
+   "s": 2
+  },
+  {
+   "t": "Abstimmung von Schule, Verein und Jugendamt",
+   "s": 2
+  }
+ ]
+}

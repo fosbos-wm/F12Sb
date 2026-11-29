@@ -1,0 +1,106 @@
+{
+ "titel": "Diagnose: Erklärungswert, Grenze oder Kritik?",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Die Sozialarbeiterin sagt: „Ich schaue auf Familie, Schule und Viertel und vermittle Hilfen.“",
+   "frage": "Was zeigt diese Aussage?",
+   "optionen": [
+    "Grenze: Problem liegt im Inneren der Person",
+    "Kritik: unpräzise Begriffe",
+    "Erklärungswert: Probleme im sozialen Kontext, Umwelthilfen erschließen"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "Hilfen werden erschlossen und koordiniert.",
+     "ok": true
+    },
+    {
+     "t": "Der soziale Kontext wird einbezogen.",
+     "ok": true
+    },
+    {
+     "t": "Es geht um fehlenden Willen der Klienten.",
+     "ok": false
+    }
+   ],
+   "erkl": "Die Betrachtung von Familie, Schule und Viertel zeigt den Erklärungswert des ökologischen Ansatzes."
+  },
+  {
+   "fall": "Der Gemeinderat lehnt den Jugendtreff wegen fehlender Mittel ab.",
+   "frage": "Welche Grenze des Life Models wird sichtbar?",
+   "optionen": [
+    "Das Problem liegt im Inneren der Person",
+    "Frühere Beziehungen lassen sich nicht ändern",
+    "Die gegenwärtige Umwelt lässt sich oft nicht ändern"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "Finanzen und politische Entscheidungen sind kaum beeinflussbar.",
+     "ok": true
+    },
+    {
+     "t": "Die Jugendlichen lehnen die Hilfe ab.",
+     "ok": false
+    },
+    {
+     "t": "Die Umwelt ist hier nicht kurzfristig veränderbar.",
+     "ok": true
+    }
+   ],
+   "erkl": "Fehlende Gelder und Entscheidungen von Politikern sind Beispiele für eine nicht veränderbare Umwelt."
+  },
+  {
+   "fall": "Die Jugendlichen sagen: „Das hat sowieso keinen Sinn.“ Nur wenige engagieren sich.",
+   "frage": "Welche Grenze wird sichtbar?",
+   "optionen": [
+    "Menschen sind nicht immer zum Engagement bereit",
+    "Die Begriffe sind unpräzise",
+    "Die Umwelt ist starr"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Der Gemeinderat verweigert Mittel.",
+     "ok": false
+    },
+    {
+     "t": "Die Aussage zeigt Resignation.",
+     "ok": true
+    },
+    {
+     "t": "Die Beteiligung der Jugendlichen bleibt aus.",
+     "ok": true
+    }
+   ],
+   "erkl": "Fehlende Bereitschaft zum Engagement begrenzt die Wirkung ökologischer Sozialarbeit."
+  },
+  {
+   "fall": "Im Seminar fällt auf: „Transaktion“ wird wie ein Geschäft verstanden, „Nische“ wie ein Versteck.",
+   "frage": "Was wird hier sichtbar?",
+   "optionen": [
+    "Erklärungswert des Modells",
+    "Kritik: Begriffsunschärfe",
+    "Grenze: Umwelt nicht änderbar"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Die Begriffe werden anders verwendet, als das Modell sie meint.",
+     "ok": true
+    },
+    {
+     "t": "Es geht um fehlende Finanzmittel.",
+     "ok": false
+    },
+    {
+     "t": "Transaktion meint hier die gegenseitige Beeinflussung von Person und Umwelt.",
+     "ok": true
+    }
+   ],
+   "erkl": "Unpräzise oder falsch verwendete Begriffe sind ein Kritikpunkt am Life Model."
+  }
+ ]
+}

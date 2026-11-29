@@ -1,0 +1,51 @@
+{
+ "titel": "Vergleich: Dimensionen der Analyse",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "erfahrene Zeit / erfahrener Raum",
+  "soziale Bezüge",
+  "Bewältigungsaufgaben"
+ ],
+ "karten": [
+  {
+   "t": "Zukunft wird als ausweglos erlebt",
+   "s": 0
+  },
+  {
+   "t": "Das Viertel wird abends gemieden",
+   "s": 0
+  },
+  {
+   "t": "Die Wohnung wird als eng erlebt",
+   "s": 0
+  },
+  {
+   "t": "Vergangenheit wird als Scheitern gedeutet",
+   "s": 0
+  },
+  {
+   "t": "Kontakt zu Verwandten fehlt",
+   "s": 1
+  },
+  {
+   "t": "Nachbarn sind fremd",
+   "s": 1
+  },
+  {
+   "t": "Freundschaften sind abgebrochen",
+   "s": 1
+  },
+  {
+   "t": "Schulden begleichen",
+   "s": 2
+  },
+  {
+   "t": "Kinder versorgen",
+   "s": 2
+  },
+  {
+   "t": "Haushalt organisieren",
+   "s": 2
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "titel": "Diagnose: Dimensionen der Lebenswelt erkennen",
+ "anleitung": "Lies den Fall, wähle die passende Antwort und belege sie mit den richtigen Hinweisen.",
+ "faelle": [
+  {
+   "fall": "Herr Arslan sagt: „Wenn ich an gestern denke, war alles schlecht, und morgen wird es nicht besser.“",
+   "frage": "Welche Dimension steht im Vordergrund?",
+   "optionen": [
+    "erfahrener Raum",
+    "erfahrene Zeit",
+    "soziale Bezüge"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Es geht um das Erleben von Zeit.",
+     "ok": true
+    },
+    {
+     "t": "Er erlebt Vergangenheit und Zukunft negativ.",
+     "ok": true
+    },
+    {
+     "t": "Es geht um die Größe der Wohnung.",
+     "ok": false
+    }
+   ],
+   "erkl": "Wie Vergangenheit, Gegenwart und Zukunft erlebt werden, ist die Dimension erfahrene Zeit."
+  },
+  {
+   "fall": "Frau Wolf traut sich abends nicht aus dem Haus, in ihrem Viertel fühlt sie sich unsicher.",
+   "frage": "Welche Dimension steht im Vordergrund?",
+   "optionen": [
+    "erfahrene Zeit",
+    "erfahrener Raum",
+    "Bewältigungsaufgaben"
+   ],
+   "r": 1,
+   "belege": [
+    {
+     "t": "Es geht um Schulden.",
+     "ok": false
+    },
+    {
+     "t": "Das Viertel ist Teil ihrer Lebenswelt.",
+     "ok": true
+    },
+    {
+     "t": "Es geht um das Erleben der Umgebung.",
+     "ok": true
+    }
+   ],
+   "erkl": "Wie Menschen ihre Umgebung (Wohnung, Viertel) erleben, ist der erfahrene Raum."
+  },
+  {
+   "fall": "Seit dem Umzug hat Familie Berg keinen Kontakt mehr zu Freunden, Verwandten oder Nachbarn.",
+   "frage": "Welche Dimension steht im Vordergrund?",
+   "optionen": [
+    "soziale Bezüge",
+    "gesellschaftliche Bedingungen",
+    "erfahrener Raum"
+   ],
+   "r": 0,
+   "belege": [
+    {
+     "t": "Es geht um die Wohnungsgröße.",
+     "ok": false
+    },
+    {
+     "t": "Beziehungen zu Familie, Freunden und Nachbarn fehlen.",
+     "ok": true
+    },
+    {
+     "t": "Es sind soziale Beziehungen betroffen.",
+     "ok": true
+    }
+   ],
+   "erkl": "Beziehungen zu Familie, Freunden und Nachbarn bilden die sozialen Bezüge."
+  },
+  {
+   "fall": "Frau Yilmaz muss mit wenig Geld Miete zahlen, drei Kinder versorgen und eine Behörden-Frist einhalten.",
+   "frage": "Welche Dimension steht im Vordergrund?",
+   "optionen": [
+    "erfahrene Zeit",
+    "soziale Bezüge",
+    "Bewältigungsaufgaben"
+   ],
+   "r": 2,
+   "belege": [
+    {
+     "t": "Es geht um das Raumerleben.",
+     "ok": false
+    },
+    {
+     "t": "Miete, Kinder und Fristen verlangen Bewältigung.",
+     "ok": true
+    },
+    {
+     "t": "Es sind Alltagsaufgaben, die gemeistert werden müssen.",
+     "ok": true
+    }
+   ],
+   "erkl": "Aufgaben des Alltags, die gemeistert werden müssen, sind Bewältigungsaufgaben."
+  }
+ ]
+}

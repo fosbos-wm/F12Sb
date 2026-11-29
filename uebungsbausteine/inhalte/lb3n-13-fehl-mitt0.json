@@ -1,0 +1,47 @@
+{
+ "titel": "Fehler-Detektiv: Problembereiche und Zielsetzung",
+ "anleitung": "Lies die Schülerantwort. Tippe alle Sätze an, die fachlich falsch sind, und prüfe dann.",
+ "situation": "Aufgabe: Erkläre die Problembereiche und die Zielsetzung des Life Models.",
+ "saetze": [
+  {
+   "t": "Lebens-Stress entsteht, wenn die Bedürfnisse einer Person und ihre Anpassungsfähigkeit an veränderte Umweltbedingungen auseinanderklaffen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Kritische Lebensereignisse wie Pubertät, Arbeitslosigkeit oder Krisen zählen zu den Problembereichen.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Belastende Umweltbedingungen betreffen ausschließlich die soziale Umwelt, Wohnverhältnisse gehören nicht dazu.",
+   "falsch": true,
+   "korr": "Belastende Umweltbedingungen umfassen physische (z. B. Wohnverhältnisse, Naturkatastrophen) und soziale Bedingungen (z. B. Beziehungen zu Nachbarn, Verwandten, Kollegen)."
+  },
+  {
+   "t": "Das Life Model will vor allem die Person verändern, damit sie sich an ihre Umwelt anpasst.",
+   "falsch": true,
+   "korr": "Es hat eine doppelte Zielsetzung: das Anpassungspotenzial der Person stärken und die Umwelt beeinflussen und gestalten."
+  },
+  {
+   "t": "Zum zweiten Ziel gehört, gesellschaftliche Bedingungen so zu verändern, dass sie menschlichen Bedürfnissen angepasst sind.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Kommunikations- und Beziehungsprobleme in Ehe, Familie oder Freundesgruppen bilden einen dritten Problembereich.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Ökologische Sozialarbeit mobilisiert persönliche und soziale Ressourcen, damit Klienten Lebens-Stress bewältigen können.",
+   "falsch": false,
+   "korr": ""
+  },
+  {
+   "t": "Ziel ist, dass sich Klienten möglichst unauffällig in bestehende Verhältnisse einfügen.",
+   "falsch": true,
+   "korr": "Ziel sind Selbstbestimmung und Sinngewissheit; Anpassung meint nicht die Einordnung in bestehende Verhältnisse."
+  }
+ ]
+}

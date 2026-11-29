@@ -1,0 +1,146 @@
+{
+ "titel": "Rennen: Wissensfragen",
+ "anleitung": "Beantworte die Fragen so schnell und sicher wie möglich. Es gibt viele Aussagen, die fast richtig klingen.",
+ "fragen": [
+  {
+   "f": "Wodurch entsteht Lebens-Stress nach dem Life Model im Kern?",
+   "o": [
+    "Durch das Auseinanderklaffen der Bedürfnisse einer Person und ihrer Anpassungsfähigkeit an veränderte Umweltbedingungen",
+    "Durch ausschließlich innerpsychische Konflikte",
+    "Durch zu wenig Arbeit und zu viel Freizeit",
+    "Durch die Einmischung der Sozialen Arbeit"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welche drei Problembereiche nennt das Life Model?",
+   "o": [
+    "Kritische Lebensereignisse, belastende Umweltbedingungen, Kommunikations- und Beziehungsprobleme",
+    "Habitat, Nische, Transaktion",
+    "Analyse, Planung, Intervention",
+    "Kindheit, Jugend, Alter"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Welches Beispiel ist ein kritisches Lebensereignis?",
+   "o": [
+    "Eine fehlende Straßenbahnlinie",
+    "Ein Streit in der Freundesgruppe",
+    "Eine feuchte Wohnung",
+    "Der Wechsel vom Arbeitnehmer zum Rentner"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Welches Beispiel gehört zu den physischen belastenden Umweltbedingungen?",
+   "o": [
+    "Eine Statusveränderung im Beruf",
+    "Wohnverhältnisse oder Naturkatastrophen",
+    "Ein Beziehungskonflikt mit Verwandten",
+    "Der Verlust des Arbeitsplatzes"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Welches Beispiel gehört zu den sozialen belastenden Umweltbedingungen?",
+   "o": [
+    "Das Klima am Wohnort",
+    "Die Wohnungsgröße",
+    "Die Pubertät",
+    "Beziehungssysteme zu Nachbarn, Verwandten und Arbeitskollegen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Was verlangt der ökologische Ansatz von der Sozialen Arbeit?",
+   "o": [
+    "Ausschließlich die Umwelt zu verändern",
+    "Die Anpassungsfähigkeit der Menschen zu stärken und die Strukturen der Umwelt im Sinne des Klienten zu verbessern",
+    "Probleme möglichst nicht zu analysieren",
+    "Ausschließlich die Person an die Umwelt anzupassen"
+   ],
+   "r": 1
+  },
+  {
+   "f": "Wie lautet das erste Ziel der Praxis nach dem Life Model?",
+   "o": [
+    "Vermittlung von Geldleistungen",
+    "Entlastung der Person von allen Aufgaben",
+    "Hilfe für die Person, ihre Probleme und Lebensaufgaben zu meistern und ihr Anpassungspotenzial zu stärken",
+    "Veränderung gesellschaftlicher Bedingungen"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wie lautet das zweite Ziel der Praxis nach dem Life Model?",
+   "o": [
+    "Stärkung des Selbstbildes der Klienten",
+    "Beseitigung aller kritischen Lebensereignisse",
+    "Trennung der Person von ihrer Umwelt",
+    "Beeinflussung und Gestaltung der Umwelt, damit sie menschlichen Bedürfnissen angepasst ist"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Herr K. ist kurz vor der Rente, lebt allein und hat kaum Kontakte. Was gehört zur Hilfe auf der Personenebene?",
+   "o": [
+    "Die Auflösung seiner Wohnung",
+    "Eine Verpflichtung zur Teilnahme an Gruppen",
+    "Unterstützung bei der Entwicklungsaufgabe Altern und beim Rollenwechsel, Stärkung des Selbstbildes",
+    "Ein Umzug in eine andere Stadt ohne Beratung"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Was gehört im Fall von Herrn K. zur Hilfe auf der Umweltebene?",
+   "o": [
+    "Kontakte zu Nachbarn und Freunden ausbauen und die Wohnung bedürfnisgerechter gestalten",
+    "Ihn zu mehr Anpassung an die Wohnung bewegen",
+    "Ihm raten, seine Probleme allein zu lösen",
+    "Seine Erwartungen an das Alter dämpfen"
+   ],
+   "r": 0
+  },
+  {
+   "f": "Was bedeutet „Anpassung“ im Sinne des Life Models nicht?",
+   "o": [
+    "Die Herstellung von Übereinstimmung zwischen Person und Umwelt",
+    "Die Veränderung der Umwelt",
+    "Die bloße Einordnung in bestehende Verhältnisse",
+    "Die Veränderung der Person"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Wozu soll ökologische Sozialarbeit die Klienten befähigen?",
+   "o": [
+    "Zur Abhängigkeit von professionellen Helfern",
+    "Zum Verzicht auf eigene Bedürfnisse",
+    "Zur Vermeidung jeder Veränderung",
+    "Zu Coping, damit Lebens-Stress bewältigt wird und sich Selbstbestimmung und Sinngewissheit einstellen"
+   ],
+   "r": 3
+  },
+  {
+   "f": "Warum greift Hilfe zu kurz, die nur bei der Person ansetzt?",
+   "o": [
+    "Weil Umweltbedingungen keinen Einfluss haben",
+    "Weil die Person grundsätzlich nicht veränderbar ist",
+    "Weil anpassungsfeindliche Transaktionen der Umwelt weiterbestehen und den Lebens-Stress erneut auslösen können",
+    "Weil Soziale Arbeit nie mit Einzelnen arbeitet"
+   ],
+   "r": 2
+  },
+  {
+   "f": "Welche Rolle spielt der individuelle Lebenslauf für die ökologische Sozialarbeit?",
+   "o": [
+    "Er wird bei der Hilfe berücksichtigt, weil frühere Erfahrungen die aktuelle Person-Umwelt-Beziehung prägen",
+    "Er legt fest, welche Hilfe möglich ist",
+    "Er wird durch die Hilfe ausgelöscht",
+    "Er ist unwichtig, weil nur die Gegenwart zählt"
+   ],
+   "r": 0
+  }
+ ]
+}

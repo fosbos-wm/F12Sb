@@ -1,0 +1,46 @@
+{
+ "titel": "Vergleich: Erklärungswert und Grenzen",
+ "anleitung": "Tippe eine Karte an und dann die Spalte, zu der sie gehört. Wenn alle Karten sortiert sind, kannst du prüfen.",
+ "spalten": [
+  "Erklärungswert",
+  "Grenzen"
+ ],
+ "karten": [
+  {
+   "t": "Verhalten aus Übereinstimmung von Bedürfnissen und Umwelt erklärbar",
+   "s": 0
+  },
+  {
+   "t": "Probleme im sozialen Kontext gesehen",
+   "s": 0
+  },
+  {
+   "t": "Umwelthilfen werden erschlossen und koordiniert",
+   "s": 0
+  },
+  {
+   "t": "Umwelt und Person werden zusammen betrachtet",
+   "s": 0
+  },
+  {
+   "t": "Problem liegt im Inneren der Person",
+   "s": 1
+  },
+  {
+   "t": "Vergangene Person-Umwelt-Beziehungen nicht ungeschehen zu machen",
+   "s": 1
+  },
+  {
+   "t": "Menschen nicht immer zum Engagement bereit",
+   "s": 1
+  },
+  {
+   "t": "Politiker und Finanzen sind kaum zu beeinflussen",
+   "s": 1
+  },
+  {
+   "t": "Gegenwärtige Umwelt oft nicht veränderbar",
+   "s": 1
+  }
+ ]
+}

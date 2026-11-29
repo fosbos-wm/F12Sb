@@ -1,0 +1,69 @@
+{
+ "titel": "K-Prim: Fall Müller/Sebastian",
+ "anleitung": "Entscheide bei jeder Aussage, ob sie zutrifft oder nicht.",
+ "aufgaben": [
+  {
+   "frage": "Welche Aussagen zur Fallbearbeitung mit dem Life Model treffen zu?",
+   "statements": [
+    {
+     "text": "Man beschreibt Person und Umwelten.",
+     "richtig": true
+    },
+    {
+     "text": "Man prüft Transaktionen auf anpassungsfördernde und anpassungsfeindliche Wirkung.",
+     "richtig": true
+    },
+    {
+     "text": "Man analysiert nur das Verhalten des Kindes.",
+     "richtig": false
+    },
+    {
+     "text": "Aus der Analyse werden Ziele für Person und Umwelt abgeleitet.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Welche Aussagen zu Frau Müller und Sebastian treffen zu?",
+   "statements": [
+    {
+     "text": "Frau Müller hat vier Kinder von drei Vätern.",
+     "richtig": true
+    },
+    {
+     "text": "Sebastian ist zehn Jahre alt.",
+     "richtig": true
+    },
+    {
+     "text": "Sebastian lebt weiterhin bei seiner Mutter.",
+     "richtig": false
+    },
+    {
+     "text": "Im Wohnheim macht Sebastian Fortschritte.",
+     "richtig": true
+    }
+   ]
+  },
+  {
+   "frage": "Fall: Frau Müller sagt: „Ich kann nicht mehr. Alle sagen, ich bin schuld.“ Welche Aussagen treffen zu?",
+   "statements": [
+    {
+     "text": "Die Schuldzuweisung kann ihren Lebens-Stress erhöhen.",
+     "richtig": true
+    },
+    {
+     "text": "Die Familienhelferin ist eine mögliche Ressource.",
+     "richtig": true
+    },
+    {
+     "text": "Das Problem liegt nach dem Life Model allein in der Mutter.",
+     "richtig": false
+    },
+    {
+     "text": "Für die Mutter sind auch Ziele für die Umwelt (z. B. Entlastung) sinnvoll.",
+     "richtig": true
+    }
+   ]
+  }
+ ]
+}
