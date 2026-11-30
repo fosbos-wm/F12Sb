@@ -2809,6 +2809,16 @@
    "ord": 12
   },
   {
+   "id": "px-kita-team",
+   "wocheId": "t12_2_04",
+   "kategorie": "praxis",
+   "titel": "Das Kita-Team: Big-Five-Profile im Team nutzen",
+   "hinweis": "Einzel- oder Partnerarbeit · ca. 40 Min. · Teamkarte und Kurzvortrag",
+   "url": "aufgaben/LB2-04_Praxis_Das-Kita-Team.pdf",
+   "ord": 10,
+   "bib": true
+  },
+  {
    "id": "info205",
    "wocheId": "t12_2_05",
    "kategorie": "lehrtext",
