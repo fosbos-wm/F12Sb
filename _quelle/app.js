@@ -2976,6 +2976,128 @@ t12_4_01:{"tz":"Begriffe zuordnen","tf":"Begriffe am Fall","z":["Z","Ordne jedem
 // Standard-Check-Ins (5 Fragen je Thema): 2 Multiple-Choice, 1 Aufgabe mit anderem Typ (Zuordnung/Lückentext/Reihenfolge), 1 K-Prim-Fall, 1 Freitext. Eine in Firebase gespeicherte Fassung hat Vorrang.
 function checkinHash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
 function checkinMischen(arr,key){return arr.map((x,i)=>({x,h:checkinHash(key+"|"+i+"|"+String(x))})).sort((p,q)=>p.h-q.h).map(o=>o.x)}
+// Check-in anspruchsvoller (Big Five): eigene Bank, der Check-out bleibt unverändert
+const CHECKIN_PLUS={
+ "t12_2_03": {
+  "items": [
+   [
+    "I",
+    "Drei Mitschüler beschreiben Emre: „Der spricht in der Pause alle Neuen an.“ – „Sein Rucksack ist ein einziges Chaos.“ – „Bei Streit gibt er fast immer nach.“"
+   ],
+   [
+    "K",
+    "Aussagen zur Dimension Offenheit (Openness):",
+    [
+     "+Das Gegenstück zur Offenheit heißt Verschlossenheit.",
+     "+Hohe Offenheit zeigt sich zum Beispiel in Neugier und vielfältigen Interessen.",
+     "-Eine niedrige Offenheit ist ein Fehler im Verhalten.",
+     "-Offenheit beschreibt vor allem, wie gesellig jemand ist."
+    ]
+   ],
+   [
+    "L",
+    "Gewissenhaftigkeit zeigt sich in ___ und Zuverlässigkeit. Sehr hohe Gewissenhaftigkeit kann mit einer gewissen ___ bei Regeln einhergehen. Das Big-Five-Modell ___ die Persönlichkeit nur, es ___ sie nicht.",
+    [
+     "Selbstorganisation",
+     "Zwanghaftigkeit",
+     "beschreibt",
+     "erklärt"
+    ],
+    [
+     "Impulsivität",
+     "Gelassenheit"
+    ]
+   ],
+   [
+    "Z",
+    "Ordne jedem Fall die passende Ausprägung zu.",
+    [
+     "Mia wechselt oft ihre Hobbys und fragt bei jeder Regel: „Warum eigentlich?“=Offenheit: hoch",
+     "Ben packt abends seine Tasche nach einer Liste und hält jede Frist ein=Gewissenhaftigkeit: hoch",
+     "Ida zieht sich in der Pause zurück und antwortet nur knapp=Extraversion: niedrig",
+     "Max unterstellt anderen oft Hintergedanken und streitet schnell=Verträglichkeit: niedrig",
+     "Finn gerät bei kleinen Pannen schnell in Panik und zweifelt an sich=Neurotizismus: hoch"
+    ]
+   ],
+   [
+    "E"
+   ]
+  ],
+  "tags": [
+   "Hinführung",
+   "Openness",
+   "Conscientiousness",
+   "Faktoren zuordnen",
+   "Eigene Fragen"
+  ],
+  "ph": [
+   "Hinführung",
+   "Vorwissen",
+   "Vorwissen",
+   "Vorwissen",
+   "Eigene Fragen"
+  ]
+ },
+ "t12_2_04": {
+  "items": [
+   [
+    "I",
+    "Ein Kita-Team sucht für zwei Aufgaben jeweils eine Person: Ausflüge neu und kreativ planen und die Dienstpläne zuverlässig führen. Zwei Kolleginnen haben diese Profile: Anna (Offenheit hoch, Gewissenhaftigkeit niedrig) und Berit (Offenheit niedrig, Gewissenhaftigkeit hoch)."
+   ],
+   [
+    "K",
+    "Lara (17) hat dieses Big-Five-Profil: Offenheit hoch, Gewissenhaftigkeit niedrig, Extraversion mittel, Verträglichkeit hoch, Neurotizismus niedrig.",
+    [
+     "+Lara geht vermutlich eher gelassen mit Klausuren um.",
+     "+Bei Lara liegt die Extraversion weder besonders hoch noch besonders niedrig.",
+     "-Lara bekommt in Gewissenhaftigkeit eine schlechte Note.",
+     "-Aus dem Profil folgt sicher, dass Lara jede Abgabe vergisst."
+    ]
+   ],
+   [
+    "L",
+    "Big-Five-Werte sind ___ Ausprägungen im Vergleich zu anderen Menschen, also keine ___ wie in der Schule. Sie ___ das Verhalten, aber sie ___ es nicht zwingend.",
+    [
+     "relative",
+     "Schulnoten",
+     "beeinflussen",
+     "bestimmen"
+    ],
+    [
+     "absolute",
+     "Typen"
+    ]
+   ],
+   [
+    "Z",
+    "Welcher Schritt der Profildeutung passt zu welchem Beispiel?",
+    [
+     "Extraversion: hoch=nennen (Faktor und Ausprägung festhalten)",
+     "hohe Geselligkeit, Gesprächigkeit, Aktivität=erklären (Bedeutung der Ausprägung)",
+     "„Er spricht in der Pause alle neuen Mitschüler an.“=verdeutlichen (Beleg aus dem Fall)",
+     "„Lea ist faul.“=Etikett statt Beschreibung (Profil ist keine Bewertung)"
+    ]
+   ],
+   [
+    "E"
+   ]
+  ],
+  "tags": [
+   "Hinführung",
+   "Profil",
+   "relative Ausprägung",
+   "Schritte zuordnen",
+   "Eigene Fragen"
+  ],
+  "ph": [
+   "Hinführung",
+   "Vorwissen",
+   "Vorwissen",
+   "Vorwissen",
+   "Eigene Fragen"
+  ]
+ }
+};
 function checkinAusBank(id){
  const ende=/@ende$/.test(id);if(ende)id=id.slice(0,-5);const b=(ende?CHECKOUT_12:CHECKIN_12)[id];if(!b)return[];
  const n=CHECKIN_NEU[id],t=CHECKIN_TAGS_12[id]||[];
@@ -2986,10 +3108,14 @@ function checkinAusBank(id){
   ph=["Sichern","Sichern","Sichern","Anwenden","Erklären und begründen"];
  }else{
   // Check-in (leicht): Hinführung, Vorwissen, eigene Fragen
+  const pl=CHECKIN_PLUS[id];
+  if(pl){items=pl.items;tags=pl.tags;ph=pl.ph}
+  else{
   const k=b.find(q=>q[0]==="K");
   items=[k?["I",k[1]]:null,b[0],b[1],n?n.z:b[2],["E"]];
   tags=["Hinführung",t[0],t[1],n?n.tz:t[2],"Eigene Fragen"];
   ph=["Hinführung","Vorwissen","Vorwissen","Vorwissen","Eigene Fragen"];
+  }
  }
  const out=items.map((q,qi)=>{
   if(!q)return null;
@@ -8275,7 +8401,7 @@ async function openCheckIn(wocheId){
  modal(`<button class="modal-close"onclick="closeModal()">×</button>
   <div id="ciAnsicht"class="ci-seite"style="--c:${c}">
    <div class="kicker"style="color:${c}">Pädagogik / Psychologie › ${esc(kwKurz?kwKurz(e):e.thema)} › ${ende?"Check-out":"Check-in"}</div>
-   <div class="ci-titel"><h2>${ende?"Check-out":"Check-in"}</h2><div class="ci-chips">${ende?"<span>ca. 20 Minuten</span><span>anspruchsvoller als der Check-in</span><span>mit Transfer</span>":"<span>ca. 10 Minuten</span><span>ohne Note</span><span>Niveau: Basis</span>"}</div></div>
+   <div class="ci-titel"><h2>${ende?"Check-out":"Check-in"}</h2><div class="ci-chips">${ende?"<span>ca. 20 Minuten</span><span>anspruchsvoller als der Check-in</span><span>mit Transfer</span>":"<span>ca. 10 Minuten</span><span>ohne Note</span><span>Niveau: "+(CHECKIN_PLUS[basis]?"Basis und Plus":"Basis")+"</span>"}</div></div>
    <nav class="lxp-st lxp-mini">${["Check-in","Infotext","Selbstlernkurs","Üben","Check-out"].map((x,i)=>`<span class="${(ende?4:0)===i?"an":""}"><i>${i+1}</i>${x}</span>`).join("")}</nav>
    <p class="ci-intro">${lehrer?(ende?"Lehrkraft-Ansicht (Check-out): Dieselben Lernziele wie am Anfang, anders formuliert und etwas anspruchsvoller. Du kannst alles bearbeiten oder ergänzen. Das Feld Lernziel verbindet die Aufgabe automatisch mit dem Check-in. Gespeicherte Fragen ersetzen die Standardfragen für alle.":"Lehrkraft-Ansicht: Hier bearbeitest du die Fragen. Gespeicherte Fragen ersetzen den Standard-Check-In für alle."):mein?"Dein Ergebnis:":(ende?"Zeig, was du jetzt kannst: Du sicherst dein Wissen, wendest es auf einen Fall an, erklärst und begründest. Danach blickst du zurück und siehst deine Lernkurve. Keine Note.":"Wir starten leicht: Du liest eine Situation, zeigst, was du schon weißt, und schreibst deine Fragen auf. Kein Test, keine Note.")}</p>
    ${ende&&!lehrer&&mein?'<div id="ceEntw"></div>':""}${basischeckPanelHTML(fach,wocheId,fragen,mein)}
