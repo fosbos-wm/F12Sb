@@ -2777,6 +2777,33 @@
    "ord": 12
   },
   {
+   "id": "lb12-t12_2_03-1-1-karteikarten",
+   "wocheId": "t12_2_03",
+   "kategorie": "vertiefung1",
+   "titel": "Karteikarten: Big Five",
+   "hinweis": "AFB I · 43 Karten zu Modell, Faktoren und Profil",
+   "url": "lb12-bigfive/t12_2_03/1-1-karteikarten.html",
+   "ord": 13
+  },
+  {
+   "id": "lb12-t12_2_03-2-1-rollenspiel-raten",
+   "wocheId": "t12_2_03",
+   "kategorie": "vertiefung2",
+   "titel": "Rollenspiel-Raten: Wer bin ich?",
+   "hinweis": "AFB II · Wettbewerb zu zweit an einem Gerät, ca. 15 Min.",
+   "url": "lb12-bigfive/t12_2_04/2-1-rollenspiel-raten.html",
+   "ord": 14
+  },
+  {
+   "id": "lb12-t12_2_03-2-2-beleg-duell",
+   "wocheId": "t12_2_03",
+   "kategorie": "vertiefung2",
+   "titel": "Beleg-Duell: Welcher Pol?",
+   "hinweis": "AFB II · Wettbewerb zu zweit an einem Gerät, ca. 10 Min.",
+   "url": "lb12-bigfive/t12_2_04/2-2-beleg-duell.html",
+   "ord": 15
+  },
+  {
    "id": "info204",
    "wocheId": "t12_2_04",
    "kategorie": "lehrtext",
@@ -2807,6 +2834,42 @@
    "titel": "AFB III: Big Five – Vertiefung",
    "url": "aufgaben/LB2-04_Vertieft_Big-Five-Vertiefung-und-Anwendung.pdf",
    "ord": 12
+  },
+  {
+   "id": "lb12-t12_2_04-1-1-karteikarten",
+   "wocheId": "t12_2_04",
+   "kategorie": "vertiefung1",
+   "titel": "Karteikarten: Big Five",
+   "hinweis": "AFB I · 43 Karten zu Modell, Faktoren und Profil",
+   "url": "lb12-bigfive/t12_2_03/1-1-karteikarten.html",
+   "ord": 13
+  },
+  {
+   "id": "lb12-t12_2_04-2-1-rollenspiel-raten",
+   "wocheId": "t12_2_04",
+   "kategorie": "vertiefung2",
+   "titel": "Rollenspiel-Raten: Wer bin ich?",
+   "hinweis": "AFB II · Wettbewerb zu zweit an einem Gerät, ca. 15 Min.",
+   "url": "lb12-bigfive/t12_2_04/2-1-rollenspiel-raten.html",
+   "ord": 14
+  },
+  {
+   "id": "lb12-t12_2_04-2-2-beleg-duell",
+   "wocheId": "t12_2_04",
+   "kategorie": "vertiefung2",
+   "titel": "Beleg-Duell: Welcher Pol?",
+   "hinweis": "AFB II · Wettbewerb zu zweit an einem Gerät, ca. 10 Min.",
+   "url": "lb12-bigfive/t12_2_04/2-2-beleg-duell.html",
+   "ord": 15
+  },
+  {
+   "id": "lb12-t12_2_04-2-3-schubladen-check",
+   "wocheId": "t12_2_04",
+   "kategorie": "vertiefung2",
+   "titel": "Schubladen-Check: Etikett oder Beschreibung?",
+   "hinweis": "AFB II · Wettbewerb zu zweit an einem Gerät, ca. 15 Min.",
+   "url": "lb12-bigfive/t12_2_04/2-3-schubladen-check.html",
+   "ord": 16
   },
   {
    "id": "px-kita-team",

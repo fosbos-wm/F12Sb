@@ -1,0 +1,41 @@
+/* Big Five – Wettbewerbe zu zweit (AFB II) */
+.dl-wrap{max-width:760px;margin:0 auto}
+.dl-names{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.dl-names label{font-weight:700;font-size:.85rem;color:var(--lv-d);display:block}
+.dl-names input{width:100%;font-size:1.05rem;padding:10px;border:2px solid var(--line);border-radius:10px;margin-top:4px}
+.dl-rules{margin:8px 0 0;padding-left:1.2em}
+.dl-rules li{margin:3px 0}
+.dl-score{display:flex;gap:8px;align-items:stretch;margin:0 0 12px}
+.dl-score>div{flex:1;background:#fff;border:2px solid var(--line);border-radius:12px;padding:6px 10px;text-align:center}
+.dl-score .n{font-size:.8rem;font-weight:700;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dl-score .p{font-size:1.7rem;font-weight:800;color:var(--lv-d);line-height:1.1}
+.dl-score .on{border-color:var(--lv);background:var(--lv-l)}
+.dl-score .mid{flex:0 0 auto;display:flex;align-items:center;font-weight:800;color:var(--mut);border:0;background:none;padding:0 2px}
+.dl-card{background:#fff;border:2px solid var(--lv);border-radius:14px;padding:16px;margin:10px 0}
+.dl-card h3{margin:0 0 6px;font-size:1.05rem;color:var(--lv-d)}
+.dl-big{font-size:1.25rem;font-weight:700;line-height:1.35}
+.dl-secret{background:var(--lv-l);border:2px dashed var(--lv);border-radius:12px;padding:12px;margin-top:8px}
+.dl-secret b.f{display:block;font-size:1.15rem;color:var(--lv-d)}
+.dl-warn{background:#fff7e0;border:1.5px solid #e6c15a;border-radius:10px;padding:8px 12px;margin:8px 0;font-weight:600}
+.dl-timer{font-size:4.5rem;font-weight:800;text-align:center;color:var(--lv-d);line-height:1;margin:6px 0}
+.dl-timer.low{color:var(--no)}
+.dl-polgrid{display:grid;gap:8px;margin:10px 0}
+.dl-fak{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.dl-fak .fn{grid-column:1/-1;font-size:.78rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+.dl-pol{border:2px solid var(--lv);background:#fff;color:var(--ink);border-radius:10px;padding:12px 8px;font-size:.98rem;font-weight:600;cursor:pointer;min-height:48px}
+.dl-pol:hover:not(:disabled){background:var(--lv-l)}
+.dl-pol.ok{background:var(--ok-l);border-color:var(--ok);color:#124a2a}
+.dl-pol.no{background:var(--no-l);border-color:var(--no);color:#7a1d16}
+.dl-pol:disabled{opacity:.75;cursor:default}
+.dl-fb{border-radius:12px;padding:10px 14px;margin:10px 0;font-weight:600}
+.dl-fb.ok{background:var(--ok-l);color:#124a2a}.dl-fb.no{background:var(--no-l);color:#7a1d16}.dl-fb.n{background:var(--lv-l);color:var(--lv-d)}
+.dl-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.dl-row .btn{flex:1;min-width:140px}
+.dl-prog{font-size:.85rem;color:var(--mut);font-weight:700;margin-bottom:6px}
+.dl-check{display:flex;gap:10px;align-items:flex-start;background:#fff;border:2px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;cursor:pointer}
+.dl-check input{width:22px;height:22px;accent-color:var(--lv);margin-top:2px}
+.dl-muster{background:#f4f7fb;border-left:5px solid var(--lv);border-radius:8px;padding:10px 12px;margin-top:8px}
+.dl-muster p{margin:4px 0}
+.dl-end .big{font-size:2.6rem;font-weight:800;color:var(--lv-d)}
+.dl-win{font-size:1.2rem;font-weight:800;margin:6px 0}
+@media (max-width:540px){.dl-timer{font-size:3.6rem}.dl-names{grid-template-columns:1fr}}
