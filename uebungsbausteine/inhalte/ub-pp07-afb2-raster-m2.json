@@ -1,0 +1,71 @@
+{
+ "titel": "LB 3 · BayBEP · Strukturraster M2: Umwelt (7.7) (AFB II)",
+ "anleitung": "Strukturlegen am Bildschirm: Tippe eine Begriffskarte an und dann die Spalte, in die sie gehört. Danach: Wo würde dein eigenes Praktikumsangebot im Raster stehen?",
+ "spalten": [
+  "Leitgedanken: Warum ist das Thema wichtig?",
+  "Ziele: Was soll das Kind können?",
+  "Anregungen und Beispiele: Wie gelingt das im Alltag?"
+ ],
+ "karten": [
+  {
+   "t": "Umwelt",
+   "s": 0
+  },
+  {
+   "t": "Querschnittsbereich",
+   "s": 0
+  },
+  {
+   "t": "Überschneidung mit anderen Bereichen",
+   "s": 0
+  },
+  {
+   "t": "Naturbegegnung",
+   "s": 0
+  },
+  {
+   "t": "Umweltschutz und Werthaltungen",
+   "s": 0
+  },
+  {
+   "t": "Bildung für nachhaltige Entwicklung (BNE)",
+   "s": 0
+  },
+  {
+   "t": "Ökologie, Ökonomie, Soziales",
+   "s": 0
+  },
+  {
+   "t": "Kinder tragen kaum Verantwortung für Umweltprobleme",
+   "s": 0
+  },
+  {
+   "t": "mit allen Sinnen erfahren",
+   "s": 1
+  },
+  {
+   "t": "unersetzlich und verletzbar",
+   "s": 1
+  },
+  {
+   "t": "ökologisches Verantwortungsgefühl",
+   "s": 1
+  },
+  {
+   "t": "künftige Generationen",
+   "s": 1
+  },
+  {
+   "t": "Handlungsbereich: unmittelbarer Alltag",
+   "s": 2
+  },
+  {
+   "t": "Zuversicht und Hoffnung",
+   "s": 2
+  },
+  {
+   "t": "„Ich kann etwas tun!“",
+   "s": 2
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "titel": "Dilemma: Projektfotos in der Eltern-App",
+ "anleitung": "Drei Teile: entscheiden, beurteilen und selbst begründet Stellung nehmen.",
+ "fall": "Eine Erzieherin möchte Fotos vom Projekt „Unser Gemüsegarten“ in einer Eltern-App teilen. Einige Eltern befürchten Datenschutzprobleme, andere freuen sich über Einblicke in den Kita-Alltag. Das Team soll entscheiden, ob und wie die Fotos geteilt werden.",
+ "schritte": [
+  {
+   "t": "Kinderrechte",
+   "q": "Welche der drei Kinderrechtsgruppen ist hier besonders berührt?",
+   "o": [
+    [
+     "Schutz und Sicherheit (neben Zugang und Teilhabe).",
+     1,
+     "Richtig: Zugang und Teilhabe, Schutz und Sicherheit, Bildung und Befähigung gehören zusammen."
+    ],
+    [
+     "Nur Bildung und Befähigung",
+     0,
+     "Die Gefahren für Daten und Persönlichkeit berühren vor allem Schutz und Sicherheit."
+    ],
+    [
+     "Keine, weil es nur um Fotos geht",
+     0,
+     "Der BayBEP stützt sich auf Kinderrechte in der digitalen Welt."
+    ],
+    [
+     "Nur Zugang und Teilhabe",
+     0,
+     "Teilhabe ist wichtig, aber der Schutz steht hier im Vordergrund."
+    ]
+   ]
+  },
+  {
+   "t": "Risikomanagement",
+   "q": "Was gehört zu einem intelligenten Risikomanagement?",
+   "o": [
+    [
+     "Fotos ohne Absprache hochladen und bei Beschwerden löschen.",
+     0,
+     "Das ist kein vorbeugendes Management."
+    ],
+    [
+     "Klare Regeln für Mediennutzung und Fotos, Datenschutz und Schutzeinstellungen.",
+     1,
+     "Richtig: Chancen nutzen und Risiken intelligent managen."
+    ],
+    [
+     "Auf Fotos grundsätzlich verzichten, auch in der Kita-Dokumentation.",
+     0,
+     "Dokumentation ist wichtig, nur mit Regeln und Schutz."
+    ],
+    [
+     "Jede Fachkraft entscheidet allein, was sie hochlädt.",
+     0,
+     "Es braucht gemeinsame Regeln im Team."
+    ]
+   ]
+  },
+  {
+   "t": "Beteiligung",
+   "q": "Wie werden die Kinder einbezogen?",
+   "o": [
+    [
+     "Die Kinder werden nicht gefragt, weil sie die Folgen nicht verstehen.",
+     0,
+     "Kinder sind aktive Gestalter und sollen mitentscheiden."
+    ],
+    [
+     "Die Kinder dürfen selbst entscheiden, was ins Internet kommt.",
+     0,
+     "Die Verantwortung liegt bei den Erwachsenen."
+    ],
+    [
+     "Die Gruppe vereinbart mit den Kindern die Regel „Erst fragen, dann fotografieren.“",
+     1,
+     "Richtig: Beteiligung und Schutz gehören zusammen."
+    ],
+    [
+     "Die Kinder erfahren erst später von den Fotos.",
+     0,
+     "Das widerspricht der Beteiligung."
+    ]
+   ]
+  },
+  {
+   "t": "Urteil",
+   "q": "Welche Entscheidung ist am besten begründet?",
+   "o": [
+    [
+     "Fotos nur mit Einwilligung der Eltern in einem geschützten Rahmen teilen, Kinder einbeziehen, Regeln im Team festlegen.",
+     1,
+     "Richtig: Dokumentation und Datenschutz lassen sich verbinden."
+    ],
+    [
+     "Alle Fotos frei teilen, weil Transparenz am wichtigsten ist.",
+     0,
+     "Der Schutz der Kinder wird nicht berücksichtigt."
+    ],
+    [
+     "Keine Fotos teilen, ohne die Eltern zu fragen.",
+     0,
+     "Das wäre eine Entscheidung ohne Beteiligung der Eltern."
+    ],
+    [
+     "Die Eltern entscheiden alles, die Kita hat keine Regeln.",
+     0,
+     "Die Kita braucht eigene Regeln und Verantwortung."
+    ]
+   ]
+  }
+ ],
+ "auszug": {
+  "aufgabe": "Aus einem Elternbrief: Welche Aussagen sind fachlich falsch? Markiere drei.",
+  "zeilen": [
+   [
+    "Für Fotos der Kinder gelten klare Regeln und der Datenschutz.",
+    0,
+    "Das ist richtig."
+   ],
+   [
+    "Kinder müssen bei Fotos nicht gefragt werden, weil sie noch zu klein sind.",
+    1,
+    "Kinder werden beteiligt: „Erst fragen, dann fotografieren.“"
+   ],
+   [
+    "Wer Fotos teilt, braucht keine Einwilligung, wenn der Zweck gut ist.",
+    1,
+    "Datenschutz und Einwilligung bleiben nötig."
+   ],
+   [
+    "Schutzeinstellungen gehören zum intelligenten Risikomanagement.",
+    0,
+    "Das ist richtig."
+   ],
+   [
+    "Die Kita soll Risiken ignorieren, damit digitale Bildung möglich ist.",
+    1,
+    "Chancen nutzen, Risiken intelligent managen."
+   ],
+   [
+    "Der BayBEP stützt sich auf die Kinderrechte in der digitalen Welt.",
+    0,
+    "Das ist richtig."
+   ]
+  ]
+ },
+ "werkstatt": {
+  "titel": "Entscheidungssatz",
+  "aufgabe": "Formuliere für das Team einen Entscheidungssatz (3 bis 4 Sätze): Entscheidung, Begründung mit dem BayBEP, eine Bedingung und eine Grenze.",
+  "muster": "Wir teilen Projektfotos nur mit schriftlicher Einwilligung der Eltern und in einem geschützten Rahmen. Der BayBEP verlangt intelligentes Risikomanagement mit klaren Regeln und Datenschutz, und die Kinder werden mit der Regel „Erst fragen, dann fotografieren“ beteiligt. Bedingung ist ein einheitlicher Teambeschluss. Eine Grenze ist der Zeitaufwand für das Einholen der Einwilligungen; wir prüfen nach dem Projekt, ob sich das bewährt.",
+  "kriterien": [
+   "Meine Entscheidung ist klar formuliert.",
+   "Ich begründe mit Schutz und Sicherheit oder mit dem Risikomanagement.",
+   "Ich nenne eine Bedingung (Einwilligung, Regeln im Team).",
+   "Ich benenne eine Grenze oder die Gegenposition der Eltern."
+  ]
+ }
+}

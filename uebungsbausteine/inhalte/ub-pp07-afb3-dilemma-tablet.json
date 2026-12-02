@@ -1,0 +1,157 @@
+{
+ "titel": "Dilemma: Tablets in der Kita – ja oder nein?",
+ "anleitung": "Drei Teile: entscheiden, beurteilen und selbst begründet Stellung nehmen.",
+ "fall": "Im Elternbeirat der Kita „Regenbogen“ wird beantragt, alle Tablets abzuschaffen. Eine Mutter sagt: „Zu Hause gibt es schon genug Bildschirmzeit.“ Der Träger möchte dagegen in jeder Gruppe Tablets für die Projektarbeit anschaffen. Die Leitung bittet das Team um eine fachlich begründete Position.",
+ "schritte": [
+  {
+   "t": "Grundsatz",
+   "q": "Welcher Gedanke des BayBEP spricht am stärksten gegen ein Pauschalverbot?",
+   "o": [
+    [
+     "Kinder sollen möglichst früh möglichst viele Apps nutzen.",
+     0,
+     "Bei Apps zählt Qualität, nicht Quantität."
+    ],
+    [
+     "Digitale Kompetenz ist die vierte Kulturtechnik; Kinder haben in der digitalen Welt ein Recht auf Zugang und Teilhabe, auf Schutz und auf Bildung.",
+     1,
+     "Richtig: Der BayBEP stützt sich auf die Kinderrechte in der digitalen Welt."
+    ],
+    [
+     "Die Technik soll bestimmen, wie die Kita Bildung gestaltet.",
+     0,
+     "Der Primat liegt bei der Pädagogik."
+    ],
+    [
+     "Tablets sind erlaubt, solange sie die Kinder beschäftigen.",
+     0,
+     "Der BayBEP will gerade keinen Medienkonsum."
+    ]
+   ]
+  },
+  {
+   "t": "Einwand",
+   "q": "Die Mutter verweist auf die Bildschirmzeit zu Hause. Wie lässt sich der Einwand fachlich aufgreifen?",
+   "o": [
+    [
+     "Der Einwand ist unwichtig, denn Kinder lernen digitale Medien ohnehin zu Hause.",
+     0,
+     "Die Kita hat einen eigenen Bildungsauftrag."
+    ],
+    [
+     "Die Kita nutzt das Tablet zur Beruhigung, damit es zu Hause weniger genutzt wird.",
+     0,
+     "Das wäre Konsum, nicht Bildung."
+    ],
+    [
+     "Die Kita setzt Medien zum Gestalten ein (z. B. Fotos, Hörspiele, Trickfilme) und nicht zum Konsumieren. Das Digitale ergänzt das Analoge.",
+     1,
+     "Richtig: „Gestalten statt Konsumieren“ unterscheidet Bildung vom Medienkonsum."
+    ],
+    [
+     "Die Kita ersetzt analoge Angebote durch digitale.",
+     0,
+     "Das Digitale ersetzt das Analoge nicht."
+    ]
+   ]
+  },
+  {
+   "t": "Bedingung",
+   "q": "Welche Bedingung gehört zu einem verantwortbaren Einsatz?",
+   "o": [
+    [
+     "Klare Regeln für Mediennutzung und Fotos, Datenschutz und Technik im Dienst der Pädagogik (Primat der Pädagogik).",
+     1,
+     "Richtig: Chancen nutzen, Risiken intelligent managen."
+    ],
+    [
+     "Die Kinder dürfen frei und ohne Begleitung mit dem Tablet arbeiten.",
+     0,
+     "Es braucht pädagogische Begleitung und Regeln."
+    ],
+    [
+     "Nur das neueste Gerät wird angeschafft.",
+     0,
+     "Entscheidend ist die gezielte Technikauswahl, nicht der Neuheitswert."
+    ],
+    [
+     "Eltern werden nicht informiert, damit es keinen Streit gibt.",
+     0,
+     "Elternarbeit gehört zum intelligenten Risikomanagement."
+    ]
+   ]
+  },
+  {
+   "t": "Urteil",
+   "q": "Welche Entscheidung ist am besten begründet?",
+   "o": [
+    [
+     "Alle Tablets abschaffen: Das schützt die Kinder am sichersten.",
+     0,
+     "Das ignoriert die Chancen und das Recht auf Teilhabe und Bildung."
+    ],
+    [
+     "Gezielter, pädagogisch begründeter Einsatz mit Regeln und Elternarbeit – weder Pauschalverbot noch Dauereinsatz.",
+     1,
+     "Richtig: Das entspricht dem Grundsatz „Chancen nutzen, Risiken intelligent managen“."
+    ],
+    [
+     "In jeder Gruppe ein Tablet ohne weitere Regeln anschaffen.",
+     0,
+     "Ohne Regeln und Pädagogik fehlt das Risikomanagement."
+    ],
+    [
+     "Die Frage dem Zufall überlassen: Jede Fachkraft entscheidet allein.",
+     0,
+     "Das Team braucht einen gemeinsamen, begründeten Rahmen."
+    ]
+   ]
+  }
+ ],
+ "auszug": {
+  "aufgabe": "Aus der Stellungnahme eines Elternteils: Welche Aussagen sind fachlich falsch? Markiere drei.",
+  "zeilen": [
+   [
+    "Das Digitale ergänzt das Analoge und ersetzt es nicht.",
+    0,
+    "Das ist richtig."
+   ],
+   [
+    "Digitale Medien dürfen Kindern gegeben werden, wenn sie sich langweilen.",
+    1,
+    "Der BayBEP will gerade keinen Medienkonsum, sondern Gestalten und Lernen."
+   ],
+   [
+    "Bei Fotos der Kinder müssen Datenschutz und klare Regeln beachtet werden.",
+    0,
+    "Das ist richtig (intelligentes Risikomanagement)."
+   ],
+   [
+    "Je mehr Apps die Kinder nutzen, desto besser ist die digitale Bildung.",
+    1,
+    "Bei Apps zählt Qualität, nicht Quantität."
+   ],
+   [
+    "Kinder haben in der digitalen Welt ein Recht auf Zugang und Teilhabe, auf Schutz und auf Bildung.",
+    0,
+    "Das ist richtig."
+   ],
+   [
+    "Die Technik legt fest, welche Bildungsziele die Kita verfolgt.",
+    1,
+    "Primat der Pädagogik: Die Technik dient der Pädagogik, nicht umgekehrt."
+   ]
+  ]
+ },
+ "werkstatt": {
+  "titel": "Entscheidungssatz",
+  "aufgabe": "Formuliere für den Elternbeirat einen Entscheidungssatz (3 bis 4 Sätze): Entscheidung, Begründung mit dem BayBEP, eine Bedingung und eine Grenze.",
+  "muster": "Wir setzen Tablets gezielt und nur in Projekten ein, in denen die Kinder gestalten (z. B. Hörspiel oder Trickfilm). Der BayBEP sieht digitale Kompetenz als vierte Kulturtechnik, und das Digitale ergänzt das Analoge, ersetzt es aber nicht. Bedingungen sind klare Regeln für Nutzung und Fotos, Datenschutz und die Begleitung durch die Fachkraft. Eine Grenze sind Zeit und Ausstattung; die Eltern werden informiert, und wir überprüfen den Einsatz nach einem Jahr.",
+  "kriterien": [
+   "Meine Entscheidung ist klar formuliert.",
+   "Ich begründe mit einem BayBEP-Begriff (z. B. Gestalten statt Konsumieren, Primat der Pädagogik).",
+   "Ich nenne eine Bedingung (Regeln, Datenschutz, Begleitung).",
+   "Ich greife die Gegenposition oder eine Grenze auf."
+  ]
+ }
+}

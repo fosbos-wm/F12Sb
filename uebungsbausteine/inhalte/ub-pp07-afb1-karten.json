@@ -1,0 +1,126 @@
+{
+ "titel": "LB 3 · BayBEP · Karteikarten (AFB I)",
+ "anleitung": "Lies die Frage, sage die Antwort in eigenen Worten und prüfe sie dann auf der Rückseite. Karten, die du nicht wusstest, kommen später noch einmal.",
+ "karten": [
+  {
+   "b": "Grundlagen",
+   "q": "Wer hat den BayBEP herausgegeben?",
+   "a": "Das Bayerische Familienministerium und das Staatsinstitut für Frühpädagogik und Medienkompetenz (IFP)."
+  },
+  {
+   "b": "Grundlagen",
+   "q": "Welche Auflage ist aktuell – und was wurde besonders überarbeitet?",
+   "a": "11. Auflage (2024).\nDas Kapitel „Digitale Medien und Technologien“ wurde komplett neu geschrieben."
+  },
+  {
+   "b": "Grundlagen",
+   "q": "Der BayBEP ist kein Stundenplan, sondern …?",
+   "a": "… ein Orientierungsrahmen für Bildung und Erziehung in Kindertageseinrichtungen."
+  },
+  {
+   "b": "Grundlagen",
+   "q": "Wie sieht der BayBEP das Kind?",
+   "a": "Als aktiven Gestalter seiner Bildung.\nEs lernt von Geburt an mit anderen (Ko-Konstruktion)."
+  },
+  {
+   "b": "Grundlagen",
+   "q": "Wie soll Bildung in der Kita stattfinden? (2 Merkmale)",
+   "a": "Ganzheitlich und alltagsintegriert,\nz. B. beim Spielen, Essen, Draußensein und in Projekten."
+  },
+  {
+   "b": "Grundlagen",
+   "q": "Wie ist jeder Bildungsbereich im BayBEP aufgebaut?",
+   "a": "1. Leitgedanken (Warum ist das Thema wichtig?)\n2. Bildungs- und Erziehungsziele (Was soll das Kind können?)\n3. Anregungen und Beispiele (Wie gelingt das im Alltag?)"
+  },
+  {
+   "b": "Grundlagen",
+   "q": "Unter welchen Kapitelnummern stehen Digitale Medien, Umwelt und Gesundheit?",
+   "a": "Digitale Medien und Technologien: Kap. 7.4\nUmwelt: Kap. 7.7\nGesundheit: Kap. 7.11"
+  },
+  {
+   "b": "Digitale Medien (7.4)",
+   "q": "Digitale Kompetenz gilt als „vierte …“ – neben Lesen, Schreiben und Rechnen.",
+   "a": "… vierte Kulturtechnik.\nVoraussetzung, um gleichberechtigt an der Gesellschaft teilzuhaben."
+  },
+  {
+   "b": "Digitale Medien (7.4)",
+   "q": "Was ist das Leitziel der digitalen Bildung? (3 Adjektive)",
+   "a": "Ein kreativer, kritischer und sicherer – also mündiger – Umgang mit digitalen Medien."
+  },
+  {
+   "b": "Digitale Medien (7.4)",
+   "q": "Auf welche drei Gruppen von Kinderrechten in der digitalen Welt stützt sich der BayBEP?",
+   "a": "Zugang und Teilhabe\nSchutz und Sicherheit\nBildung und Befähigung"
+  },
+  {
+   "b": "Digitale Medien (7.4)",
+   "q": "Nenne drei der fünf Grundsätze früher digitaler Bildung.",
+   "a": "Kein Medienkonsum · Informatik entdecken · Primat der Pädagogik · gezielte Technikauswahl · intelligentes Risikomanagement"
+  },
+  {
+   "b": "Digitale Medien (7.4)",
+   "q": "Was bedeutet „Bildung mit“ und „Bildung über“ digitale Medien?",
+   "a": "Mit: Medien nutzen, um selbst zu gestalten (Fotos, Hörspiele, Trickfilme).\nÜber: darüber sprechen, wie Medien wirken."
+  },
+  {
+   "b": "Digitale Medien (7.4)",
+   "q": "Was meint das „Primat der Pädagogik“?",
+   "a": "Nicht die Technik bestimmt die Pädagogik, sondern die Technik wird in den Dienst der Pädagogik gestellt."
+  },
+  {
+   "b": "Digitale Medien (7.4)",
+   "q": "Nenne vier der sieben Bereiche digitaler Kompetenz.",
+   "a": "Bedienen und Anwenden · Suchen, Verarbeiten und Aufbewahren · Produzieren und Präsentieren · Problemlösen und Handeln · Kommunizieren und Kooperieren · Analysieren und Reflektieren · Schützen und sicher agieren"
+  },
+  {
+   "b": "Umwelt (7.7)",
+   "q": "Welche drei Stufen hat die Umweltbildung durchlaufen?",
+   "a": "1. Naturbegegnung\n2. Umweltschutz und Werthaltungen\n3. Bildung für nachhaltige Entwicklung (BNE)"
+  },
+  {
+   "b": "Umwelt (7.7)",
+   "q": "Welche drei Bereiche verbindet Bildung für nachhaltige Entwicklung (BNE)?",
+   "a": "Ökologie, Ökonomie und Soziales (Agenda 21, Rio 1992) – damit auch künftige Generationen gut leben können."
+  },
+  {
+   "b": "Umwelt (7.7)",
+   "q": "Warum ist Umweltbildung ein „Querschnittsbereich“? (2 Überschneidungen)",
+   "a": "Sie überschneidet sich mit anderen Bereichen, z. B.: Werteorientierung, Naturwissenschaften, Ästhetik, Bewegung, Gesundheit."
+  },
+  {
+   "b": "Umwelt (7.7)",
+   "q": "Was ist das Bildungs- und Erziehungsziel im Bereich Umwelt?",
+   "a": "Das Kind erfährt die Umwelt mit allen Sinnen, nimmt sie als unersetzlich und verletzbar wahr, entwickelt ökologisches Verantwortungsgefühl und will sie gemeinsam mit anderen für nachfolgende Generationen schützen."
+  },
+  {
+   "b": "Umwelt (7.7)",
+   "q": "Was ist der Handlungsbereich der Kinder bei Umweltthemen – und welche Haltung soll entstehen?",
+   "a": "Ihr unmittelbarer Alltag (z. B. Müll trennen, Wasser sparen).\nZuversicht und Hoffnung: „Ich kann etwas tun!“"
+  },
+  {
+   "b": "Gesundheit (7.11)",
+   "q": "Wie definiert die WHO Gesundheit (Grundlage des BayBEP)?",
+   "a": "Ein Zustand von körperlichem, seelischem, geistigem und sozialem Wohlbefinden – mehr als das Fehlen von Krankheit."
+  },
+  {
+   "b": "Gesundheit (7.11)",
+   "q": "Welche Leitfrage stellt der BayBEP statt „Was macht Kinder krank?“",
+   "a": "„Was lässt Kinder auch bei Belastungen gesund bleiben?“"
+  },
+  {
+   "b": "Gesundheit (7.11)",
+   "q": "Nenne die vier Schwerpunkte im Gesundheitskapitel.",
+   "a": "Eigenverantwortung für Körper und Gesundheit · Umgang mit Stress · Gesundheit und soziale Lage · Suchtprävention"
+  },
+  {
+   "b": "Gesundheit (7.11)",
+   "q": "Wofür steht Suchtprävention im Kindesalter?",
+   "a": "Sie hat wenig mit Suchtmitteln zu tun, sondern stärkt Lebenskompetenzen (WHO): Selbstwahrnehmung, Einfühlungsvermögen, Umgang mit Stress und Gefühlen, Kommunikation, Problemlösen."
+  },
+  {
+   "b": "Gesundheit (7.11)",
+   "q": "Nenne vier der sechs Bereiche im Ziel „Gesundheit“.",
+   "a": "Bewusstsein seiner selbst · Ernährung · Körperpflege und Hygiene · Körper- und Gesundheitsbewusstsein · Sexualität · Sicherheit und Schutz"
+  }
+ ]
+}

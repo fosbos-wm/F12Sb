@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Karteikarten</title>
+<style>
+:root{--bg:#f2f5f7;--panel:#fff;--fg:#14222c;--muted:#566872;--line:#d3dde3;--pri:#0e5a77;--pri-ink:#fff;--soft:#e3eef3;--ok:#1b7f4b;--ok-soft:#d9f0e2;--bad:#b3261e;--bad-soft:#f9dedc;--warn:#8a5a00;--warn-soft:#fff1cf;
+ --c-g:#e6e8ee;--c-d:#dcebfa;--c-u:#dff0d8;--c-h:#fce4d6}
+@media (prefers-color-scheme:dark){:root{--bg:#0f171c;--panel:#17232a;--fg:#e6eff3;--muted:#9bb0ba;--line:#2a3b44;--pri:#5fb8d9;--pri-ink:#062029;--soft:#1d3039;--ok:#6fd49b;--ok-soft:#163626;--bad:#ff9a92;--bad-soft:#40201e;--warn:#f0c060;--warn-soft:#3a2f12;--c-g:#2a2f3a;--c-d:#1d3446;--c-u:#1d3a26;--c-h:#44291f;color-scheme:dark}}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:14px max(14px,env(safe-area-inset-left,0px)) 40px;max-width:760px;margin-inline:auto}
+h1{font-size:1.2rem;margin:0 0 4px}.sub{color:var(--muted);margin:0 0 12px}
+button{font:inherit;color:inherit}
+.b{font-weight:600;font-size:.95rem;border-radius:10px;border:1px solid var(--pri);background:var(--pri);color:var(--pri-ink);padding:11px 18px;cursor:pointer}.b.alt{background:var(--panel);color:var(--fg);border-color:var(--line)}
+.b.ok{background:var(--ok);border-color:var(--ok);color:#fff}.b.no{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
+.bar2{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:6px 0 12px}.bar2>i{display:block;height:100%;background:var(--pri);transition:width .3s}
+.stat{color:var(--muted);font-size:.9rem;font-variant-numeric:tabular-nums;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.card{border:2px solid var(--line);border-radius:16px;padding:18px 20px;min-height:230px;display:flex;flex-direction:column;justify-content:center;background:var(--c-g);margin-top:8px}
+.card.d{background:var(--c-d)}.card.u{background:var(--c-u)}.card.h{background:var(--c-h)}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.q{font-size:1.25rem;font-weight:800;line-height:1.3;margin:0}
+.a{margin-top:14px;padding-top:12px;border-top:2px dashed var(--line);font-size:1.05rem}.a p{margin:.3em 0;white-space:pre-line}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.row .b{flex:1 1 150px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:14px}
+.big{font-size:2.2rem;font-weight:800;color:var(--ok)}.done{text-align:center}
+.rep{text-align:left;margin:10px 0 0;padding-left:20px;color:var(--muted);font-size:.92rem}
+.hint{color:var(--muted);font-size:.85rem;margin-top:10px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+</style></head><body>
+<h1 id="t">Karteikarten</h1><p class="sub" id="a"></p>
+<div class="stat"><span id="st1"></span><span id="st2"></span></div>
+<div class="bar2"><i id="bar" style="width:0"></i></div>
+<div id="app"></div>
+<script>
+const QS=new URLSearchParams(location.search),TS=QS.get("ts")==="1",SET=(QS.get("set")||"").replace(/[^a-z0-9\-]/gi,"");
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function rng(seed){let a=(seed*2654435761)>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function sh(a,r){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const SEED=+QS.get("spiel")||Math.floor(Math.random()*99)+1;
+function report(punkte,max,zuege,sekunden){if(!TS)return;try{parent.postMessage({tsResult:{punkte,max,zuege,sekunden}},"*")}catch(e){}}
+const cls=b=>/^Digital/i.test(b)?"d":/^Umwelt/i.test(b)?"u":/^Gesund/i.test(b)?"h":"";
+let D=null,Q=[],wrongIds=new Set(),firstOk=0,fails=0,known=0,shown=false,t0=Date.now();
+function start(){
+  const r=rng(SEED);Q=sh(D.karten.map((k,i)=>({i,b:k.b||"",q:k.q,a:k.a})),r);
+  wrongIds=new Set();firstOk=0;fails=0;known=0;shown=false;t0=Date.now();view();
+}
+function view(){
+  const N=D.karten.length;
+  $("bar").style.width=(known/N*100)+"%";
+  $("st1").textContent=known+" von "+N+" gewusst";$("st2").textContent=Q.length?("Noch "+Q.length+" im Stapel"+(fails?" · "+fails+" × noch üben":"")):"";
+  if(!Q.length)return fin();
+  const c=Q[0];
+  $("app").innerHTML=`<div class="card ${cls(c.b)}"><div><span class="tag">${esc(c.b)}${wrongIds.has(c.i)?" · zweiter Versuch":""}</span><p class="q">${esc(c.q)}</p></div>
+  ${shown?`<div class="a">${String(c.a).split("\n").map(x=>"<p>"+esc(x)+"</p>").join("")}</div>`:""}</div>
+  ${shown?`<div class="row"><button class="b ok" id="yes" type="button">Gewusst</button><button class="b no" id="no" type="button">Noch üben</button></div>
+  <p class="hint">Sei ehrlich zu dir: Hast du die Antwort vorher in eigenen Worten gesagt?</p>`
+  :`<div class="row"><button class="b" id="show" type="button">Antwort zeigen</button></div><p class="hint">Sage die Antwort zuerst laut oder in Gedanken, dann prüfe sie.</p>`}`;
+  if(shown){$("yes").onclick=()=>rate(true);$("no").onclick=()=>rate(false);$("yes").focus()}
+  else{$("show").onclick=()=>{shown=true;view()};$("show").focus()}
+}
+function rate(ok){
+  const c=Q.shift();shown=false;
+  if(ok){known++;if(!wrongIds.has(c.i))firstOk++}
+  else{fails++;wrongIds.add(c.i);Q.splice(Math.min(Q.length,3),0,c)}
+  view();
+}
+function fin(){
+  const N=D.karten.length,secs=Math.round((Date.now()-t0)/1000);
+  const rep=[...wrongIds].map(i=>"<li>"+esc(D.karten[i].q)+"</li>").join("");
+  $("app").innerHTML=`<div class="box done"><div class="big">${firstOk} von ${N}</div><p>Karten, die du gleich beim ersten Mal gewusst hast.</p>
+  ${rep?`<p style="margin-bottom:0"><b>Diese Karten solltest du wiederholen:</b></p><ul class="rep">${rep}</ul>`:"<p><b>Stark: Du hast alle Karten gleich gewusst.</b></p>"}
+  <div class="row"><button class="b alt" id="again" type="button">Noch einmal</button></div></div>`;
+  $("again").onclick=start;
+  report(firstOk,N,fails,secs);
+}
+fetch("../inhalte/"+SET+".json").then(r=>r.json()).then(d=>{D=d;$("t").textContent=d.titel;$("a").textContent=d.anleitung||"";start()}).catch(()=>{$("app").innerHTML='<div class="box">Die Übung konnte nicht geladen werden.</div>'});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){const s=$("show");if(s&&!shown&&document.activeElement===document.body){e.preventDefault();s.click()}}});
+</script></body></html>

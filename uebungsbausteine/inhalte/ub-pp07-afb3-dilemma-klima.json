@@ -1,0 +1,157 @@
+{
+ "titel": "Dilemma: Klima und Kinderseele",
+ "anleitung": "Drei Teile: entscheiden, beurteilen und selbst begründet Stellung nehmen.",
+ "fall": "Im Projekt „Unsere Erde“ sagt Mia (6): „Die Erde geht kaputt.“ Im Team streiten sich die Fachkräfte: Frau Klein will den Kindern offen alles über Klimawandel und Naturzerstörung erzählen. Herr Brandt will sie damit nicht belasten und das Thema lieber vermeiden.",
+ "schritte": [
+  {
+   "t": "Haltung",
+   "q": "Welche Haltung entspricht dem Ziel der Umweltbildung im BayBEP am besten?",
+   "o": [
+    [
+     "Ehrlich und altersgerecht, aber mit Blick auf Zuversicht und eigene Handlungsmöglichkeiten.",
+     1,
+     "Richtig: Kinder sollen erleben: „Ich kann etwas tun!“"
+    ],
+    [
+     "Die Kinder sollen vor allem Angst bekommen, damit sie handeln.",
+     0,
+     "Ziel sind Zuversicht, Hoffnung und Durchhaltevermögen."
+    ],
+    [
+     "Umweltprobleme verschweigen, bis die Kinder älter sind.",
+     0,
+     "Die Kinder erleben Umweltthemen ohnehin; Schweigen hilft ihnen nicht."
+    ],
+    [
+     "Die Kinder tragen die Verantwortung dafür, die globalen Probleme zu lösen.",
+     0,
+     "Kinder tragen für Umweltprobleme kaum Verantwortung."
+    ]
+   ]
+  },
+  {
+   "t": "Handlungsbereich",
+   "q": "Worauf beziehen sich die Handlungsmöglichkeiten der Kinder?",
+   "o": [
+    [
+     "Auf politische Entscheidungen zum Klimaschutz.",
+     0,
+     "Das liegt außerhalb ihres Handlungsbereichs."
+    ],
+    [
+     "Auf den Umweltschutz in der ganzen Stadt.",
+     0,
+     "Der Handlungsbereich ist der unmittelbare Alltag."
+    ],
+    [
+     "Auf ihren unmittelbaren Alltag, z. B. Müll trennen oder Wasser sparen.",
+     1,
+     "Richtig: Im eigenen Alltag erleben Kinder Selbstwirksamkeit."
+    ],
+    [
+     "Auf Umweltprobleme in anderen Ländern.",
+     0,
+     "Kinder tragen dafür kaum Verantwortung."
+    ]
+   ]
+  },
+  {
+   "t": "BNE",
+   "q": "Was unterscheidet die Bildung für nachhaltige Entwicklung (BNE) von einem „Reparaturbetrieb“?",
+   "o": [
+    [
+     "Sie behebt nur Umweltschäden, die schon eingetreten sind.",
+     0,
+     "Das ist gerade der „Reparaturbetrieb“."
+    ],
+    [
+     "Sie denkt nach vorne und verbindet Ökologie, Ökonomie und Soziales, damit auch künftige Generationen gut leben können.",
+     1,
+     "Richtig: Die dritte Stufe der Umweltbildung denkt nach vorne."
+    ],
+    [
+     "Sie beschränkt sich auf Naturbegegnung im Wald.",
+     0,
+     "Naturbegegnung ist nur die erste Stufe."
+    ],
+    [
+     "Sie kümmert sich nur um Mülltrennung.",
+     0,
+     "BNE betrachtet das Zusammenspiel von Ökologie, Ökonomie und Sozialem."
+    ]
+   ]
+  },
+  {
+   "t": "Reaktion",
+   "q": "Wie reagiert die Erzieherin am besten auf Mias Satz?",
+   "o": [
+    [
+     "Sie sagt: „Mach dir keine Sorgen, das stimmt nicht.“",
+     0,
+     "Das nimmt die Sorge nicht ernst und stimmt fachlich nicht."
+    ],
+    [
+     "Sie zeigt den Kindern Filme über Dürren und Überschwemmungen.",
+     0,
+     "Das erzeugt Angst, aber keine Zuversicht."
+    ],
+    [
+     "Sie nimmt Mias Sorge ernst, hört zu und plant mit den Kindern eine machbare Aktion, z. B. einen Baum pflanzen.",
+     1,
+     "Richtig: Zuhören und gemeinsam handeln stärkt Zuversicht und Hoffnung."
+    ],
+    [
+     "Sie wechselt das Thema.",
+     0,
+     "Das lässt Mia mit ihrer Sorge allein."
+    ]
+   ]
+  }
+ ],
+ "auszug": {
+  "aufgabe": "Aus dem Teamprotokoll: Welche Aussagen sind fachlich falsch? Markiere drei.",
+  "zeilen": [
+   [
+    "Kinder tragen für Umweltprobleme kaum Verantwortung.",
+    0,
+    "Das ist richtig."
+   ],
+   [
+    "Umweltbildung soll Kinder vor allem mit Katastrophenbildern wachrütteln.",
+    1,
+    "Ziel sind Zuversicht, Hoffnung und das Erleben „Ich kann etwas tun!“."
+   ],
+   [
+    "Kinder sollen erleben: „Ich kann etwas tun!“",
+    0,
+    "Das ist richtig."
+   ],
+   [
+    "Umweltbildung gehört allein zu den Naturwissenschaften und überschneidet sich nicht mit anderen Bereichen.",
+    1,
+    "Umwelt ist ein Querschnittsbereich: Er überschneidet sich z. B. mit Werteorientierung, Ästhetik, Bewegung und Gesundheit."
+   ],
+   [
+    "Naturbegegnung, Umweltschutz und BNE sind drei Stufen der Umweltbildung.",
+    0,
+    "Das ist richtig."
+   ],
+   [
+    "Umweltbildung ist ein „Reparaturbetrieb“, der Schäden nachträglich behebt.",
+    1,
+    "BNE denkt nach vorne und betrachtet Ökologie, Ökonomie und Soziales."
+   ]
+  ]
+ },
+ "werkstatt": {
+  "titel": "Entscheidungssatz",
+  "aufgabe": "Wie soll das Team mit Mias Aussage umgehen? Formuliere einen Entscheidungssatz (3 bis 4 Sätze): Entscheidung, Begründung mit dem BayBEP, eine Bedingung und eine Grenze.",
+  "muster": "Wir sprechen ehrlich und altersgerecht mit den Kindern über Umweltprobleme, legen den Schwerpunkt aber auf Handlungsmöglichkeiten im Alltag, etwa einen Baum pflanzen oder Wasser sparen. Der BayBEP will, dass Kinder Zuversicht und Hoffnung entwickeln und erleben: „Ich kann etwas tun!“ Kinder tragen für die Probleme kaum Verantwortung. Bedingung ist, dass wir Gefühle ernst nehmen und Überforderung vermeiden. Eine Grenze ist, dass wir nicht alle Sorgen auflösen können und Eltern einbeziehen.",
+  "kriterien": [
+   "Meine Entscheidung ist klar formuliert.",
+   "Ich nenne Zuversicht und „Ich kann etwas tun!“ als Ziel.",
+   "Ich beziehe mich auf den Handlungsbereich im Alltag oder auf BNE.",
+   "Ich nenne eine Bedingung oder Grenze (z. B. Überforderung vermeiden)."
+  ]
+ }
+}

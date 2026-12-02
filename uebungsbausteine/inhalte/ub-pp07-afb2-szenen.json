@@ -1,0 +1,71 @@
+{
+ "titel": "LB 3 · BayBEP · Szenen den Bildungsbereichen zuordnen (AFB II)",
+ "anleitung": "Tippe eine Szene an und dann den Bildungsbereich, der hier vor allem gefördert wird. Szenen, die mehrere Bereiche berühren, findest du im Szenen-Duell auf Papier.",
+ "spalten": [
+  "Digitale Medien (7.4)",
+  "Umwelt (7.7)",
+  "Gesundheit (7.11)"
+ ],
+ "karten": [
+  {
+   "t": "Die Kinder untersuchen einen Bach, beobachten Wassertiere und überlegen, wo sie in der Kita Wasser sparen können.",
+   "s": 1
+  },
+  {
+   "t": "Die Kinder decken gemeinsam den Frühstückstisch, probieren unbekanntes Gemüse und sprechen über Hunger und Appetit.",
+   "s": 2
+  },
+  {
+   "t": "Nach einem Streit lernt Leon eine kurze Entspannungsübung für Momente, in denen er wütend ist.",
+   "s": 2
+  },
+  {
+   "t": "Die Kinder programmieren einen Bodenroboter durch einen Parcours und „programmieren“ sich danach gegenseitig ohne Gerät.",
+   "s": 0
+  },
+  {
+   "t": "Die Kinder sortieren den Müll in die richtigen Behälter und erfinden ein Lied dazu.",
+   "s": 1
+  },
+  {
+   "t": "Die Kinder sehen einen Werbeclip. Die Erzieherin fragt: „Was will der Clip, dass du tust?“",
+   "s": 0
+  },
+  {
+   "t": "Lara (3) weint morgens. Ihre Bezugserzieherin begrüßt sie immer gleich, tröstet sie und bleibt verlässlich da.",
+   "s": 2
+  },
+  {
+   "t": "Die Kita bietet allen Kindern ein gemeinsames Frühstück an, weil manche Familien wenig Geld haben.",
+   "s": 2
+  },
+  {
+   "t": "In der Gruppe gilt die Regel: „Erst fragen, dann fotografieren – und nichts ins Internet.“",
+   "s": 0
+  },
+  {
+   "t": "Die Kinder suchen „Stromfresser“ in der Kita und basteln Schilder „Licht aus!“.",
+   "s": 1
+  },
+  {
+   "t": "Mia (6) sagt: „Die Erde geht kaputt.“ Die Erzieherin pflanzt mit den Kindern einen Baum im Kita-Garten.",
+   "s": 1
+  },
+  {
+   "t": "Ein Kind will nur am Tablet spielen. Die Erzieherin bietet an, mit Knete und Tablet einen Trickfilm zu drehen.",
+   "s": 0
+  },
+  {
+   "t": "Weil viele Kinder zu Hause kaum draußen spielen, gibt es täglich eine feste Bewegungszeit im Garten.",
+   "s": 2
+  },
+  {
+   "t": "Die Gruppe sammelt im Wald Naturmaterialien und baut daraus Figuren.",
+   "s": 1
+  },
+  {
+   "t": "Die Kinder nehmen mit dem Tablet ein Hörspiel zu ihrer eigenen Geschichte auf.",
+   "s": 0
+  }
+ ]
+}

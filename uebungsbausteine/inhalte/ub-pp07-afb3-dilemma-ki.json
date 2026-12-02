@@ -1,0 +1,157 @@
+{
+ "titel": "Dilemma: KI-Assistent in der Kita (Transfer)",
+ "anleitung": "Drei Teile: entscheiden, beurteilen und selbst begründet Stellung nehmen.",
+ "fall": "Der Träger der Kita „Sonnenblume“ möchte einen sprechenden KI-Assistenten einsetzen, der den Kindern ihre „Warum“-Fragen beantwortet. Ein Teil des Teams findet das zeitgemäß. Der andere Teil sagt: „Gespräche mit Menschen sind nicht ersetzbar.“ Hinweis: KI steht nicht ausdrücklich im Infotext. Du überträgst die Grundsätze für digitale Medien.",
+ "schritte": [
+  {
+   "t": "Leitidee",
+   "q": "Welcher Grundsatz ist für die Entscheidung am wichtigsten?",
+   "o": [
+    [
+     "Primat der Pädagogik: Die Technik wird in den Dienst der Pädagogik gestellt.",
+     1,
+     "Richtig: Erst kommt die pädagogische Frage, dann die Technik."
+    ],
+    [
+     "Die Technik bestimmt, was Kinder lernen.",
+     0,
+     "Das kehrt den Grundsatz um."
+    ],
+    [
+     "Je moderner die Technik, desto besser die Bildung.",
+     0,
+     "Bei Technik zählt Qualität, nicht Quantität."
+    ],
+    [
+     "Digitale Medien sind für kleine Kinder grundsätzlich ungeeignet.",
+     0,
+     "Der BayBEP sieht Chancen und Risiken und will beides managen."
+    ]
+   ]
+  },
+  {
+   "t": "Kompetenz",
+   "q": "Welcher Bereich digitaler Kompetenz ist besonders wichtig, wenn Kinder Antworten der KI hören?",
+   "o": [
+    [
+     "Nur Bedienen und Anwenden",
+     0,
+     "Das genügt nicht; Kinder sollen auch kritisch prüfen."
+    ],
+    [
+     "Analysieren und Reflektieren: Stimmt das? Wie wirkt das?",
+     1,
+     "Richtig: Kritisch, kreativ und sicher: mündiger Umgang mit Medien."
+    ],
+    [
+     "Nur Produzieren und Präsentieren",
+     0,
+     "Hier geht es um das Bewerten von Antworten."
+    ],
+    [
+     "Kein Bereich, weil KI Kinder nichts angeht",
+     0,
+     "Digitalität gehört zum Alltag der Kinder."
+    ]
+   ]
+  },
+  {
+   "t": "Grundsatz",
+   "q": "Welcher Satz passt zum BayBEP?",
+   "o": [
+    [
+     "Die KI beantwortet Fragen schneller und kann deshalb die Gespräche mit der Fachkraft ersetzen.",
+     0,
+     "Das Digitale ersetzt das Analoge nicht."
+    ],
+    [
+     "Kinder lernen am besten allein mit der Technik.",
+     0,
+     "Kinder lernen von Geburt an mit anderen (Ko-Konstruktion)."
+    ],
+    [
+     "Das Digitale ergänzt, unterstützt und bereichert das Analoge, ersetzt es aber nicht.",
+     1,
+     "Richtig: Ergänzen, nicht ersetzen."
+    ],
+    [
+     "Wenn eine Technik neu ist, sollte man sie zuerst ausprobieren und später Regeln machen.",
+     0,
+     "Regeln und Datenschutz gehören zum intelligenten Risikomanagement."
+    ]
+   ]
+  },
+  {
+   "t": "Urteil",
+   "q": "Welche Entscheidung ist am besten begründet?",
+   "o": [
+    [
+     "Nur begleitet und reflektiert als Werkzeug, nicht als Ersatz für den Dialog; mit Regeln und Datenschutz.",
+     1,
+     "Richtig: Chancen nutzen, Risiken intelligent managen."
+    ],
+    [
+     "Die KI darf allein mit den Kindern arbeiten.",
+     0,
+     "Es fehlt die pädagogische Begleitung."
+    ],
+    [
+     "Die KI wird grundsätzlich verboten, ohne es zu prüfen.",
+     0,
+     "Das lässt die Chancen unbeachtet."
+    ],
+    [
+     "Die KI ersetzt „Warum“-Gespräche, damit die Fachkräfte mehr Zeit haben.",
+     0,
+     "Das widerspricht der Ko-Konstruktion."
+    ]
+   ]
+  }
+ ],
+ "auszug": {
+  "aufgabe": "Aus der Pro-Position des Trägers: Welche Aussagen sind fachlich falsch? Markiere drei.",
+  "zeilen": [
+   [
+    "Bei Technik gilt: Qualität statt Quantität.",
+    0,
+    "Das ist richtig (gezielte Technikauswahl)."
+   ],
+   [
+    "Je mehr Technik eingesetzt wird, desto besser lernen die Kinder.",
+    1,
+    "Qualität zählt, nicht Quantität."
+   ],
+   [
+    "Kinder sollen Antworten kritisch prüfen: Kann ich dem trauen?",
+    0,
+    "Das ist richtig (Analysieren und Reflektieren)."
+   ],
+   [
+    "Die KI ersetzt das Gespräch mit der Fachkraft, weil sie schneller antwortet.",
+    1,
+    "Das Digitale ersetzt das Analoge nicht."
+   ],
+   [
+    "Datenschutz ist bei digitalen Angeboten in der Kita nebensächlich.",
+    1,
+    "Datenschutz gehört zum intelligenten Risikomanagement."
+   ],
+   [
+    "Kinder lernen von Geburt an mit anderen (Ko-Konstruktion), auch im Umgang mit Medien.",
+    0,
+    "Das ist richtig."
+   ]
+  ]
+ },
+ "werkstatt": {
+  "titel": "Entscheidungssatz",
+  "aufgabe": "Formuliere für den Träger einen Entscheidungssatz (3 bis 4 Sätze): Entscheidung, Begründung mit dem BayBEP, eine Bedingung und eine Grenze.",
+  "muster": "Wir setzen den KI-Assistenten höchstens als begleitetes Werkzeug ein, nicht als Ersatz für das Gespräch mit den Fachkräften. Nach dem Primat der Pädagogik dient die Technik der Pädagogik, und das Digitale ergänzt das Analoge. Bedingungen: Die Fachkraft ist immer dabei, die Kinder prüfen Antworten kritisch („Stimmt das?“), und Datenschutz und Regeln sind geklärt. Eine Grenze ist, dass wir die Wirkung nicht sicher abschätzen können; deshalb starten wir mit einem Probezeitraum.",
+  "kriterien": [
+   "Meine Entscheidung ist klar formuliert.",
+   "Ich begründe mit dem Primat der Pädagogik oder mit „Das Digitale ergänzt das Analoge“.",
+   "Ich nenne eine Bedingung (Begleitung, Reflexion, Datenschutz).",
+   "Ich benenne eine Grenze oder das Risiko."
+  ]
+ }
+}

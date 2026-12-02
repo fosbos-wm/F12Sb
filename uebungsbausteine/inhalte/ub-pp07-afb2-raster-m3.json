@@ -1,0 +1,71 @@
+{
+ "titel": "LB 3 · BayBEP · Strukturraster M3: Gesundheit (7.11) (AFB II)",
+ "anleitung": "Strukturlegen am Bildschirm: Tippe eine Begriffskarte an und dann die Spalte, in die sie gehört. Danach: Wo würde dein eigenes Praktikumsangebot im Raster stehen?",
+ "spalten": [
+  "Leitgedanken: Warum ist das Thema wichtig?",
+  "Ziele: Was soll das Kind können?",
+  "Anregungen und Beispiele: Wie gelingt das im Alltag?"
+ ],
+ "karten": [
+  {
+   "t": "Gesundheit",
+   "s": 0
+  },
+  {
+   "t": "WHO-Gesundheitsbegriff",
+   "s": 0
+  },
+  {
+   "t": "körperliches, seelisches, geistiges und soziales Wohlbefinden",
+   "s": 0
+  },
+  {
+   "t": "mehr als das Fehlen von Krankheit",
+   "s": 0
+  },
+  {
+   "t": "Was lässt Kinder auch bei Belastungen gesund bleiben?",
+   "s": 0
+  },
+  {
+   "t": "Gewohnheiten entstehen früh",
+   "s": 0
+  },
+  {
+   "t": "Umgang mit Stress",
+   "s": 0
+  },
+  {
+   "t": "Gesundheit und soziale Lage",
+   "s": 0
+  },
+  {
+   "t": "Selbstbestimmung über die eigene Gesundheit",
+   "s": 1
+  },
+  {
+   "t": "Eigenverantwortung für Körper und Gesundheit",
+   "s": 1
+  },
+  {
+   "t": "Ernährung, Körperpflege, Sicherheit und Schutz",
+   "s": 1
+  },
+  {
+   "t": "Suchtprävention (suchtmittelunspezifisch)",
+   "s": 2
+  },
+  {
+   "t": "Lebenskompetenzen (WHO)",
+   "s": 2
+  },
+  {
+   "t": "Schutzfaktoren",
+   "s": 2
+  },
+  {
+   "t": "sichere Bindungserfahrungen",
+   "s": 2
+  }
+ ]
+}
