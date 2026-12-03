@@ -5553,15 +5553,18 @@ function lxNeuWoche(){const t=window.__lxWo||0,n=new Date;n.setDate(n.getDate()+
  const days=[0,1,2,3,4].map(p=>{const b=new Date(r);b.setDate(r.getDate()+p);return lxIso(b)});
  const c=new Date(Date.UTC(r.getFullYear(),r.getMonth(),r.getDate()+3)),u=new Date(Date.UTC(c.getUTCFullYear(),0,1));
  return{off:t,days,kw:Math.ceil(((c-u)/864e5+1)/7)}}
+function lxOptKey(o){return String(o.eaId||o.url||o.thema||(o.kurs&&o.kurs.id)||o.titel||o.art||"")}
+function lxOptStartHTML(o){try{if(o.kurs)return ppmById(o.kurs.id)?`<button type="button" class="primary" data-kw="modul" data-id="${esc(o.kurs.id)}" onclick="closeModal()">Starten</button>`:"";if(o.kind==="ea")return`<button type="button" class="primary" data-kw="ea" data-id="${esc(o.eaId)}" onclick="closeModal()">Starten</button>`;if(o.kind==="url"){const u=String(o.url||"");if(u.startsWith("fa:"))return`<button type="button" class="primary" data-kw="faueb" data-id="${esc(u.slice(3))}" onclick="closeModal()">Starten</button>`;return`<a class="primary" style="display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none" href="${esc(u)}" target="_blank" rel="noopener">Starten</a>`}if(o.thema)return`<button type="button" class="primary" data-kw="thema" data-id="${esc(o.thema)}" onclick="closeModal()">Zum Thema</button>`}catch{}return""}
 function lxNeuCards(all){
  const heute=lxHeute(),cards=[],seen=new Set();
  const grenze=(()=>{const d=new Date(heute+"T12:00:00");d.setDate(d.getDate()-21);return lxIso(d)})(),lehr=isTeacher();
  const aufs=(LXWA.d||[]).filter(a=>(a.bis||"")>=heute||(!lehr&&(a.bis||"")>=grenze&&(a.themen||[]).length>0)).sort((x,y)=>(x.bis||"")<(y.bis||"")?-1:(x.bis||"")>(y.bis||"")?1:0);
- const add=c=>{const k=c.fach+"|"+(c.tid||("lb"+c.lb)||c.aid)+"|"+(c.frei?c.aid:"");if(seen.has(k))return;seen.add(k);{const d=(LXWA.d||[]).find(x=>x.id===c.aid);c.o=d&&d.ord?d.ord[lxCk(c)]:void 0}cards.push(c)};
+ const add=c=>{const k=c.fach+"|"+(c.tid||("lb"+c.lb)||c.aid)+"|"+(c.frei?c.aid:"")+"|"+(c.opt?lxOptKey(c.opt):"");if(seen.has(k))return;seen.add(k);{const d=(LXWA.d||[]).find(x=>x.id===c.aid);c.o=d&&d.ord?d.ord[lxCk(c)]:void 0}cards.push(c)};
  aufs.forEach(a=>{const kz=a.kz||lxKzVon(a.vonName),ids=a.themen||[],pr=a.projekte||[];
   ids.forEach(id=>{const th=kwThemaById(id);if(th)add({fach:a.fach||"",titel:kwKurz(th),bis:a.bis||"",hint:a.text||"",kz,tid:id,aid:a.id})});
   pr.forEach(lb=>{const ph=(a.bis||"")<heute?null:kwPhase(lb);if(ph)add({fach:a.fach||"",titel:"Projekt LB "+lb+(ph.titel?": "+ph.titel:""),bis:a.bis||"",hint:a.text||"",kz,lb,aid:a.id})});
-  if(!ids.length&&!pr.length){const tx=String(a.text||"").trim();add({fach:a.fach||"",titel:tx?(tx.length>60?tx.slice(0,58)+"\u2026":tx):"Arbeitsauftrag",bis:a.bis||"",hint:tx,kz,aid:a.id,frei:true})}});
+  (a.optional||[]).forEach(o=>{if(o&&(o.art||o.kind||o.kurs)){const t=lxOptTitel(o)||o.art||"Optionale Aufgabe";add({fach:a.fach||"",titel:t,bis:a.bis||"",hint:String(a.text||"").trim()||LXOPT_HINT[o.art]||"",kz,aid:a.id,frei:true,opt:o})}});
+  if(!ids.length&&!pr.length&&!(a.optional||[]).length){const tx=String(a.text||"").trim();add({fach:a.fach||"",titel:tx?(tx.length>60?tx.slice(0,58)+"\u2026":tx):"Arbeitsauftrag",bis:a.bis||"",hint:tx,kz,aid:a.id,frei:true})}});
  const PP="P\u00e4dagogik / Psychologie";
  if(!cards.some(c=>c.fach===PP)){try{const ph=LX_CFG.phasen().slice().sort((x,y)=>x.start<y.start?-1:1),cur=ph.find(x=>x.start<=heute&&heute<=x.end)||ph.find(x=>x.start>heute)||ph[ph.length-1];
   kwThemenSicht(cur).slice(0,6).forEach(th=>add({fach:PP,titel:kwKurz(th),bis:"",hint:"",kz:"",tid:th.id,aid:""}))}catch{}}
@@ -5657,9 +5660,9 @@ document.addEventListener("click",ev=>{const el=ev.target.closest&&ev.target.clo
  const T=isTeacher(),hint=(c.hint&&!(c.frei&&c.hint===c.titel))?c.hint:"",startbar=!!(c.tid||c.lb);
  if(startbar&&!hint&&!T){lxNeuLos(c);return}
  const lab=c.done?"Ansehen":c.begun?"Weiter":"Starten";
- const btn=c.tid?`<button type="button" class="primary" data-kw="thema" data-id="${esc(c.tid)}" onclick="closeModal()">${lab}</button>`:c.lb?`<button type="button" class="primary" data-kw="projekt" data-lb="${c.lb}" onclick="closeModal()">\u00D6ffnen</button>`:"";
+ const btn=c.opt?lxOptStartHTML(c.opt):c.tid?`<button type="button" class="primary" data-kw="thema" data-id="${esc(c.tid)}" onclick="closeModal()">${lab}</button>`:c.lb?`<button type="button" class="primary" data-kw="projekt" data-lb="${c.lb}" onclick="closeModal()">\u00D6ffnen</button>`:"";
  const del=T&&c.aid?`<button type="button" class="secondary" data-wa="del" data-id="${esc(c.aid)}" onclick="closeModal()">Auftrag l\u00F6schen</button>`:"";
- modal(`<button class="modal-close" onclick="closeModal()">\u00D7</button><div class="kicker">${esc(c.fach||"AUFTRAG").toUpperCase()}${c.bis?" \u00B7 BIS "+esc(lxTagKurz(c.bis)).toUpperCase():""}</div><h2 style="margin:4px 0 10px">${esc(c.titel)}</h2>${hint?`<div style="background:#f2f7fb;border-left:5px solid ${lxNeuFarbe(c.fach)};border-radius:10px;padding:10px 12px;margin:0 0 12px"><small style="font-weight:700;color:#4f677b">HINWEIS${c.kz?" VON "+esc(c.kz):""}</small><p style="margin:4px 0 0;font-size:15px;line-height:1.45">${esc(hint)}</p></div>`:`<p style="color:#4f677b">Kein zus\u00E4tzlicher Hinweis.</p>`}<div class="kw-aktionen">${btn}${del}</div>`)});
+ modal(`<button class="modal-close" onclick="closeModal()">\u00D7</button><div class="kicker">${esc(c.fach||"AUFTRAG").toUpperCase()}${c.bis?" \u00B7 BIS "+esc(lxTagKurz(c.bis)).toUpperCase():""}</div><h2 style="margin:4px 0 10px">${esc(c.titel)}</h2>${c.opt?`<p style="margin:0 0 10px;color:#4f677b;font-size:14px"><b>Optional</b> \u00B7 ${esc(c.opt.art||"")}</p>`:""}${hint?`<div style="background:#f2f7fb;border-left:5px solid ${lxNeuFarbe(c.fach)};border-radius:10px;padding:10px 12px;margin:0 0 12px"><small style="font-weight:700;color:#4f677b">HINWEIS${c.kz?" VON "+esc(c.kz):""}</small><p style="margin:4px 0 0;font-size:15px;line-height:1.45">${esc(hint)}</p></div>`:`<p style="color:#4f677b">Kein zus\u00E4tzlicher Hinweis.</p>`}<div class="kw-aktionen">${btn}${del}</div>`)});
 /* Lehrkraft: Anwesenheit eintragen */
 function lxAnForm(){const kz=lxKzAuto(),uid=currentUser&&currentUser.uid,
  mine=(LXWA.an||[]).filter(a=>a.von===uid&&lxPtBis(a)>=lxHeute()).sort((x,y)=>((x.datum||"")+(x.zeit||""))<((y.datum||"")+(y.zeit||""))?-1:1);
@@ -5677,7 +5680,7 @@ document.addEventListener("click",async ev=>{const t=ev.target.closest&&ev.targe
   LXWA.t=0;toast("Anwesenheit eingetragen.");render()}catch(err){console.error(err);toast("Das hat nicht geklappt.")}});
 async function lbKwVerknuepfen(r,s){const ks=[].concat(r.kw||[]).filter(Boolean);let n=0;for(const k of ks){const q=await getDocs(query(collection(db,"lehrplanMaterialien"),where("wocheId","==",k)));if(q.docs.some(d=>d.data().url==="board:"+s))continue;await addDoc(collection(db,"lehrplanMaterialien"),{wocheId:k,fach:"paedagogik",kategorie:"lernuebersicht",titel:r.thema,url:"board:"+s,dateiName:"",createdBy:currentUser.uid,createdAt:serverTimestamp()});n++}return n}
 /* Rang per Drag&Drop */
-function lxCk(c){return String(c.tid||(c.lb?"lb"+c.lb:"frei")).replace(/[.\/]/g,"_")}
+function lxCk(c){return String(c.tid||(c.lb?"lb"+c.lb:(c.opt?"opt"+lxOptKey(c.opt):"frei"))).replace(/[.\/]/g,"_")}
 function lxRangHtml(){let cards=[];try{cards=lxNeuCards(!0).filter(c=>c.aid)}catch{}
  if(!cards.length)return'<p class="lxw-hint">Noch keine Aufträge mit Themen vorhanden.</p>';
  const by={};cards.forEach(c=>{(by[c.fach||"Auftrag"]=by[c.fach||"Auftrag"]||[]).push(c)});
