@@ -1,0 +1,1776 @@
+{
+ "titel": "Transfer: Theorie am Fall belegen, begründen und einordnen",
+ "modulart": "selbstlern",
+ "einleitung": "Du übst den schwierigsten Teil des Fachaufsatzes: den **Transfer**. An sechs Fällen (Bindungstypen nach Ainsworth, Resilienz, Baltes, Feinfühligkeit, Entwicklungsaufgaben) lernst du, Theorie mit **Belegen** aus dem Text zu stützen, den Zusammenhang zu **begründen** und den Fall **einzuordnen**. Plane etwa 90 bis 120 Minuten ein, du kannst den Kurs auch in Teilen bearbeiten. Alle Aufgaben geben dir sofort Rückmeldung.",
+ "abschnitte": [
+  {
+   "kicker": "Selbstlernkurs · Transfer",
+   "titel": "Worum es geht: Der Transfer entscheidet",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Lernsituation",
+     "text": "Du schreibst einen Fachaufsatz. Theorie hast du gelernt, du kannst sie sogar aufsagen. Im Fall steht aber nur: „Lena spielt weiter, ohne zu weinen.“ Wie wird daraus ein Satz, der **Punkte** bringt?"
+    },
+    {
+     "typ": "text",
+     "text": "Im Hauptteil des Fachaufsatzes gehst du in drei Schritten vor: **Nennen, Erklären, Verdeutlichen (Transfer)**. Beim **Transfer** zeigst du, dass die Theorie zum Fall passt. Hier gehen die meisten Punkte verloren, weil der Fall nur nacherzählt oder das Ergebnis behauptet wird."
+    },
+    {
+     "typ": "merke",
+     "label": "Merke",
+     "text": "**Transfer** heißt: Du **belegst** die Theorie mit Textstellen aus dem Fall, du **begründest**, warum das Verhalten so zusammenhängt, und du **ordnest** den Fall am Ende **ein**."
+    },
+    {
+     "typ": "text",
+     "text": "In diesem Kurs übst du das an **sechs Fällen**: den Bindungstypen nach Ainsworth (unsicher-vermeidend und desorganisiert), Resilienz, der Lebensspanne nach Baltes, Feinfühligkeit und den Entwicklungsaufgaben im Jugendalter. Zu jedem Fall gehören drei Seiten: **Theorie und Fall**, **Belege finden**, **Transfer bauen und schreiben**."
+    },
+    {
+     "typ": "mc",
+     "frage": "Wo gehen im Fachaufsatz die meisten Punkte verloren?",
+     "optionen": [
+      "Beim Nennen des Begriffs",
+      "Beim Transfer am Fall (Beleg, Begründung, Einordnung)",
+      "Bei der Einleitung",
+      "Beim Schreiben der Überschrift"
+     ],
+     "richtig": 1,
+     "erklaerung": "Das Nennen und das Erklären der Theorie gelingen meist. Beim Transfer wird oft nacherzählt oder nur behauptet, ohne Beleg und Begründung."
+    }
+   ]
+  },
+  {
+   "kicker": "Methode",
+   "titel": "Der Transfer in vier Schritten",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ein vollständiger Transfer besteht aus **vier Bausteinen**. Jeder Baustein hat eine eigene Aufgabe und typische Satzanfänge."
+    },
+    {
+     "typ": "aufbau",
+     "legende": [
+      {
+       "name": "1 Beleg",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "2 Deutung",
+       "farbe": "blau"
+      },
+      {
+       "name": "3 Begründung",
+       "farbe": "gelb"
+      },
+      {
+       "name": "4 Einordnung",
+       "farbe": "gruen"
+      }
+     ],
+     "zeilen": [
+      {
+       "label": "1 Beleg",
+       "farbe": "pfirsich",
+       "text": "**Textstelle mit Zeilenangabe nennen.** Im Text heißt es … (Z. …) · Das zeigt sich daran, dass … (Z. …)"
+      },
+      {
+       "label": "2 Deutung",
+       "farbe": "blau",
+       "text": "**Mit dem Fachbegriff der Theorie deuten.** Das zeigt … · Das ist typisch für … · Damit liegt … vor"
+      },
+      {
+       "label": "3 Begründung",
+       "farbe": "gelb",
+       "text": "**Den Zusammenhang erklären (Ursache und Wirkung).** Weil …, deshalb … · Das Verhalten von A erklärt das Verhalten von B, denn …"
+      },
+      {
+       "label": "4 Einordnung",
+       "farbe": "gruen",
+       "text": "**Fazit: zuordnen, einordnen, Folgerung ziehen.** Damit ist der Fall ein Beispiel für … · Daraus folgt …"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "label": "Merke",
+     "text": "**Beleg** = Was steht im Text? (mit Zeile) · **Deutung** = Wie heißt das in der Theorie? · **Begründung** = Warum hängt das zusammen? · **Einordnung** = Was folgt daraus?"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jedem Satzanfang den Baustein zu.",
+     "paare": [
+      [
+       "Im Text heißt es … (Z. …)",
+       "Beleg"
+      ],
+      [
+       "Das ist typisch für …",
+       "Deutung"
+      ],
+      [
+       "Weil …, deshalb …",
+       "Begründung"
+      ],
+      [
+       "Damit ist der Fall ein Beispiel für …",
+       "Einordnung"
+      ]
+     ],
+     "erklaerung": "Diese Satzanfänge kannst du in jedem Transfer wiederverwenden."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welcher Satz ist eine Begründung?",
+     "optionen": [
+      "Lena weint nicht (Z. 5).",
+      "Das ist typisch für den unsicher-vermeidenden Bindungstyp.",
+      "Weil der Vater Lenas Weinen zurückweist, hat sie gelernt, dass Nähe nichts bringt.",
+      "Lena ist 14 Monate alt."
+     ],
+     "richtig": 2,
+     "erklaerung": "Eine Begründung erklärt mit „weil … deshalb“, **warum** das Verhalten so zusammenhängt. Die anderen Sätze belegen, deuten oder erzählen."
+    }
+   ]
+  },
+  {
+   "kicker": "Methode",
+   "titel": "Gelungen oder misslungen?",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fall: Lena und ihr Vater",
+     "zeilen": [
+      "Lena (14 Monate) und ihr Vater, Herr Brandt, sind in",
+      "einem Spielzimmer. Lena krabbelt sofort zu den",
+      "Bausteinen und beginnt zu spielen.",
+      "",
+      "Als der Vater das Zimmer verlässt, schaut Lena kurz",
+      "auf, spielt dann aber weiter, ohne zu weinen. Nach",
+      "drei Minuten kommt er zurück. Lena schaut nicht auf",
+      "und baut ihren Turm weiter. Als er sie hochnehmen",
+      "will, wendet sie den Kopf ab.",
+      "",
+      "Zu Hause reagiert Herr Brandt genervt, wenn Lena",
+      "weint: „Stell dich nicht so an, du bist doch kein Baby",
+      "mehr!“ Er setzt sie ins Laufgitter und geht in ein",
+      "anderes Zimmer. Streckt Lena die Arme nach ihm aus,",
+      "sagt er: „Jetzt nicht, ich habe zu tun.“"
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Hier siehst du vier Transfer-Versuche zu Lena. Ein Versuch ist gelungen, drei haben typische Fehler."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Ordne jeden Versuch seinem Fehler zu.",
+     "hinweis": "Ein Versuch ist gelungen.",
+     "kategorien": [
+      {
+       "name": "Fall nacherzählt, Theorie fehlt",
+       "items": [
+        "Lena spielt weiter, und der Vater kommt nach drei Minuten zurück."
+       ]
+      },
+      {
+       "name": "Zeilenangabe fehlt",
+       "items": [
+        "Lena schaut nicht auf und wendet den Kopf ab. Das ist unsicher-vermeidend, weil der Vater sie zurückweist."
+       ]
+      },
+      {
+       "name": "Begründung fehlt",
+       "items": [
+        "Lena weint bei der Trennung nicht (Z. 5). Das ist typisch für den Typ A."
+       ]
+      },
+      {
+       "name": "Gelungen",
+       "items": [
+        "Lena wendet sich ab (Z. 8). Weil der Vater ihr Weinen zurückweist (Z. 10), hat sie gelernt, dass Nähe nichts bringt. Das ist typisch für den Typ A."
+       ]
+      }
+     ],
+     "erklaerung": "Ein gelungener Transfer hat Beleg mit Zeile, Fachbegriff und eine Begründung mit „weil“."
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 1 · Bindungstypen nach Ainsworth",
+   "titel": "Unsicher-vermeidende Bindung (Typ A): Theorie und Fall",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Mary Ainsworth beobachtete in der „Fremden Situation“, wie Kleinkinder auf Trennung und Wiedersehen reagieren. Entscheidend ist das Verhalten **bei der Wiedervereinigung**. Für die Transfer-Aufgabe brauchst du zwei Dinge aus der Theorie: das **Verhalten des Kindes** und das **Verhalten der Bindungsperson**."
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Kind (Typ A)",
+       "farbe": "blau",
+       "text": "zeigt kaum Kummer bei der Trennung, ignoriert oder meidet die Bindungsperson beim Wiedersehen, wirkt „cool“ (innere Anspannung ist dennoch messbar)"
+      },
+      {
+       "label": "Bindungsperson",
+       "farbe": "gelb",
+       "text": "eher zurückweisend, wenig Körperkontakt, wenig feinfühlig, Signale und Bindungsbedürfnisse werden übersehen oder zurückgewiesen"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "label": "Typ A: unsicher-vermeidend",
+     "text": "Das Kind zeigt **wenig Protest bei der Trennung** und **meidet bei der Wiedervereinigung die Bindungsperson**. Die Bindungsperson ist **wenig feinfühlig** und **weist Bindungsbedürfnisse zurück**."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Merkmale zu.",
+     "paare": [
+      [
+       "Trennung",
+       "Das Kind zeigt kaum Protest."
+      ],
+      [
+       "Wiedersehen",
+       "Das Kind meidet die Bindungsperson."
+      ],
+      [
+       "Bindungsperson",
+       "wenig feinfühlig, weist Bedürfnisse zurück"
+      ],
+      [
+       "Spiel",
+       "Das Kind wendet sich Spielzeug und Umgebung zu."
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Lena und ihr Vater",
+     "zeilen": [
+      "Lena (14 Monate) und ihr Vater, Herr Brandt, sind in",
+      "einem Spielzimmer. Lena krabbelt sofort zu den",
+      "Bausteinen und beginnt zu spielen.",
+      "",
+      "Als der Vater das Zimmer verlässt, schaut Lena kurz",
+      "auf, spielt dann aber weiter, ohne zu weinen. Nach",
+      "drei Minuten kommt er zurück. Lena schaut nicht auf",
+      "und baut ihren Turm weiter. Als er sie hochnehmen",
+      "will, wendet sie den Kopf ab.",
+      "",
+      "Zu Hause reagiert Herr Brandt genervt, wenn Lena",
+      "weint: „Stell dich nicht so an, du bist doch kein Baby",
+      "mehr!“ Er setzt sie ins Laufgitter und geht in ein",
+      "anderes Zimmer. Streckt Lena die Arme nach ihm aus,",
+      "sagt er: „Jetzt nicht, ich habe zu tun.“"
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Verdeutlichen Sie am Fallbeispiel das Verhalten von Lena und ihrem Vater und erklären Sie den Zusammenhang zwischen dem Verhalten des Vaters und dem Verhalten des Kindes."
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 1 · Bindungstypen nach Ainsworth",
+   "titel": "Unsicher-vermeidende Bindung (Typ A): Belege finden",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Lena und ihr Vater",
+     "zeilen": [
+      "Lena (14 Monate) und ihr Vater, Herr Brandt, sind in",
+      "einem Spielzimmer. Lena krabbelt sofort zu den",
+      "Bausteinen und beginnt zu spielen.",
+      "",
+      "Als der Vater das Zimmer verlässt, schaut Lena kurz",
+      "auf, spielt dann aber weiter, ohne zu weinen. Nach",
+      "drei Minuten kommt er zurück. Lena schaut nicht auf",
+      "und baut ihren Turm weiter. Als er sie hochnehmen",
+      "will, wendet sie den Kopf ab.",
+      "",
+      "Zu Hause reagiert Herr Brandt genervt, wenn Lena",
+      "weint: „Stell dich nicht so an, du bist doch kein Baby",
+      "mehr!“ Er setzt sie ins Laufgitter und geht in ein",
+      "anderes Zimmer. Streckt Lena die Arme nach ihm aus,",
+      "sagt er: „Jetzt nicht, ich habe zu tun.“"
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Beleg heißt:** Du nennst die Stelle und gibst **alle Zeilen** an, über die sie sich erstreckt. Zuerst findest du die Stellen, dann ordnest du sie der Theorie zu."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder Textstelle die Zeilenangabe zu.",
+     "paare": [
+      [
+       "„Ohne zu weinen“",
+       "Z. 5"
+      ],
+      [
+       "„Lena schaut nicht auf“",
+       "Z. 6"
+      ],
+      [
+       "„Wendet sie den Kopf ab“",
+       "Z. 8"
+      ],
+      [
+       "„Stell dich nicht so an“",
+       "Z. 10"
+      ],
+      [
+       "„Jetzt nicht, ich habe zu tun“",
+       "Z. 13"
+      ]
+     ],
+     "erklaerung": "Gib immer alle Zeilen an, über die sich die Stelle erstreckt."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Wer zeigt hier welches Verhalten?",
+     "kategorien": [
+      {
+       "name": "Verhalten des Kindes (Lena)",
+       "items": [
+        "Spielt ohne zu weinen weiter (Z. 5)",
+        "Wendet beim Wiedersehen den Kopf ab (Z. 8)",
+        "Schaut nach der Rückkehr des Vaters nicht auf (Z. 6)"
+       ]
+      },
+      {
+       "name": "Verhalten der Bindungsperson (Vater)",
+       "items": [
+        "Reagiert genervt auf Lenas Weinen (Z. 10)",
+        "Weist die ausgestreckten Arme ab (Z. 13)",
+        "Lässt Lena allein im Laufgitter (Z. 11)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 1 · Bindungstypen nach Ainsworth",
+   "titel": "Unsicher-vermeidende Bindung (Typ A): Transfer bauen und schreiben",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Lena und ihr Vater",
+     "zeilen": [
+      "Lena (14 Monate) und ihr Vater, Herr Brandt, sind in",
+      "einem Spielzimmer. Lena krabbelt sofort zu den",
+      "Bausteinen und beginnt zu spielen.",
+      "",
+      "Als der Vater das Zimmer verlässt, schaut Lena kurz",
+      "auf, spielt dann aber weiter, ohne zu weinen. Nach",
+      "drei Minuten kommt er zurück. Lena schaut nicht auf",
+      "und baut ihren Turm weiter. Als er sie hochnehmen",
+      "will, wendet sie den Kopf ab.",
+      "",
+      "Zu Hause reagiert Herr Brandt genervt, wenn Lena",
+      "weint: „Stell dich nicht so an, du bist doch kein Baby",
+      "mehr!“ Er setzt sie ins Laufgitter und geht in ein",
+      "anderes Zimmer. Streckt Lena die Arme nach ihm aus,",
+      "sagt er: „Jetzt nicht, ich habe zu tun.“"
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Verdeutlichen Sie am Fallbeispiel das Verhalten von Lena und ihrem Vater und erklären Sie den Zusammenhang zwischen dem Verhalten des Vaters und dem Verhalten des Kindes."
+    },
+    {
+     "typ": "text",
+     "text": "Jetzt baust du den Transfer: **Beleg, Deutung, Begründung, Einordnung**. Bringe zuerst die Sätze in die richtige Reihenfolge, finde dann den fehlenden Schritt und schreibe zum Schluss selbst."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Sätze in die richtige Reihenfolge.",
+     "hinweis": "Beleg → Deutung → Begründung → Einordnung",
+     "absaetze": [
+      "Lena weint bei der Trennung nicht (Z. 5) und wendet sich beim Wiedersehen ab (Z. 8).",
+      "Das ist typisches Verhalten des unsicher-vermeidenden Bindungstyps nach Ainsworth.",
+      "Weil der Vater Lenas Weinen zurückweist (Z. 10) und ihre ausgestreckten Arme abweist (Z. 13), hat sie gelernt, dass ihr Bedürfnis nach Nähe nicht erfüllt wird. Deshalb unterdrückt sie ihr Bindungsverhalten und wendet sich dem Spielzeug zu.",
+      "Das Verhalten des Vaters erklärt also das Verhalten des Kindes: Lena schützt sich vor erneuter Zurückweisung, was für den Typ A kennzeichnend ist."
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Dieser Transfer ist unvollständig: „Lena zeigt bei der Trennung kaum Protest (Z. 5) und wendet sich beim Wiedersehen ab (Z. 8). Das ist typisch für die unsicher-vermeidende Bindung nach Ainsworth.“ Welcher Schritt fehlt?",
+     "optionen": [
+      "Beleg mit Zeilenangabe",
+      "Deutung mit Fachbegriff",
+      "Begründung des Zusammenhangs (Verhalten des Vaters → Verhalten des Kindes)",
+      "Einordnung"
+     ],
+     "richtig": 2,
+     "erklaerung": "Beleg und Deutung sind vorhanden. Es fehlt, **warum** Lena so reagiert: Weil der Vater ihre Nähe zurückweist, hat sie gelernt, ihr Bindungsverhalten zu unterdrücken."
+    },
+    {
+     "typ": "frei",
+     "frage": "Verdeutlichen Sie am Fallbeispiel das Verhalten von Lena und ihrem Vater und erklären Sie den Zusammenhang zwischen dem Verhalten des Vaters und dem Verhalten des Kindes.",
+     "hinweis": "Vier bis sechs Sätze: Beleg mit Zeile, Deutung (Typ), Begründung mit „weil … deshalb“, Einordnung.",
+     "muster": "Lena weint bei der Trennung nicht (Z. 5) und wendet sich beim Wiedersehen ab (Z. 8). Das ist typisches Verhalten des unsicher-vermeidenden Bindungstyps nach Ainsworth. Weil der Vater Lenas Weinen zurückweist (Z. 10) und ihre ausgestreckten Arme abweist (Z. 13), hat sie gelernt, dass ihr Bedürfnis nach Nähe nicht erfüllt wird. Deshalb unterdrückt sie ihr Bindungsverhalten und wendet sich dem Spielzeug zu. Das Verhalten des Vaters erklärt also das Verhalten des Kindes: Lena schützt sich vor erneuter Zurückweisung, was für den Typ A kennzeichnend ist.",
+     "kriterien": [
+      "Ich habe **Belege mit Zeilenangabe** genannt (Trennung und Wiedersehen).",
+      "Ich habe das Verhalten dem **Typ A (unsicher-vermeidend)** zugeordnet.",
+      "Ich habe das **Verhalten des Vaters** als Grund für das Verhalten des Kindes genannt („weil … deshalb“).",
+      "Ich habe die Folge erklärt: **Schutz vor Zurückweisung, Zuwendung zum Spielzeug**.",
+      "Ich habe am Ende **eingeordnet** (typisch für Typ A)."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 1 · Bindungstypen nach Ainsworth",
+   "titel": "Desorganisierte Bindung (Typ D): Theorie und Fall",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Beim desorganisierten Typ ist das Verhalten des Kindes **widersprüchlich**. Für den Transfer musst du daher zeigen, dass die Bindungsperson **zugleich Schutz und Angst** bedeutet. Das ist der Kern der Begründung."
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Kind (Typ D)",
+       "farbe": "blau",
+       "text": "widersprüchliches, nicht einordenbares Verhalten (z. B. Annäherung und gleichzeitig Abwenden, Erstarren, Stereotypien), keine geordnete Strategie"
+      },
+      {
+       "label": "Bindungsperson",
+       "farbe": "gelb",
+       "text": "wirkt ängstigend oder ist selbst verängstigt, überfordert oder unberechenbar (z. B. bei Misshandlung, Vernachlässigung, unverarbeiteten Belastungen)"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "label": "Typ D: desorganisiert",
+     "text": "Das Kind zeigt **widersprüchliches, nicht einordbares Verhalten** (zum Beispiel Erstarren). Die Bindungsperson ist **beängstigend oder unberechenbar**. Das Kind hat **keine geordnete Strategie**."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne die Merkmale zu.",
+     "paare": [
+      [
+       "Kind",
+       "widersprüchliches Verhalten, zum Beispiel Annäherung und Erstarren"
+      ],
+      [
+       "Bindungsperson",
+       "beängstigend, unberechenbar oder selbst verängstigt"
+      ],
+      [
+       "Konflikt",
+       "Die Bindungsperson ist zugleich Schutz und Quelle von Angst."
+      ],
+      [
+       "Folge",
+       "keine einheitliche, geordnete Bindungsstrategie"
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Jonas und sein Vater",
+     "zeilen": [
+      "Jonas (16 Monate) ist mit seinem Vater, Herrn Kolb, in",
+      "einem Spielzimmer. Als der Vater den Raum verlässt,",
+      "beginnt Jonas zu weinen.",
+      "",
+      "Beim Wiedersehen läuft Jonas auf den Vater zu, bleibt",
+      "aber nach zwei Schritten plötzlich stehen und",
+      "erstarrt. Er schaut den Vater mit weit aufgerissenen",
+      "Augen an, lässt sich dann auf den Boden fallen und",
+      "wippt vor und zurück.",
+      "",
+      "Aus Erzählungen der Kita: Herr Kolb schreit Jonas",
+      "manchmal wegen Kleinigkeiten an. Kurz danach nimmt er",
+      "ihn weinend in den Arm und entschuldigt sich. Wie der",
+      "Vater reagiert, kann Jonas nie vorhersehen."
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Verdeutlichen Sie am Fallbeispiel das Verhalten von Jonas und seinem Vater und erklären Sie den Zusammenhang zwischen dem Verhalten des Vaters und dem Verhalten des Kindes."
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 1 · Bindungstypen nach Ainsworth",
+   "titel": "Desorganisierte Bindung (Typ D): Belege finden",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Jonas und sein Vater",
+     "zeilen": [
+      "Jonas (16 Monate) ist mit seinem Vater, Herrn Kolb, in",
+      "einem Spielzimmer. Als der Vater den Raum verlässt,",
+      "beginnt Jonas zu weinen.",
+      "",
+      "Beim Wiedersehen läuft Jonas auf den Vater zu, bleibt",
+      "aber nach zwei Schritten plötzlich stehen und",
+      "erstarrt. Er schaut den Vater mit weit aufgerissenen",
+      "Augen an, lässt sich dann auf den Boden fallen und",
+      "wippt vor und zurück.",
+      "",
+      "Aus Erzählungen der Kita: Herr Kolb schreit Jonas",
+      "manchmal wegen Kleinigkeiten an. Kurz danach nimmt er",
+      "ihn weinend in den Arm und entschuldigt sich. Wie der",
+      "Vater reagiert, kann Jonas nie vorhersehen."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Beleg heißt:** Du nennst die Stelle und gibst **alle Zeilen** an, über die sie sich erstreckt. Zuerst findest du die Stellen, dann ordnest du sie der Theorie zu."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder Textstelle die Zeilenangabe zu.",
+     "paare": [
+      [
+       "„Läuft Jonas auf den Vater zu“",
+       "Z. 4"
+      ],
+      [
+       "„Erstarrt“",
+       "Z. 6"
+      ],
+      [
+       "„Wippt vor und zurück“",
+       "Z. 8"
+      ],
+      [
+       "„Schreit Jonas manchmal wegen Kleinigkeiten an“",
+       "Z. 9–10"
+      ],
+      [
+       "„Nimmt er ihn weinend in den Arm“",
+       "Z. 10–11"
+      ]
+     ],
+     "erklaerung": "Gib immer alle Zeilen an, über die sich die Stelle erstreckt."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Wer zeigt hier welches Verhalten?",
+     "kategorien": [
+      {
+       "name": "Verhalten des Kindes (Jonas)",
+       "items": [
+        "Läuft auf den Vater zu und erstarrt (Z. 4)",
+        "Wippt vor und zurück (Z. 8)",
+        "Schaut mit weit aufgerissenen Augen (Z. 6–7)"
+       ]
+      },
+      {
+       "name": "Verhalten der Bindungsperson (Vater)",
+       "items": [
+        "Schreit wegen Kleinigkeiten (Z. 9–10)",
+        "Tröstet ihn danach weinend (Z. 10–11)",
+        "Reagiert für das Kind unvorhersehbar (Z. 12)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 1 · Bindungstypen nach Ainsworth",
+   "titel": "Desorganisierte Bindung (Typ D): Transfer bauen und schreiben",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Jonas und sein Vater",
+     "zeilen": [
+      "Jonas (16 Monate) ist mit seinem Vater, Herrn Kolb, in",
+      "einem Spielzimmer. Als der Vater den Raum verlässt,",
+      "beginnt Jonas zu weinen.",
+      "",
+      "Beim Wiedersehen läuft Jonas auf den Vater zu, bleibt",
+      "aber nach zwei Schritten plötzlich stehen und",
+      "erstarrt. Er schaut den Vater mit weit aufgerissenen",
+      "Augen an, lässt sich dann auf den Boden fallen und",
+      "wippt vor und zurück.",
+      "",
+      "Aus Erzählungen der Kita: Herr Kolb schreit Jonas",
+      "manchmal wegen Kleinigkeiten an. Kurz danach nimmt er",
+      "ihn weinend in den Arm und entschuldigt sich. Wie der",
+      "Vater reagiert, kann Jonas nie vorhersehen."
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Verdeutlichen Sie am Fallbeispiel das Verhalten von Jonas und seinem Vater und erklären Sie den Zusammenhang zwischen dem Verhalten des Vaters und dem Verhalten des Kindes."
+    },
+    {
+     "typ": "text",
+     "text": "Jetzt baust du den Transfer: **Beleg, Deutung, Begründung, Einordnung**. Bringe zuerst die Sätze in die richtige Reihenfolge, finde dann den fehlenden Schritt und schreibe zum Schluss selbst."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Sätze in die richtige Reihenfolge.",
+     "hinweis": "Beleg → Deutung → Begründung → Einordnung",
+     "absaetze": [
+      "Jonas läuft auf den Vater zu, bleibt aber plötzlich stehen und erstarrt (Z. 4); danach wippt er auf dem Boden vor und zurück (Z. 8).",
+      "Das ist widersprüchliches, nicht einordbares Verhalten und damit typisch für den desorganisierten Bindungstyp nach Ainsworth.",
+      "Weil Herr Kolb Jonas anschreit und ihn kurz darauf tröstet (Z. 9–10; Z. 10–11), ist er für das Kind zugleich Schutz und Bedrohung. Jonas sucht Nähe, fürchtet sie aber auch. Aus diesem Konflikt kann er keine einheitliche Strategie entwickeln, deshalb zeigt er das widersprüchliche Verhalten.",
+      "Das Verhalten des Vaters erklärt also das Verhalten des Kindes: Weil die Bindungsperson unberechenbar und beängstigend ist, bleibt Jonas ohne geordnete Strategie, was für den Typ D kennzeichnend ist."
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Dieser Transfer ist unvollständig: „Jonas erstarrt beim Wiedersehen (Z. 6). Das ist desorganisiertes Verhalten. Weil der Vater Jonas anschreit und danach tröstet (Z. 9–10), ist er für ihn Schutz und Bedrohung zugleich.“ Welcher Schritt fehlt?",
+     "optionen": [
+      "Beleg mit Zeilenangabe",
+      "Deutung mit Fachbegriff",
+      "Begründung des Zusammenhangs",
+      "Einordnung (Typ D, Folgerung)"
+     ],
+     "richtig": 3,
+     "erklaerung": "Beleg, Deutung und Begründung sind da. Es fehlt der letzte Satz, der **einordnet**: Das Verhalten des Vaters erklärt das Verhalten des Kindes, das ist typisch für den Typ D."
+    },
+    {
+     "typ": "frei",
+     "frage": "Verdeutlichen Sie am Fallbeispiel das Verhalten von Jonas und seinem Vater und erklären Sie den Zusammenhang zwischen dem Verhalten des Vaters und dem Verhalten des Kindes.",
+     "hinweis": "Vier bis sechs Sätze: Beleg mit Zeile, Deutung (Typ D), Begründung (Schutz und Bedrohung zugleich), Einordnung.",
+     "muster": "Jonas läuft auf den Vater zu, bleibt aber plötzlich stehen und erstarrt (Z. 4); danach wippt er auf dem Boden vor und zurück (Z. 8). Das ist widersprüchliches, nicht einordbares Verhalten und damit typisch für den desorganisierten Bindungstyp nach Ainsworth. Weil Herr Kolb Jonas anschreit und ihn kurz darauf tröstet (Z. 9–10; Z. 10–11), ist er für das Kind zugleich Schutz und Bedrohung. Jonas sucht Nähe, fürchtet sie aber auch. Aus diesem Konflikt kann er keine einheitliche Strategie entwickeln, deshalb zeigt er das widersprüchliche Verhalten. Das Verhalten des Vaters erklärt also das Verhalten des Kindes: Weil die Bindungsperson unberechenbar und beängstigend ist, bleibt Jonas ohne geordnete Strategie, was für den Typ D kennzeichnend ist.",
+     "kriterien": [
+      "Ich habe **widersprüchliches Verhalten** des Kindes mit Zeilenangabe belegt.",
+      "Ich habe das Verhalten dem **Typ D (desorganisiert)** zugeordnet.",
+      "Ich habe das Verhalten des Vaters (**anschreien und trösten**) mit Zeilen belegt.",
+      "Ich habe begründet: **Schutz und Bedrohung zugleich, deshalb keine einheitliche Strategie**.",
+      "Ich habe am Ende **eingeordnet**."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 2 · Resilienz",
+   "titel": "Resilienz: Risiko- und Schutzfaktoren: Theorie und Fall",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Bei Resilienz belegst du **zwei Seiten**: die **Risikofaktoren** und die **Schutzfaktoren**. Die Begründung verbindet beide: Trotz der Risiken gelingt eine positive Entwicklung, **weil** Schutzfaktoren wirken."
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Personale Schutzfaktoren",
+       "farbe": "blau",
+       "text": "Robustheit, Optimismus, positiver Denkstil, hohes Selbstwertgefühl und hohe Selbstwirksamkeit, eigene Stärken erkennen und nutzen"
+      },
+      {
+       "label": "Soziale Schutzfaktoren",
+       "farbe": "gruen",
+       "text": "sichere Bindung, positives Erziehungsklima, stabile Beziehungen zu Erwachsenen, Freundschaften und positive Peer-Beziehungen, soziale Unterstützung"
+      },
+      {
+       "label": "Risikofaktoren (umweltbezogen)",
+       "farbe": "rot",
+       "text": "Armut, chronischer Streit in der Familie, Suchtmittelmissbrauch oder psychische Störungen der Eltern, Erziehungsdefizite"
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "label": "Resilienz",
+     "text": "Resilienz bedeutet psychische Widerstandskraft und bezeichnet die Fähigkeit, schwierige Lebenssituationen und belastende Ereignisse erfolgreich zu überstehen."
+    },
+    {
+     "typ": "merke",
+     "label": "Schutzfaktoren",
+     "text": "Schutzfaktoren sind Bedingungen, die trotz Vorliegen von Risikofaktoren eine positive Entwicklung ermöglichen und dazu beitragen, schwierige Situationen im Leben erfolgreich zu überstehen."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Risikofaktor (umweltbezogen)",
+       "chronischer Streit in der Familie"
+      ],
+      [
+       "Personaler Schutzfaktor",
+       "hohe Selbstwirksamkeit"
+      ],
+      [
+       "Sozialer Schutzfaktor",
+       "stabile Beziehung zu einem Erwachsenen"
+      ],
+      [
+       "Vulnerabilität",
+       "erhöhte Verletzlichkeit, geringe Widerstandskraft"
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Selin",
+     "zeilen": [
+      "Selin (16) wächst in einer kleinen Wohnung auf. Ihr",
+      "Vater trinkt seit Jahren viel Alkohol, zu Hause gibt",
+      "es fast täglich Streit. Die Familie hat wenig Geld,",
+      "und Selin muss oft auf ihre kleine Schwester",
+      "aufpassen.",
+      "",
+      "Selin ist trotzdem eine gute Schülerin. Sie sagt: „Ich",
+      "schaffe das schon, ich finde immer einen Weg.“ Nach",
+      "einer schlechten Mathenote bittet sie ihre Lehrerin um",
+      "Hilfe und lernt mit einer Mitschülerin weiter.",
+      "",
+      "Ihre Großmutter, die im selben Haus wohnt, hört ihr",
+      "jeden Abend zu und traut ihr viel zu. Im",
+      "Volleyballverein ist Selin Mannschaftskapitänin und",
+      "hat dort mehrere enge Freundinnen."
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Zeigen Sie am Beispiel von Selin, dass sie trotz hoher Risiken resilient ist, und begründen Sie dies mit Risiko- und Schutzfaktoren."
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 2 · Resilienz",
+   "titel": "Resilienz: Risiko- und Schutzfaktoren: Belege finden",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Selin",
+     "zeilen": [
+      "Selin (16) wächst in einer kleinen Wohnung auf. Ihr",
+      "Vater trinkt seit Jahren viel Alkohol, zu Hause gibt",
+      "es fast täglich Streit. Die Familie hat wenig Geld,",
+      "und Selin muss oft auf ihre kleine Schwester",
+      "aufpassen.",
+      "",
+      "Selin ist trotzdem eine gute Schülerin. Sie sagt: „Ich",
+      "schaffe das schon, ich finde immer einen Weg.“ Nach",
+      "einer schlechten Mathenote bittet sie ihre Lehrerin um",
+      "Hilfe und lernt mit einer Mitschülerin weiter.",
+      "",
+      "Ihre Großmutter, die im selben Haus wohnt, hört ihr",
+      "jeden Abend zu und traut ihr viel zu. Im",
+      "Volleyballverein ist Selin Mannschaftskapitänin und",
+      "hat dort mehrere enge Freundinnen."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Beleg heißt:** Du nennst die Stelle und gibst **alle Zeilen** an, über die sie sich erstreckt. Zuerst findest du die Stellen, dann ordnest du sie der Theorie zu."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder Textstelle die Zeilenangabe zu.",
+     "paare": [
+      [
+       "„Trinkt seit Jahren viel Alkohol“",
+       "Z. 2"
+      ],
+      [
+       "„Fast täglich Streit“",
+       "Z. 3"
+      ],
+      [
+       "„Ich schaffe das schon“",
+       "Z. 6–7"
+      ],
+      [
+       "„Bittet sie ihre Lehrerin um Hilfe“",
+       "Z. 8–9"
+      ],
+      [
+       "„Traut ihr viel zu“",
+       "Z. 11"
+      ],
+      [
+       "„Mannschaftskapitänin“",
+       "Z. 12"
+      ]
+     ],
+     "erklaerung": "Gib immer alle Zeilen an, über die sich die Stelle erstreckt."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Risiko- oder Schutzfaktor?",
+     "kategorien": [
+      {
+       "name": "Risikofaktoren",
+       "items": [
+        "Alkoholkonsum des Vaters (Z. 2)",
+        "chronischer Streit (Z. 3)",
+        "wenig Geld (Z. 3)"
+       ]
+      },
+      {
+       "name": "Personale Schutzfaktoren",
+       "items": [
+        "„Ich schaffe das schon“: Selbstwirksamkeit und Optimismus (Z. 6–7)",
+        "holt sich Hilfe und lernt weiter: Bewältigungsstrategie (Z. 8–9)"
+       ]
+      },
+      {
+       "name": "Soziale Schutzfaktoren",
+       "items": [
+        "Großmutter hört zu und traut ihr viel zu (Z. 11)",
+        "enge Freundinnen im Verein (Z. 12)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 2 · Resilienz",
+   "titel": "Resilienz: Risiko- und Schutzfaktoren: Transfer bauen und schreiben",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Selin",
+     "zeilen": [
+      "Selin (16) wächst in einer kleinen Wohnung auf. Ihr",
+      "Vater trinkt seit Jahren viel Alkohol, zu Hause gibt",
+      "es fast täglich Streit. Die Familie hat wenig Geld,",
+      "und Selin muss oft auf ihre kleine Schwester",
+      "aufpassen.",
+      "",
+      "Selin ist trotzdem eine gute Schülerin. Sie sagt: „Ich",
+      "schaffe das schon, ich finde immer einen Weg.“ Nach",
+      "einer schlechten Mathenote bittet sie ihre Lehrerin um",
+      "Hilfe und lernt mit einer Mitschülerin weiter.",
+      "",
+      "Ihre Großmutter, die im selben Haus wohnt, hört ihr",
+      "jeden Abend zu und traut ihr viel zu. Im",
+      "Volleyballverein ist Selin Mannschaftskapitänin und",
+      "hat dort mehrere enge Freundinnen."
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Zeigen Sie am Beispiel von Selin, dass sie trotz hoher Risiken resilient ist, und begründen Sie dies mit Risiko- und Schutzfaktoren."
+    },
+    {
+     "typ": "text",
+     "text": "Jetzt baust du den Transfer: **Beleg, Deutung, Begründung, Einordnung**. Bringe zuerst die Sätze in die richtige Reihenfolge, finde dann den fehlenden Schritt und schreibe zum Schluss selbst."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Sätze in die richtige Reihenfolge.",
+     "hinweis": "Beleg → Deutung → Begründung → Einordnung",
+     "absaetze": [
+      "Selin wächst mit umweltbezogenen Risikofaktoren auf: Ihr Vater trinkt seit Jahren viel Alkohol (Z. 2), es gibt fast täglich Streit und die Familie hat wenig Geld (Z. 3; Z. 3).",
+      "Gleichzeitig hat sie Schutzfaktoren: Sie traut sich selbst viel zu („Ich schaffe das schon“, Z. 6–7), holt sich Hilfe (Z. 8–9) und findet in der Großmutter (Z. 11) und den Freundinnen im Verein (Z. 12) stabile soziale Unterstützung.",
+      "Weil diese personalen und sozialen Schutzfaktoren die Belastungen ausgleichen, kann sich Selin trotz der hohen Risiken positiv entwickeln, zum Beispiel gute schulische Leistungen zeigen.",
+      "Selin ist damit ein Beispiel für Resilienz und nicht für Vulnerabilität: Sie übersteht die schwierige Lebenssituation erfolgreich. Resilienz ist keine feste Größe und kann durch Schutzfaktoren gefördert werden."
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Dieser Transfer ist unvollständig: „Selins Großmutter hört ihr zu und traut ihr viel zu. Das ist ein sozialer Schutzfaktor. Weil solche Schutzfaktoren Belastungen ausgleichen, ist Selin resilient.“ Was fehlt an erster Stelle?",
+     "optionen": [
+      "Beleg mit Zeilenangabe (und Beleg der Risikofaktoren)",
+      "Begründung",
+      "Einordnung",
+      "Ein Fachbegriff"
+     ],
+     "richtig": 0,
+     "erklaerung": "Es steht keine **Zeilenangabe** da, und die **Risikofaktoren** werden nicht belegt. Ohne Beleg bleibt der Transfer eine Behauptung."
+    },
+    {
+     "typ": "frei",
+     "frage": "Zeigen Sie am Beispiel von Selin, dass sie trotz hoher Risiken resilient ist, und begründen Sie dies mit Risiko- und Schutzfaktoren.",
+     "hinweis": "Vier bis sechs Sätze: Risikofaktoren belegen, Schutzfaktoren belegen, mit „weil“ begründen, einordnen.",
+     "muster": "Selin wächst mit umweltbezogenen Risikofaktoren auf: Ihr Vater trinkt seit Jahren viel Alkohol (Z. 2), es gibt fast täglich Streit und die Familie hat wenig Geld (Z. 3; Z. 3). Gleichzeitig hat sie Schutzfaktoren: Sie traut sich selbst viel zu („Ich schaffe das schon“, Z. 6–7), holt sich Hilfe (Z. 8–9) und findet in der Großmutter (Z. 11) und den Freundinnen im Verein (Z. 12) stabile soziale Unterstützung. Weil diese personalen und sozialen Schutzfaktoren die Belastungen ausgleichen, kann sich Selin trotz der hohen Risiken positiv entwickeln, zum Beispiel gute schulische Leistungen zeigen. Selin ist damit ein Beispiel für Resilienz und nicht für Vulnerabilität: Sie übersteht die schwierige Lebenssituation erfolgreich. Resilienz ist keine feste Größe und kann durch Schutzfaktoren gefördert werden.",
+     "kriterien": [
+      "Ich habe **Risikofaktoren** mit Zeilenangabe belegt.",
+      "Ich habe **personale und soziale Schutzfaktoren** mit Zeilenangabe belegt.",
+      "Ich habe begründet: **trotz Risiko positive Entwicklung, weil Schutzfaktoren wirken**.",
+      "Ich habe am Ende **eingeordnet**: Resilienz statt Vulnerabilität."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 3 · Lebensspanne nach Baltes",
+   "titel": "Entwicklung im Alter: Theorie der Lebensspanne: Theorie und Fall",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Bei Baltes musst du im Fall **Wachstum und Abbau** finden und die richtige **Leitlinie** zuordnen. Die Begründung zeigt, **wie** Verluste ausgeglichen werden oder wo Spielräume und Grenzen liegen."
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Leitlinie 2",
+       "farbe": "blau",
+       "text": "Verschiedene Dimensionen einer Funktion verlaufen unterschiedlich: Erfahrungswissen bleibt, die Verarbeitungsgeschwindigkeit nimmt ab."
+      },
+      {
+       "label": "Leitlinie 3",
+       "farbe": "gelb",
+       "text": "Es gibt Spielräume (Training) und Grenzen für Entwicklungsförderung."
+      },
+      {
+       "label": "Leitlinie 4",
+       "farbe": "gruen",
+       "text": "Verluste können potentiell kompensiert werden (selektive Optimierung)."
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "label": "Selektive Optimierung",
+     "text": "Das Entwicklungsmodell der selektiven Optimierung geht davon aus, dass Einbußen in einzelnen Funktionsbereichen mit einer Optimierung in anderen kompensiert werden können."
+    },
+    {
+     "typ": "merke",
+     "label": "Lebensspanne",
+     "text": "Entwicklung ist ein lebenslanger Prozess, nicht auf einzelne Kindheitsphasen beschränkt. Es gibt in jeder Lebensphase **Wachstum und Abbau**."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Spielraum",
+       "Gedächtnisstrategien lassen sich auch im Alter trainieren."
+      ],
+      [
+       "Grenze",
+       "Die Verarbeitungsgeschwindigkeit älterer Menschen ist deutlich niedriger."
+      ],
+      [
+       "selektive Optimierung",
+       "Einbußen in einem Bereich werden durch Optimierung in einem anderen ausgeglichen."
+      ],
+      [
+       "verschiedene Dimensionen",
+       "Erfahrungswissen bleibt, Geschwindigkeit nimmt ab."
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Frau Kern",
+     "zeilen": [
+      "Frau Kern (72) hat 40 Jahre als Sekretärin gearbeitet.",
+      "Seit einem Jahr merkt sie, dass sie bei",
+      "Reaktionsspielen am Tablet deutlich langsamer ist als",
+      "ihre Enkelin (19).",
+      "",
+      "Beim Tippen am Computer ist sie trotzdem noch genauso",
+      "schnell wie früher, weil sie dank ihrer Erfahrung die",
+      "nächsten Wörter schon im Kopf hat. Seit einem",
+      "Gedächtnistraining im Seniorentreff merkt sie sich",
+      "Namen und Zahlen besser.",
+      "",
+      "Nach einem Sturz kann sie nicht mehr wandern.",
+      "Stattdessen hat sie mit Aquagymnastik begonnen und",
+      "lernt gerade, per Video mit ihren Enkeln zu",
+      "telefonieren."
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Erläutern Sie am Beispiel von Frau Kern, dass Altern nicht mit Abbau gleichzusetzen ist (Theorie der Lebensspanne nach Baltes), und begründen Sie Ihre Aussage mit Belegen aus dem Text."
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 3 · Lebensspanne nach Baltes",
+   "titel": "Entwicklung im Alter: Theorie der Lebensspanne: Belege finden",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Frau Kern",
+     "zeilen": [
+      "Frau Kern (72) hat 40 Jahre als Sekretärin gearbeitet.",
+      "Seit einem Jahr merkt sie, dass sie bei",
+      "Reaktionsspielen am Tablet deutlich langsamer ist als",
+      "ihre Enkelin (19).",
+      "",
+      "Beim Tippen am Computer ist sie trotzdem noch genauso",
+      "schnell wie früher, weil sie dank ihrer Erfahrung die",
+      "nächsten Wörter schon im Kopf hat. Seit einem",
+      "Gedächtnistraining im Seniorentreff merkt sie sich",
+      "Namen und Zahlen besser.",
+      "",
+      "Nach einem Sturz kann sie nicht mehr wandern.",
+      "Stattdessen hat sie mit Aquagymnastik begonnen und",
+      "lernt gerade, per Video mit ihren Enkeln zu",
+      "telefonieren."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Beleg heißt:** Du nennst die Stelle und gibst **alle Zeilen** an, über die sie sich erstreckt. Zuerst findest du die Stellen, dann ordnest du sie der Theorie zu."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder Textstelle die Zeilenangabe zu.",
+     "paare": [
+      [
+       "„Bei Reaktionsspielen am Tablet deutlich langsamer“",
+       "Z. 2–3"
+      ],
+      [
+       "„Genauso schnell wie früher“",
+       "Z. 5–6"
+      ],
+      [
+       "„Merkt sie sich Namen und Zahlen besser“",
+       "Z. 8–9"
+      ],
+      [
+       "„Nicht mehr wandern“",
+       "Z. 10"
+      ],
+      [
+       "„Aquagymnastik begonnen“",
+       "Z. 11"
+      ],
+      [
+       "„Per Video mit ihren Enkeln zu telefonieren“",
+       "Z. 12–13"
+      ]
+     ],
+     "erklaerung": "Gib immer alle Zeilen an, über die sich die Stelle erstreckt."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Wachstum, Verlust oder Ausgleich?",
+     "kategorien": [
+      {
+       "name": "Verlust (Abbau)",
+       "items": [
+        "langsamer bei Reaktionsspielen (Z. 2–3)",
+        "kann nicht mehr wandern (Z. 10)"
+       ]
+      },
+      {
+       "name": "Ausgleich (selektive Optimierung)",
+       "items": [
+        "tippt dank Erfahrung genauso schnell (Z. 5–6)",
+        "beginnt Aquagymnastik statt Wandern (Z. 11)"
+       ]
+      },
+      {
+       "name": "Wachstum",
+       "items": [
+        "merkt sich Namen und Zahlen besser (Z. 8–9)",
+        "lernt Videotelefonie (Z. 12–13)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 3 · Lebensspanne nach Baltes",
+   "titel": "Entwicklung im Alter: Theorie der Lebensspanne: Transfer bauen und schreiben",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Frau Kern",
+     "zeilen": [
+      "Frau Kern (72) hat 40 Jahre als Sekretärin gearbeitet.",
+      "Seit einem Jahr merkt sie, dass sie bei",
+      "Reaktionsspielen am Tablet deutlich langsamer ist als",
+      "ihre Enkelin (19).",
+      "",
+      "Beim Tippen am Computer ist sie trotzdem noch genauso",
+      "schnell wie früher, weil sie dank ihrer Erfahrung die",
+      "nächsten Wörter schon im Kopf hat. Seit einem",
+      "Gedächtnistraining im Seniorentreff merkt sie sich",
+      "Namen und Zahlen besser.",
+      "",
+      "Nach einem Sturz kann sie nicht mehr wandern.",
+      "Stattdessen hat sie mit Aquagymnastik begonnen und",
+      "lernt gerade, per Video mit ihren Enkeln zu",
+      "telefonieren."
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Erläutern Sie am Beispiel von Frau Kern, dass Altern nicht mit Abbau gleichzusetzen ist (Theorie der Lebensspanne nach Baltes), und begründen Sie Ihre Aussage mit Belegen aus dem Text."
+    },
+    {
+     "typ": "text",
+     "text": "Jetzt baust du den Transfer: **Beleg, Deutung, Begründung, Einordnung**. Bringe zuerst die Sätze in die richtige Reihenfolge, finde dann den fehlenden Schritt und schreibe zum Schluss selbst."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Sätze in die richtige Reihenfolge.",
+     "hinweis": "Beleg → Deutung → Begründung → Einordnung",
+     "absaetze": [
+      "Frau Kern ist bei Reaktionsspielen deutlich langsamer als ihre Enkelin (Z. 2–3), beim Tippen aber noch genauso schnell wie früher (Z. 5–6).",
+      "Das zeigt, dass sich verschiedene Dimensionen einer Funktion unterschiedlich entwickeln: Die Verarbeitungsgeschwindigkeit sinkt, das Erfahrungswissen bleibt erhalten.",
+      "Weil Frau Kern ihre Erfahrung nutzt, um die Verlangsamung auszugleichen (Z. 6–7), erreicht sie trotz des Verlusts dasselbe Ergebnis. Das entspricht der selektiven Optimierung. Ihr Gedächtnistraining (Z. 8–9) nutzt zusätzlich einen Spielraum der Entwicklung.",
+      "Damit zeigt der Fall, dass Altern nicht mit Abbau gleichzusetzen ist: Es gibt Verluste (kein Wandern mehr, Z. 10) und zugleich Wachstum (Videotelefonie, Z. 12–13), wie es die Theorie der Lebensspanne nach Baltes beschreibt."
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Dieser Transfer ist unvollständig: „Frau Kern tippt noch genauso schnell wie früher (Z. 5–6), obwohl sie bei Reaktionsspielen langsamer ist (Z. 2–3). Das ist selektive Optimierung nach Baltes.“ Was fehlt?",
+     "optionen": [
+      "Beleg mit Zeilenangabe",
+      "Deutung mit Fachbegriff",
+      "Begründung, wie der Ausgleich zustande kommt (Erfahrung gleicht Verlangsamung aus)",
+      "Einordnung in Wachstum und Abbau"
+     ],
+     "richtig": 2,
+     "erklaerung": "Der Fachbegriff steht schon da, aber **warum** es selektive Optimierung ist, fehlt: Frau Kern gleicht die Verlangsamung mit ihrer Erfahrung aus."
+    },
+    {
+     "typ": "frei",
+     "frage": "Erläutern Sie am Beispiel von Frau Kern, dass Altern nicht mit Abbau gleichzusetzen ist (Theorie der Lebensspanne nach Baltes), und begründen Sie Ihre Aussage mit Belegen aus dem Text.",
+     "hinweis": "Vier bis sechs Sätze: Belege mit Zeilen, Leitlinie benennen, Ausgleich begründen, Fazit „Altern ≠ Abbau“.",
+     "muster": "Frau Kern ist bei Reaktionsspielen deutlich langsamer als ihre Enkelin (Z. 2–3), beim Tippen aber noch genauso schnell wie früher (Z. 5–6). Das zeigt, dass sich verschiedene Dimensionen einer Funktion unterschiedlich entwickeln: Die Verarbeitungsgeschwindigkeit sinkt, das Erfahrungswissen bleibt erhalten. Weil Frau Kern ihre Erfahrung nutzt, um die Verlangsamung auszugleichen (Z. 6–7), erreicht sie trotz des Verlusts dasselbe Ergebnis. Das entspricht der selektiven Optimierung. Ihr Gedächtnistraining (Z. 8–9) nutzt zusätzlich einen Spielraum der Entwicklung. Damit zeigt der Fall, dass Altern nicht mit Abbau gleichzusetzen ist: Es gibt Verluste (kein Wandern mehr, Z. 10) und zugleich Wachstum (Videotelefonie, Z. 12–13), wie es die Theorie der Lebensspanne nach Baltes beschreibt.",
+     "kriterien": [
+      "Ich habe **Verlust und Ausgleich** mit Zeilenangaben belegt.",
+      "Ich habe die passende **Leitlinie** benannt (verschiedene Dimensionen, selektive Optimierung, Spielraum).",
+      "Ich habe begründet, **wie** der Verlust ausgeglichen wird.",
+      "Ich habe am Ende **eingeordnet**: Altern ist nicht gleich Abbau (Wachstum und Abbau)."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 4 · Feinfühligkeit",
+   "titel": "Feinfühligkeit nach Ainsworth: Theorie und Fall",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Bei Feinfühligkeit ordnest du jede Textstelle einem der **fünf Bausteine** zu. Beim **Begründen** zeigst du, was das Verhalten für das **Kind** bedeutet."
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "1 Signale wahrnehmen",
+       "farbe": "pfirsich",
+       "text": "Die Bezugsperson ist erreichbar und bemerkt auch leise Zeichen."
+      },
+      {
+       "label": "2 Richtig interpretieren",
+       "farbe": "blau",
+       "text": "Die Signale werden ohne Verzerrung gedeutet, nicht nach eigenen Wünschen oder Stimmungen."
+      },
+      {
+       "label": "3 Bedürfnis erkennen",
+       "farbe": "gelb",
+       "text": "Die Bezugsperson versetzt sich in das Kind hinein und erkennt, was hinter dem Signal steckt."
+      },
+      {
+       "label": "4 Angemessen reagieren",
+       "farbe": "gruen",
+       "text": "Die Reaktion passt zur Situation und zum Kind, nicht zum Wunsch des Erwachsenen."
+      },
+      {
+       "label": "5 Prompt reagieren",
+       "farbe": "rot",
+       "text": "Die Reaktion folgt in einer für das Kind erträglichen Zeit."
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "label": "Feinfühligkeit",
+     "text": "Feinfühligkeit im Umgang mit dem Kind bedeutet, seine Signale wahrzunehmen, richtig zu interpretieren und angemessen und sofort darauf zu reagieren."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "Signale wahrnehmen",
+       "Die Mutter hört auch ein leises Quengeln."
+      ],
+      [
+       "Richtig interpretieren",
+       "Sie deutet das Signal nicht nach ihrer Stimmung."
+      ],
+      [
+       "Angemessen reagieren",
+       "Sie gibt Nähe, wenn das Kind Nähe braucht."
+      ],
+      [
+       "Prompt reagieren",
+       "Sie geht sofort hin."
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Frau Demir und Elif",
+     "zeilen": [
+      "Elif (8 Monate) quengelt am Nachmittag im Nebenzimmer.",
+      "Ihre Mutter, Frau Demir, hört das leise Quengeln trotz",
+      "laufendem Radio sofort.",
+      "",
+      "Sie geht zu Elif und überlegt: „Hunger hat sie nicht,",
+      "sie hat vorhin gegessen. Nach dem lauten Besuch heute",
+      "Morgen will sie Nähe.“ Sie nimmt Elif auf den Arm und",
+      "wiegt sie. Das dauert keine Minute, dann ist Elif",
+      "ruhig.",
+      "",
+      "Am Abend ist Frau Demir müde und will, dass Elif",
+      "schnell einschläft. Als Elif unruhig wird und die Arme",
+      "nach ihr ausstreckt, denkt Frau Demir: „Sie will mich",
+      "nur ärgern.“ Sie legt Elif ins Bett und schließt die",
+      "Tür. Elif weint lange allein im Zimmer."
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Beurteilen Sie anhand der Fallbeispiele (Nachmittag und Abend), wie feinfühlig Frau Demir mit Elif umgeht, und begründen Sie die Folgen für das Kind."
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 4 · Feinfühligkeit",
+   "titel": "Feinfühligkeit nach Ainsworth: Belege finden",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Frau Demir und Elif",
+     "zeilen": [
+      "Elif (8 Monate) quengelt am Nachmittag im Nebenzimmer.",
+      "Ihre Mutter, Frau Demir, hört das leise Quengeln trotz",
+      "laufendem Radio sofort.",
+      "",
+      "Sie geht zu Elif und überlegt: „Hunger hat sie nicht,",
+      "sie hat vorhin gegessen. Nach dem lauten Besuch heute",
+      "Morgen will sie Nähe.“ Sie nimmt Elif auf den Arm und",
+      "wiegt sie. Das dauert keine Minute, dann ist Elif",
+      "ruhig.",
+      "",
+      "Am Abend ist Frau Demir müde und will, dass Elif",
+      "schnell einschläft. Als Elif unruhig wird und die Arme",
+      "nach ihr ausstreckt, denkt Frau Demir: „Sie will mich",
+      "nur ärgern.“ Sie legt Elif ins Bett und schließt die",
+      "Tür. Elif weint lange allein im Zimmer."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Beleg heißt:** Du nennst die Stelle und gibst **alle Zeilen** an, über die sie sich erstreckt. Zuerst findest du die Stellen, dann ordnest du sie der Theorie zu."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder Textstelle die Zeilenangabe zu.",
+     "paare": [
+      [
+       "„Hört das leise Quengeln trotz laufendem Radio“",
+       "Z. 2–3"
+      ],
+      [
+       "„Nimmt Elif auf den Arm“",
+       "Z. 6"
+      ],
+      [
+       "„Das dauert keine Minute“",
+       "Z. 7"
+      ],
+      [
+       "„Sie will mich nur ärgern“",
+       "Z. 11–12"
+      ],
+      [
+       "„Schließt die Tür“",
+       "Z. 12–13"
+      ]
+     ],
+     "erklaerung": "Gib immer alle Zeilen an, über die sich die Stelle erstreckt."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Welcher Baustein ist gemeint?",
+     "kategorien": [
+      {
+       "name": "Signale wahrnehmen",
+       "items": [
+        "hört das Quengeln trotz Radio (Z. 2–3)"
+       ]
+      },
+      {
+       "name": "Richtig deuten, Bedürfnis erkennen",
+       "items": [
+        "„Hunger hat sie nicht“ (Z. 4)",
+        "„will sie Nähe“ (Z. 6)"
+       ]
+      },
+      {
+       "name": "Angemessen und prompt reagieren",
+       "items": [
+        "nimmt Elif auf den Arm (Z. 6)",
+        "„Das dauert keine Minute“ (Z. 7)"
+       ]
+      },
+      {
+       "name": "Nicht feinfühlig (Abend)",
+       "items": [
+        "„Sie will mich nur ärgern“ (Z. 11–12)",
+        "schließt die Tür (Z. 12–13)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 4 · Feinfühligkeit",
+   "titel": "Feinfühligkeit nach Ainsworth: Transfer bauen und schreiben",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Frau Demir und Elif",
+     "zeilen": [
+      "Elif (8 Monate) quengelt am Nachmittag im Nebenzimmer.",
+      "Ihre Mutter, Frau Demir, hört das leise Quengeln trotz",
+      "laufendem Radio sofort.",
+      "",
+      "Sie geht zu Elif und überlegt: „Hunger hat sie nicht,",
+      "sie hat vorhin gegessen. Nach dem lauten Besuch heute",
+      "Morgen will sie Nähe.“ Sie nimmt Elif auf den Arm und",
+      "wiegt sie. Das dauert keine Minute, dann ist Elif",
+      "ruhig.",
+      "",
+      "Am Abend ist Frau Demir müde und will, dass Elif",
+      "schnell einschläft. Als Elif unruhig wird und die Arme",
+      "nach ihr ausstreckt, denkt Frau Demir: „Sie will mich",
+      "nur ärgern.“ Sie legt Elif ins Bett und schließt die",
+      "Tür. Elif weint lange allein im Zimmer."
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Beurteilen Sie anhand der Fallbeispiele (Nachmittag und Abend), wie feinfühlig Frau Demir mit Elif umgeht, und begründen Sie die Folgen für das Kind."
+    },
+    {
+     "typ": "text",
+     "text": "Jetzt baust du den Transfer: **Beleg, Deutung, Begründung, Einordnung**. Bringe zuerst die Sätze in die richtige Reihenfolge, finde dann den fehlenden Schritt und schreibe zum Schluss selbst."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Sätze in die richtige Reihenfolge.",
+     "hinweis": "Beleg → Deutung → Begründung → Einordnung",
+     "absaetze": [
+      "Am Nachmittag ist Frau Demir feinfühlig: Sie hört Elifs leises Quengeln trotz Radio (Z. 2–3), erkennt ihr Bedürfnis nach Nähe (Z. 6) und reagiert sofort, indem sie Elif auf den Arm nimmt (Z. 6; Z. 7).",
+      "Am Abend ist sie dagegen nicht feinfühlig: Sie deutet Elifs ausgestreckte Arme falsch als Ärgern (Z. 11–12) und lässt sie allein weinen (Z. 12–13).",
+      "Weil die Mutter am Nachmittag Elifs Signale richtig deutet und prompt beantwortet, erlebt Elif, dass ihre Signale etwas bewirken. Am Abend erlebt sie das Gegenteil, deshalb bleibt ihr Bedürfnis nach Nähe unbeantwortet.",
+      "Frau Demirs Verhalten ist damit nur zeitweise feinfühlig. Feinfühligkeit gilt nach Ainsworth als wichtigster Einflussfaktor für eine sichere Bindung; zeigt sie sie häufig nicht, kann das die Bindungsqualität verschlechtern."
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Dieser Transfer ist unvollständig: „Am Abend sagt Frau Demir: ‚Sie will mich nur ärgern‘ (Z. 11–12). Elif weint lange allein im Zimmer (Z. 13). Weil ihr Bedürfnis nach Nähe unbeantwortet bleibt, erlebt sie: Meine Signale bewirken nichts. Das kann die Bindung verschlechtern.“ Welcher Schritt fehlt?",
+     "optionen": [
+      "Beleg mit Zeilenangabe",
+      "Deutung mit Fachbegriff (falsch interpretieren, nicht feinfühlig)",
+      "Begründung",
+      "Einordnung"
+     ],
+     "richtig": 1,
+     "erklaerung": "Beleg, Begründung und Einordnung sind da. Es fehlt der **Fachbegriff**: Frau Demir **interpretiert** das Signal **falsch** und ist deshalb **nicht feinfühlig**."
+    },
+    {
+     "typ": "frei",
+     "frage": "Beurteilen Sie anhand der Fallbeispiele (Nachmittag und Abend), wie feinfühlig Frau Demir mit Elif umgeht, und begründen Sie die Folgen für das Kind.",
+     "hinweis": "Vier bis sechs Sätze: Belege zu den Bausteinen, Fachbegriffe, Folge für das Kind, Einordnung.",
+     "muster": "Am Nachmittag ist Frau Demir feinfühlig: Sie hört Elifs leises Quengeln trotz Radio (Z. 2–3), erkennt ihr Bedürfnis nach Nähe (Z. 6) und reagiert sofort, indem sie Elif auf den Arm nimmt (Z. 6; Z. 7). Am Abend ist sie dagegen nicht feinfühlig: Sie deutet Elifs ausgestreckte Arme falsch als Ärgern (Z. 11–12) und lässt sie allein weinen (Z. 12–13). Weil die Mutter am Nachmittag Elifs Signale richtig deutet und prompt beantwortet, erlebt Elif, dass ihre Signale etwas bewirken. Am Abend erlebt sie das Gegenteil, deshalb bleibt ihr Bedürfnis nach Nähe unbeantwortet. Frau Demirs Verhalten ist damit nur zeitweise feinfühlig. Feinfühligkeit gilt nach Ainsworth als wichtigster Einflussfaktor für eine sichere Bindung; zeigt sie sie häufig nicht, kann das die Bindungsqualität verschlechtern.",
+     "kriterien": [
+      "Ich habe Belege für **Nachmittag und Abend** mit Zeilenangabe genannt.",
+      "Ich habe **Bausteine der Feinfühligkeit** benannt (wahrnehmen, interpretieren, angemessen, prompt).",
+      "Ich habe die **Folge für das Kind** begründet (Signale bewirken etwas / nichts).",
+      "Ich habe am Ende **eingeordnet** (zeitweise feinfühlig, wichtigster Einflussfaktor für sichere Bindung)."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 5 · Entwicklungsaufgaben des Jugendalters",
+   "titel": "Entwicklungsaufgaben im Jugendalter: Theorie und Fall",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Hier belegst du **mehrere Aufgaben** nacheinander. Die Begründung nennt die **Quelle**, aus der die Aufgabe entsteht (körperliche Reife, Erwartungen der Gesellschaft, persönliche Ziele und Werte)."
+    },
+    {
+     "typ": "aufbau",
+     "zeilen": [
+      {
+       "label": "Neue körperliche Gestalt akzeptieren",
+       "farbe": "pfirsich",
+       "text": "Der veränderte Körper gehört zu mir, auch wenn er mir nicht immer gefällt."
+      },
+      {
+       "label": "Emotionale Ablösung von den Eltern",
+       "farbe": "blau",
+       "text": "Wunsch nach Unabhängigkeit; die Peergroup wird wichtiger; die Beziehung zu den Eltern verändert sich, sie bricht nicht ab."
+      },
+      {
+       "label": "Berufliche Laufbahn vorbereiten",
+       "farbe": "gelb",
+       "text": "Lebensziele klären, Ausbildung und Berufswahl, wirtschaftliche Selbstständigkeit."
+      },
+      {
+       "label": "Identität finden",
+       "farbe": "gruen",
+       "text": "Wer bin ich? Selbstverständnis als einmalige Person."
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "label": "Entwicklungsaufgabe",
+     "text": "Unter einer Entwicklungsaufgabe versteht man eine Anforderung, die in einem bestimmten Lebensabschnitt eines Menschen auftritt und in diesem Abschnitt bewältigt werden muss."
+    },
+    {
+     "typ": "merke",
+     "label": "Quellen",
+     "text": "Entwicklungsaufgaben entstehen aus drei Quellen: **körperliche Reife**, **Erwartungen der Gesellschaft** und **persönliche Ziele und Werte**."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne zu.",
+     "paare": [
+      [
+       "körperliche Reife",
+       "Der Körper verändert sich durch Hormone."
+      ],
+      [
+       "Erwartungen der Gesellschaft",
+       "Mit sechs Jahren beginnt die Schulpflicht."
+      ],
+      [
+       "persönliche Ziele und Werte",
+       "Eine junge Frau möchte eine Familie gründen."
+      ],
+      [
+       "Lebensabschnitt",
+       "Zeitspanne, in der bestimmte Anforderungen hervortreten"
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Mia",
+     "zeilen": [
+      "Mia (17) besucht die 11. Klasse der FOS. Morgens steht",
+      "sie lange vor dem Spiegel und sagt zu ihrer Freundin:",
+      "„Seit dem Sommer fühlt sich mein Körper fremd an.“",
+      "",
+      "Am Wochenende ist sie fast nur noch mit ihrer Clique",
+      "unterwegs. Fragt ihre Mutter, wo sie war, antwortet",
+      "Mia genervt: „Ich muss dir nicht alles erzählen.“",
+      "Trotzdem schreibt sie ihrer Mutter, wenn es spät wird.",
+      "",
+      "Im Praktikum in einer Kita merkt Mia, dass ihr die",
+      "Arbeit mit Kindern gefällt. Sie überlegt, ob sie",
+      "Erzieherin werden oder Soziale Arbeit studieren soll.",
+      "Ihre Eltern erwarten, dass sie „etwas Sicheres“ macht.",
+      "Mia fragt sich: „Wer bin ich eigentlich, und was will",
+      "ich wirklich?“"
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Zeigen Sie am Beispiel von Mia Entwicklungsaufgaben des Jugendalters auf und begründen Sie, wie diese Aufgaben entstehen."
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 5 · Entwicklungsaufgaben des Jugendalters",
+   "titel": "Entwicklungsaufgaben im Jugendalter: Belege finden",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Mia",
+     "zeilen": [
+      "Mia (17) besucht die 11. Klasse der FOS. Morgens steht",
+      "sie lange vor dem Spiegel und sagt zu ihrer Freundin:",
+      "„Seit dem Sommer fühlt sich mein Körper fremd an.“",
+      "",
+      "Am Wochenende ist sie fast nur noch mit ihrer Clique",
+      "unterwegs. Fragt ihre Mutter, wo sie war, antwortet",
+      "Mia genervt: „Ich muss dir nicht alles erzählen.“",
+      "Trotzdem schreibt sie ihrer Mutter, wenn es spät wird.",
+      "",
+      "Im Praktikum in einer Kita merkt Mia, dass ihr die",
+      "Arbeit mit Kindern gefällt. Sie überlegt, ob sie",
+      "Erzieherin werden oder Soziale Arbeit studieren soll.",
+      "Ihre Eltern erwarten, dass sie „etwas Sicheres“ macht.",
+      "Mia fragt sich: „Wer bin ich eigentlich, und was will",
+      "ich wirklich?“"
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Beleg heißt:** Du nennst die Stelle und gibst **alle Zeilen** an, über die sie sich erstreckt. Zuerst findest du die Stellen, dann ordnest du sie der Theorie zu."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Ordne jeder Textstelle die Zeilenangabe zu.",
+     "paare": [
+      [
+       "„Fühlt sich mein Körper fremd an“",
+       "Z. 3"
+      ],
+      [
+       "„Fast nur noch mit ihrer Clique unterwegs“",
+       "Z. 4–5"
+      ],
+      [
+       "„Ich muss dir nicht alles erzählen“",
+       "Z. 6"
+      ],
+      [
+       "„Schreibt sie ihrer Mutter“",
+       "Z. 7"
+      ],
+      [
+       "„Praktikum in einer Kita“",
+       "Z. 8"
+      ],
+      [
+       "„Wer bin ich eigentlich“",
+       "Z. 12"
+      ]
+     ],
+     "erklaerung": "Gib immer alle Zeilen an, über die sich die Stelle erstreckt."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Welche Entwicklungsaufgabe ist gemeint?",
+     "kategorien": [
+      {
+       "name": "Neue körperliche Gestalt akzeptieren",
+       "items": [
+        "„Mein Körper fühlt sich fremd an“ (Z. 3)"
+       ]
+      },
+      {
+       "name": "Emotionale Ablösung von den Eltern",
+       "items": [
+        "fast nur noch mit der Clique unterwegs (Z. 4–5)",
+        "„Ich muss dir nicht alles erzählen“ (Z. 6)",
+        "schreibt der Mutter trotzdem (Z. 7)"
+       ]
+      },
+      {
+       "name": "Berufliche Laufbahn vorbereiten",
+       "items": [
+        "Praktikum in einer Kita (Z. 8)",
+        "Erzieherin oder Studium überlegen (Z. 10)"
+       ]
+      },
+      {
+       "name": "Identität finden",
+       "items": [
+        "„Wer bin ich eigentlich?“ (Z. 12)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Thema 5 · Entwicklungsaufgaben des Jugendalters",
+   "titel": "Entwicklungsaufgaben im Jugendalter: Transfer bauen und schreiben",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fallbeispiel: Mia",
+     "zeilen": [
+      "Mia (17) besucht die 11. Klasse der FOS. Morgens steht",
+      "sie lange vor dem Spiegel und sagt zu ihrer Freundin:",
+      "„Seit dem Sommer fühlt sich mein Körper fremd an.“",
+      "",
+      "Am Wochenende ist sie fast nur noch mit ihrer Clique",
+      "unterwegs. Fragt ihre Mutter, wo sie war, antwortet",
+      "Mia genervt: „Ich muss dir nicht alles erzählen.“",
+      "Trotzdem schreibt sie ihrer Mutter, wenn es spät wird.",
+      "",
+      "Im Praktikum in einer Kita merkt Mia, dass ihr die",
+      "Arbeit mit Kindern gefällt. Sie überlegt, ob sie",
+      "Erzieherin werden oder Soziale Arbeit studieren soll.",
+      "Ihre Eltern erwarten, dass sie „etwas Sicheres“ macht.",
+      "Mia fragt sich: „Wer bin ich eigentlich, und was will",
+      "ich wirklich?“"
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Zeigen Sie am Beispiel von Mia Entwicklungsaufgaben des Jugendalters auf und begründen Sie, wie diese Aufgaben entstehen."
+    },
+    {
+     "typ": "text",
+     "text": "Jetzt baust du den Transfer: **Beleg, Deutung, Begründung, Einordnung**. Bringe zuerst die Sätze in die richtige Reihenfolge, finde dann den fehlenden Schritt und schreibe zum Schluss selbst."
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Bringe die Sätze in die richtige Reihenfolge.",
+     "hinweis": "Beleg → Deutung → Begründung → Einordnung",
+     "absaetze": [
+      "Mia empfindet ihren Körper als fremd (Z. 3), ist fast nur noch mit ihrer Clique unterwegs (Z. 4–5), erzählt ihrer Mutter nicht mehr alles (Z. 6), überlegt, Erzieherin zu werden oder Soziale Arbeit zu studieren (Z. 10), und fragt sich, wer sie eigentlich ist (Z. 12).",
+      "Das sind typische Entwicklungsaufgaben des Jugendalters: die neue körperliche Gestalt akzeptieren, sich emotional von den Eltern ablösen, die berufliche Laufbahn vorbereiten und die Identität finden.",
+      "Weil sich Mias Körper durch die Pubertät verändert (körperliche Reife), ihre Eltern etwas „Sicheres“ erwarten (Z. 11) und sie eigene Ziele entwickelt (Z. 8), entstehen diese Anforderungen gerade jetzt. Mia muss sie in diesem Lebensabschnitt bewältigen.",
+      "Damit befindet sich Mia im Lebensabschnitt Jugendalter. Dass sie sich löst und trotzdem ihrer Mutter schreibt (Z. 7), zeigt, dass sich die Beziehung verändert und nicht abbricht. Gelingt die Bewältigung, erleichtert das die nächsten Aufgaben."
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Dieser Transfer ist unvollständig: „Mia empfindet ihren Körper als fremd (Z. 3), ist fast nur noch mit der Clique unterwegs (Z. 4–5) und macht ein Praktikum (Z. 8). Das sind typische Entwicklungsaufgaben des Jugendalters.“ Welcher Schritt fehlt?",
+     "optionen": [
+      "Beleg",
+      "Deutung",
+      "Begründung (Quelle der Aufgaben: körperliche Reife, Erwartungen, persönliche Ziele)",
+      "Fachbegriff „Identität“"
+     ],
+     "richtig": 2,
+     "erklaerung": "Es fehlt, **warum** diese Aufgaben jetzt entstehen: durch körperliche Reife, Erwartungen der Gesellschaft und eigene Ziele."
+    },
+    {
+     "typ": "frei",
+     "frage": "Zeigen Sie am Beispiel von Mia Entwicklungsaufgaben des Jugendalters auf und begründen Sie, wie diese Aufgaben entstehen.",
+     "hinweis": "Vier bis sechs Sätze: mehrere Belege, Aufgaben benennen, Quellen begründen, Lebensabschnitt einordnen.",
+     "muster": "Mia empfindet ihren Körper als fremd (Z. 3), ist fast nur noch mit ihrer Clique unterwegs (Z. 4–5), erzählt ihrer Mutter nicht mehr alles (Z. 6), überlegt, Erzieherin zu werden oder Soziale Arbeit zu studieren (Z. 10), und fragt sich, wer sie eigentlich ist (Z. 12). Das sind typische Entwicklungsaufgaben des Jugendalters: die neue körperliche Gestalt akzeptieren, sich emotional von den Eltern ablösen, die berufliche Laufbahn vorbereiten und die Identität finden. Weil sich Mias Körper durch die Pubertät verändert (körperliche Reife), ihre Eltern etwas „Sicheres“ erwarten (Z. 11) und sie eigene Ziele entwickelt (Z. 8), entstehen diese Anforderungen gerade jetzt. Mia muss sie in diesem Lebensabschnitt bewältigen. Damit befindet sich Mia im Lebensabschnitt Jugendalter. Dass sie sich löst und trotzdem ihrer Mutter schreibt (Z. 7), zeigt, dass sich die Beziehung verändert und nicht abbricht. Gelingt die Bewältigung, erleichtert das die nächsten Aufgaben.",
+     "kriterien": [
+      "Ich habe **mindestens drei Belege** mit Zeilenangabe genannt.",
+      "Ich habe die **Entwicklungsaufgaben** mit Fachbegriffen benannt.",
+      "Ich habe die **Quellen** (körperliche Reife, Erwartungen, persönliche Ziele) für die Begründung genutzt.",
+      "Ich habe den **Lebensabschnitt Jugendalter** und die Bewältigung eingeordnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Prüfungsformat",
+   "titel": "Der Hauptteil im Zusammenhang",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Fall: Lena und ihr Vater",
+     "zeilen": [
+      "Lena (14 Monate) und ihr Vater, Herr Brandt, sind in",
+      "einem Spielzimmer. Lena krabbelt sofort zu den",
+      "Bausteinen und beginnt zu spielen.",
+      "",
+      "Als der Vater das Zimmer verlässt, schaut Lena kurz",
+      "auf, spielt dann aber weiter, ohne zu weinen. Nach",
+      "drei Minuten kommt er zurück. Lena schaut nicht auf",
+      "und baut ihren Turm weiter. Als er sie hochnehmen",
+      "will, wendet sie den Kopf ab.",
+      "",
+      "Zu Hause reagiert Herr Brandt genervt, wenn Lena",
+      "weint: „Stell dich nicht so an, du bist doch kein Baby",
+      "mehr!“ Er setzt sie ins Laufgitter und geht in ein",
+      "anderes Zimmer. Streckt Lena die Arme nach ihm aus,",
+      "sagt er: „Jetzt nicht, ich habe zu tun.“"
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Im Fachaufsatz verbindest du alles: **Nennen, Erklären, Verdeutlichen (Transfer)**. Der Transfer besteht aus **Beleg, Deutung, Begründung und Einordnung**."
+    },
+    {
+     "typ": "strukturstreifen",
+     "titel": "Schreibe den Hauptteil zu Lena.",
+     "aufgabe": "Verdeutlichen Sie am Fallbeispiel das Verhalten von Lena und ihrem Vater und erklären Sie den Zusammenhang zwischen dem Verhalten des Vaters und dem Verhalten des Kindes.",
+     "hinweis": "Nutze die vier Felder. Die Musterlösung steht in jedem Feld.",
+     "felder": [
+      {
+       "titel": "Nennen",
+       "farbe": "pfirsich",
+       "hilfe": "Ein Satz: Welcher Bindungstyp liegt vor?",
+       "muster": "Bei Lena liegt eine unsicher-vermeidende Bindung nach Ainsworth vor."
+      },
+      {
+       "titel": "Erklären",
+       "farbe": "blau",
+       "hilfe": "Merkmale nach der Theorie: Kind und Bindungsperson.",
+       "muster": "Nach der Theorie zeigt das Kind wenig Protest bei der Trennung und meidet bei der Wiedervereinigung die Bindungsperson. Die Bindungsperson ist wenig feinfühlig und weist Bindungsbedürfnisse zurück."
+      },
+      {
+       "titel": "Verdeutlichen: Beleg und Deutung",
+       "farbe": "gelb",
+       "hilfe": "Beleg mit Zeilen, Deutung mit Fachbegriff.",
+       "muster": "Lena weint bei der Trennung nicht (Z. 5) und wendet sich beim Wiedersehen ab (Z. 8). Das ist typisches Verhalten des unsicher-vermeidenden Bindungstyps nach Ainsworth."
+      },
+      {
+       "titel": "Verdeutlichen: Begründung und Einordnung",
+       "farbe": "gruen",
+       "hilfe": "Weil … deshalb …; Fazit mit Einordnung.",
+       "muster": "Weil der Vater Lenas Weinen zurückweist (Z. 10) und ihre ausgestreckten Arme abweist (Z. 13), hat sie gelernt, dass ihr Bedürfnis nach Nähe nicht erfüllt wird. Deshalb unterdrückt sie ihr Bindungsverhalten und wendet sich dem Spielzeug zu. Das Verhalten des Vaters erklärt also das Verhalten des Kindes: Lena schützt sich vor erneuter Zurückweisung, was für den Typ A kennzeichnend ist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Zum Mitnehmen",
+   "titel": "Das Wichtigste auf einen Blick",
+   "bloecke": [
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen zum Transfer sind richtig?",
+     "aussagen": [
+      {
+       "text": "Ein Beleg braucht eine Zeilenangabe.",
+       "richtig": true,
+       "erklaerung": "So findet die Korrektur die Stelle sofort."
+      },
+      {
+       "text": "Den Fall nachzuerzählen reicht als Transfer aus.",
+       "richtig": false,
+       "erklaerung": "Nacherzählen ersetzt weder die Deutung noch die Begründung."
+      },
+      {
+       "text": "Die Begründung erklärt, warum das Verhalten der einen Person zum Verhalten der anderen passt.",
+       "richtig": true,
+       "erklaerung": "Mit „weil … deshalb“ zeigst du den Zusammenhang."
+      },
+      {
+       "text": "Die Einordnung beantwortet am Ende, zu welchem Typ, welcher Phase oder Aufgabe der Fall gehört.",
+       "richtig": true,
+       "erklaerung": "Sie schließt den Transfer ab."
+      },
+      {
+       "text": "Fachbegriffe sind beim Deuten nicht nötig.",
+       "richtig": false,
+       "erklaerung": "Der Fachbegriff zeigt, dass du die Theorie auf den Fall anwendest."
+      }
+     ]
+    },
+    {
+     "typ": "merke",
+     "label": "Das nimmst du mit",
+     "text": "**Beleg** (Textstelle mit Zeile) → **Deutung** (Fachbegriff) → **Begründung** („weil … deshalb“) → **Einordnung** (Fazit). Das gilt für Bindungstypen, Resilienz, Baltes, Feinfühligkeit und Entwicklungsaufgaben."
+    },
+    {
+     "typ": "text",
+     "text": "**Nächster Schritt:** Prüfe in deinem nächsten Fachaufsatz jeden Satz im Transfer: **Gibt es eine Zeilenangabe? Habe ich gedeutet und begründet, nicht nur erzählt?**"
+    }
+   ]
+  }
+ ]
+}
