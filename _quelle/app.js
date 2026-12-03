@@ -22115,8 +22115,8 @@ const LX_CFG={
  zusatzTrainings:[],
  klasseFilter:u=>istKlasse12Sb(u)
 };
-const KW_TRAININGS_ALLE=["f12-fa01","fa04","fa05","fa06","fa07","f12-mp-struktur","f12-mp-theorie","f12-mp-transfer"];
-const KW_TR_HINT={fa04:"Fall Tim",fa05:"Fall Tim",fa06:"Fall Tim",fa07:"Fall Tim","f12-mp-struktur":"Fall Paul und Max","f12-mp-theorie":"Fall Paul und Max","f12-mp-transfer":"Fall Paul und Max"};
+const KW_TRAININGS_ALLE=["f12-fa01","fa04","fa05","fa06","fa07","f12-mp-struktur","f12-mp-theorie","f12-mp-transfer","f12-transfer"];
+const KW_TR_HINT={fa04:"Fall Tim",fa05:"Fall Tim",fa06:"Fall Tim",fa07:"Fall Tim","f12-mp-struktur":"Fall Paul und Max","f12-mp-theorie":"Fall Paul und Max","f12-mp-transfer":"Fall Paul und Max","f12-transfer":"Fälle Lena, Jonas, Selin u. a."};
 
 /* =========================================================
  UMBAU (Nov 2026)
