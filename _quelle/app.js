@@ -24574,7 +24574,9 @@ function basischeckGradeFrage(f,t){
  if(typ==="offen"){const x=wert(`bcOffenAntwort${t}`).trim();return erg(!!x,x&&f.stichworte.every(s=>x.toLowerCase().includes(s.toLowerCase()))?1:0,x);}
  if(typ==="zuordnung"){const a=f.paare.map((p,s)=>wert(`bcZ${t}_${s}`)),ok=a.filter((x,s)=>x===String(s)).length;return erg(a.every(x=>x!==""),teil(ok,a.length,!!f.ci2),a.map(x=>x===""?"-":x).join(","));}
  if(typ==="lueckentext"){
-  const a=f.loesung.map((l,s)=>wert(`bcL${t}_${s}`).trim()),ok=a.filter((x,s)=>f.alt?ciWortOk(x,f.alt[s])&&!a.some((y,p)=>p<s&&ciNorm(y)===ciNorm(x)&&ciNorm(f.alt[p][0])!==ciNorm(f.alt[s][0])&&ciWortOk(y,f.alt[p])):x===f.loesung[s]).length;
+  /* Lücke mitten im Wort: auch das ganz ausgeschriebene Wort zählt */
+  const T=String(f.text||"").split("___"),alt=f.alt&&f.alt.map((l,s)=>{const v=(String(T[s]||"").match(/[A-Za-zÄÖÜäöüß-]*$/)||[""])[0],n=(String(T[s+1]||"").match(/^[A-Za-zÄÖÜäöüß-]*/)||[""])[0];return l.concat(...l.map(w=>[v+w,w+n,v+w+n]));});
+  const a=f.loesung.map((l,s)=>wert(`bcL${t}_${s}`).trim()),ok=a.filter((x,s)=>alt?ciWortOk(x,alt[s])&&!a.some((y,p)=>p<s&&ciNorm(y)===ciNorm(x)&&ciNorm(alt[p][0])!==ciNorm(alt[s][0])&&ciWortOk(y,alt[p])):x===f.loesung[s]).length;
   /* leere Lücken sind erlaubt (zählen als falsch), sonst würde geraten */
   return erg(f.alt?a.some(Boolean):a.every(Boolean),teil(ok,a.length,!!f.ci2&&a.length>=3),a.map(x=>x||"-").join("|"));
  }
