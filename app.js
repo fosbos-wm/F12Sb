@@ -5840,7 +5840,7 @@ function basischeckGradeFrage(f,t){
  if(typ==="offen"){const x=wert(`bcOffenAntwort${t}`).trim();return erg(!!x,x&&f.stichworte.every(s=>x.toLowerCase().includes(s.toLowerCase()))?1:0,x);}
  if(typ==="zuordnung"){const a=f.paare.map((p,s)=>wert(`bcZ${t}_${s}`)),ok=a.filter((x,s)=>x===String(s)).length;return erg(a.every(x=>x!==""),teil(ok,a.length,!!f.ci2),a.map(x=>x===""?"-":x).join(","));}
  if(typ==="lueckentext"){
-  const a=f.loesung.map((l,s)=>wert(`bcL${t}_${s}`).trim()),ok=a.filter((x,s)=>f.alt?ciWortOk(x,f.alt[s])&&!a.some((y,p)=>p<s&&ciNorm(y)===ciNorm(x)&&ciNorm(f.alt[p][0])!==ciNorm(f.alt[s][0])&&ciWortOk(y,f.alt[p])):x===f.loesung[s]).length;
+  const a=f.loesung.map((l,s)=>wert(`bcL${t}_${s}`).trim()),ok=a.filter((x,s)=>f.alt?ciWortOk(x,f.alt[s]):x===f.loesung[s]).length;
   /* leere Lücken sind erlaubt (zählen als falsch), sonst würde geraten */
   return erg(f.alt?a.some(Boolean):a.every(Boolean),teil(ok,a.length,!!f.ci2&&a.length>=3),a.map(x=>x||"-").join("|"));
  }
