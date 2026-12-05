@@ -3,17 +3,16 @@
 const S={schritt:0,tipp:{},antw:{},nr:0,sit:[{t:"",f:"",p:""},{t:"",f:"",p:""}],weisen:[],felder:[],fragen:["Wie sieht ein ganz normaler Arbeitstag bei Ihnen aus?","Welche Eigenschaften brauchen Sie dort wirklich, und welche kann man lernen?",""]};
 const SCHRITTE=["Start","Tipp","Test","Profil","Rückspiegel","Berufe-Kompass","Meine Karte"];
 const ITEMS=[];
-for(let i=0;i<12;i++)FAKTOREN.forEach(F=>{const j=i<6?i:i-6,um=i>=6;ITEMS.push({k:F.k,facette:j,um,text:F.f[j][um?2:1]})});
+for(let i=0;i<6;i++)FAKTOREN.forEach(F=>{const um=i%2===1;ITEMS.push({k:F.k,um,text:F.f[i][um?2:1]})});
 const $=s=>document.querySelector(s),app=$("#app");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fertig=()=>Object.keys(S.antw).length===ITEMS.length;
-function werte(k,facette){
-  const v=ITEMS.map((it,i)=>[it,S.antw[i]]).filter(([it,a])=>a&&it.k===k&&(facette===undefined||it.facette===facette)).map(([it,a])=>it.um?6-a:a);
+function werte(k){
+  const v=ITEMS.map((it,i)=>[it,S.antw[i]]).filter(([it,a])=>a&&it.k===k).map(([it,a])=>it.um?6-a:a);
   return v.length?v.reduce((x,y)=>x+y,0)/v.length:3;
 }
 const anteil=m=>(m-1)/4;
 const zone=m=>m<2.6?0:m>3.4?2:1;
-const ZONE=["eher links","dazwischen","eher rechts"];
 
 function geh(n){S.schritt=n;zeige();window.scrollTo(0,0);app.focus({preventScroll:true})}
 function erlaubt(n){return n<=2||fertig()}
@@ -25,7 +24,7 @@ const weiter=(n,t,aus)=>`<div class="knoepfe">${n>1?`<button type="button" class
 const SEITEN=[
 ()=>`<h1>Was sagt mein Profil – und was sagt meine Erfahrung?</h1>
 <p class="lead">Du schätzt dich ein, machst den Big-Five-Test und prüfst das Ergebnis an Situationen aus deinem Praktikum. Daraus entsteht deine Karte für die Berufsorientierung.</p>
-<ol class="weg"><li><b>Tipp</b> – Wo siehst du dich? (3 Min.)</li><li><b>Test</b> – 60 kurze Aussagen (10 Min.)</li><li><b>Profil</b> – Test und Tipp im Vergleich (7 Min.)</li><li><b>Rückspiegel</b> – zwei Situationen aus dem Praktikum (10 Min.)</li><li><b>Berufe-Kompass</b> – Arbeitsweisen, Berufsfelder, Fragen (15 Min.)</li></ol>
+<ol class="weg"><li><b>Tipp</b> – Wo siehst du dich? (3 Min.)</li><li><b>Test</b> – 30 kurze Aussagen (5 Min.)</li><li><b>Profil</b> – Test und Tipp im Vergleich (5 Min.)</li><li><b>Rückspiegel</b> – zwei Situationen aus dem Praktikum (10 Min.)</li><li><b>Berufe-Kompass</b> – Arbeitsweisen, Berufsfelder, Fragen (15 Min.)</li></ol>
 <div class="kasten"><b>Deine Daten bleiben bei dir.</b> Nichts wird gespeichert oder verschickt. Wenn du die Seite schließt oder neu lädst, ist alles weg. Niemand muss das eigene Profil zeigen.</div>
 <div class="kasten grau"><b>Gut zu wissen:</b> Das ist eine Selbsteinschätzung zum Nachdenken, kein geprüftes Testverfahren und keine Diagnose. Es gibt keine richtigen oder falschen Antworten und kein besseres Ende einer Linie.</div>
 <div class="knoepfe"><button type="button" class="haupt" data-geh="1">Los geht’s</button></div>`,
@@ -43,12 +42,9 @@ return `<h1>Test</h1><p class="lead">Wie sehr trifft die Aussage auf dich zu? De
 <div class="knoepfe"><button type="button" class="zweit" data-item="${i-1}" ${i?"":"disabled"}>Vorherige</button>
 ${fertig()?'<button type="button" class="haupt" data-geh="3">Mein Profil ansehen</button>':`<button type="button" class="zweit" data-item="${i+1}" ${S.antw[i]&&i<ITEMS.length-1?"":"disabled"}>Nächste</button>`}</div>`},
 
-()=>`<h1>Dein Profil</h1><p class="lead">Ein Profil ist eine Beschreibung, keine Bewertung. Vergleiche es mit deinem Tipp: Wo überrascht es dich?</p>
-<div class="karte mitte">${netz()}<div class="legende"><span class="l1">Test</span><span class="l2">dein Tipp</span></div><p class="klein">Je weiter außen, desto näher am rechten Pol der jeweiligen Linie.</p></div>
-${FAKTOREN.map(F=>{const m=werte(F.k),t=S.tipp[F.k],a=anteil(m)*100;return `<section class="karte" style="--f:${F.farbe}"><h2>${F.name}</h2>${linie(a,t)}<div class="pole"><span>${F.links}</span><span>${F.rechts}</span></div>
-<p><b>${ZONE[zone(m)]}:</b> ${F.text[zone(m)]}</p>
-${t&&Math.abs(anteil(t)*100-a)>=25?'<p class="hinweis">Hier liegen Tipp und Test deutlich auseinander. Fällt dir ein Beispiel ein, das eher für das eine spricht?</p>':""}
-<details><summary>Die sechs Eigenschaften dahinter</summary>${F.f.map((x,j)=>`<div class="facette"><span>${x[0]}</span>${linie(anteil(werte(F.k,j))*100)}</div>`).join("")}<p class="klein">Je Eigenschaft nur zwei Aussagen: Das ist eine grobe Tendenz.</p></details></section>`}).join("")}
+()=>`<h1>Dein Profil</h1><p class="lead">Ein Profil ist eine Beschreibung, keine Bewertung. Beide Enden einer Linie sind gleich viel wert.</p>
+<section class="karte"><h2>Deine Wort-Waage</h2>${waage()}<details><summary>Was bedeutet das?</summary>${FAKTOREN.map(F=>`<p><b>${F.name}:</b> ${F.text[zone(werte(F.k))]}</p>`).join("")}</details></section>
+<section class="karte"><h2>Dein Tipp und der Test</h2>${vergleich()}</section>
 <div class="kasten grau">Dein Verhalten hängt auch von der Situation ab. Genau das prüfst du im nächsten Schritt.</div>
 <div class="knoepfe"><button type="button" class="zweit" data-druck="profil">Profil nur für mich drucken oder als PDF sichern</button></div>
 ${weiter(4,"Weiter zum Rückspiegel")}`,
@@ -78,14 +74,15 @@ function erkundung(){
   const li=a=>a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:'<p class="leer">noch offen</p>';
   return `<section class="karte erkundung"><p class="name">Name: ____________________ &nbsp; Datum: ____________</p><h2>So möchte ich arbeiten</h2>${li(S.weisen.map(weisenText))}<h2>Diese Berufsfelder erkunde ich</h2>${li(S.felder.map(i=>FELDER[i][0]+" ("+FELDER[i][1]+")"))}<h2>Meine Fragen an die Berufswelt</h2>${li(S.fragen.map(f=>f.trim()).filter(Boolean))}<h2>Mein nächster Schritt</h2><p class="zeile"></p><p class="zeile"></p></section>`;
 }
-function linie(a,tipp){return `<div class="linie">${tipp?`<i class="t" style="left:${anteil(tipp)*100}%" title="dein Tipp"></i>`:""}<i class="m" style="left:${a}%" title="Test"></i></div>`}
-function netz(){
-  const R=100,pt=(i,a)=>{const w=-Math.PI/2+i*2*Math.PI/5,r=12+a*(R-12);return [(Math.cos(w)*r).toFixed(1),(Math.sin(w)*r).toFixed(1)]};
-  const poly=v=>v.map((a,i)=>pt(i,a).join(",")).join(" ");
-  const ringe=[0,.25,.5,.75,1].map(a=>`<polygon points="${poly([a,a,a,a,a])}" fill="none" stroke="#d5dee6"/>`).join("");
-  const achsen=FAKTOREN.map((F,i)=>{const [x,y]=pt(i,1),[lx,ly]=pt(i,1.2);return `<line x1="0" y1="0" x2="${x}" y2="${y}" stroke="#d5dee6"/><circle cx="${lx}" cy="${ly}" r="11" fill="${F.farbe}"/><text x="${lx}" y="${+ly+4}" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">${F.k}</text>`}).join("");
-  const alle=FAKTOREN.every(F=>S.tipp[F.k]);
-  return `<svg viewBox="-140 -135 280 255" role="img" aria-label="Netzdiagramm deines Profils. Die genauen Positionen stehen darunter.">${ringe}${achsen}<polygon points="${poly(FAKTOREN.map(F=>anteil(werte(F.k))))}" fill="rgba(70,155,220,.3)" stroke="#1f6fb8" stroke-width="2.5"/>${alle?`<polygon points="${poly(FAKTOREN.map(F=>anteil(S.tipp[F.k])))}" fill="none" stroke="#e07a00" stroke-width="2" stroke-dasharray="6 4"/>`:""}</svg>`;
+function waage(){
+  return FAKTOREN.map(F=>{const m=werte(F.k),z=zone(m);return `<div class="waage" style="--f:${F.farbe}"><div class="wname">${F.name}${z===1?" · dazwischen":""}</div><span class="wl${z===0?" an":""}">${F.p[0]}</span><div class="linie" aria-hidden="true"><i style="left:${anteil(m)*100}%"></i></div><span class="wr${z===2?" an":""}">${F.p[1]}</span></div>`}).join("");
+}
+function vergleich(){
+  let anders=0;
+  const wort=(F,z)=>z===1?"dazwischen":F.p[z/2];
+  const zeilen=FAKTOREN.map(F=>{const t=S.tipp[F.k],z=zone(werte(F.k)),a=t&&zone(t)!==z;if(a)anders++;return `<tr><th scope="row"><i style="background:${F.farbe}"></i>${F.name}</th><td>${t?wort(F,zone(t)):"–"}</td><td><span class="${a?"anders":""}">${wort(F,z)}</span></td></tr>`}).join("");
+  const satz=anders?"Farbig markiert: Hier zeigt der Test etwas anderes als dein Tipp. Nimm eine dieser Stellen mit in den Rückspiegel: Warum könntest du dich anders eingeschätzt haben?":Object.keys(S.tipp).length?"Dein Tipp und der Test zeigen in dieselbe Richtung. Prüfe im Rückspiegel, ob das auch im Praktikum so war.":"Du hast keinen Tipp abgegeben.";
+  return `<table><thead><tr><th scope="col">Faktor</th><th scope="col">Dein Tipp</th><th scope="col">Der Test</th></tr></thead><tbody>${zeilen}</tbody></table><p class="satz">${satz}</p>`;
 }
 function zeige(){leiste();app.innerHTML=SEITEN[S.schritt]();app.dataset.schritt=S.schritt}
 /* neu zeichnen, ohne dass die Seite springt oder der Fokus verloren geht */

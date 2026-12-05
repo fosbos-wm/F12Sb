@@ -2879,7 +2879,8 @@
    "hinweis": "Zu zweit, zu dritt oder zu viert · ca. 30 Min. · Teamkarte und Kurzvortrag",
    "url": "aufgaben/LB2-04_Praxis_Das-Kita-Team_Kurzfassung.pdf",
    "ord": 10,
-   "bib": true
+   "bib": true,
+   "kurz": "Ab Montag leitet ihr ein Kita-Team, das ihr kaum kennt. In der Hand: fünf Persönlichkeitsprofile und ein paar Beobachtungen. Was sagen sie euch, und was nicht?"
   },
   {
    "id": "info204a",
@@ -2902,10 +2903,11 @@
    "wocheId": "t12_2_04",
    "kategorie": "praxis",
    "titel": "Praktikums-Rückspiegel: Big-Five-Test und Berufe-Kompass",
-   "hinweis": "Allein · ca. 45 Min. · Profil, Rückspiegel und Berufe-Karte",
+   "hinweis": "Allein · ca. 40 Min. · Profil, Rückspiegel und Berufe-Karte",
    "url": "praxis-bigfive/index.html",
    "ord": 11,
-   "bib": true
+   "bib": true,
+   "kurz": "Erst tippst du, wie du bist, dann kommt der Test. Liegst du richtig? Prüfe dein Profil an Momenten aus deinem Praktikum und nimm deine eigene Berufe-Karte mit."
   },
   {
    "id": "info205",
@@ -5659,7 +5661,8 @@
    "hinweis": "Einzel- oder Partnerarbeit · Interview + 2 × 45 Min. · Lebenslinien-Plakat (A3)",
    "url": "aufgaben/LB1-10_Praxis_Mein-Lebensfaden.pdf",
    "ord": 10,
-   "bib": true
+   "bib": true,
+   "kurz": "„Im Alter geht es nur noch bergab“ – stimmt das wirklich? Prüft es an einem Lebenslauf und gestaltet daraus ein Plakat für eine Ausstellung."
   },
   {
    "id": "px-kompass-jugend",
@@ -5669,7 +5672,8 @@
    "hinweis": "Gruppen à 3–4 · 2 × 45 Min. · Kompass-Plakat und Aufgabenkarten",
    "url": "aufgaben/LB1-10_Praxis_Kompass-Jugendalter.pdf",
    "ord": 20,
-   "bib": true
+   "bib": true,
+   "kurz": "Zweifeln, streiten, sich ständig verändern: Ist das normal? Baut für einen Jugendtreff einen Kompass mit Aufgabenkarten und testet ihn im Duell."
   },
   {
    "id": "px-resilienz-baum",
@@ -5679,7 +5683,8 @@
    "hinweis": "Einzel- oder Partnerarbeit · 2 × 45 Min. · Resilienz-Baum (A3) und Fachtext",
    "url": "aufgaben/LB1-11_Praxis_Mein-Resilienz-Baum.pdf",
    "ord": 10,
-   "bib": true
+   "bib": true,
+   "kurz": "Warum übersteht jemand eine Krise, an der ein anderer zerbricht? Gestaltet einen Baum: mit Wolken für das, was belastet, und Wurzeln für das, was trägt."
   },
   {
    "id": "lb4-info-01",

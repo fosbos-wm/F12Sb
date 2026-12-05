@@ -1,7 +1,8 @@
 /* Eigene Aussagen, angelehnt an die Eigenschaften aus Infotext "Eigenschaften der Hauptfaktoren".
-   Je Eigenschaft zwei Aussagen: die erste zählt in Richtung rechter Pol, die zweite in Richtung linker Pol. */
+   Je Eigenschaft: [Name, Aussage Richtung rechter Pol, Aussage Richtung linker Pol].
+   Der Test nutzt je Eigenschaft eine Aussage, abwechselnd rechts und links (30 Aussagen). */
 const FAKTOREN=[
-{k:"O",name:"Offenheit für Erfahrungen",farbe:"#c97800",links:"konservativ, beharrlich",rechts:"offen, neugierig",
+{k:"O",p:["konservativ","offen"],name:"Offenheit für Erfahrungen",farbe:"#c97800",links:"konservativ, beharrlich",rechts:"offen, neugierig",
  text:["Du hältst dich eher an das Bewährte und magst es konkret und praktisch.","Du verbindest Vertrautes und Neues, je nach Situation.","Du suchst eher das Neue und beschäftigst dich gern mit Ideen und Eindrücken."],
  f:[["Fantasie","Ich male mir gern aus, wie etwas ganz anders sein könnte.","Ich beschäftige mich lieber mit dem, was wirklich da ist, als mit Gedankenspielen."],
  ["Ästhetik","Musik, Bilder oder Texte können mich richtig packen.","Wie etwas gestaltet ist, fällt mir kaum auf."],
@@ -9,7 +10,7 @@ const FAKTOREN=[
  ["Neugier und Veränderung","Ich probiere gern etwas aus, das ich noch nie gemacht habe.","Am liebsten bleibt bei mir alles so, wie ich es kenne."],
  ["Intellektualismus","Ich denke gern über Fragen nach, auf die es keine schnelle Antwort gibt.","Lange theoretische Diskussionen sind mir zu weit weg vom Leben."],
  ["Liberalismus","Ich finde es gut, Regeln und Gewohnheiten zu hinterfragen.","Traditionen sollte man im Zweifel so lassen, wie sie sind."]]},
-{k:"C",name:"Gewissenhaftigkeit",farbe:"#a3195b",links:"locker, spontan",rechts:"organisiert, fokussiert",
+{k:"C",p:["spontan","organisiert"],name:"Gewissenhaftigkeit",farbe:"#a3195b",links:"locker, spontan",rechts:"organisiert, fokussiert",
  text:["Du gehst Dinge eher locker und spontan an.","Du planst manches genau und lässt anderes auf dich zukommen.","Du gehst Dinge eher geplant, ordentlich und zielgerichtet an."],
  f:[["Kompetenz","Wenn ich eine Aufgabe bekomme, traue ich mir zu, sie gut zu lösen.","Bei neuen Aufgaben weiß ich oft nicht, wo ich anfangen soll."],
  ["Ordnung","Meine Unterlagen haben einen festen Platz.","Ich suche öfter Dinge, die ich irgendwo hingelegt habe."],
@@ -17,7 +18,7 @@ const FAKTOREN=[
  ["Leistungsstreben","Ich setze mir Ziele, für die ich mich anstrengen muss.","Mir reicht es meistens, wenn etwas gerade so passt."],
  ["Selbstdisziplin","Ich bleibe an einer Aufgabe dran, bis sie fertig ist.","Beim Arbeiten lasse ich mich leicht ablenken."],
  ["Umsicht","Bevor ich etwas entscheide, denke ich die Folgen durch.","Ich lege oft einfach los und überlege unterwegs."]]},
-{k:"E",name:"Extraversion",farbe:"#c40510",links:"introvertiert",rechts:"extravertiert",
+{k:"E",p:["introvertiert","extravertiert"],name:"Extraversion",farbe:"#c40510",links:"introvertiert",rechts:"extravertiert",
  text:["Du magst eher Ruhe, kleine Runden und Zeit für dich.","Du bist gern unter Menschen und brauchst auch Zeiten für dich.","Du suchst eher den Kontakt, bist aktiv und zeigst, was dich bewegt."],
  f:[["Freundlichkeit","Ich gehe herzlich auf Menschen zu.","Bei Menschen, die ich wenig kenne, bleibe ich eher förmlich."],
  ["Geselligkeit","Viele Leute um mich herum geben mir Energie.","Nach der Schule bin ich am liebsten für mich."],
@@ -25,7 +26,7 @@ const FAKTOREN=[
  ["Aktivität","Ich habe gern viel los und ein hohes Tempo.","Ich mag es, wenn ein Tag ruhig verläuft."],
  ["Erlebnishunger","Ich suche Situationen, in denen es aufregend wird.","Auf Nervenkitzel kann ich gut verzichten."],
  ["Heiterkeit","Ich lache viel und stecke andere damit an.","Ich wirke eher ernst und sachlich."]]},
-{k:"A",name:"Verträglichkeit",farbe:"#007a33",links:"auf eigene Ziele gerichtet, kompetitiv",rechts:"kooperativ, mitfühlend",
+{k:"A",p:["kompetitiv","kooperativ"],name:"Verträglichkeit",farbe:"#007a33",links:"auf eigene Ziele gerichtet, kompetitiv",rechts:"kooperativ, mitfühlend",
  text:["Du schaust eher kritisch hin, vertrittst deine Ziele und misst dich gern.","Du kooperierst und vertrittst auch deinen eigenen Standpunkt.","Du setzt eher auf Vertrauen, Entgegenkommen und Mitgefühl."],
  f:[["Vertrauen","Ich gehe davon aus, dass andere es gut meinen.","Bei neuen Leuten bin ich erst einmal vorsichtig."],
  ["Moral","Ich sage offen, was ich vorhabe.","Ich behalte meine Absichten lieber für mich, bis es sich lohnt."],
@@ -33,7 +34,7 @@ const FAKTOREN=[
  ["Entgegenkommen","Bei Streit komme ich der anderen Person eher entgegen.","Wenn es darauf ankommt, will ich mich durchsetzen und gewinnen."],
  ["Bescheidenheit","Über meine Stärken rede ich eher wenig.","Ich zeige gern, dass ich etwas besser kann als andere."],
  ["Mitgefühl","Wenn es jemandem schlecht geht, beschäftigt mich das.","Bei den Problemen anderer bleibe ich eher auf Abstand."]]},
-{k:"N",name:"Neurotizismus",farbe:"#3c3c3b",links:"belastbar",rechts:"emotional sensibel",
+{k:"N",p:["belastbar","sensibel"],name:"Neurotizismus",farbe:"#3c3c3b",links:"belastbar",rechts:"emotional sensibel",
  text:["Du bleibst auch unter Druck eher ruhig und zuversichtlich.","Manches lässt dich gelassen, anderes beschäftigt dich stark.","Du reagierst eher feinfühlig auf Druck und nimmst Anspannung deutlich wahr."],
  f:[["Besorgtheit","Ich mache mir oft Gedanken, was schiefgehen könnte.","Ich sehe Neuem meistens entspannt entgegen."],
  ["Erregbarkeit","Kleinigkeiten können mich schnell aufregen.","Mich bringt so leicht nichts aus der Ruhe."],

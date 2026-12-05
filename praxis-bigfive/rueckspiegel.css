@@ -13,10 +13,6 @@ h1{font-size:25px;line-height:1.25;margin:10px 0}h2{font-size:17px;margin:0 0 8p
 .karte,.kasten{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(23,56,79,.07)}
 .karte[style]{border-left:7px solid var(--f)}
 .kasten{border-left:7px solid #469BDC}.kasten.grau{border-left-color:#aebdc8}
-.mitte{text-align:center}svg{width:100%;max-width:380px;height:auto}
-.legende{display:flex;gap:20px;justify-content:center;font-size:14px}
-.legende span::before{content:"";display:inline-block;width:24px;margin-right:6px;vertical-align:middle;border-top:3px solid #1f6fb8}
-.legende .l2::before{border-top:3px dashed #e07a00}
 .weg li{margin:4px 0}
 .knoepfe{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin:18px 0}
 .haupt,.zweit{font:inherit;font-weight:700;border-radius:10px;padding:11px 20px;cursor:pointer;border:2px solid #075a9d}
@@ -33,13 +29,19 @@ legend{float:left;font-weight:700;width:100%}
 .skala{display:grid;gap:8px;margin-top:14px}
 .skala button{font:inherit;padding:11px;border-radius:10px;border:2px solid #cfe2f3;background:#fff;color:#17384f;cursor:pointer}
 .skala button[aria-pressed=true]{background:#075a9d;border-color:#075a9d;color:#fff}
-.linie{position:relative;height:6px;border-radius:6px;background:#dbe3ea;margin:14px 11px}
-.linie i{position:absolute;top:50%;width:20px;height:20px;border-radius:50%;transform:translate(-50%,-50%)}
-.linie .m{background:var(--f,#1f6fb8);border:3px solid #fff;box-shadow:0 0 0 1px var(--f,#1f6fb8)}
-.linie .t{border:3px dashed #e07a00;width:28px;height:28px}
-.hinweis{background:#fff4e5;border-radius:8px;padding:8px 12px;font-size:14px}
-summary{cursor:pointer;color:#075a9d;font-weight:600}
-.facette{display:grid;grid-template-columns:170px 1fr;align-items:center;font-size:14px}.facette .linie .m{width:15px;height:15px}
+.waage{display:grid;grid-template-columns:1fr minmax(120px,34%) 1fr;grid-template-areas:"n n n" "l s r";align-items:center;column-gap:12px;padding:8px 0;border-top:1px solid #e6eef4}
+.wname{grid-area:n;text-align:center;font-size:13px;color:#5a7182}
+.wl{grid-area:l;text-align:right}.wr{grid-area:r}
+.wl,.wr{font-size:14px;color:#6b8090}
+.wl.an,.wr.an{font-size:21px;font-weight:700;color:#17384f}
+.linie{grid-area:s;position:relative;height:5px;border-radius:5px;background:#dbe3ea;margin:12px 9px}
+.linie i{position:absolute;top:50%;width:18px;height:18px;border-radius:50%;transform:translate(-50%,-50%);background:var(--f);border:3px solid #fff;box-shadow:0 0 0 1px var(--f)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:9px 4px;border-top:1px solid #e6eef4;vertical-align:middle}
+thead th{border-top:0;font-size:12px;color:#5a7182;font-weight:400}
+tbody th{font-weight:600}th i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+.anders{background:#ffedd1;color:#7a4a00;border-radius:7px;padding:3px 8px;font-weight:700;white-space:nowrap}
+.satz{font-size:14px;margin-bottom:0}
 label{display:block;font-weight:600;margin:10px 0}
 textarea,select{display:block;width:100%;margin-top:4px;font:inherit;font-weight:400;border:1px solid #bdd0df;border-radius:8px;padding:8px;background:#fff;color:inherit}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -50,17 +52,16 @@ textarea,select{display:block;width:100%;margin-top:4px;font:inherit;font-weight
 .feld span,.feld em{display:block;font-size:13px}.feld em{color:#075a9d;font-style:normal;font-weight:700}
 .zeile{border-bottom:1px solid #8aa;height:30px;margin:0}
 .leer{color:#8a9aa6}
-@media(max-width:520px){.facette{grid-template-columns:1fr}h1{font-size:21px}}
+@media(max-width:520px){.waage{grid-template-columns:1fr 1fr;grid-template-areas:"n n" "s s" "l r"}.wl{text-align:left}.wr{text-align:right}.wl.an,.wr.an{font-size:18px}th,td{font-size:13px;padding:8px 2px}.anders{padding:2px 5px}h1{font-size:21px}}
 @media print{
  @page{margin:14mm}
  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  body{background:#fff;font-size:12px}
  header{padding:0 0 8px}header img{width:170px}
- nav,.knoepfe,.nur-schirm,.lead,summary,.hinweis,.kasten{display:none!important}
+ nav,.knoepfe,.nur-schirm,.lead,summary,details,.kasten{display:none!important}
  main{padding:0}
  .karte{box-shadow:none;border:1px solid #cfd9e0;break-inside:avoid;padding:10px;margin:8px 0}
  .karte[style]{border-left:6px solid var(--f)}
- svg{max-width:250px}
  h1{font-size:18px}
 }
 .name{display:none}@media print{.name{display:block}}
