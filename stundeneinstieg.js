@@ -43,6 +43,38 @@
     return t ? t : null;
   }
 
+  /* ---------- Weg zurück zum Termin (Details, Löschen) ----------
+     Ein Klick auf den Termin öffnet die Tafel statt des Termin-Fensters der App. Deshalb führt ein Knopf dorthin. */
+  function terminKnopf(box, termin) {
+    if (!termin) return;
+    var info = termin.closest("[data-ptinfo]"), raster = termin.closest(".lxg-t");
+    if (!info && !raster) return;
+    var id = info && info.getAttribute("data-ptinfo");
+    var k = document.createElement("button");
+    k.type = "button";
+    k.className = "se-termin";
+    k.textContent = info ? "Termin-Details" : "Termin löschen";
+    k.onclick = function () {
+      schliessen();
+      if (info) {
+        /* Hilfselement: löst das Termin-Fenster der App aus, ohne die Tafel erneut zu öffnen */
+        var x = document.createElement("span");
+        x.setAttribute("data-ptinfo", id);
+        x.hidden = true;
+        document.body.appendChild(x);
+        x.click();
+        x.remove();
+        return;
+      }
+      /* Planungsraster: zur Liste mit den Löschen-Knöpfen springen */
+      var kopf = Array.prototype.filter.call(document.querySelectorAll(".lxw-liste > h4"), function (h) {
+        return h.textContent.indexOf("Geplante Pflichttermine") >= 0;
+      })[0];
+      if (kopf) kopf.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+    box.querySelector(".se-kopf").insertBefore(k, box.querySelector(".se-zu"));
+  }
+
   /* ---------- Vollbild-Ansicht der Tafel ---------- */
   var offen = null;
 
@@ -54,7 +86,7 @@
     document.documentElement.style.overflow = "";
   }
 
-  function oeffnen(t) {
+  function oeffnen(t, termin) {
     schliessen();
     var box = document.createElement("div");
     box.className = "se-ansicht";
@@ -69,6 +101,7 @@
     box.querySelector(".se-zu").onclick = schliessen;
     var f = box.querySelector("iframe");
     f.title = t.titel;
+    terminKnopf(box, termin);
     f.onload = function () {
       try {
         f.contentWindow.focus();
@@ -100,13 +133,13 @@
   }, true);
   window.addEventListener("click", function (ev) {
     var t = treffer(ev);
-    if (t) { ev.stopPropagation(); ev.preventDefault(); oeffnen(t); }
+    if (t) { ev.stopPropagation(); ev.preventDefault(); oeffnen(t, ev.target.closest(EINTRAG)); }
   }, true);
   window.addEventListener("keydown", function (ev) {
     if (offen && ev.key === "Escape") { schliessen(); return; }
     if ((ev.key === "Enter" || ev.key === " ") && ev.target.closest) {
       var t = treffer(ev);
-      if (t) { ev.stopPropagation(); ev.preventDefault(); oeffnen(t); }
+      if (t) { ev.stopPropagation(); ev.preventDefault(); oeffnen(t, ev.target.closest(EINTRAG)); }
     }
   }, true);
   window.addEventListener("hashchange", schliessen);
@@ -270,6 +303,7 @@
     ".se-kopf b{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}" +
     ".se-chip{background:var(--lb);color:#fff;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700;white-space:nowrap}" +
     ".se-zu{border:0;border-radius:10px;padding:8px 14px;background:#1B2A47;color:#fff;font-weight:700;cursor:pointer;white-space:nowrap}" +
+    ".se-termin{border:2px solid #1B2A47;border-radius:10px;padding:6px 12px;background:#fff;color:#1B2A47;font-weight:700;cursor:pointer;white-space:nowrap}" +
     ".se-buehne{flex:1;min-height:0;position:relative;overflow:hidden}" +
     ".se-buehne iframe{position:absolute;left:0;top:0;width:100%;height:100%;border:0}" +
     ".se-hinweis{display:none;color:#fff;text-align:center;font-size:13px;padding:8px}" +
