@@ -2882,6 +2882,32 @@
    "bib": true
   },
   {
+   "id": "info204a",
+   "wocheId": "t12_2_04",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Big Five – Entwicklung des Modells",
+   "url": "infotexte/LB2-04_Infotext_Big-Five_Entwicklung-des-Modells.pdf",
+   "ord": 5
+  },
+  {
+   "id": "info204b",
+   "wocheId": "t12_2_04",
+   "kategorie": "lehrtext",
+   "titel": "Infotext: Big Five – Eigenschaften der Hauptfaktoren",
+   "url": "infotexte/LB2-04_Infotext_Big-Five_Eigenschaften-der-Hauptfaktoren.pdf",
+   "ord": 6
+  },
+  {
+   "id": "px-rueckspiegel",
+   "wocheId": "t12_2_04",
+   "kategorie": "praxis",
+   "titel": "Praktikums-Rückspiegel: Big-Five-Test und Berufe-Kompass",
+   "hinweis": "Allein · ca. 45 Min. · Profil, Rückspiegel und Berufe-Karte",
+   "url": "praxis-bigfive/index.html",
+   "ord": 11,
+   "bib": true
+  },
+  {
    "id": "info205",
    "wocheId": "t12_2_05",
    "kategorie": "lehrtext",
