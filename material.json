@@ -2872,6 +2872,28 @@
    "ord": 16
   },
   {
+   "id": "px-wer-bin-ich",
+   "wocheId": "t12_2_01",
+   "kategorie": "praxis",
+   "titel": "Wer bin ich, wenn …? Eigenschaft oder Situation",
+   "hinweis": "Einzelarbeit, dann Gruppen à 3–4 · ca. 20 Min. · Selbstbild-Tabelle und Fall-Fazit",
+   "url": "aufgaben/LB2-01_Praxis_Wer-bin-ich-wenn.pdf",
+   "ord": 10,
+   "bib": true,
+   "kurz": "Still im Unterricht, Kapitän im Verein, chaotisch zu Hause: Bist du überall derselbe Mensch? Du vergleichst dich in drei Situationen und löst mit deiner Gruppe einen Fall, der zeigt, was bleibt und was die Situation macht."
+  },
+  {
+   "id": "px-test-detektive",
+   "wocheId": "t12_2_02",
+   "kategorie": "praxis",
+   "titel": "Test-Detektive: Welcher Persönlichkeitstest taugt etwas?",
+   "hinweis": "Einzelarbeit, dann Gruppen à 3–4 · ca. 90 Min. · Test-Check mit Urteil",
+   "url": "aufgaben/LB2-02_Praxis_Test-Detektive.pdf",
+   "ord": 10,
+   "bib": true,
+   "kurz": "Tiertest, 16-Typen-Test, Big Five: Drei Tests, ein Verdacht. Ihr füllt sie aus, prüft sie wie Detektive auf Herkunft, Gütekriterien und „passt auf jeden“ und fällt ein begründetes Urteil."
+  },
+  {
    "id": "px-kita-team",
    "wocheId": "t12_2_04",
    "kategorie": "praxis",
