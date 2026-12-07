@@ -7953,6 +7953,42 @@
    "hinweis": "ca. 15 Min. + Aufgaben",
    "url": "videos/index.html?id=f12-transfer",
    "ord": 20
+  },
+  {
+   "id": "ueb201d",
+   "wocheId": "t12_2_01",
+   "kategorie": "vertiefung1",
+   "titel": "Merkmals-Detektiv: Welches Merkmal steckt im Fall?",
+   "hinweis": "AFB I · 14 Fälle mit Lena, Mia & Co., ca. 10 Min.",
+   "url": "lb12-bigfive/t12_2_01/1-1-merkmals-detektiv.html",
+   "ord": 20
+  },
+  {
+   "id": "ueb201f",
+   "wocheId": "t12_2_01",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Stimmt Svenjas Zusammenfassung?",
+   "hinweis": "AFB II · Fehler finden und korrigieren, ca. 10 Min.",
+   "url": "lb12-bigfive/t12_2_01/2-1-fehler-detektiv.html",
+   "ord": 21
+  },
+  {
+   "id": "ueb202z",
+   "wocheId": "t12_2_02",
+   "kategorie": "vertiefung1",
+   "titel": "Test-Zuordnen: B5T, FPI, Fragetypen, Stärken und Grenzen",
+   "hinweis": "AFB I · 19 Aussagen zuordnen, ca. 10 Min.",
+   "url": "lb12-bigfive/t12_2_02/1-1-test-zuordnen.html",
+   "ord": 20
+  },
+  {
+   "id": "ueb202f",
+   "wocheId": "t12_2_02",
+   "kategorie": "vertiefung2",
+   "titel": "Fehler-Detektiv: Murats Notizen zu Inventaren",
+   "hinweis": "AFB II · Fehler finden und korrigieren, ca. 10 Min.",
+   "url": "lb12-bigfive/t12_2_02/2-1-fehler-detektiv.html",
+   "ord": 21
   }
  ]
 }
