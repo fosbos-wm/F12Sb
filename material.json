@@ -2807,7 +2807,7 @@
    "id": "info204",
    "wocheId": "t12_2_04",
    "kategorie": "lehrtext",
-   "titel": "Infotext: Big Five – Vertiefung",
+   "titel": "Infotext: Big Five",
    "url": "infotexte/LB2-04_Big-Five-Vertiefung-und-Anwendung.pdf",
    "ord": 4
   },
@@ -2815,7 +2815,7 @@
    "id": "ueb204b",
    "wocheId": "t12_2_04",
    "kategorie": "vertiefung1",
-   "titel": "AFB I: Big Five – Vertiefung",
+   "titel": "AFB I: Big Five",
    "url": "aufgaben/LB2-04_Basis_Big-Five-Vertiefung-und-Anwendung.pdf",
    "ord": 10
   },
@@ -2823,7 +2823,7 @@
    "id": "ueb204p",
    "wocheId": "t12_2_04",
    "kategorie": "vertiefung2",
-   "titel": "AFB II: Big Five – Vertiefung",
+   "titel": "AFB II: Big Five",
    "url": "aufgaben/LB2-04_Plus_Big-Five-Vertiefung-und-Anwendung.pdf",
    "ord": 11
   },
@@ -2831,7 +2831,7 @@
    "id": "ueb204v",
    "wocheId": "t12_2_04",
    "kategorie": "vertiefung3",
-   "titel": "AFB III: Big Five – Vertiefung",
+   "titel": "AFB III: Big Five",
    "url": "aufgaben/LB2-04_Vertieft_Big-Five-Vertiefung-und-Anwendung.pdf",
    "ord": 12
   },
@@ -7517,7 +7517,7 @@
    "id": "vid-t12_2_02",
    "wocheId": "t12_2_02",
    "kategorie": "video",
-   "titel": "Interaktives Lernvideo: Testverfahren und Big-Five-Einführung",
+   "titel": "Interaktives Lernvideo: Testverfahren",
    "hinweis": "ca. 9 Min. + Aufgaben",
    "url": "videos/index.html?id=t12_2_02",
    "ord": 10
@@ -7535,7 +7535,7 @@
    "id": "vid-t12_2_04",
    "wocheId": "t12_2_04",
    "kategorie": "video",
-   "titel": "Interaktives Lernvideo: Big Five – Vertiefung",
+   "titel": "Interaktives Lernvideo: Big Five",
    "hinweis": "ca. 8 Min. + Aufgaben",
    "url": "videos/index.html?id=t12_2_04",
    "ord": 10
