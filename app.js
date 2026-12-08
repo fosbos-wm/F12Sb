@@ -5461,10 +5461,10 @@ function lxNeuStartX(e){
  const W=lxNeuWoche(),days=W.days,heute=lxHeute(),T=isTeacher(),uid=currentUser&&currentUser.uid,L=["Mo","Di","Mi","Do","Fr"];
  const pt=(LXWA.pt||[]).filter(p=>!p.uid||T||p.uid===uid),an=LXWA.an||[];
  const pad=h=>(h<10?"0":"")+h,hr=z=>Math.max(0,parseInt(String(z||"").slice(0,2),10)||0);
- const attrFor=p=>p.modulId&&!T?`data-kw="modul" data-id="${esc(p.modulId)}"`:`data-ptinfo="${esc(p.id||"")}"`;
+ const attrFor=p=>!T&&p.art!=="Projekt"?"":p.modulId&&!T?`data-kw="modul" data-id="${esc(p.modulId)}"`:`data-ptinfo="${esc(p.id||"")}"`;
  /* Projektbalken */
  const bars=[];
- pt.filter(p=>lxPtBis(p)>p.datum).forEach(p=>{const a=days.findIndex(d=>lxPtAn(p,d));if(a<0)return;let b=a;days.forEach((d,ix)=>{if(lxPtAn(p,d))b=ix});
+ pt.filter(p=>lxPtBis(p)>p.datum&&(T||p.art==="Projekt")).forEach(p=>{const a=days.findIndex(d=>lxPtAn(p,d));if(a<0)return;let b=a;days.forEach((d,ix)=>{if(lxPtAn(p,d))b=ix});
   const isP=p.art==="Projekt";bars.push({a,b,c:isP?(p.fach?lxNeuFarbe(p.fach):"#6B3F9B"):"#7a8fa3",opt:!!p.optional&&!isP,
    txt:(p.art||"Termin")+(p.titel?": "+p.titel:""),sub:lxPtDat(p)+(p.fach&&lxNeuKurz(p.fach)?" \u00b7 "+lxNeuKurz(p.fach):""),at:attrFor(p),del:""})});
  const linked=new Set(pt.map(p=>p.modulId).filter(Boolean));
@@ -5483,21 +5483,21 @@ function lxNeuStartX(e){
  const hatAn=anW.length>0;
  /* Zeile ohne Uhrzeit */
  const ohne=days.map(d=>{const arr=[];
-  pt.filter(p=>!(lxPtBis(p)>p.datum)&&lxPtAn(p,d)&&!p.zeit).forEach(p=>arr.push(`<div class="lx3-t${p.optional?" opt":""}" ${attrFor(p)} role="button" tabindex="0" title="Details"><b>${esc(p.titel||p.art||"Termin")}</b>${p.fach&&lxNeuKurz(p.fach)?" \u00b7 "+esc(lxNeuKurz(p.fach)):""}</div>`));
-  [...new Set((LXWA.d||[]).filter(a=>a.bis===d).map(a=>a.fach||""))].forEach(f=>arr.push(`<div class="lx3-t ab"><b>F\u00e4llig</b> \u00b7 ${esc(lxNeuKurz(f)||f)}</div>`));
+  pt.filter(p=>!(lxPtBis(p)>p.datum)&&lxPtAn(p,d)&&!p.zeit&&(T||p.art!=="Unterrichtsstunde")).forEach(p=>arr.push(`<div class="lx3-t${p.optional?" opt":""}" ${attrFor(p)}${attrFor(p)?' role="button" tabindex="0"':""} title="${attrFor(p)?"Details":""}"><b>${esc(p.titel||p.art||"Termin")}</b>${p.fach&&lxNeuKurz(p.fach)?" \u00b7 "+esc(lxNeuKurz(p.fach)):""}</div>`));
+  (T?[...new Set((LXWA.d||[]).filter(a=>a.bis===d).map(a=>a.fach||""))]:[]).forEach(f=>arr.push(`<div class="lx3-t ab"><b>F\u00e4llig</b> \u00b7 ${esc(lxNeuKurz(f)||f)}</div>`));
   (e||[]).filter(x=>!x.done&&x.dueDate===d).forEach(x=>arr.push(`<div class="lx3-t pl"><b>${esc(x.title)}</b></div>`));return arr});
  const hatOhne=ohne.some(a=>a.length);
  const rP=2,rO=rP+nL,rH=rO+(hatOhne?1:0);
  let g=`<div class="lx3-lab"></div>`.replace('class="lx3-lab"','class="lx3-lab" style="grid-row:1;grid-column:1"');
  days.forEach((d,i)=>{g+=`<div class="lx3-dk${d===heute?" heute":""}" style="grid-row:1;grid-column:${i+2}">${L[i]} ${fmtKurz(d)}</div>`});
  for(let k=0;k<nL;k++){g+=`<div class="lx3-lab" style="grid-row:${rP+k};grid-column:1">${k?"":"Projekt"}</div>`}
- bars.forEach(b=>{g+=`<div class="lx3-b${b.opt?" opt":""}" style="grid-row:${rP+b.lane};grid-column:${b.a+2}/${b.b+3};--c:${b.c}" ${b.at} role="button" tabindex="0" title="${esc(b.txt)}"><span><b>${esc(b.txt)}</b><small>${esc(b.sub)}</small></span>${b.del}</div>`});
+ bars.forEach(b=>{g+=`<div class="lx3-b${b.opt?" opt":""}" style="grid-row:${rP+b.lane};grid-column:${b.a+2}/${b.b+3};--c:${b.c}" ${b.at}${b.at?' role="button" tabindex="0"':""} title="${esc(b.txt)}"><span><b>${esc(b.txt)}</b><small>${esc(b.sub)}</small></span>${b.del}</div>`});
  if(hatOhne){g+=`<div class="lx3-lab" style="grid-row:${rO};grid-column:1">ganzt\u00e4gig</div>`;days.forEach((d,i)=>{g+=`<div class="lx3-o" style="grid-row:${rO};grid-column:${i+2}">${ohne[i].join("")}</div>`})}
  for(let h=h0;h<=h1;h++){const row=rH+(h-h0);g+=`<div class="lx3-lab lx3-st" style="grid-row:${row};grid-column:1">${pad(h)}:00</div>`;
   days.forEach((d,i)=>{
    const ks=[...new Set(anW.filter(x=>lxPtAn(x,d)&&x.zeit<pad(h+1)+":00"&&(x.zeitBis||"23:59")>pad(h)+":00").map(x=>x.kz||"?"))].sort();
    const ts=pt.filter(p=>!(lxPtBis(p)>p.datum)&&lxPtAn(p,d)&&p.zeit&&hr(p.zeit)===h).sort((x,y)=>(x.zeit||"")<(y.zeit||"")?-1:1)
-    .map(p=>{const fk=lxNeuKurz(p.fach);return`<div class="lx3-t${p.optional?" opt":""}" ${attrFor(p)} role="button" tabindex="0" title="${esc((p.art||"")+(p.titel?": "+p.titel:"")+(p.raum?" \u00b7 Raum "+p.raum:""))}"><b>${esc(lxZ(p))}</b> ${esc(p.titel||p.art||"Termin")}${fk?" \u00b7 "+esc(fk):""}${p.raum?" \u00b7 R. "+esc(p.raum):""}</div>`}).join("");
+    .map(p=>{const fk=lxNeuKurz(p.fach);return`<div class="lx3-t${p.optional?" opt":""}" ${attrFor(p)}${attrFor(p)?' role="button" tabindex="0"':""} title="${esc((p.art||"")+(p.titel?": "+p.titel:"")+(p.raum?" \u00b7 Raum "+p.raum:""))}"><b>${esc(lxZ(p))}</b> ${esc(p.titel||p.art||"Termin")}${fk?" \u00b7 "+esc(fk):""}${p.raum?" \u00b7 R. "+esc(p.raum):""}</div>`}).join("");
    g+=`<div class="lx3-h${d===heute?" heute":""}" style="grid-row:${row};grid-column:${i+2}"><div class="lx3-ks">${hatAn?(ks.length?ks.map(k=>`<span class="lx3-kz">${esc(k)}</span>`).join(""):'<span class="lx3-no">\u2013</span>'):""}</div>${ts}</div>`})}
  const names={};anW.forEach(x=>{if(x.kz&&x.name)names[x.kz]=x.name});
  const kzLeg=Object.keys(names).sort().map(k=>`<b>${esc(k)}</b> ${esc(names[k])}`).join(" \u00b7 ");
@@ -5896,6 +5896,7 @@ async function ci2Zuruecksetzen(){
  }catch(err){console.error(err);toast("Konnte nicht zurückgesetzt werden.")}
 }
 window.ci2Speichern=ci2Speichern;window.ci2Zuruecksetzen=ci2Zuruecksetzen;
+window.lxIstLehrkraft=()=>isTeacher();
 function basischeckPanelHTML(fach,id,fragen,versuch,extra=""){
  if(!ciHat(id)||!(fragen[0]&&fragen[0].ci2))return basischeckPanelHTMLAlt(fach,id,fragen,versuch,extra);
  const ende=ceIstEnde(id);

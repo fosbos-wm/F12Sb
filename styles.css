@@ -586,3 +586,5 @@ details.lxw-lb .lxw-chip:has(input:checked) span{color:#fff}
 .ce-ed .ce-st input{flex:1;min-width:0;font:inherit;font-size:15px;padding:8px 10px;border:1px solid #cfdde8;border-radius:10px;box-sizing:border-box}
 .ce-ed .ce-st select{width:110px;font:inherit;padding:8px;border:1px solid #cfdde8;border-radius:10px}
 .ce-ed .ce-akt{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;position:sticky;bottom:0;background:#fff;padding:10px 0}
+.lx3-t:not([data-ptinfo]):not([data-kw]){cursor:default}
+.lx3-b:not([data-ptinfo]):not([data-kw]){cursor:default}
