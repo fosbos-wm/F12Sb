@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:system-ui,sans-serif;color:#cfd8e6}
-#b{position:absolute;left:0;top:0;width:1366px;height:768px;transform-origin:0 0;border:0;background:#000;visibility:hidden}
+#b{pointer-events:none;position:absolute;left:0;top:0;width:1366px;height:768px;transform-origin:0 0;border:0;background:#000;visibility:hidden}
 #h{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
 #h button{border:0;border-radius:12px;padding:12px 22px;font-size:18px;font-weight:700;background:#fff;color:#1B2A47;cursor:pointer}
 #h p{margin:0;max-width:560px;line-height:1.5;opacity:.85}
@@ -14,22 +14,39 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:syste
 <iframe id="b" allow="fullscreen"></iframe>
 <script>
 (function(){
-  var ch=new BroadcastChannel("fosbos-beamer"),f=document.getElementById("b"),h=document.getElementById("h");
+  var f=document.getElementById("b"),h=document.getElementById("h"),conns=[],ch=null;
   var aktuell="",schritt=1,timer="";
   function skal(){var s=Math.min(innerWidth/1366,innerHeight/768);
     f.style.transform="translate("+((innerWidth-1366*s)/2)+"px,"+((innerHeight-768*s)/2)+"px) scale("+s+")";}
   addEventListener("resize",skal);skal();
+  function an(m){var j=JSON.stringify(m);
+    conns.forEach(function(c){try{if(c.state==="connected")c.send(j);}catch(e){}});
+    if(ch){try{ch.postMessage(m);}catch(e){}}}
   function anwenden(){try{var w=f.contentWindow;if(w&&typeof w.show==="function")w.show(schritt-1);
     var t=f.contentDocument.getElementById("timer");if(t&&timer)t.textContent=timer;
     var d=f.contentDocument;if(d&&!d._bx){d._bx=1;var st=d.createElement("style");st.textContent=".controls{display:none!important}body{cursor:none}";d.head.appendChild(st);}
   }catch(e){}}
   f.onload=function(){anwenden();f.style.visibility="visible";h.style.display="none";};
-  ch.onmessage=function(e){var d=e.data||{};
+  function empfang(d){d=d||{};
     if(d.typ==="ende"){h.style.display="flex";f.style.visibility="hidden";document.getElementById("m").textContent="Die Referentenansicht wurde geschlossen.";return;}
     if(d.typ!=="stand")return;
     schritt=d.schritt;timer=d.timer||"";
     if(d.datei!==aktuell){aktuell=d.datei;f.src=d.datei+"#embed-1";}else anwenden();
-  };
+  }
+  function verbinden(c){conns.push(c);
+    c.onmessage=function(e){try{empfang(JSON.parse(e.data));}catch(x){}};
+    c.onstatechange=function(){};
+    try{c.send(JSON.stringify({typ:"hallo"}));}catch(e){}}
+  var empf=window.navigator.presentation&&navigator.presentation.receiver;
+  if(empf){empf.connectionList.then(function(l){l.connections.forEach(verbinden);l.onconnectionavailable=function(e){verbinden(e.connection);};});
+    document.getElementById("m").textContent="Verbunden. Warte auf die Lehrkraft-Ansicht …";}
+  else{ch=new BroadcastChannel("fosbos-beamer");ch.onmessage=function(e){empfang(e.data);};ch.postMessage({typ:"hallo"});}
+  /* Bedienung auch direkt im Beamer-Fenster: Tasten und Klick wandern zur Lehrkraft-Ansicht */
+  addEventListener("keydown",function(e){
+    if(e.key==="ArrowRight"||e.key===" "||e.key==="PageDown"){e.preventDefault();an({typ:"cmd",c:"vor"});}
+    else if(e.key==="ArrowLeft"||e.key==="PageUp"){e.preventDefault();an({typ:"cmd",c:"zurueck"});}
+  });
+  addEventListener("click",function(e){if(e.target.id!=="fs")an({typ:"cmd",c:"vor"});});
   document.getElementById("fs").onclick=function(){(document.documentElement.requestFullscreen||function(){}).call(document.documentElement);};
   ch.postMessage({typ:"hallo"});
 })();

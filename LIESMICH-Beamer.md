@@ -1,12 +1,13 @@
-# Beamer-Fenster für die Referentenansicht (12Sb)
+# Beamer-Ausgabe für die Referentenansicht (12Sb)
 
 Dateien im Repo ersetzen/ergänzen:
 - stundeneinstieg.js (ersetzen)
 - beamer.html (NEU, Hauptordner)
-- index.html (ersetzen, neue Version ?v=20261208c)
+- index.html (ersetzen, Version ?v=20261208d)
 
-Benutzung:
-1. Windows+P -> "Erweitern" (nicht "Duplizieren"!).
-2. Einführung öffnen -> "Tafel auf Beamer" klicken.
-3. Das neue Fenster erscheint (ggf. schon auf dem Beamer), sonst auf den Beamer ziehen, F11 oder "Vollbild".
-4. Auf dem Laptop blättern; der Beamer folgt automatisch (Tafel, Schritt, Timer). Das Fenster erlaubt Pop-ups, falls der Browser es blockt.
+Benutzung (Chrome/Edge):
+1. Beamer anschließen, Windows+P -> "Erweitern".
+2. In der Referentenansicht "Tafel auf Beamer" klicken, im Auswahlfenster den Beamer wählen.
+3. Die Tafel läuft direkt auf dem Beamer, die Referentenansicht am Laptop bleibt unverändert.
+4. Blättern am Laptop (Pfeiltasten/Leertaste/Weiter) schaltet Tafel, Schritt und Timer am Beamer mit.
+Wird kein Beamer in der Auswahl gefunden, öffnet sich ersatzweise ein Fenster, das sich auf den zweiten Bildschirm legt.

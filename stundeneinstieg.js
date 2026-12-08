@@ -258,34 +258,66 @@
       f.src = tf.datei + "#embed-1";
       zeichnen();
     }
-    var kanal = null, bw = null, bsEl = box.querySelector(".se-bs");
+    var kanal = null, bw = null, pc = null, bsEl = box.querySelector(".se-bs");
     try { if (window.BroadcastChannel) kanal = new BroadcastChannel("fosbos-beamer"); } catch (e) {}
     function senden() {
-      if (!kanal) return;
       var tf = a.tafeln.filter(function (x) { return x.nr === z.tafel; })[0];
       var tm = inTafel(function (d) { var e = d.getElementById("timer"); return e ? e.textContent : ""; }) || "";
-      try { kanal.postMessage({ typ: "stand", datei: tf ? tf.datei : "", schritt: z.schritt, timer: tm }); } catch (e) {}
+      var m = { typ: "stand", datei: tf ? tf.datei : "", schritt: z.schritt, timer: tm };
+      if (pc && pc.state === "connected") { try { pc.send(JSON.stringify(m)); } catch (e) {} }
+      if (bw && !bw.closed && kanal) { try { kanal.postMessage(m); } catch (e) {} }
     }
     function bStatus() {
-      var ok = bw && !bw.closed;
+      var ok = (pc && pc.state === "connected") || (bw && !bw.closed);
       bsEl.textContent = ok ? "● Beamer verbunden" : "";
       return ok;
     }
-    function beamerOeffnen() {
-      if (!kanal) { bsEl.textContent = "Dieser Browser unterstützt das Beamer-Fenster nicht."; return; }
-      if (bStatus()) { bw.focus(); senden(); return; }
+    function befehl(d) {
+      if (!d) return;
+      if (d.typ === "hallo") { senden(); bStatus(); }
+      else if (d.typ === "cmd") { if (d.c === "vor") weiter(); else if (d.c === "zurueck") zurueck(); }
+    }
+    function popupOeffnen() {
+      if (!kanal) { bsEl.textContent = "Dieser Browser unterstützt die Beamer-Ausgabe nicht."; return; }
+      var hier = window;
       bw = window.open("beamer.html", "fosbosBeamer", "popup,width=1280,height=720");
       if (!bw) { bsEl.textContent = "Pop-up blockiert – bitte Pop-ups für diese Seite erlauben."; return; }
+      /* Der Fokus bleibt bei der Referentenansicht */
+      var zurueckHolen = function () { try { hier.focus(); } catch (e) {} };
+      zurueckHolen(); setTimeout(zurueckHolen, 300); setTimeout(zurueckHolen, 1200);
       try {
         if (window.getScreenDetails) window.getScreenDetails().then(function (sd) {
           var ex = sd.screens.filter(function (x) { return !x.isPrimary; })[0];
-          if (ex && bw && !bw.closed) bw.moveTo(ex.availLeft, ex.availTop), bw.resizeTo(ex.availWidth, ex.availHeight);
+          if (ex && bw && !bw.closed) { bw.moveTo(ex.availLeft, ex.availTop); bw.resizeTo(ex.availWidth, ex.availHeight); zurueckHolen(); }
         }).catch(function () {});
       } catch (e) {}
       setTimeout(function () { bStatus(); senden(); }, 600);
     }
-    if (kanal) kanal.onmessage = function (e) { if (e.data && e.data.typ === "hallo") { senden(); bStatus(); } };
-    var bTakt = setInterval(function () { if (bw) { bStatus(); senden(); } }, 1000);
+    function pcSetzen(c) {
+      pc = c;
+      c.onmessage = function (e) { try { befehl(JSON.parse(e.data)); } catch (x) {} };
+      c.onconnect = function () { bStatus(); senden(); };
+      c.onstatechange = bStatus;
+      c.onclose = c.onterminate = bStatus;
+      bStatus(); senden();
+    }
+    function beamerOeffnen() {
+      if (bStatus()) { senden(); return; }
+      /* Bevorzugt: Präsentationsmodus des Browsers – die Tafel läuft direkt auf dem gewählten Beamer, kein Fenster am Laptop */
+      if (window.PresentationRequest) {
+        try {
+          var req = new PresentationRequest([new URL("beamer.html", location.href).href]);
+          req.start().then(pcSetzen).catch(function (err) {
+            if (err && err.name === "NotAllowedError") return;
+            popupOeffnen();
+          });
+          return;
+        } catch (e) {}
+      }
+      popupOeffnen();
+    }
+    if (kanal) kanal.onmessage = function (e) { befehl(e.data); };
+    var bTakt = setInterval(function () { if (bStatus()) senden(); }, 1000);
     function lesen() {
       senden();
       try {
@@ -367,7 +399,7 @@
       if (ro) ro.disconnect();
       if (beobachter) beobachter.disconnect();
       clearInterval(bTakt);
-      if (kanal) { try { kanal.postMessage({ typ: "ende" }); kanal.close(); } catch (e) {} }
+      try { var em = { typ: "ende" }; if (pc && pc.state === "connected") { pc.send(JSON.stringify(em)); pc.terminate(); } if (kanal) { kanal.postMessage(em); kanal.close(); } } catch (e) {}
     };
 
     document.body.appendChild(box);
