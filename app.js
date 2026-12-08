@@ -5458,7 +5458,7 @@ async function lxOptVorbereiten(lb){const out=[];for(const o of window.__waOpt||
 function lxOptionalHTML(){const R=[];(LXWA.d||[]).filter(u=>(u.bis||"")>=lxHeute()).forEach(u=>(u.optional||[]).forEach(o=>R.push({u,o})));if(!R.length)return"";return`<section class="lxs-ob"><h2>Optionale Aufgaben</h2><p>Freiwillig. Das hilft dir beim \u00DCben und Vertiefen.</p>${R.map(({u,o})=>{const fc=lxFachFarbe(u.fach||""),n=lxOptTitel(o);let b="";if(o.kurs)b=ppmById(o.kurs.id)?`<button type="button" class="primary" data-kw="modul" data-id="${esc(o.kurs.id)}">Starten</button>`:"";else if(o.kind==="ea")b=`<button type="button" class="primary" data-kw="ea" data-id="${esc(o.eaId)}">Starten</button>`;else if(o.kind==="url")try{b=kwDateiHTML(o.titel||"Aufgabe",o.url,"","")}catch{b=""}else b=`<button type="button" class="primary" data-kw="thema" data-id="${esc(o.thema||"")}">Zum Thema</button>`;return`<div class="lxs-ob1" style="--fc:${fc.c};--fb:${fc.bg}"><span><small>${esc(u.fach||"")} \u00B7 ${esc(o.art)}${o.afb?" \u00B7 "+esc(o.afb):""} \u00B7 bis ${esc(lxTagKurz(u.bis))}</small><b>${esc(n)}</b><small>${esc(LXOPT_HINT[o.art]||"")}</small></span>${b}</div>`}).join("")}</section>`}
 function lxNeuStart(e,alt){try{return lxNeuStartX(e)}catch(err){console.error("Startseite neu:",err);return alt}}
 function lxNeuStartX(e){
- const W=lxNeuWoche(),days=W.days,heute=lxHeute(),T=isTeacher(),uid=currentUser&&currentUser.uid,L=["Mo","Di","Mi","Do","Fr"];
+ const W=lxNeuWoche(),days=W.days,heute=lxHeute(),T=lxLehrerSicht(),uid=currentUser&&currentUser.uid,L=["Mo","Di","Mi","Do","Fr"];
  const pt=(LXWA.pt||[]).filter(p=>!p.uid||T||p.uid===uid),an=LXWA.an||[];
  const pad=h=>(h<10?"0":"")+h,hr=z=>Math.max(0,parseInt(String(z||"").slice(0,2),10)||0);
  const attrFor=p=>!T&&p.art!=="Projekt"?"":p.modulId&&!T?`data-kw="modul" data-id="${esc(p.modulId)}"`:`data-ptinfo="${esc(p.id||"")}"`;
@@ -5896,7 +5896,10 @@ async function ci2Zuruecksetzen(){
  }catch(err){console.error(err);toast("Konnte nicht zurückgesetzt werden.")}
 }
 window.ci2Speichern=ci2Speichern;window.ci2Zuruecksetzen=ci2Zuruecksetzen;
-window.lxIstLehrkraft=()=>isTeacher();
+/* Bereich der Navigation merken: Lehrkräfte, die im "Bereich Schüler:innen" arbeiten, sehen die Schülersicht */
+document.addEventListener("click",ev=>{const a=ev.target.closest&&ev.target.closest("#sidebar .nav-link");if(a)window.__lxNavBer=a.closest(".nav-area-s")?"s":"l"},true);
+function lxLehrerSicht(){return isTeacher()&&window.__lxNavBer!=="s"}
+window.lxIstLehrkraft=()=>lxLehrerSicht();
 function basischeckPanelHTML(fach,id,fragen,versuch,extra=""){
  if(!ciHat(id)||!(fragen[0]&&fragen[0].ci2))return basischeckPanelHTMLAlt(fach,id,fragen,versuch,extra);
  const ende=ceIstEnde(id);
