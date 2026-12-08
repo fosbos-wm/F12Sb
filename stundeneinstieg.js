@@ -102,8 +102,9 @@
     return ablaufCache[t.ablauf];
   }
 
-  function oeffnen(t, termin) {
-    if (istLehrkraft() && t.ablauf) {
+  /* erzwingen: Aufruf aus der Tafel-Übersicht der Lehrkräfte – dort immer die Referentenansicht */
+  function oeffnen(t, termin, erzwingen) {
+    if ((erzwingen || istLehrkraft()) && t.ablauf) {
       ablaufLaden(t).then(function (a) {
         if (a && a.zeilen && a.tafeln) oeffnenReferent(t, termin, a); else oeffnenEinfach(t, termin);
       });
@@ -473,7 +474,7 @@
         k.className = "se-karte";
         k.innerHTML = "<b></b><small>Nr. " + t.nr + " · 3 Tafelseiten</small>";
         k.querySelector("b").textContent = t.titel;
-        k.onclick = function () { oeffnen(t); };
+        k.onclick = function () { oeffnen(t, null, true); };
         gitter.appendChild(k);
       });
       if (!liste.length) gitter.innerHTML = '<span class="se-leer">Noch keine Tafel.</span>';
