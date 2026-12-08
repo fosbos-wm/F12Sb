@@ -218,7 +218,8 @@
       '<button type="button" class="se-zu">✕ Schließen</button></div>' +
       '<div class="se-geteilt"><div class="se-links"><div class="se-vorschau"><iframe allow="fullscreen" allowfullscreen></iframe></div>' +
       '<div class="se-steuer"><button type="button" data-sp="zurueck">‹ Schritt</button><button type="button" data-sp="vor" class="se-vor">Weiter ›</button>' +
-      '<label class="se-gr">Tafelgröße <select data-sp="breite"><option value="0.25">klein</option><option value="0.333">⅓</option><option value="0.5">groß</option></select></label></div>' +
+      '<label class="se-gr">Tafelgröße <select data-sp="breite"><option value="0.25">klein</option><option value="0.333">⅓</option><option value="0.5">groß</option></select></label>' +
+      '<button type="button" data-sp="beamer" class="se-bm">🖥 Tafel auf Beamer</button><span class="se-bs"></span></div>' +
       '<p class="se-tipp">Pfeiltasten und Leertaste blättern weiter. Der Ablauf rechts läuft automatisch mit.</p></div>' +
       '<div class="se-rechts"></div></div>';
     box.querySelector("b").textContent = "Einführung in die Unterrichtsstunde · " + t.titel;
@@ -257,7 +258,36 @@
       f.src = tf.datei + "#embed-1";
       zeichnen();
     }
+    var kanal = null, bw = null, bsEl = box.querySelector(".se-bs");
+    try { if (window.BroadcastChannel) kanal = new BroadcastChannel("fosbos-beamer"); } catch (e) {}
+    function senden() {
+      if (!kanal) return;
+      var tf = a.tafeln.filter(function (x) { return x.nr === z.tafel; })[0];
+      var tm = inTafel(function (d) { var e = d.getElementById("timer"); return e ? e.textContent : ""; }) || "";
+      try { kanal.postMessage({ typ: "stand", datei: tf ? tf.datei : "", schritt: z.schritt, timer: tm }); } catch (e) {}
+    }
+    function bStatus() {
+      var ok = bw && !bw.closed;
+      bsEl.textContent = ok ? "● Beamer verbunden" : "";
+      return ok;
+    }
+    function beamerOeffnen() {
+      if (!kanal) { bsEl.textContent = "Dieser Browser unterstützt das Beamer-Fenster nicht."; return; }
+      if (bStatus()) { bw.focus(); senden(); return; }
+      bw = window.open("beamer.html", "fosbosBeamer", "popup,width=1280,height=720");
+      if (!bw) { bsEl.textContent = "Pop-up blockiert – bitte Pop-ups für diese Seite erlauben."; return; }
+      try {
+        if (window.getScreenDetails) window.getScreenDetails().then(function (sd) {
+          var ex = sd.screens.filter(function (x) { return !x.isPrimary; })[0];
+          if (ex && bw && !bw.closed) bw.moveTo(ex.availLeft, ex.availTop), bw.resizeTo(ex.availWidth, ex.availHeight);
+        }).catch(function () {});
+      } catch (e) {}
+      setTimeout(function () { bStatus(); senden(); }, 600);
+    }
+    if (kanal) kanal.onmessage = function (e) { if (e.data && e.data.typ === "hallo") { senden(); bStatus(); } };
+    var bTakt = setInterval(function () { if (bw) { bStatus(); senden(); } }, 1000);
     function lesen() {
+      senden();
       try {
         var d = f.contentDocument, sc = d && d.getElementById("stepcount");
         var m = sc && /(\d+)\s*\/\s*(\d+)/.exec(sc.textContent);
@@ -312,6 +342,7 @@
       if (w === "tafel") tafelLaden(parseInt(k.getAttribute("data-n"), 10));
       else if (w === "vor") weiter();
       else if (w === "zurueck") zurueck();
+      else if (w === "beamer") beamerOeffnen();
     });
     wahl.addEventListener("change", function () {
       var p = parseFloat(wahl.value);
@@ -335,6 +366,8 @@
       window.removeEventListener("resize", skalieren);
       if (ro) ro.disconnect();
       if (beobachter) beobachter.disconnect();
+      clearInterval(bTakt);
+      if (kanal) { try { kanal.postMessage({ typ: "ende" }); kanal.close(); } catch (e) {} }
     };
 
     document.body.appendChild(box);
@@ -553,6 +586,7 @@
     ".se-vorschau iframe{position:absolute;left:0;top:0;border:0}" +
     ".se-steuer{display:flex;gap:8px;align-items:center;flex-wrap:wrap}" +
     ".se-steuer button{border:0;border-radius:10px;padding:8px 14px;background:#e8edf3;color:#1B2A47;font-weight:700;cursor:pointer}" +
+    ".se-steuer .se-bm{background:#1B2A47;color:#fff}.se-bs{font-size:13px;color:#2e7d32;font-weight:700}" +
     ".se-steuer .se-vor{background:#fff;border:2px solid var(--lb)}" +
     ".se-gr{margin-left:auto;color:#cdd6e3;font-size:13px}.se-gr select{margin-left:4px;border-radius:8px;padding:4px}" +
     ".se-tipp{color:#9fb0c6;font-size:12px;margin:0}" +

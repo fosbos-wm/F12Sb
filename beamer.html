@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Beamer – Tafel</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:system-ui,sans-serif;color:#cfd8e6}
+#b{position:absolute;left:0;top:0;width:1366px;height:768px;transform-origin:0 0;border:0;background:#000;visibility:hidden}
+#h{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#h button{border:0;border-radius:12px;padding:12px 22px;font-size:18px;font-weight:700;background:#fff;color:#1B2A47;cursor:pointer}
+#h p{margin:0;max-width:560px;line-height:1.5;opacity:.85}
+</style></head><body>
+<div id="h"><b style="font-size:22px">Beamer-Ansicht</b>
+<p id="m">Warte auf die Lehrkraft-Ansicht … Dieses Fenster auf den Beamer ziehen und mit F11 (oder dem Knopf) in den Vollbildmodus schalten.</p>
+<button id="fs" type="button">Vollbild</button></div>
+<iframe id="b" allow="fullscreen"></iframe>
+<script>
+(function(){
+  var ch=new BroadcastChannel("fosbos-beamer"),f=document.getElementById("b"),h=document.getElementById("h");
+  var aktuell="",schritt=1,timer="";
+  function skal(){var s=Math.min(innerWidth/1366,innerHeight/768);
+    f.style.transform="translate("+((innerWidth-1366*s)/2)+"px,"+((innerHeight-768*s)/2)+"px) scale("+s+")";}
+  addEventListener("resize",skal);skal();
+  function anwenden(){try{var w=f.contentWindow;if(w&&typeof w.show==="function")w.show(schritt-1);
+    var t=f.contentDocument.getElementById("timer");if(t&&timer)t.textContent=timer;
+    var d=f.contentDocument;if(d&&!d._bx){d._bx=1;var st=d.createElement("style");st.textContent=".controls{display:none!important}body{cursor:none}";d.head.appendChild(st);}
+  }catch(e){}}
+  f.onload=function(){anwenden();f.style.visibility="visible";h.style.display="none";};
+  ch.onmessage=function(e){var d=e.data||{};
+    if(d.typ==="ende"){h.style.display="flex";f.style.visibility="hidden";document.getElementById("m").textContent="Die Referentenansicht wurde geschlossen.";return;}
+    if(d.typ!=="stand")return;
+    schritt=d.schritt;timer=d.timer||"";
+    if(d.datei!==aktuell){aktuell=d.datei;f.src=d.datei+"#embed-1";}else anwenden();
+  };
+  document.getElementById("fs").onclick=function(){(document.documentElement.requestFullscreen||function(){}).call(document.documentElement);};
+  ch.postMessage({typ:"hallo"});
+})();
+</script></body></html>
