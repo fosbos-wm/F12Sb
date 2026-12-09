@@ -557,7 +557,7 @@ details.lxw-lb .lxw-chip:has(input:checked) span{color:#fff}
 .ls2-w.rot{background:#fbeaea;color:#8e241b}.ls2-w.orange{background:#fdf3d7;color:#6e5200}.ls2-w.gruen{background:#e6f3ec;color:#1f5c40}.ls2-w.leer{color:var(--muted);font-weight:400;padding-left:0}
 .ls2-hin{font-size:14px;padding-left:18px}
 @media(max-width:560px){.ls2-t>summary{grid-template-columns:repeat(3,minmax(0,1fr))}.ls2-tn{grid-column:1/-1}}
-.ew-leiter{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:10px 0}
+.ew-leiter{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:10px 0}
 .ew-st{display:flex;flex-direction:column;align-items:center;gap:2px;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:8px 4px;font:inherit;font-size:13px;color:var(--ink);cursor:pointer;overflow-wrap:anywhere}
 .ew-st i{font-style:normal;font-size:11px;color:var(--muted)}
 .ew-st em{font-style:normal;font-size:11px;font-weight:700;color:var(--a)}

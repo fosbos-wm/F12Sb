@@ -5087,7 +5087,7 @@ async function renderWocheL(){if(!isTeacher())return'<div class="card"><p>Diese 
   <div class="lxw-liste"><h4>Geplante Pflichttermine</h4>${d.map(u=>`<div class="lxw-z"><div><b>${esc(lxPtDat(u))}${u.zeit?" \xB7 "+esc(lxZ(u)):""}</b> \xB7 ${esc(u.art||"")}${u.optional?" \xB7 optional":""}${u.schuelerName?" \xB7 "+esc(zName(u.schuelerName)):""}<small>${u.fach?esc(u.fach)+(u.titel?": ":""):""}${esc(u.titel||"")}${(u.trainings||[]).length?" \xB7 "+u.trainings.length+" Selbstlernkurs"+(u.trainings.length>1?"e":""):""}</small></div>${lxPtArbBtn(u)}<button class="secondary" data-wa="ptdel" data-id="${esc(u.id)}">L\xF6schen</button></div>`).join("")||'<div class="kw-leer">Noch keine Termine.</div>'}</div></div><div id="lxAnPanel"${LXG.tab==="an"?"":" hidden"}>${lxAnForm()}</div></section></div></div>${footer()}`}document.addEventListener("change",e=>{if(!e.target.matches||!e.target.matches('input[name="waThema"]'))return;const t=document.getElementById("waZahl");t&&(t.textContent=document.querySelectorAll('input[name="waThema"]:checked').length+" gew\xE4hlt");const n=e.target.closest("details.lxw-lb"),i=n&&n.querySelector(".lxw-n");if(i){const r=n.querySelectorAll("input:checked").length;i.textContent=r?r+" gew\xE4hlt":""}}),document.addEventListener("click",async e=>{const t=e.target.closest&&e.target.closest("[data-wa]");if(!t||!currentUser||!isTeacher())return;const n=t.dataset.wa,i=r=>($(r)||{}).value||"";try{if(n==="fr0"||n==="fr1"){const r=$("waBis");r&&(r.value=lxFreitag(lxPlus(n==="fr0"?1:8)));return}if(n==="save"){const r=[...document.querySelectorAll('input[name="waThema"]:checked')].map(o=>o.value),a=[...document.querySelectorAll('input[name="waProjekt"]:checked')].map(o=>Number(o.value)),s=i("waText").trim(),l=i("waBis");if(!l)return toast("Bitte ein Datum w\xE4hlen.");if(!s&&!r.length&&!a.length&&!(window.__waOpt||[]).length)return toast("Bitte mindestens ein Thema, Projekt oder eine optionale Aufgabe w\xE4hlen.");const op=await lxOptVorbereiten(Number(((window.__waOpt||[])[0]||{}).lb)||1);await addDoc(collection(db,"wochenauftraege"),{fach:i("waFach"),bis:l,text:s.slice(0,600),themen:r,projekte:a,optional:op,kz:lxKzAuto(),von:currentUser.uid,vonName:anzeigeName(profile,currentUser),createdAt:serverTimestamp()}),LXWA.t=0,toast("Arbeitsauftrag ver\xF6ffentlicht."),render()}else if(n==="autodel"){if(!confirm("Dieses Thema aus den Auftr\xE4gen entfernen? Die \xFCbrigen Themen bleiben als Auftrag bestehen."))return;const r=(t.dataset.all||"").split(",").filter(s=>s&&s!==t.dataset.t),a=t.dataset.bis&&t.dataset.bis>=lxHeute()?t.dataset.bis:lxFreitag(lxPlus(1));await addDoc(collection(db,"wochenauftraege"),{fach:"P\xE4dagogik / Psychologie",bis:a,text:"",themen:r,projekte:[],von:currentUser.uid,vonName:anzeigeName(profile,currentUser),createdAt:serverTimestamp()}),LXWA.t=0,toast("Thema entfernt. Die \xFCbrigen Themen stehen jetzt als Auftrag bis "+lxTagKurz(a)+"."),render()}else if(n==="themadel"){if(!confirm("Dieses Thema aus dem Auftrag entfernen?"))return;const r=(LXWA.d||[]).find(s=>s.id===t.dataset.id);if(!r)return;const a=(r.themen||[]).filter(s=>s!==t.dataset.t);!a.length&&!(r.projekte||[]).length&&!(r.text||"").trim()?await deleteDoc(doc(db,"wochenauftraege",r.id)):await updateDoc(doc(db,"wochenauftraege",r.id),{themen:a}),LXWA.t=0,toast("Thema entfernt."),render()}else if(n==="del"){if(!confirm("Diesen Arbeitsauftrag l\xF6schen?"))return;await deleteDoc(doc(db,"wochenauftraege",t.dataset.id)),LXWA.t=0,render()}else if(n==="ptsave"||n==="ptneu"){const r=i("ptDatum"),a=i("ptTitel").trim(),s=i("ptArt"),l=Number(i("ptLb"))||1,o=i("ptArt")==="Lernstandsgespr\xE4ch",d=o?i("ptSchueler"):"",c=$("ptSchueler");if(!r)return toast("Bitte ein Datum w\xE4hlen.");const u=i("ptDatumBis");if(u&&u<r)return toast("Das Enddatum liegt vor dem Beginn.");if(i("ptZeitBis")&&(!i("ptZeit")||i("ptZeitBis")<=i("ptZeit")))return toast("Das Ende muss nach dem Beginn liegen.");if(o&&!d)return toast("Bitte eine Sch\xFClerin oder einen Sch\xFCler w\xE4hlen.");let g=[];if(s==="R\xFCckgabe Kurzarbeit/Schulaufgabe"){const f=[...document.querySelectorAll(".ptTrCb:checked")].map(p=>p.value);if(f.length){for(const p of f){const b=await einarbeitungInfo(p).catch(()=>null),m=await addDoc(collection(db,"ppModule"),{modul:"selbstlern",lb:l,titel:b?b.titel:p,start:"",dauer:"w1",wochen:1,notiz:"",kursId:"ea:"+p,themen:[],training:!0,ord:0,createdBy:currentUser.uid,createdAt:serverTimestamp()});g.push({id:m.id,titel:b?b.titel:p})}await ppmLaden(!0)}}const h=await addDoc(collection(db,"pflichttermine"),{...g.length?{trainings:g}:{},optional:i("ptPflicht")==="optional",datum:r,...u&&u>r?{datumBis:u}:{},zeit:i("ptZeit"),zeitBis:i("ptZeit")?i("ptZeitBis"):"",fach:i("ptFach"),art:i("ptArt"),lb:Number(i("ptLb"))||0,titel:a.slice(0,90),raum:i("ptRaum").trim().slice(0,20),...d?{uid:d,schuelerName:(c&&c.selectedOptions[0]?c.selectedOptions[0].textContent:"").slice(0,80)}:{},von:currentUser.uid,createdAt:serverTimestamp()});if(LXWA.t=0,toast("Pflichttermin angesetzt."),render(),n==="ptneu"){const f={id:h.id,datum:r,lb:l,titel:a,art:s};(LXWA.pt=LXWA.pt||[]).push(f),await lxPtAusarbeiten(f.id)}}else if(n==="ptarb"){await lxPtAusarbeiten(t.dataset.id);return}else if(n==="ptdel"){if(!confirm("Diesen Termin l\xF6schen?"))return;await deleteDoc(doc(db,"pflichttermine",t.dataset.id)),LXWA.t=0,render()}}catch(r){console.error(r),toast("Das hat nicht geklappt. Wurden die neuen Firestore-Regeln ver\xF6ffentlicht?")}});const LXL_FARBE={checkin:["#469BDC","Check-in"],infotext:["#9BBF41","Informieren"],ueben:["#E08A00","\xDCben und Vertiefen"],checkout:["#17324B","Check-out"]};/* ===== Empfehlung nach Check-in/Check-out und Live-Auswertung (Lehrkraft) =====
    Datenbasis (alles schon vorhanden): basischeckVersuche (1. Versuch = verlauf[0], Fragen-Tags in tg, richtig/falsch je Frage in rf),
    ubErgebnisse (Übungen), lehrplanFortschritt (gewählter Weg: weg.ci / weg.co), checkoutEinstellungen/empfehlung (Schwellen). */
-const EW={set:{rot:40,gruen:75},t:0};
+const EW={set:{rot:40,gruen:75,basis:45},t:0};
 const EW_FARBE={rot:"#C0392B",orange:"#E0A800",gruen:"#2E7D57",none:"#9AA5B1"};
 const EW_ABC={b:"A",t:"B",a:"C"};
 const EW_WEGE={
@@ -5099,7 +5099,7 @@ async function ewEinstLaden(){
  if(Date.now()-EW.t<60000)return EW.set;
  try{
   const s=await getDoc(doc(db,"checkoutEinstellungen","empfehlung"));
-  if(s.exists()){const d=s.data(),r=Number(d.rot),g=Number(d.gruen);if(r>=5&&g>r&&g<=100)EW.set={rot:r,gruen:g}}
+  if(s.exists()){const d=s.data(),r=Number(d.rot),g=Number(d.gruen);if(r>=5&&g>r&&g<=100){const b=Number(d.basis);EW.set={rot:r,gruen:g,basis:b>=5&&b<g?Math.round(b):Math.min(45,g-1)}}}
  }catch(e){console.warn("Schwellen laden:",e)}
  EW.t=Date.now();return EW.set;
 }
@@ -5155,11 +5155,12 @@ function ewLiveZeichnen(){
 window.ewThemaWahl=v=>{window.__ewThema=v;const f=document.activeElement;if(f&&f.blur)f.blur();ewLiveZeichnen()};
 window.ewFilter=v=>{window.__ewNur=v;ewLiveZeichnen()};
 window.ewSchwellenSpeichern=async()=>{
- const r=Math.round(Number($("ewRot")&&$("ewRot").value)),g=Math.round(Number($("ewGruen")&&$("ewGruen").value));
+ const r=Math.round(Number($("ewRot")&&$("ewRot").value)),g=Math.round(Number($("ewGruen")&&$("ewGruen").value)),b=Math.round(Number($("ewBasis")&&$("ewBasis").value)||45);
  if(!(r>=5&&g>r&&g<=100)){toast("Bitte rot kleiner als grün wählen (z. B. 40 und 75).");return}
+ if(!(b>=5&&b<g)){toast("Die Hinweis-Schwelle muss kleiner als der grüne Wert sein (z. B. 45).");return}
  try{
-  await setDoc(doc(db,"checkoutEinstellungen","empfehlung"),{rot:r,gruen:g,updatedAt:serverTimestamp()},{merge:true});
-  EW.set={rot:r,gruen:g};EW.t=Date.now();toast("Schwellen gespeichert.");
+  await setDoc(doc(db,"checkoutEinstellungen","empfehlung"),{rot:r,gruen:g,basis:b,updatedAt:serverTimestamp()},{merge:true});
+  EW.set={rot:r,gruen:g,basis:b};EW.t=Date.now();toast("Schwellen gespeichert.");
   const b=$("lxLiveBox"),f=document.activeElement;if(f&&f.blur)f.blur();if(b)b.innerHTML=lxLiveHTML(EWL.docs,EWL.roster,EWL.D);
  }catch(e){console.error(e);toast("Die Schwellen konnten nicht gespeichert werden.")}
 };
@@ -5949,6 +5950,7 @@ function ewProfil(zeilen,D){
 
 /* ---------- Empfehlung: nächster Schritt im Lernweg ---------- */
 var EW_STUFEN=[
+ {k:"info",t:"Infotexte lesen",kurz:"Infotexte",s:"infotext"},
  {k:"video",t:"Interaktives Lernvideo",kurz:"Lernvideo",s:"infotext",f:"video"},
  {k:"slk",t:"Selbstlernkurs",kurz:"Selbstlernkurs",s:"ueben",f:"slk"},
  {k:"afb1",t:"Übungen AFB I",kurz:"AFB I",s:"ueben",n:"g"},
@@ -5959,26 +5961,30 @@ var EW_STUFEN=[
 var EW_ALT={b:"afb1",t:"afb2",a:"afb3"};
 function ewSchrittInfo(k){k=EW_ALT[k]||k;return EW_STUFEN.find(s=>s.k===k)||null}
 /* Grenzen folgen den eingestellten Ampel-Schwellen */
-function ewGrenzen(set){set=set||EW.set;return[Math.round(set.rot/2),set.rot,Math.round((set.rot+set.gruen)/2),set.gruen]}
+/* Unter der Hinweis-Schwelle (Standard 45 %): Infotexte, Lernvideo, Selbstlernkurs. Ab der Schwelle: AFB I bis III, AFB III ab "grün". */
+function ewBasis(set){set=set||EW.set;const b=Number(set.basis);return b>=5&&b<set.gruen?b:Math.min(45,set.gruen-1)}
+function ewGrenzen(set){set=set||EW.set;const b=ewBasis(set);return[Math.round(b/3),Math.round(b*2/3),b,Math.round((b+set.gruen)/2),set.gruen]}
 function ewSchrittFuer(q,set){
  const g=ewGrenzen(set),p=q*100+1e-9;
- return EW_STUFEN[p<g[0]?0:p<g[1]?1:p<g[2]?2:p<g[3]?3:4];
+ return EW_STUFEN[p<g[0]?0:p<g[1]?1:p<g[2]?2:p<g[3]?3:p<g[4]?4:5];
 }
 function ewHatVideo(basis){const m=(KW&&KW.mat&&KW.mat[basis])||[];return m.some(v=>v.kategorie==="video")}
 function ewSchrittText(x,basis){return x.k==="video"&&!ewHatVideo(basis)?"Infotext (Lernvideo noch nicht da)":x.t}
 function ewEmpfehlung(x,id,set){
  const e=ewErster(x);if(!e)return null;
- const ende=ceIstEnde(id),stufe=ewStufe(e.q,set),schritt=ewSchrittFuer(e.q,set),tags=ewFehlTags(x,id);
+ const ende=ceIstEnde(id),stufe=ewStufe(e.q,set),schritt0=ewSchrittFuer(e.q,set),tags=ewFehlTags(x,id);
+ const schritt=schritt0.k==="video"&&!ewHatVideo(ceBasis(id))?EW_STUFEN[0]:schritt0;
  const T=tags.length?tags.slice(0,3).join(", "):"";
  const z="";
  const satz={
-  video:"Als Einstieg passt das Lernvideo: Es gibt dir einen Überblick über das Thema.",
-  slk:"Der Selbstlernkurs führt dich Schritt für Schritt durch das Thema.",
+  info:"Lies noch einmal die Infotexte zu diesem Thema: Dort steht Schritt für Schritt, worum es geht. Danach helfen dir das interaktive Lernvideo und der Selbstlernkurs.",
+  video:"Das interaktive Lernvideo gibt dir einen Überblick über das Thema. Zum Nachlesen gibt es die Infotexte, zum Üben den Selbstlernkurs.",
+  slk:"Der Selbstlernkurs führt dich Schritt für Schritt durch das Thema. Zum Nachlesen gibt es die Infotexte, als Überblick das interaktive Lernvideo.",
   afb1:"Als Nächstes passt AFB I: Begriffe nennen, zuordnen, wiedergeben.",
   afb2:"Als Nächstes passt AFB II: erklären, vergleichen und anwenden.",
   afb3:"Als Nächstes passt AFB III: Fälle beurteilen und Entscheidungen begründen."
  }[schritt.k];
- const grund=z+satz+(T&&schritt.k!=="afb3"?" Dafür lohnt sich ein Blick auf: "+T+".":"")+(ende&&stufe!=="gruen"?" Danach kannst du den Check-out wiederholen.":"");
+ const grund=z+satz+(T&&schritt.k!=="afb3"?(" Schau dabei besonders auf: "+T+"."):"")+(ende&&stufe!=="gruen"?" Danach kannst du den Check-out wiederholen.":"");
  return{stufe,weg:schritt.k,schritt,grund,tags,e,ende};
 }
 function ewKarteHTML(id,emp,wahl){
@@ -6035,6 +6041,7 @@ function ewFokusStart(){
   const slkUeb=s3&&[...s3.querySelectorAll(".lx-ub,.kw-baust")].find(q=>/Selbstlern/i.test(q.textContent));
   let sek=s3,tab=null,el=null;
   if(z.k==="video"){sek=s2||s3;tab=s2&&s2.querySelector('[data-lxtab="sehen"]')}
+  else if(z.k==="info"){sek=s2||s3}
   else if(z.k==="slk"){if(slkTab){sek=s2;tab=slkTab}else if(slkUeb)el=slkUeb;else sek=s2||s3}
   else{const stufe={afb1:"AFB I",afb2:"AFB II",afb3:"AFB III"}[z.k];el=s3&&[...s3.querySelectorAll(".lx-eb")].find(q=>((q.querySelector(".lx-eb-n small")||{}).textContent||"").trim()===stufe)}
   if(!sek)sek=s2||s3;
@@ -6179,12 +6186,12 @@ function lxLiveHTML(docs,roster,D){
  };
  const opt=themen.map(t=>`<option value="${esc(t)}"${t===tid?" selected":""}>${esc(lsThemaName(t))}</option>`).join("");
  const kopf=`<div class="ew-kopf"><label>Thema <select onchange="ewThemaWahl(this.value)">${opt}</select></label>
-  <details class="ew-schw"><summary>Schwellen</summary><div>rot unter <input id="ewRot" type="number" min="5" max="95" value="${set.rot}"> % · grün ab <input id="ewGruen" type="number" min="10" max="100" value="${set.gruen}"> % <button type="button" class="secondary" onclick="ewSchwellenSpeichern()">Speichern</button><small>Gelten für die Empfehlung an die Lernenden und für alle Ampeln.</small></div></details></div>`;
+  <details class="ew-schw"><summary>Schwellen</summary><div>rot unter <input id="ewRot" type="number" min="5" max="95" value="${set.rot}"> % · grün ab <input id="ewGruen" type="number" min="10" max="100" value="${set.gruen}"> % · Hinweis-Schwelle <input id="ewBasis" type="number" min="5" max="99" value="${ewBasis(set)}"> % <button type="button" class="secondary" onclick="ewSchwellenSpeichern()">Speichern</button><small>Rot und grün gelten für alle Ampeln. Unter der Hinweis-Schwelle empfehlen wir den Lernenden Infotexte, Lernvideo und Selbstlernkurs, ab der Schwelle AFB I bis III.</small></div></details></div>`;
  const sum=`<div class="lxl-sum"><b>${aktiv.length} aktiv</b> · Check-in: ${nCi} von ${zeilen.length} · <span style="color:${EW_FARBE.gruen}">${z1("gruen")} grün</span> · <span style="color:#8a6600">${z1("orange")} gelb</span> · <span style="color:${EW_FARBE.rot}">${z1("rot")} rot</span> · Check-out: ${nCo}</div>`;
  const karten=`<div class="ls2-hks">${karte("hilfe","Begleitung anbieten","r")}${karte("staerken","Rückmeldung geben","y")}${karte("tutor","Als Tutor anfragen","g")}</div>`;
  const fil=`<div class="ew-fil">${filter.map(f=>`<button type="button" class="${f===akt?"an":""}" onclick="ewFilter('${f[0]}')">${f[1]} (${zeilen.filter(f[2]).length})</button>`).join("")}</div>`;
  const g=ewGrenzen(set);
- const leg=`<details class="ls2-leg"><summary>Was bedeuten Werte und Hinweise?</summary><p class="ew-leg">Check-in und Check-out: 1. Versuch. Übungen: letzter Stand je Übung. Ampel: rot unter ${set.rot} %, gelb bis ${set.gruen-1} %, grün ab ${set.gruen} %. Zuwachs = Check-out minus Check-in. <b>Rückmeldung geben:</b> mindestens gelb, schätzt sich aber als „noch nicht“ ein. <b>Als Tutor anfragen:</b> ab 85 %, Anwendungsaufgaben überwiegend richtig, fühlt sich mindestens teilweise sicher. Grundlage ist der Check-out, sonst der Check-in. <b>Empfehlung an die Lernenden:</b> unter ${g[0]} % Lernvideo, bis ${g[1]-1} % Selbstlernkurs, bis ${g[2]-1} % AFB I, bis ${g[3]-1} % AFB II, ab ${g[3]} % AFB III.</p></details>`;
+ const leg=`<details class="ls2-leg"><summary>Was bedeuten Werte und Hinweise?</summary><p class="ew-leg">Check-in und Check-out: 1. Versuch. Übungen: letzter Stand je Übung. Ampel: rot unter ${set.rot} %, gelb bis ${set.gruen-1} %, grün ab ${set.gruen} %. Zuwachs = Check-out minus Check-in. <b>Rückmeldung geben:</b> mindestens gelb, schätzt sich aber als „noch nicht“ ein. <b>Als Tutor anfragen:</b> ab 85 %, Anwendungsaufgaben überwiegend richtig, fühlt sich mindestens teilweise sicher. Grundlage ist der Check-out, sonst der Check-in. <b>Empfehlung an die Lernenden:</b> unter ${g[0]} % Infotexte, bis ${g[1]-1} % Lernvideo, bis ${g[2]-1} % Selbstlernkurs (jeweils mit Hinweis auf die beiden anderen Wege), ab ${g[2]} % AFB I, ab ${g[3]} % AFB II, ab ${g[4]} % AFB III.</p></details>`;
  return`${box}${kopf}${sum}${karten}${fil}<div class="kw-tabwrap"><table class="kw-tab lxl-tab ew-tab ls2-tab"><thead><tr><th>Name</th><th>Jetzt</th><th>Check-in</th><th>Übungen</th><th>Check-out</th><th>Hinweis</th></tr></thead><tbody>${zeigen.map(zeile).join("")||`<tr><td colspan="6">${akt[3]||"Keine Schüler:innen gefunden."}</td></tr>`}</tbody></table></div>${leg}${lsxUnterLive(tid,D)}`;
 }
 function lsxUnterLive(tid,D){
