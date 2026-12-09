@@ -1,0 +1,335 @@
+{
+  "titel": "LB 12.2: Big Five am Beispiel (Erklärtafel)",
+  "kopf": "Pädagogik/Psychologie · Erklärtafel · ca. 50 Min.",
+  "idee": "Die fiktive Schülerin Mia zeigt, wie man ein Big-Five-Profil liest, mit der Berufeliste abgleicht und wie man Profile im Kita-Team für passende Aufgaben nutzt.",
+  "ziel": "Die Schüler lesen ein Profil, begründen Passung und Abweichung bei Berufen, nennen die Grenzen des Abgleichs und ordnen Teammitgliedern Aufgaben mit Begründung und Grenze zu.",
+  "material": [
+    "Praxisauftrag 1 (Profil und Berufe) und Arbeitsblatt Berufeliste (PDF)",
+    "Praxisauftrag 2 (Kita-Team) mit den fünf Profilkarten",
+    "Teamkarte zum Eintragen, 2-Minuten-Kurzvortrag"
+  ],
+  "zeilen": [
+    {
+      "zeit": "3 Min.",
+      "schritt": "Mia vorstellen, Weg in drei Schritten",
+      "form": "Plenum",
+      "impuls": "„Was fällt euch an Mias Linien auf?“",
+      "tafel": 1,
+      "von": 1,
+      "bis": 3
+    },
+    {
+      "zeit": "5 Min.",
+      "schritt": "Die fünf Linien lesen",
+      "form": "Plenum",
+      "impuls": "„Was heißt das im Alltag?“",
+      "tafel": 1,
+      "von": 4,
+      "bis": 10
+    },
+    {
+      "zeit": "2 Min.",
+      "schritt": "Ergebnis in die Tabelle übertragen",
+      "form": "Einzelarbeit",
+      "impuls": "„Kreuzt euer eigenes Profil an.“",
+      "tafel": 1,
+      "von": 11,
+      "bis": 13
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Berufe-Abgleich vorstellen",
+      "form": "Plenum",
+      "impuls": "„Welche Berufe passen zu Mia?“",
+      "tafel": 2,
+      "von": 1,
+      "bis": 3
+    },
+    {
+      "zeit": "5 Min.",
+      "schritt": "Musiktherapeut/in: Passung erklären",
+      "form": "Plenum",
+      "impuls": "„Warum Platz 1?“",
+      "tafel": 2,
+      "von": 4,
+      "bis": 10
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Erzieher/in: Passung und Abweichung",
+      "form": "Plenum",
+      "impuls": "„Was passt, was weicht ab?“",
+      "tafel": 2,
+      "von": 11,
+      "bis": 17
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Kita-Leitung: Heißt Abweichung „kann es nicht“?",
+      "form": "Plenum",
+      "impuls": "„Kann Mia Kita-Leitung werden?“",
+      "tafel": 2,
+      "von": 18,
+      "bis": 24
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Grenzen des Abgleichs sichern",
+      "form": "Plenum",
+      "impuls": "„Wie aussagekräftig ist der Abgleich?“",
+      "tafel": 3,
+      "von": 1,
+      "bis": 6
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Kita-Team und drei Aufgaben",
+      "form": "Partnerarbeit",
+      "impuls": "„Wer macht was, und warum?“",
+      "tafel": 4,
+      "von": 1,
+      "bis": 3
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Aufgabe A Elternabend auflösen",
+      "form": "Plenum",
+      "impuls": "„Wer moderiert, wo liegt die Grenze?“",
+      "tafel": 4,
+      "von": 4,
+      "bis": 9
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Aufgabe B Eingewöhnung auflösen",
+      "form": "Plenum",
+      "impuls": "„Wer begleitet die Kinder?“",
+      "tafel": 4,
+      "von": 10,
+      "bis": 16
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Aufgabe C Dokumentation auflösen",
+      "form": "Plenum",
+      "impuls": "„Wer behält den Überblick?“",
+      "tafel": 4,
+      "von": 17,
+      "bis": 22
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Jonas und Nina: Stärken nutzen",
+      "form": "Plenum",
+      "impuls": "„Wo setzt ihr die beiden ein?“",
+      "tafel": 5,
+      "von": 1,
+      "bis": 4
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Teamkarte und Abgabe",
+      "form": "Gruppenarbeit",
+      "impuls": "„Begründet und nennt eine Grenze.“",
+      "tafel": 5,
+      "von": 5,
+      "bis": 7
+    }
+  ],
+  "tafeln": [
+    {
+      "nr": 1,
+      "titel": "Mias Profil",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-beispiel/01_mias-profil.html?v=2",
+      "inhalt": "Mia, fünf Linien, Ergebnistabelle",
+      "fuehrtZu": "Berufe-Abgleich",
+      "schritte": [
+        "Titelfolie: Mia (fiktive Schülerin), Weg in drei Schritten",
+        "Unser Weg: 1 Profil lesen, 2 Berufe abgleichen, 3 Kita-Team einsetzen",
+        "Wichtig: Ein Profil beschreibt, es bewertet nicht",
+        "Mias Profil: Folie mit den fünf Linien",
+        "Offenheit hoch: probiert gern Neues aus",
+        "Gewissenhaftigkeit niedrig: spontan statt organisiert",
+        "Extraversion mittel: mal gesellig, mal lieber für sich",
+        "Verträglichkeit hoch: kooperativ, sucht Einigung",
+        "Neurotizismus hoch: nimmt Belastungen stark wahr",
+        "Hinweis: Selbstbeschreibung, andere können Mia anders erleben",
+        "Mias Ergebnis in der Tabelle (Testwerte 1 bis 7)",
+        "So liest man die Tabelle: hoch, mittel, niedrig",
+        "Auftrag: Kreuze im Arbeitsblatt das eigene Profil an"
+      ]
+    },
+    {
+      "nr": 2,
+      "titel": "Passende Berufe",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-beispiel/02_berufe.html?v=2",
+      "inhalt": "Berufe-Ranking, Musiktherapie, Erzieher/in, Kita-Leitung",
+      "fuehrtZu": "Grenzen des Abgleichs",
+      "schritte": [
+        "Berufe-Abgleich: Folie mit Mias Kurzprofil",
+        "Platz 1 bis 4 der Berufeliste mit Passung",
+        "Weitere Berufe der Liste (zum Beispiel Heilpädagoge/-pädagogin)",
+        "Musiktherapeut/in: Folie",
+        "Offenheit: passt",
+        "Gewissenhaftigkeit: spielt kaum eine Rolle",
+        "Extraversion: teils",
+        "Verträglichkeit: passt",
+        "Neurotizismus: weicht ab",
+        "Erklärung: Warum Platz 1",
+        "Erzieher/in in der Kita: Folie",
+        "Offenheit: passt",
+        "Gewissenhaftigkeit: weicht ab",
+        "Extraversion: teils",
+        "Verträglichkeit: passt",
+        "Neurotizismus: weicht ab",
+        "Erklärung: Passung und Abweichung zugleich",
+        "Kita-Leitung: Folie",
+        "Offenheit: passt",
+        "Gewissenhaftigkeit: weicht ab, besonders wichtig",
+        "Extraversion: teils, besonders wichtig",
+        "Verträglichkeit: passt",
+        "Neurotizismus: weicht ab, besonders wichtig",
+        "Erklärung: Heißt das, dass Mia es nicht kann?"
+      ],
+      "ergebnis": {
+        "titel": "Erwartetes Tafelergebnis",
+        "kopf": [
+          "Beruf",
+          "Passung mit Mia",
+          "Kernaussage"
+        ],
+        "zeilen": [
+          [
+            "Musiktherapeut/in (Platz 1)",
+            "deckt sich weitgehend",
+            "Offenheit und Verträglichkeit passen, Neurotizismus weicht ab"
+          ],
+          [
+            "Erzieher/in in der Kita (Platz 7)",
+            "Passung und Abweichung",
+            "Wärme und Ideen passen, Gewissenhaftigkeit weicht ab"
+          ],
+          [
+            "Kita-Leitung (Platz 33)",
+            "nur teilweise",
+            "Organisation und Führung brauchen Gewissenhaftigkeit, Extraversion und Stabilität"
+          ]
+        ],
+        "merksatz": "Abweichung heißt nicht „kann es nicht“, sondern: Hier braucht es Ausgleich und Unterstützung."
+      }
+    },
+    {
+      "nr": 3,
+      "titel": "Grenzen des Abgleichs",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-beispiel/03_grenzen.html?v=2",
+      "inhalt": "Vier Grenzen, Auftrag 4",
+      "fuehrtZu": "Kita-Team",
+      "schritte": [
+        "Folie: Was der Abgleich kann und was nicht",
+        "1 Selbstbeschreibung",
+        "2 Tendenz statt Eignung",
+        "3 Weitere Faktoren (Interessen, Fähigkeiten, Werte)",
+        "4 Profile verändern sich",
+        "Auftrag 4: Aussagekraft für die eigene Berufswahl beurteilen"
+      ],
+      "sicherung": {
+        "titel": "Sicherung",
+        "kopf": [
+          "Grenze",
+          "Bedeutung"
+        ],
+        "zeilen": [
+          [
+            "Selbstbeschreibung",
+            "Das Profil kommt aus den eigenen Antworten."
+          ],
+          [
+            "Tendenz statt Eignung",
+            "Die Berufeliste ist keine Eignungsdiagnose."
+          ],
+          [
+            "Weitere Faktoren",
+            "Interessen, Fähigkeiten, Werte zählen mindestens genauso."
+          ],
+          [
+            "Profile verändern sich",
+            "Persönlichkeit ist relativ konstant, aber veränderlich."
+          ]
+        ]
+      }
+    },
+    {
+      "nr": 4,
+      "titel": "Kita-Team: Wer macht was?",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-beispiel/04_kita-einsatz.html?v=2",
+      "inhalt": "Team, drei Aufgaben, Einsatz mit Grenze und Gegenprobe",
+      "fuehrtZu": "Teamkarte",
+      "schritte": [
+        "Das Kita-Team: fünf Personen, Kita „Wiesenzwerge“",
+        "Drei Aufgaben: A Elternabend, B Eingewöhnung, C Dokumentation",
+        "Frau Keller: „Ein Profil sagt, was wahrscheinlich ist, nicht was sicher ist.“",
+        "A Elternabend: Folie",
+        "Extraversion sehr hoch (Markus)",
+        "Neurotizismus sehr niedrig (Markus)",
+        "Einsatz: Markus moderiert",
+        "Grenze: niedrige Verträglichkeit, Nina hilft bei den Fragen",
+        "Warum nicht Leyla?",
+        "B Eingewöhnung: Folie",
+        "Verträglichkeit sehr hoch (Leyla)",
+        "Gewissenhaftigkeit hoch (Leyla)",
+        "Extraversion niedrig: ruhig, Kind bestimmt das Tempo",
+        "Einsatz: Leyla begleitet",
+        "Grenze: hoher Neurotizismus, Rückhalt im Team",
+        "Warum nicht Markus oder Jonas?",
+        "C Dokumentation: Folie",
+        "Gewissenhaftigkeit sehr hoch (Sabine)",
+        "Neurotizismus niedrig (Sabine)",
+        "Einsatz: Sabine übernimmt",
+        "Grenze: niedrige Offenheit bei Neuem",
+        "Warum nicht Jonas oder Nina?"
+      ]
+    },
+    {
+      "nr": 5,
+      "titel": "Jonas, Nina und Teamkarte",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-beispiel/05_team.html?v=2",
+      "inhalt": "Jonas, Nina, Teamkarte, Abgabe",
+      "fuehrtZu": "Arbeitsphase Praxisauftrag 2",
+      "schritte": [
+        "Jonas und Nina: Folie",
+        "Jonas: Ideen und Schwung, Projekte statt Fristen",
+        "Nina: Vermittlung, Co-Moderation, zweite Bezugsperson",
+        "Merke: Einsatz nach Stärken und Grenzen absichern",
+        "Die Teamkarte auf einen Blick",
+        "Tipp: Verhalten beschreiben, keine Schubladen",
+        "Abgabe: Teamkarte und 2-Minuten-Kurzvortrag"
+      ],
+      "ergebnis": {
+        "titel": "Erwartete Teamkarte",
+        "kopf": [
+          "Aufgabe",
+          "Wer?",
+          "Grenze"
+        ],
+        "zeilen": [
+          [
+            "A Elternabend",
+            "Markus",
+            "niedrige Verträglichkeit, Nina hilft bei den Fragen"
+          ],
+          [
+            "B Eingewöhnung",
+            "Leyla",
+            "hoher Neurotizismus, Rückhalt im Team"
+          ],
+          [
+            "C Dokumentation",
+            "Sabine",
+            "niedrige Offenheit bei Neuem"
+          ]
+        ],
+        "merksatz": "Man setzt Menschen nicht nur dort ein, wo sie am besten passen, sondern sichert auch ihre Grenzen ab."
+      }
+    }
+  ]
+}

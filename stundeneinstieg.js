@@ -13,7 +13,11 @@
     { lb: 2, nr: 1, titel: "Der Begriff Persönlichkeit",
       datei: "tafeln-einstieg/lb2/lb2-01_persoenlichkeit/01_rucksack.html?v=1",
       ablauf: "tafeln-einstieg/lb2/lb2-01_persoenlichkeit/ablauf.json?v=1",
-      alt: /begriff.{0,6}pers(ö|oe)nlichkeit/i }
+      alt: /begriff.{0,6}pers(ö|oe)nlichkeit/i },
+    { lb: 2, nr: 2, titel: "Big Five am Beispiel (Erklärtafel)", vorsatz: "Erklärtafel", seiten: 5,
+      datei: "erklaertafeln/lb2/lb2-04_big-five-beispiel/01_mias-profil.html?v=2",
+      ablauf: "erklaertafeln/lb2/lb2-04_big-five-beispiel/ablauf.json?v=2",
+      alt: /big.?five.{0,8}beispiel/i }
   ];
 
   var LB = {
@@ -124,7 +128,7 @@
       '<button type="button" class="se-zu">✕ Schließen</button></div>' +
       '<div class="se-hinweis">Handy quer drehen, dann ist die Tafel größer.</div>' +
       '<div class="se-buehne"><iframe allow="fullscreen" allowfullscreen></iframe></div>';
-    box.querySelector("b").textContent = "Einführung in die Unterrichtsstunde · " + t.titel;
+    box.querySelector("b").textContent = (t.vorsatz || "Einführung in die Unterrichtsstunde") + " · " + t.titel;
     box.querySelector(".se-zu").onclick = schliessen;
     var f = box.querySelector("iframe");
     f.title = t.titel;
@@ -223,7 +227,7 @@
       '<button type="button" data-sp="beamer" class="se-bm">🖥 Tafel auf Beamer</button><span class="se-bs"></span></div>' +
       '<p class="se-tipp">Pfeiltasten und Leertaste blättern weiter. Der Ablauf rechts läuft automatisch mit.</p></div>' +
       '<div class="se-rechts"></div></div>';
-    box.querySelector("b").textContent = "Einführung in die Unterrichtsstunde · " + t.titel;
+    box.querySelector("b").textContent = (t.vorsatz || "Einführung in die Unterrichtsstunde") + " · " + t.titel;
     box.querySelector(".se-zu").onclick = schliessen;
     terminKnopf(box, termin);
 
@@ -472,7 +476,7 @@
         var k = document.createElement("button");
         k.type = "button";
         k.className = "se-karte";
-        k.innerHTML = "<b></b><small>Nr. " + t.nr + " · 3 Tafelseiten</small>";
+        k.innerHTML = "<b></b><small>Nr. " + t.nr + " · " + (t.seiten || 3) + " Tafelseiten</small>";
         k.querySelector("b").textContent = t.titel;
         k.onclick = function () { oeffnen(t, null, true); };
         gitter.appendChild(k);
