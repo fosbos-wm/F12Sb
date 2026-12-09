@@ -2924,12 +2924,23 @@
    "id": "px-rueckspiegel",
    "wocheId": "t12_2_04",
    "kategorie": "praxis",
-   "titel": "Praktikums-Rückspiegel: Big-Five-Test und Berufe-Kompass",
-   "hinweis": "Allein · ca. 40 Min. · Profil, Rückspiegel und Berufe-Karte",
+   "titel": "Praxisauftrag 1: Mein Big-Five-Profil und passende Berufe",
+   "hinweis": "Allein · ca. 20 Min. · Schritt 1: Test und Profil · Schritt 2: Welcher Beruf passt zu mir?",
    "url": "praxis-bigfive/index.html",
    "ord": 11,
    "bib": true,
-   "kurz": "Erst tippst du, wie du bist, dann kommt der Test. Liegst du richtig? Prüfe dein Profil an Momenten aus deinem Praktikum und nimm deine eigene Berufe-Karte mit."
+   "kurz": "Schritt 1: Beantworte 30 Aussagen mit einem Klick pro Aussage und sieh dein Big-Five-Profil. Schritt 2: Vergleiche dein Profil mit 50 Berufen und finde heraus, welche Berufe sich mit deinem Profil decken."
+  },
+  {
+   "id": "px-kita",
+   "wocheId": "t12_2_04",
+   "kategorie": "praxis",
+   "titel": "Praxisauftrag 2: Das Kita-Team",
+   "hinweis": "Zu zweit, zu dritt oder zu viert · ca. 30 Min. · Teamkarte und Kurzvortrag",
+   "url": "praxis-kita/index.html",
+   "ord": 12,
+   "bib": true,
+   "kurz": "Ihr leitet ab Montag eine Kita mit fünf Personen. Verteilt mit Hilfe der Big-Five-Profile drei Aufgaben, begründet sie mit Nennen, Erklären, Verdeutlichen und plant ein Gespräch zu einem Konflikt im Team."
   },
   {
    "id": "info205",

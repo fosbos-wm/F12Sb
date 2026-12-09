@@ -1,104 +1,99 @@
 "use strict";
 /* Alles bleibt im Arbeitsspeicher dieser Seite: kein Speichern, kein Senden. */
-const S={schritt:0,tipp:{},antw:{},nr:0,sit:[{t:"",f:"",p:""},{t:"",f:"",p:""}],weisen:[],felder:[],fragen:["Wie sieht ein ganz normaler Arbeitstag bei Ihnen aus?","Welche Eigenschaften brauchen Sie dort wirklich, und welche kann man lernen?",""]};
-const SCHRITTE=["Start","Tipp","Test","Profil","Rückspiegel","Berufe-Kompass","Meine Karte"];
+const S={schritt:0,antw:{}};
+const SCHRITTE=["1 Test","1 Ergebnis","2 Beruf"];
+const PUNKTE=7;
 const ITEMS=[];
 for(let i=0;i<6;i++)FAKTOREN.forEach(F=>{const um=i%2===1;ITEMS.push({k:F.k,um,text:F.f[i][um?2:1]})});
 const $=s=>document.querySelector(s),app=$("#app");
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fertig=()=>Object.keys(S.antw).length===ITEMS.length;
+/* Wert 1..7: 7 = „Ich stimme zu“ (linker Kreis), 1 = „Ich stimme nicht zu“ (rechter Kreis) */
 function werte(k){
-  const v=ITEMS.map((it,i)=>[it,S.antw[i]]).filter(([it,a])=>a&&it.k===k).map(([it,a])=>it.um?6-a:a);
-  return v.length?v.reduce((x,y)=>x+y,0)/v.length:3;
+  const v=ITEMS.map((it,i)=>[it,S.antw[i]]).filter(([it,a])=>a&&it.k===k).map(([it,a])=>it.um?PUNKTE+1-a:a);
+  return v.length?v.reduce((x,y)=>x+y,0)/v.length:4;
 }
-const anteil=m=>(m-1)/4;
-const zone=m=>m<2.6?0:m>3.4?2:1;
+const anteil=m=>(m-1)/(PUNKTE-1);
+const zone=m=>m<3.4?0:m>4.6?2:1;
+const ZONE=["niedrig","mittel","hoch"];
+const komma=n=>n.toFixed(1).replace(".",",");
 
 function geh(n){S.schritt=n;zeige();window.scrollTo(0,0);app.focus({preventScroll:true})}
-function erlaubt(n){return n<=2||fertig()}
+function erlaubt(n){return n===0||fertig()}
+S.alle=false;
 function leiste(){
   $("#schritte").innerHTML=SCHRITTE.map((t,i)=>`<button type="button" data-geh="${i}" ${i===S.schritt?'aria-current="step"':""} ${erlaubt(i)?"":"disabled"}>${t}</button>`).join("");
 }
-const weiter=(n,t,aus)=>`<div class="knoepfe">${n>1?`<button type="button" class="zweit" data-geh="${n-2}">Zurück</button>`:""}<button type="button" class="haupt" data-geh="${n}" ${aus?"disabled":""}>${t}</button></div>`;
+const zeile=(it,i)=>`<div class="zeile-t${S.antw[i]?" beantwortet":""}" role="group" aria-labelledby="a${i}"><p class="aus" id="a${i}"><span class="nr">${i+1}</span>${it.text}</p>
+<div class="reihe"><span class="pl">Ich stimme zu</span><div class="dots">${[1,2,3,4,5,6,7].map(p=>{const w=PUNKTE+1-p;return `<button type="button" class="d d${p}" data-antw="${w}" data-i="${i}" aria-pressed="${S.antw[i]===w}" aria-label="${["Ich stimme voll zu","Ich stimme zu","Ich stimme eher zu","teils, teils","Ich stimme eher nicht zu","Ich stimme nicht zu","Ich stimme gar nicht zu"][p-1]}"></button>`}).join("")}</div><span class="pr">Ich stimme nicht zu</span></div></div>`;
 
 const SEITEN=[
-()=>`<h1>Was sagt mein Profil – und was sagt meine Erfahrung?</h1>
-<p class="lead">Du schätzt dich ein, machst den Big-Five-Test und prüfst das Ergebnis an Situationen aus deinem Praktikum. Daraus entsteht deine Karte für die Berufsorientierung.</p>
-<ol class="weg"><li><b>Tipp</b> – Wo siehst du dich? (3 Min.)</li><li><b>Test</b> – 30 kurze Aussagen (5 Min.)</li><li><b>Profil</b> – Test und Tipp im Vergleich (5 Min.)</li><li><b>Rückspiegel</b> – zwei Situationen aus dem Praktikum (10 Min.)</li><li><b>Berufe-Kompass</b> – Arbeitsweisen, Berufsfelder, Fragen (15 Min.)</li></ol>
-<div class="kasten"><b>Deine Daten bleiben bei dir.</b> Nichts wird gespeichert oder verschickt. Wenn du die Seite schließt oder neu lädst, ist alles weg. Niemand muss das eigene Profil zeigen.</div>
-<div class="kasten grau"><b>Gut zu wissen:</b> Das ist eine Selbsteinschätzung zum Nachdenken, kein geprüftes Testverfahren und keine Diagnose. Es gibt keine richtigen oder falschen Antworten und kein besseres Ende einer Linie.</div>
-<div class="knoepfe"><button type="button" class="haupt" data-geh="1">Los geht’s</button></div>`,
+()=>{const n=Object.keys(S.antw).length;
+return `<p class="schritt">Schritt 1 von 2 · Was ist dein eigenes Big-Five-Profil?</p><h1>Dein Big-Five-Test</h1>
+<p class="lead">Wie sehr trifft die Aussage auf dich zu? Denk an die letzten Monate. Klicke auf einen Kreis: Je näher am Rand, desto stärker stimmst du zu oder nicht zu.</p>
+<div class="kasten grau"><b>Deine Daten bleiben bei dir.</b> Nichts wird gespeichert oder verschickt. Wenn du die Seite schließt oder neu lädst, ist alles weg. Das ist eine Selbsteinschätzung zum Nachdenken, keine Diagnose. Es gibt keine richtigen oder falschen Antworten.</div>
+<div class="kopf-fort"><div class="fort" id="fort" role="progressbar" aria-label="Fortschritt" aria-valuemin="0" aria-valuemax="${ITEMS.length}" aria-valuenow="${n}"><i style="width:${n/ITEMS.length*100}%"></i></div><p class="zaehler" id="zaehler">${n} von ${ITEMS.length} Aussagen beantwortet</p></div>
+<div class="testblock">${ITEMS.map(zeile).join("")}</div>
+<div class="knoepfe"><span class="hinweis" id="rest"></span><button type="button" class="haupt" id="tweiter" data-geh="1" ${fertig()?"":"disabled"}>Ergebnis ansehen</button></div>`},
 
-()=>`<h1>Dein Tipp</h1><p class="lead">Bevor du den Test machst: Wo siehst du dich? Tippe auf jeder Linie auf einen Punkt.</p>
-${FAKTOREN.map(F=>`<fieldset class="tipp" style="--f:${F.farbe}"><legend>${F.name}</legend><div class="punkte">${[1,2,3,4,5].map(w=>`<button type="button" data-tipp="${F.k}" data-w="${w}" aria-pressed="${S.tipp[F.k]===w}" aria-label="${F.name}: Position ${w} von 5"></button>`).join("")}</div><div class="pole"><span>${F.links}</span><span>${F.rechts}</span></div></fieldset>`).join("")}
-${weiter(2,"Weiter zum Test")}`,
-
-()=>{const i=S.nr,n=Object.keys(S.antw).length;
-return `<h1>Test</h1><p class="lead">Wie sehr trifft die Aussage auf dich zu? Denk an die letzten Monate.</p>
-<div class="fort" role="progressbar" aria-valuemin="0" aria-valuemax="${ITEMS.length}" aria-valuenow="${n}"><i style="width:${n/ITEMS.length*100}%"></i></div>
-<p class="zaehler">Aussage ${i+1} von ${ITEMS.length}</p>
-<div class="aussage" aria-live="polite">${ITEMS[i].text}</div>
-<div class="skala">${["trifft gar nicht zu","trifft eher nicht zu","teils, teils","trifft eher zu","trifft voll zu"].map((t,w)=>`<button type="button" data-antw="${w+1}" aria-pressed="${S.antw[i]===w+1}">${t}</button>`).join("")}</div>
-<div class="knoepfe"><button type="button" class="zweit" data-item="${i-1}" ${i?"":"disabled"}>Vorherige</button>
-${fertig()?'<button type="button" class="haupt" data-geh="3">Mein Profil ansehen</button>':`<button type="button" class="zweit" data-item="${i+1}" ${S.antw[i]&&i<ITEMS.length-1?"":"disabled"}>Nächste</button>`}</div>`},
-
-()=>`<h1>Dein Profil</h1><p class="lead">Ein Profil ist eine Beschreibung, keine Bewertung. Beide Enden einer Linie sind gleich viel wert.</p>
-<section class="karte"><h2>Deine Wort-Waage</h2>${waage()}<details><summary>Was bedeutet das?</summary>${FAKTOREN.map(F=>`<p><b>${F.name}:</b> ${F.text[zone(werte(F.k))]}</p>`).join("")}</details></section>
-<section class="karte"><h2>Dein Tipp und der Test</h2>${vergleich()}</section>
-<div class="kasten grau">Dein Verhalten hängt auch von der Situation ab. Genau das prüfst du im nächsten Schritt.</div>
-<div class="knoepfe"><button type="button" class="zweit" data-druck="profil">Profil nur für mich drucken oder als PDF sichern</button></div>
-${weiter(4,"Weiter zum Rückspiegel")}`,
-
-()=>`<h1>Rückspiegel: dein Praktikum</h1><p class="lead">Erinnere dich an zwei Situationen aus deiner fachpraktischen Ausbildung. Ohne Praktikum nimmst du Nebenjob, Ausbildung oder Ehrenamt. Schreibe keine Namen von Kindern, Betreuten oder Kolleginnen und Kollegen auf.</p>
-${["Eine Situation, die mir Energie gegeben hat","Eine Situation, die mich Energie gekostet hat"].map((t,i)=>`<section class="karte"><h2>${t}</h2>
-<label>Was ist passiert, und was hast du getan?<textarea rows="3" data-sit="${i}" data-feld="t">${esc(S.sit[i].t)}</textarea></label>
-<label>Welcher Faktor spielte dabei vermutlich mit?<select data-sit="${i}" data-feld="f"><option value="">bitte wählen</option>${FAKTOREN.map(F=>`<option ${S.sit[i].f===F.name?"selected":""}>${F.name}</option>`).join("")}</select></label>
-<label>Passt dein Verhalten zu deinem Profil?<select data-sit="${i}" data-feld="p"><option value="">bitte wählen</option>${["Ja, das passt","Teils","Nein, da war ich anders – weil die Situation es verlangt hat","Nein, und ich weiß noch nicht warum"].map(o=>`<option ${S.sit[i].p===o?"selected":""}>${o}</option>`).join("")}</select></label></section>`).join("")}
-<div class="kasten grau"><b>Denk kurz nach:</b> Nenne den Faktor, erkläre ihn und verdeutliche ihn an deiner Situation.</div>
-${weiter(5,"Weiter zum Berufe-Kompass")}`,
-
-()=>{const passt=p=>{const m=werte(p[0]);return p[1]==="+"?zone(m)===2:zone(m)===0};
-return `<h1>Berufe-Kompass</h1><p class="lead">Der Test sagt dir nicht, was du werden sollst. Persönlichkeit ist nur ein Teil – Interessen, Werte und Können zählen genauso.</p>
-<section class="karte"><h2>1. So möchte ich arbeiten</h2><p>Wähle bis zu vier. Der Rahmen zeigt Ideen, die zu deinem Profil passen könnten. Du entscheidest.</p><div class="chips">${ARBEITSWEISEN.map(([id,t,p])=>`<button type="button" data-weise="${id}" aria-pressed="${S.weisen.includes(id)}" class="${passt(p)?"idee":""}">${t}</button>`).join("")}</div></section>
-<section class="karte"><h2>2. Zwei Berufsfelder zum Erkunden</h2><p>Wähle nach Interesse. Es darf auch eines dabei sein, das dich überrascht.</p>${FELDER.map(([n,bsp,w],i)=>{const g=w.filter(x=>S.weisen.includes(x));return `<button type="button" class="feld" data-bfeld="${i}" aria-pressed="${S.felder.includes(i)}"><b>${n}</b><span>${bsp}</span><span>Kommt dort oft vor: ${w.map(x=>weisenText(x)).join(" · ")}</span>${g.length?`<em>Deckt sich mit deiner Auswahl: ${g.map(weisenText).join(" · ")}</em>`:""}</button>`}).join("")}<p class="klein">Beispiele zur Anregung. Arbeitsalltag und Zugangsvoraussetzungen unterscheiden sich, bitte prüfen.</p></section>
-<section class="karte"><h2>3. Drei Fragen an jemanden aus dem Beruf</h2>${S.fragen.map((f,i)=>`<label>Frage ${i+1}<textarea rows="2" data-frage="${i}" placeholder="Deine eigene Frage">${esc(f)}</textarea></label>`).join("")}</section>
-${weiter(6,"Meine Karte erstellen")}`},
-
-()=>`<h1>Meine Karte</h1><p class="lead">Diese Karte enthält keine Testwerte. Du kannst sie zeigen, besprechen oder abgeben.</p>
-${erkundung()}
-<section class="karte nur-schirm"><h2>Weiter erkunden</h2><ul><li><a href="https://berufenet.arbeitsagentur.de/" target="_blank" rel="noopener noreferrer">BERUFENET</a>: Berufe und Tätigkeiten nachschlagen</li><li><a href="https://www.check-u.de/" target="_blank" rel="noopener noreferrer">Check-U</a>: Erkundungstool der Bundesagentur für Arbeit zu Studium und Ausbildung</li><li>Die Berufsberatung der Agentur für Arbeit</li></ul><p class="klein">Auf diesen Seiten gelten deren eigene Datenschutzregeln.</p></section>
-<div class="knoepfe"><button type="button" class="zweit" data-geh="5">Zurück</button><button type="button" class="haupt" data-druck="karte">Karte drucken oder als PDF sichern</button></div>`
+()=>`<p class="schritt">Schritt 1 von 2 · Was ist dein eigenes Big-Five-Profil?</p><h1>Dein Ergebnis</h1><p class="lead">Ein Profil ist eine Beschreibung, keine Bewertung. Beide Enden einer Linie sind gleich viel wert.</p>
+<p class="name">Name: ____________________ &nbsp; Datum: ____________</p>
+<section class="karte"><h2>Deine Wort-Waage</h2>${waage()}</section>
+<section class="karte"><h2>Dein Ergebnis zum Übertragen</h2>
+<table><thead><tr><th scope="col">Faktor</th><th scope="col">Ausprägung</th><th scope="col">Testwert</th></tr></thead><tbody>${FAKTOREN.map(F=>{const m=werte(F.k),z=zone(m);return `<tr><th scope="row"><i style="background:${F.farbe}">${F.k}</i>${F.name}<small>${F.text[z]}</small></th><td><b>${ZONE[z]}</b></td><td>${komma(m)} von ${PUNKTE}</td></tr>`}).join("")}</tbody></table>
+<p class="satz">Testwert 1 bis 7: Je höher, desto stärker ist der Faktor bei dir ausgeprägt. „Niedrig“ bis „hoch“ gilt für den Faktor, wie er in der Tabelle steht, bei Neurotizismus also: niedrig = emotional eher stabil.</p></section>
+<div class="kasten nur-schirm"><b>Wie geht es weiter?</b> Speichere dein Ergebnis als PDF oder schreibe die Tabelle in dein Arbeitsblatt „Für welchen Beruf passt mein Profil?“ (Aufgabe 1) ab. Schritt 2 zeigt dir, welche Berufe zu deinem Profil passen.</div>
+<div class="knoepfe"><button type="button" class="zweit" data-geh="0">Antworten ändern</button><button type="button" class="zweit" data-druck="1">Ergebnis als PDF sichern oder drucken</button><button type="button" class="haupt" data-geh="2">Weiter zu Schritt 2: Welcher Beruf passt zu mir?</button></div>`,
+()=>beruf()
 ];
-function weisenText(id){return ARBEITSWEISEN.find(a=>a[0]===id)[1]}
-function erkundung(){
-  const li=a=>a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:'<p class="leer">noch offen</p>';
-  return `<section class="karte erkundung"><p class="name">Name: ____________________ &nbsp; Datum: ____________</p><h2>So möchte ich arbeiten</h2>${li(S.weisen.map(weisenText))}<h2>Diese Berufsfelder erkunde ich</h2>${li(S.felder.map(i=>FELDER[i][0]+" ("+FELDER[i][1]+")"))}<h2>Meine Fragen an die Berufswelt</h2>${li(S.fragen.map(f=>f.trim()).filter(Boolean))}<h2>Mein nächster Schritt</h2><p class="zeile"></p><p class="zeile"></p></section>`;
+
+/* Schritt 2: Abgleich mit der Berufeliste. Gewicht ++ / −− = 2, + / − = 1, ○ = 0 */
+const GEW={"++":2,"+":1,"○":0,"−−":2,"−":1};
+function passung(b){
+  let s=0,g=0;
+  "OCEAN".split("").forEach((k,i)=>{const w=GEW[b[2][i]]||0,m=werte(k),f=k==="N"?(4-m)/3:(m-4)/3;s+=w*f;g+=w});
+  return g?s/g:0;
+}
+const ZP=p=>p>=0.25?"deckt sich weitgehend":p>-0.1?"deckt sich teilweise":"deckt sich weniger";
+const SYM={"++":"●●","+":"●","○":"–","−−":"●●","−":"●"};
+function beruf(){
+  const L=BERUFE.map(b=>({b,p:passung(b)})).sort((x,y)=>y.p-x.p||x.b[1].localeCompare(y.b[1],"de"));
+  const n=S.alle?L.length:10;
+  return `<p class="schritt">Schritt 2 von 2 · Welcher Beruf passt zu mir?</p><h1>Berufe im Abgleich mit deinem Profil</h1>
+<p class="lead">Die Liste vergleicht deine Testwerte mit den Big-Five-Merkmalen, die sich in einem Beruf häufig günstig auswirken. Oben stehen die Berufe, bei denen sich dein Profil am stärksten mit diesen Merkmalen deckt.</p>
+<div class="kasten"><b>So liest du die Liste:</b> Die Punkte zeigen, wie wichtig ein Merkmal im Beruf ist (●● besonders, ● eher, – wenig). Bei N steht ● für niedrigen Neurotizismus, also emotionale Stabilität. Das sind Tendenzen und keine Eignungsprüfung: In jedem Beruf arbeiten Menschen mit ganz verschiedenen Profilen erfolgreich.</div>
+<p class="name">Name: ____________________ &nbsp; Datum: ____________</p>
+<div class="berufe">${L.slice(0,n).map(({b,p},i)=>`<div class="beruf"><div class="bk"><span class="bn">${i+1}</span><div><b>${b[1]}</b><small>${b[0]}</small></div><span class="bz">${ZP(p)}</span></div>
+<div class="bm">${"OCEAN".split("").map((k,j)=>{const F=FAKTOREN.find(x=>x.k===k);return `<span class="bf${b[2][j]==="○"?" aus0":""}" style="--f:${F.farbe}"><i>${k}</i>${SYM[b[2][j]]}</span>`}).join("")}<span class="bh">${b[3]}</span></div></div>`).join("")}</div>
+<div class="knoepfe nur-schirm"><button type="button" class="zweit" data-geh="1">Zurück zum Ergebnis</button><button type="button" class="zweit" data-alle="1">${S.alle?"Nur die ersten 10 zeigen":"Alle 50 Berufe zeigen"}</button><button type="button" class="haupt" data-druck="1">Als PDF sichern oder drucken</button></div>`;
 }
 function waage(){
   return FAKTOREN.map(F=>{const m=werte(F.k),z=zone(m);return `<div class="waage" style="--f:${F.farbe}"><div class="wname">${F.name}${z===1?" · dazwischen":""}</div><span class="wl${z===0?" an":""}">${F.p[0]}</span><div class="linie" aria-hidden="true"><i style="left:${anteil(m)*100}%"></i></div><span class="wr${z===2?" an":""}">${F.p[1]}</span></div>`}).join("");
 }
-function vergleich(){
-  let anders=0;
-  const wort=(F,z)=>z===1?"dazwischen":F.p[z/2];
-  const zeilen=FAKTOREN.map(F=>{const t=S.tipp[F.k],z=zone(werte(F.k)),a=t&&zone(t)!==z;if(a)anders++;return `<tr><th scope="row"><i style="background:${F.farbe}"></i>${F.name}</th><td>${t?wort(F,zone(t)):"–"}</td><td><span class="${a?"anders":""}">${wort(F,z)}</span></td></tr>`}).join("");
-  const satz=anders?"Farbig markiert: Hier zeigt der Test etwas anderes als dein Tipp. Nimm eine dieser Stellen mit in den Rückspiegel: Warum könntest du dich anders eingeschätzt haben?":Object.keys(S.tipp).length?"Dein Tipp und der Test zeigen in dieselbe Richtung. Prüfe im Rückspiegel, ob das auch im Praktikum so war.":"Du hast keinen Tipp abgegeben.";
-  return `<table><thead><tr><th scope="col">Faktor</th><th scope="col">Dein Tipp</th><th scope="col">Der Test</th></tr></thead><tbody>${zeilen}</tbody></table><p class="satz">${satz}</p>`;
+function zeige(){leiste();app.innerHTML=SEITEN[S.schritt]();app.dataset.schritt=S.schritt;if(S.schritt===0)stand()}
+function stand(){
+  const n=Object.keys(S.antw).length,rest=ITEMS.length-n;
+  $("#fort i").style.width=n/ITEMS.length*100+"%";$("#fort").setAttribute("aria-valuenow",n);
+  $("#zaehler").textContent=`${n} von ${ITEMS.length} Aussagen beantwortet`;
+  $("#tweiter").disabled=!fertig();
+  $("#rest").textContent=rest?`Noch ${rest} Aussage${rest===1?"":"n"} offen`:"";
 }
-function zeige(){leiste();app.innerHTML=SEITEN[S.schritt]();app.dataset.schritt=S.schritt}
-/* neu zeichnen, ohne dass die Seite springt oder der Fokus verloren geht */
-function neu(sel){const y=window.scrollY;zeige();window.scrollTo(0,y);const e=sel&&$(sel);if(e)e.focus({preventScroll:true})}
-
-let sperre=false;
+/* Antwort ohne Neuzeichnen: Der Kreis füllt sich sofort, die Seite springt nicht */
+function antwort(i,w){
+  S.antw[i]=w;
+  const z=app.querySelector(`[data-i="${i}"]`).closest(".zeile-t");
+  z.querySelectorAll(".d").forEach(x=>x.setAttribute("aria-pressed",String(+x.dataset.antw===w)));
+  z.classList.add("beantwortet");
+  stand();leiste();
+  const alle=[...app.querySelectorAll(".zeile-t")],next=alle.slice(alle.indexOf(z)+1).concat(alle).find(r=>!r.querySelector('[aria-pressed="true"]'));
+  const ziel=next||$("#tweiter");
+  setTimeout(()=>ziel.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"center"}),180);
+}
 document.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b||b.disabled)return;const d=b.dataset;
   if(d.geh!==undefined){if(erlaubt(+d.geh))geh(+d.geh)}
-  else if(d.tipp){S.tipp[d.tipp]=+d.w;neu(`[data-tipp="${d.tipp}"][data-w="${d.w}"]`)}
-  else if(d.antw){if(sperre)return;S.antw[S.nr]=+d.antw;neu();sperre=true;setTimeout(()=>{sperre=false;if(S.schritt!==2)return;if(S.nr<ITEMS.length-1)S.nr++;neu()},220)}
-  else if(d.item!==undefined){S.nr=+d.item;neu()}
-  else if(d.weise){const i=S.weisen.indexOf(d.weise);if(i>=0)S.weisen.splice(i,1);else if(S.weisen.length<4)S.weisen.push(d.weise);neu(`[data-weise="${d.weise}"]`)}
-  else if(d.bfeld!==undefined){const n=+d.bfeld,i=S.felder.indexOf(n);if(i>=0)S.felder.splice(i,1);else{if(S.felder.length>=2)S.felder.shift();S.felder.push(n)}neu(`[data-bfeld="${n}"]`)}
-  else if(d.druck){document.body.dataset.druck=d.druck;if(d.druck==="profil")document.querySelectorAll("details").forEach(x=>x.open=true);window.print()}
+  else if(d.antw){antwort(+d.i,+d.antw)}
+  else if(d.alle){S.alle=!S.alle;zeige()}
+  else if(d.druck){window.print()}
 });
-document.addEventListener("input",e=>{const d=e.target.dataset;if(d.sit!==undefined)S.sit[+d.sit][d.feld]=e.target.value;else if(d.frage!==undefined)S.fragen[+d.frage]=e.target.value});
 window.addEventListener("beforeunload",e=>{if(Object.keys(S.antw).length){e.preventDefault();e.returnValue=""}});
 zeige();
