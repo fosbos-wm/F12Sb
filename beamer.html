@@ -16,8 +16,10 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:syste
 (function(){
   var f=document.getElementById("b"),h=document.getElementById("h"),conns=[],ch=null;
   var aktuell="",schritt=1,timer="";
-  function skal(){var s=Math.min(innerWidth/1366,innerHeight/768);
-    f.style.transform="translate("+((innerWidth-1366*s)/2)+"px,"+((innerHeight-768*s)/2)+"px) scale("+s+")";}
+  /* Oben bleibt ein Streifen frei: Viele Beamer blenden dort den Projektornamen ein. Mit Pfeil nach unten/oben anpassbar. */
+  var oben=0.06;try{var o=parseFloat(localStorage.getItem("beamerOben"));if(o>=0&&o<=0.2)oben=o;}catch(e){}
+  function skal(){var rand=innerHeight*oben,s=Math.min(innerWidth/1366,(innerHeight-rand)/768);
+    f.style.transform="translate("+((innerWidth-1366*s)/2)+"px,"+(rand+(innerHeight-rand-768*s)/2)+"px) scale("+s+")";}
   addEventListener("resize",skal);skal();
   function an(m){var j=JSON.stringify(m);
     conns.forEach(function(c){try{if(c.state==="connected")c.send(j);}catch(e){}});
@@ -45,6 +47,7 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:syste
   addEventListener("keydown",function(e){
     if(e.key==="ArrowRight"||e.key===" "||e.key==="PageDown"){e.preventDefault();an({typ:"cmd",c:"vor"});}
     else if(e.key==="ArrowLeft"||e.key==="PageUp"){e.preventDefault();an({typ:"cmd",c:"zurueck"});}
+    else if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();oben=Math.max(0,Math.min(0.2,oben+(e.key==="ArrowDown"?0.01:-0.01)));try{localStorage.setItem("beamerOben",String(oben));}catch(x){}skal();}
   });
   addEventListener("click",function(e){if(e.target.id!=="fs")an({typ:"cmd",c:"vor"});});
   document.getElementById("fs").onclick=function(){(document.documentElement.requestFullscreen||function(){}).call(document.documentElement);};

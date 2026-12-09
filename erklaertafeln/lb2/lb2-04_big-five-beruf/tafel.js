@@ -81,6 +81,8 @@ function zeige(){
  $("#next").disabled=k>=SCHRITTE.length-1;
  $("#zu").disabled=k<=0;
 }
+/* von der Beamer-Ansicht aufgerufen: Schritt direkt anzeigen (0-basiert) */
+function show(i){k=Math.max(0,Math.min(SCHRITTE.length-1,Number(i)||0));zeige()}
 function weiter(){if(k<SCHRITTE.length-1){k++;zeige()}}
 function zurueck(){if(k>0){k--;zeige()}}
 $("#next").addEventListener("click",weiter);$("#zu").addEventListener("click",zurueck);
