@@ -1,0 +1,274 @@
+{
+  "titel": "LB 12.2: Die Big-Five-Skalen einfach erklärt (Erklärtafel)",
+  "kopf": "Pädagogik/Psychologie · Erklärtafel · ca. 40 Min.",
+  "idee": "Die fünf Skalen werden als Linien zwischen zwei Polen erklärt: Pole, drei Zonen, Alltagsbeispiele, Regeln zum Lesen und ein kurzer Verständnischeck.",
+  "ziel": "Die Schüler erklären, was eine Skala ist, bestimmen die Zone eines Testwerts und beschreiben die Bedeutung in einem Satz, ohne zu werten.",
+  "material": [
+    "Praxisauftrag 1 (Big-Five-Test) zum Anschluss",
+    "Papier oder Whiteboard für den Verständnischeck (Zone und ein Satz je Fall)"
+  ],
+  "zeilen": [
+    {
+      "zeit": "2 Min.",
+      "schritt": "Einstieg: fünf Linien, OCEAN",
+      "form": "Plenum",
+      "impuls": "„Wie würdet ihr jemanden in fünf Linien beschreiben?“",
+      "tafel": 1,
+      "von": 1,
+      "bis": 4
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Skala statt Kästchen",
+      "form": "Plenum",
+      "impuls": "„Seid ihr entweder introvertiert oder extravertiert?“",
+      "tafel": 1,
+      "von": 5,
+      "bis": 8
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Drei Zonen lesen",
+      "form": "Plenum",
+      "impuls": "„Wo liegen die meisten Menschen?“",
+      "tafel": 1,
+      "von": 9,
+      "bis": 12
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Offenheit",
+      "form": "Plenum",
+      "impuls": "„Neuer Kurs, unbekanntes Thema: Was tut ihr?“",
+      "tafel": 2,
+      "von": 1,
+      "bis": 6
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Gewissenhaftigkeit",
+      "form": "Plenum",
+      "impuls": "„Wann fangt ihr ein Referat an?“",
+      "tafel": 2,
+      "von": 7,
+      "bis": 12
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Extraversion",
+      "form": "Plenum",
+      "impuls": "„Wo steht ihr in der Pause?“",
+      "tafel": 2,
+      "von": 13,
+      "bis": 18
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Verträglichkeit",
+      "form": "Plenum",
+      "impuls": "„Wie geht ihr mit Streit in der Gruppe um?“",
+      "tafel": 3,
+      "von": 1,
+      "bis": 6
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Neurotizismus: kein Fehler",
+      "form": "Plenum",
+      "impuls": "„Ist hoch schlecht? Warum nicht?“",
+      "tafel": 3,
+      "von": 7,
+      "bis": 12
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Überblick und Leitfragen",
+      "form": "Plenum",
+      "impuls": "„Welche Frage gehört zu welcher Skala?“",
+      "tafel": 3,
+      "von": 13,
+      "bis": 18
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Vier Regeln zum Lesen",
+      "form": "Plenum",
+      "impuls": "„Was darf ein Profil nicht sein?“",
+      "tafel": 4,
+      "von": 1,
+      "bis": 6
+    },
+    {
+      "zeit": "6 Min.",
+      "schritt": "Verständnischeck mit vier Fällen",
+      "form": "Partnerarbeit",
+      "impuls": "„Zone bestimmen und in einem Satz beschreiben.“",
+      "tafel": 4,
+      "von": 7,
+      "bis": 16
+    }
+  ],
+  "tafeln": [
+    {
+      "nr": 1,
+      "titel": "Skala und Zonen",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-skalen/01_skala-idee.html?v=2",
+      "inhalt": "OCEAN, Skala statt Typ, drei Zonen, Glockenkurve",
+      "fuehrtZu": "Die fünf Skalen im Einzelnen",
+      "schritte": [
+        "Titel: fünf Linien beschreiben, wie jemand typischerweise denkt, fühlt und handelt. Sagen: „Wir lesen heute fünf Linien.“",
+        "Die fünf Skalen als Karten (O C E A N) mit ihren Polen",
+        "Merkhilfe OCEAN: Anfangsbuchstaben der englischen Namen",
+        "Leitfrage: Was bedeutet links, Mitte, rechts auf der Linie?",
+        "Linie Extraversion von introvertiert bis extravertiert. Sagen: „Wo auf dieser Linie liegt ihr?“",
+        "Punkt auf der Linie: Der Wert liegt irgendwo dazwischen",
+        "Typen-Denken (entweder/oder) gegen Skalen-Denken (wie stark?)",
+        "Beide Pole sind gleichwertig",
+        "Skala mit drei Zonen (unter 3,4 / 3,4 bis 4,6 / über 4,6). Sagen: „Der Testwert liegt zwischen 1 und 7.“",
+        "Bedeutung: Tendenz links, je nach Situation, Tendenz rechts",
+        "Glockenkurve: Die meisten Menschen liegen in der Mitte",
+        "Merke: Skala = Linie zwischen zwei Polen"
+      ]
+    },
+    {
+      "nr": 2,
+      "titel": "Offenheit, Gewissenhaftigkeit, Extraversion",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-skalen/02_skalen-oce.html?v=2",
+      "inhalt": "Je Skala: Pole, drei Zonen, Alltagsbeispiel, sechs Eigenschaften",
+      "fuehrtZu": "Verträglichkeit und Neurotizismus",
+      "schritte": [
+        "Offenheit: Linie mit den Polen konservativ und offen. Sagen: „Wie offen bin ich für Neues?“",
+        "niedrig: Bewährtes, konkret und praktisch",
+        "mittel: Vertrautes und Neues je nach Situation",
+        "hoch: Neues, Ideen und Eindrücke",
+        "Alltagsbeispiel: Neuer Kurs mit unbekanntem Thema",
+        "Die sechs Eigenschaften hinter der Skala",
+        "Gewissenhaftigkeit: Linie mit den Polen spontan und organisiert. Sagen: „Wie geplant gehe ich vor?“",
+        "niedrig: locker und spontan",
+        "mittel: manches genau geplant, anderes spontan",
+        "hoch: geplant, ordentlich, zielgerichtet",
+        "Alltagsbeispiel: Referat in zwei Wochen",
+        "Die sechs Eigenschaften hinter der Skala",
+        "Extraversion: Linie mit den Polen introvertiert und extravertiert. Sagen: „Wie viel Kontakt suche ich?“",
+        "niedrig: Ruhe, kleine Runden, Zeit für sich",
+        "mittel: gern unter Menschen, aber auch Zeit für sich",
+        "hoch: Kontakt, aktiv, zeigt, was bewegt",
+        "Alltagsbeispiel: Pause: ruhige Ecke oder größte Gruppe",
+        "Die sechs Eigenschaften hinter der Skala"
+      ]
+    },
+    {
+      "nr": 3,
+      "titel": "Verträglichkeit, Neurotizismus, Überblick",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-skalen/03_skalen-an.html?v=2",
+      "inhalt": "Zwei weitere Skalen und Überblickstabelle",
+      "fuehrtZu": "Regeln zum Lesen",
+      "schritte": [
+        "Verträglichkeit: Linie mit den Polen kompetitiv und kooperativ. Sagen: „Wie sehr suche ich Harmonie?“",
+        "niedrig: kritisch, vertritt eigene Ziele, misst sich gern",
+        "mittel: kooperiert und vertritt auch den eigenen Standpunkt",
+        "hoch: Vertrauen, Entgegenkommen, Mitgefühl",
+        "Alltagsbeispiel: Streit in der Gruppenarbeit",
+        "Die sechs Eigenschaften hinter der Skala",
+        "Neurotizismus: Linie mit den Polen belastbar und sensibel. Sagen: „Wie stark nehme ich Druck wahr?“",
+        "niedrig: bleibt unter Druck ruhig und zuversichtlich",
+        "mittel: manches lässt gelassen, anderes beschäftigt stark",
+        "hoch: feinfühlig bei Druck, nimmt Anspannung deutlich wahr",
+        "Alltagsbeispiel: Vor der Klausur: Sensibilität ist kein Fehler",
+        "Die sechs Eigenschaften hinter der Skala",
+        "Überblick: alle fünf Skalen mit Polen. Sagen: „Jede Skala beantwortet eine Frage.“",
+        "Offenheit: Wie offen für Neues?",
+        "Gewissenhaftigkeit: Wie geplant?",
+        "Extraversion: Wie viel Kontakt?",
+        "Verträglichkeit: Wie viel Harmonie?",
+        "Neurotizismus: Wie stark nehme ich Druck wahr?"
+      ],
+      "ergebnis": {
+        "titel": "Erwartetes Tafelergebnis",
+        "kopf": [
+          "Skala",
+          "Linker Pol – rechter Pol",
+          "Leitfrage"
+        ],
+        "zeilen": [
+          [
+            "Offenheit",
+            "konservativ – offen",
+            "Wie offen für Neues?"
+          ],
+          [
+            "Gewissenhaftigkeit",
+            "spontan – organisiert",
+            "Wie geplant?"
+          ],
+          [
+            "Extraversion",
+            "introvertiert – extravertiert",
+            "Wie viel Kontakt?"
+          ],
+          [
+            "Verträglichkeit",
+            "kompetitiv – kooperativ",
+            "Wie viel Harmonie?"
+          ],
+          [
+            "Neurotizismus",
+            "belastbar – sensibel",
+            "Wie stark nehme ich Druck wahr?"
+          ]
+        ],
+        "merksatz": "Jede Skala ist eine Linie zwischen zwei gleichwertigen Polen."
+      }
+    },
+    {
+      "nr": 4,
+      "titel": "Skalen lesen und Check",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-skalen/04_lesen-check.html?v=2",
+      "inhalt": "Vier Lese-Regeln, Verständnischeck mit Lösungen",
+      "fuehrtZu": "Praxisauftrag 1: Big-Five-Test",
+      "schritte": [
+        "Vier Regeln zum Lesen. Sagen: „Bevor wir ein Profil deuten, vier Regeln.“",
+        "Regel 1: Zahl wird Zone",
+        "Regel 2: Beide Pole sind gleichwertig",
+        "Regel 3: Neurotizismus hoch = sensibel, keine Wertung",
+        "Regel 4: Tendenz statt Schublade, Selbstbeschreibung, veränderlich",
+        "Merke: erst Zone ablesen, dann beschreiben",
+        "Check mit vier Fällen. Sagen: „Erst allein lösen, dann vergleichen.“",
+        "Fall 1 Lena: Gewissenhaftigkeit 6,2",
+        "Lösung 1: hoch, geplant und zielgerichtet",
+        "Fall 2 Tim: Extraversion 2,8",
+        "Lösung 2: niedrig, Richtung introvertiert, gleichwertiger Pol",
+        "Fall 3 Aylin: Neurotizismus 5,3, „Hat sie ein Problem?“",
+        "Lösung 3: Nein, hoch heißt sensibel, keine Diagnose",
+        "Fall 4 Paul: Offenheit 4,0",
+        "Lösung 4: mittel, je nach Situation",
+        "Auftrag: im Praxisauftrag 1 jede Skala mit den drei Zonen lesen"
+      ],
+      "sicherung": {
+        "titel": "Lösungen des Verständnischecks",
+        "kopf": [
+          "Fall",
+          "Zone und Satz"
+        ],
+        "zeilen": [
+          [
+            "Lena, Gewissenhaftigkeit 6,2",
+            "hoch: geplant, ordentlich, zielgerichtet"
+          ],
+          [
+            "Tim, Extraversion 2,8",
+            "niedrig: Richtung introvertiert, gleichwertiger Pol"
+          ],
+          [
+            "Aylin, Neurotizismus 5,3",
+            "hoch: emotional sensibel, keine Diagnose, kein Urteil"
+          ],
+          [
+            "Paul, Offenheit 4,0",
+            "mittel: Vertrautes und Neues je nach Situation"
+          ]
+        ]
+      }
+    }
+  ]
+}

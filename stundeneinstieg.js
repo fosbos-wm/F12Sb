@@ -17,7 +17,11 @@
     { lb: 2, nr: 2, titel: "Big Five am Beispiel (Erklärtafel)", vorsatz: "Erklärtafel", seiten: 5,
       datei: "erklaertafeln/lb2/lb2-04_big-five-beispiel/01_mias-profil.html?v=2",
       ablauf: "erklaertafeln/lb2/lb2-04_big-five-beispiel/ablauf.json?v=2",
-      alt: /big.?five.{0,8}beispiel/i }
+      alt: /big.?five.{0,8}beispiel/i },
+    { lb: 2, nr: 3, titel: "Die Big-Five-Skalen einfach erklärt (Erklärtafel)", vorsatz: "Erklärtafel", seiten: 4,
+      datei: "erklaertafeln/lb2/lb2-04_big-five-skalen/01_skala-idee.html?v=2",
+      ablauf: "erklaertafeln/lb2/lb2-04_big-five-skalen/ablauf.json?v=2",
+      alt: /big.?five.{0,8}skalen/i }
   ];
 
   var LB = {
