@@ -1,0 +1,207 @@
+{
+  "titel": "LB 12.2: Beispiel Beruf (Erklärtafel)",
+  "kopf": "Pädagogik/Psychologie · Erklärtafel · ca. 29 Min.",
+  "idee": "Die fiktive Schülerin Gabi zeigt, wie man ein Big-Five-Profil liest, mit der Berufeliste abgleicht und die Grenzen des Abgleichs beurteilt.",
+  "ziel": "Die Schüler lesen ein Profil, begründen Passung und Abweichung bei Berufen und nennen die Grenzen des Abgleichs.",
+  "material": [
+    "Praxisauftrag 1 (Profil und Berufe)",
+    "Arbeitsblatt Berufeliste (PDF)"
+  ],
+  "zeilen": [
+    {
+      "zeit": "3 Min.",
+      "schritt": "Gabi vorstellen, Weg in drei Schritten",
+      "form": "Plenum",
+      "impuls": "„Was fällt euch an Gabis Linien auf?“",
+      "tafel": 1,
+      "von": 1,
+      "bis": 3
+    },
+    {
+      "zeit": "5 Min.",
+      "schritt": "Die fünf Linien lesen",
+      "form": "Plenum",
+      "impuls": "„Was heißt das im Alltag?“",
+      "tafel": 1,
+      "von": 4,
+      "bis": 10
+    },
+    {
+      "zeit": "2 Min.",
+      "schritt": "Ergebnis in die Tabelle übertragen",
+      "form": "Einzelarbeit",
+      "impuls": "„Kreuzt euer eigenes Profil an.“",
+      "tafel": 1,
+      "von": 11,
+      "bis": 13
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Berufe-Abgleich vorstellen",
+      "form": "Plenum",
+      "impuls": "„Welche Berufe passen zu Gabi?“",
+      "tafel": 2,
+      "von": 1,
+      "bis": 3
+    },
+    {
+      "zeit": "5 Min.",
+      "schritt": "Musiktherapeut/in: Passung erklären",
+      "form": "Plenum",
+      "impuls": "„Warum Platz 1?“",
+      "tafel": 2,
+      "von": 4,
+      "bis": 10
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Erzieher/in: Passung und Abweichung",
+      "form": "Plenum",
+      "impuls": "„Was passt, was weicht ab?“",
+      "tafel": 2,
+      "von": 11,
+      "bis": 17
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Kita-Leitung: Heißt Abweichung „kann es nicht“?",
+      "form": "Plenum",
+      "impuls": "„Kann Gabi Kita-Leitung werden?“",
+      "tafel": 2,
+      "von": 18,
+      "bis": 24
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Grenzen des Abgleichs sichern",
+      "form": "Plenum",
+      "impuls": "„Wie aussagekräftig ist der Abgleich?“",
+      "tafel": 3,
+      "von": 1,
+      "bis": 6
+    }
+  ],
+  "tafeln": [
+    {
+      "nr": 1,
+      "titel": "Gabis Profil",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-beruf/01_gabis-profil.html?v=3",
+      "inhalt": "Gabi, fünf Linien, Ergebnistabelle",
+      "fuehrtZu": "Berufe-Abgleich",
+      "schritte": [
+        "Titelfolie: Gabi (fiktive Schülerin), Weg in drei Schritten",
+        "Unser Weg: 1 Profil lesen, 2 Berufe abgleichen, 3 Kita-Team einsetzen",
+        "Wichtig: Ein Profil beschreibt, es bewertet nicht",
+        "Gabis Profil: Folie mit den fünf Linien",
+        "Offenheit hoch: probiert gern Neues aus",
+        "Gewissenhaftigkeit niedrig: spontan statt organisiert",
+        "Extraversion mittel: mal gesellig, mal lieber für sich",
+        "Verträglichkeit hoch: kooperativ, sucht Einigung",
+        "Neurotizismus hoch: nimmt Belastungen stark wahr",
+        "Hinweis: Selbstbeschreibung, andere können Gabi anders erleben",
+        "Gabis Ergebnis in der Tabelle (Testwerte 1 bis 7)",
+        "So liest man die Tabelle: hoch, mittel, niedrig",
+        "Auftrag: Kreuze im Arbeitsblatt das eigene Profil an"
+      ]
+    },
+    {
+      "nr": 2,
+      "titel": "Passende Berufe",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-beruf/02_berufe.html?v=3",
+      "inhalt": "Berufe-Ranking, Musiktherapie, Erzieher/in, Kita-Leitung",
+      "fuehrtZu": "Grenzen des Abgleichs",
+      "schritte": [
+        "Berufe-Abgleich: Folie mit Gabis Kurzprofil",
+        "Platz 1 bis 4 der Berufeliste mit Passung",
+        "Weitere Berufe der Liste (zum Beispiel Heilpädagoge/-pädagogin)",
+        "Musiktherapeut/in: Folie",
+        "Offenheit: passt",
+        "Gewissenhaftigkeit: spielt kaum eine Rolle",
+        "Extraversion: teils",
+        "Verträglichkeit: passt",
+        "Neurotizismus: weicht ab",
+        "Erklärung: Warum Platz 1",
+        "Erzieher/in in der Kita: Folie",
+        "Offenheit: passt",
+        "Gewissenhaftigkeit: weicht ab",
+        "Extraversion: teils",
+        "Verträglichkeit: passt",
+        "Neurotizismus: weicht ab",
+        "Erklärung: Passung und Abweichung zugleich",
+        "Kita-Leitung: Folie",
+        "Offenheit: passt",
+        "Gewissenhaftigkeit: weicht ab, besonders wichtig",
+        "Extraversion: teils, besonders wichtig",
+        "Verträglichkeit: passt",
+        "Neurotizismus: weicht ab, besonders wichtig",
+        "Erklärung: Heißt das, dass Gabi es nicht kann?"
+      ],
+      "ergebnis": {
+        "titel": "Erwartetes Tafelergebnis",
+        "kopf": [
+          "Beruf",
+          "Passung mit Gabi",
+          "Kernaussage"
+        ],
+        "zeilen": [
+          [
+            "Musiktherapeut/in (Platz 1)",
+            "deckt sich weitgehend",
+            "Offenheit und Verträglichkeit passen, Neurotizismus weicht ab"
+          ],
+          [
+            "Erzieher/in in der Kita (Platz 7)",
+            "Passung und Abweichung",
+            "Wärme und Ideen passen, Gewissenhaftigkeit weicht ab"
+          ],
+          [
+            "Kita-Leitung (Platz 33)",
+            "nur teilweise",
+            "Organisation und Führung brauchen Gewissenhaftigkeit, Extraversion und Stabilität"
+          ]
+        ],
+        "merksatz": "Abweichung heißt nicht „kann es nicht“, sondern: Hier braucht es Ausgleich und Unterstützung."
+      }
+    },
+    {
+      "nr": 3,
+      "titel": "Grenzen des Abgleichs",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-beruf/03_grenzen.html?v=3",
+      "inhalt": "Vier Grenzen, Auftrag 4",
+      "fuehrtZu": "Kita-Team",
+      "schritte": [
+        "Folie: Was der Abgleich kann und was nicht",
+        "1 Selbstbeschreibung",
+        "2 Tendenz statt Eignung",
+        "3 Weitere Faktoren (Interessen, Fähigkeiten, Werte)",
+        "4 Profile verändern sich",
+        "Auftrag 4: Aussagekraft für die eigene Berufswahl beurteilen"
+      ],
+      "sicherung": {
+        "titel": "Sicherung",
+        "kopf": [
+          "Grenze",
+          "Bedeutung"
+        ],
+        "zeilen": [
+          [
+            "Selbstbeschreibung",
+            "Das Profil kommt aus den eigenen Antworten."
+          ],
+          [
+            "Tendenz statt Eignung",
+            "Die Berufeliste ist keine Eignungsdiagnose."
+          ],
+          [
+            "Weitere Faktoren",
+            "Interessen, Fähigkeiten, Werte zählen mindestens genauso."
+          ],
+          [
+            "Profile verändern sich",
+            "Persönlichkeit ist relativ konstant, aber veränderlich."
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -14,14 +14,18 @@
       datei: "tafeln-einstieg/lb2/lb2-01_persoenlichkeit/01_rucksack.html?v=1",
       ablauf: "tafeln-einstieg/lb2/lb2-01_persoenlichkeit/ablauf.json?v=1",
       alt: /begriff.{0,6}pers(ö|oe)nlichkeit/i },
-    { lb: 2, nr: 1, titel: "Big Five am Beispiel (Erklärtafel)", vorsatz: "Erklärtafel", ordner: "erklaer", seiten: 5,
-      datei: "erklaertafeln/lb2/lb2-04_big-five-beispiel/01_mias-profil.html?v=2",
-      ablauf: "erklaertafeln/lb2/lb2-04_big-five-beispiel/ablauf.json?v=2",
-      alt: /big.?five.{0,8}beispiel/i },
-    { lb: 2, nr: 2, titel: "Die Big-Five-Skalen einfach erklärt (Erklärtafel)", vorsatz: "Erklärtafel", ordner: "erklaer", seiten: 4,
+    { lb: 2, nr: 1, titel: "Beispiel Erklärung Big Five Skalen", vorsatz: "Erklärtafel", ordner: "erklaer", seiten: 4,
       datei: "erklaertafeln/lb2/lb2-04_big-five-skalen/01_skala-idee.html?v=2",
-      ablauf: "erklaertafeln/lb2/lb2-04_big-five-skalen/ablauf.json?v=2",
-      alt: /big.?five.{0,8}skalen/i }
+      ablauf: "erklaertafeln/lb2/lb2-04_big-five-skalen/ablauf.json?v=3",
+      alt: /beispiel.{0,4}erkl(ä|ae)rung.{0,4}big.?five/i },
+    { lb: 2, nr: 2, titel: "Beispiel Beruf", vorsatz: "Erklärtafel", ordner: "erklaer", seiten: 3,
+      datei: "erklaertafeln/lb2/lb2-04_big-five-beruf/01_gabis-profil.html?v=3",
+      ablauf: "erklaertafeln/lb2/lb2-04_big-five-beruf/ablauf.json?v=3",
+      alt: /beispiel.{0,4}beruf/i },
+    { lb: 2, nr: 3, titel: "Beispiel Kita", vorsatz: "Erklärtafel", ordner: "erklaer", seiten: 3,
+      datei: "erklaertafeln/lb2/lb2-04_big-five-kita/01_team-aufgabe-a.html?v=3",
+      ablauf: "erklaertafeln/lb2/lb2-04_big-five-kita/ablauf.json?v=3",
+      alt: /beispiel.{0,4}kita/i }
   ];
 
   var LB = {

@@ -1,0 +1,150 @@
+{
+  "titel": "LB 12.2: Beispiel Kita (Erklärtafel)",
+  "kopf": "Pädagogik/Psychologie · Erklärtafel · ca. 21 Min.",
+  "idee": "Ein Kita-Team mit fünf Personen und drei Aufgaben: Wer macht was, warum, und wo liegt die Grenze der Zuordnung?",
+  "ziel": "Die Schüler ordnen Teammitgliedern Aufgaben mit Begründung aus dem Profil zu, nennen eine Grenze und sichern sie ab.",
+  "material": [
+    "Praxisauftrag 2 (Kita-Team) mit fünf Profilkarten",
+    "Teamkarte zum Eintragen, 2-Minuten-Kurzvortrag"
+  ],
+  "zeilen": [
+    {
+      "zeit": "3 Min.",
+      "schritt": "Kita-Team und drei Aufgaben",
+      "form": "Partnerarbeit",
+      "impuls": "„Wer macht was, und warum?“",
+      "tafel": 1,
+      "von": 1,
+      "bis": 3
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Aufgabe A Elternabend auflösen",
+      "form": "Plenum",
+      "impuls": "„Wer moderiert, wo liegt die Grenze?“",
+      "tafel": 1,
+      "von": 4,
+      "bis": 9
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Aufgabe B Eingewöhnung auflösen",
+      "form": "Plenum",
+      "impuls": "„Wer begleitet die Kinder?“",
+      "tafel": 2,
+      "von": 1,
+      "bis": 7
+    },
+    {
+      "zeit": "4 Min.",
+      "schritt": "Aufgabe C Dokumentation auflösen",
+      "form": "Plenum",
+      "impuls": "„Wer behält den Überblick?“",
+      "tafel": 2,
+      "von": 8,
+      "bis": 13
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Jonas und Nina: Stärken nutzen",
+      "form": "Plenum",
+      "impuls": "„Wo setzt ihr die beiden ein?“",
+      "tafel": 3,
+      "von": 1,
+      "bis": 4
+    },
+    {
+      "zeit": "3 Min.",
+      "schritt": "Teamkarte und Abgabe",
+      "form": "Gruppenarbeit",
+      "impuls": "„Begründet und nennt eine Grenze.“",
+      "tafel": 3,
+      "von": 5,
+      "bis": 7
+    }
+  ],
+  "tafeln": [
+    {
+      "nr": 1,
+      "titel": "Kita-Team und Elternabend",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-kita/01_team-aufgabe-a.html?v=3",
+      "inhalt": "Team, drei Aufgaben, Aufgabe A mit Grenze und Gegenprobe",
+      "fuehrtZu": "Aufgaben B und C",
+      "schritte": [
+        "Das Kita-Team: fünf Personen, Kita „Wiesenzwerge“",
+        "Drei Aufgaben: A Elternabend, B Eingewöhnung, C Dokumentation",
+        "Frau Keller: „Ein Profil sagt, was wahrscheinlich ist, nicht was sicher ist.“",
+        "A Elternabend: Folie",
+        "Extraversion sehr hoch (Markus)",
+        "Neurotizismus sehr niedrig (Markus)",
+        "Einsatz: Markus moderiert",
+        "Grenze: niedrige Verträglichkeit, Nina hilft bei den Fragen",
+        "Warum nicht Leyla?"
+      ]
+    },
+    {
+      "nr": 2,
+      "titel": "Eingewöhnung und Dokumentation",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-kita/02_aufgabe-b-c.html?v=3",
+      "inhalt": "Aufgaben B und C mit Grenze und Gegenprobe",
+      "fuehrtZu": "Jonas, Nina und Teamkarte",
+      "schritte": [
+        "B Eingewöhnung: Folie",
+        "Verträglichkeit sehr hoch (Leyla)",
+        "Gewissenhaftigkeit hoch (Leyla)",
+        "Extraversion niedrig: ruhig, Kind bestimmt das Tempo",
+        "Einsatz: Leyla begleitet",
+        "Grenze: hoher Neurotizismus, Rückhalt im Team",
+        "Warum nicht Markus oder Jonas?",
+        "C Dokumentation: Folie",
+        "Gewissenhaftigkeit sehr hoch (Sabine)",
+        "Neurotizismus niedrig (Sabine)",
+        "Einsatz: Sabine übernimmt",
+        "Grenze: niedrige Offenheit bei Neuem",
+        "Warum nicht Jonas oder Nina?"
+      ]
+    },
+    {
+      "nr": 3,
+      "titel": "Jonas, Nina und Teamkarte",
+      "datei": "erklaertafeln/lb2/lb2-04_big-five-kita/03_nina-jonas-team.html?v=3",
+      "inhalt": "Jonas, Nina, Teamkarte, Abgabe",
+      "fuehrtZu": "Arbeitsphase Praxisauftrag 2",
+      "schritte": [
+        "Jonas und Nina: Folie",
+        "Jonas: Ideen und Schwung, Projekte statt Fristen",
+        "Nina: Vermittlung, Co-Moderation, zweite Bezugsperson",
+        "Merke: Einsatz nach Stärken und Grenzen absichern",
+        "Die Teamkarte auf einen Blick",
+        "Tipp: Verhalten beschreiben, keine Schubladen",
+        "Abgabe: Teamkarte und 2-Minuten-Kurzvortrag"
+      ],
+      "ergebnis": {
+        "titel": "Erwartete Teamkarte",
+        "kopf": [
+          "Aufgabe",
+          "Wer?",
+          "Grenze"
+        ],
+        "zeilen": [
+          [
+            "A Elternabend",
+            "Markus",
+            "niedrige Verträglichkeit, Nina hilft bei den Fragen"
+          ],
+          [
+            "B Eingewöhnung",
+            "Leyla",
+            "hoher Neurotizismus, Rückhalt im Team"
+          ],
+          [
+            "C Dokumentation",
+            "Sabine",
+            "niedrige Offenheit bei Neuem"
+          ]
+        ],
+        "merksatz": "Man setzt Menschen nicht nur dort ein, wo sie am besten passen, sondern sichert auch ihre Grenzen ab."
+      }
+    }
+  ]
+}
