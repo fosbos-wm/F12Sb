@@ -18,9 +18,8 @@ function leiste(){$("#schritte").innerHTML=SCHRITTE.map((t,i)=>`<button type="bu
 function karte(x){return `<article class="person" style="--p:${x.f}"><h3>${x.e} ${x.n}</h3><p class="wer">${x.w}</p><div class="bal">${FAK.map((f,i)=>`<span class="l">${f}</span><span class="zellen" aria-hidden="true">${[0,1,2,3,4].map(k=>`<i class="${k<=x.p[i]?"an":""}"></i>`).join("")}</span><span class="w">${STUFE[x.p[i]]}</span>`).join("")}</div><ul>${x.b.map(b=>`<li>${b}</li>`).join("")}</ul></article>`}
 const eingabe=(id,l,h)=>`<label class="t" for="${id}">${l}</label><textarea id="${id}" data-t="${id}" rows="3">${esc(S.t[id]||"")}</textarea><div class="druckwert" data-d="${id}">${esc(S.t[id]||"")}</div>`;
 const SEITEN=[
-()=>`<p class="schritt">Zu zweit, zu dritt oder zu viert · ca. 30 Minuten</p><h1>Das Kita-Team</h1>
+()=>`<p class="schritt">Zu zweit, zu dritt oder zu viert · ca. 30 Minuten</p><h1>Du bist Chef/in des Kita-Teams, setze dein Team passend ein</h1>
 <div class="fall"><small>DER FALL · KITA „WIESENZWERGE“</small>Ihr seid ab Montag die neue Leitung der Kita und übernehmt ein Team aus fünf Personen, das ihr kaum kennt. Die bisherige Leiterin hat zu jeder Person ein Big-Five-Profil und Beobachtungen hinterlassen. Frau Keller sagt: <i>„Ein Profil sagt, was wahrscheinlich ist, nicht was sicher ist.“</i></div>
-<div class="drei"><div><b>1 Nennen</b>Faktor und Ausprägung<br><i>„Extraversion: hoch“</i></div><div><b>2 Erklären</b>Was bedeutet das?<br><i>„Sucht schnell Kontakt.“</i></div><div><b>3 Verdeutlichen</b>Beleg aus dem Fall<br><i>„Spricht Eltern am Gartenzaun an.“</i></div></div>
 <p class="klein">Balken: 1 Feld = sehr niedrig · 3 = mittel · 5 = sehr hoch. Neurotizismus hoch = emotional eher labil, niedrig = emotional stabil. Alle Personen sind erfunden.</p>
 <div class="team">${P.map(karte).join("")}
 <div class="person" style="--p:#bbb"><h3>So teilt ihr euch auf</h3><div class="bal" style="display:block;font-size:13.5px;line-height:1.5"><b>Zu zweit</b> Gemeinsam lesen und beschließen, beim Schreiben und Vortragen abwechseln.<br><b>Zu dritt</b> Moderation · Schreiber/in · Zeit und Vortrag.<br><b>Zu viert</b> Zwei bearbeiten Aufgaben A bis C, zwei den Konflikt.<br><b>Rollenspiel (Konflikt, ab 3):</b> Leitung, Sabine, Jonas, Beobachtung. 3 Minuten spielen, die Beobachtung sagt, wo Verhalten beschrieben und wo bewertet wurde. Beim Vortrag spricht jede Person.</div></div></div>
@@ -28,10 +27,10 @@ const SEITEN=[
 ()=>`<p class="schritt">Teamkarte</p><h1>Aufgaben und Teamkarte</h1>
 <p class="name nurdruck">Namen: ____________________ ____________________</p>
 <div class="nur-schirm"><label class="t" for="namen">Namen</label><textarea id="namen" data-t="namen" rows="1" style="min-height:42px">${esc(S.t.namen||"")}</textarea></div><div class="druckwert" data-d="namen">${esc(S.t.namen||"")}</div>
-<section class="karte"><h2>1 Aufgaben verteilen</h2><p class="klein">Wer übernimmt welche Aufgabe? Wähle eine Person und begründe: nennen – erklären – verdeutlichen (Faktor und Ausprägung, was das bedeutet, Beobachtung als Beleg).</p>
+<section class="karte"><h2>1 Aufgaben verteilen</h2><p class="klein">Wer übernimmt welche Aufgabe? Wähle eine Person und begründe deine Wahl mit ihrem Profil und einem Beleg aus dem Fall.</p>
 ${AUF.map(([k,t,x])=>`<div class="auf"><b>${k}</b><div style="flex:1"><b>${t}</b><br>${x}
 <div class="wahl" role="group" aria-label="Wer übernimmt ${t}?">${P.map(p=>`<button type="button" style="--p:${p.f}" data-wer="${k}" data-p="${p.id}" aria-pressed="${S.wer[k]===p.id}">${p.n.split(" ")[0]}</button>`).join("")}</div>
-${eingabe("b"+k,"Begründung (nennen – erklären – verdeutlichen)")}</div></div><hr style="border:0;border-top:1px solid #e1ebf3;margin:14px 0">`).join("")}</section>
+${eingabe("b"+k,"Begründung")}</div></div><hr style="border:0;border-top:1px solid #e1ebf3;margin:14px 0">`).join("")}</section>
 <section class="karte"><h2>2 Konflikt ansprechen</h2>
 <p>Teamsitzung: Sabine legt drei Bögen auf den Tisch, die Jonas nicht abgegeben hat und die sie selbst ergänzt hat. Sabine: „Zum dritten Mal! So kann ich nicht arbeiten.“ Jonas: „Ich bin kein Typ für Papierkram. Die Kinder sind wichtiger.“ Leyla schaut auf den Tisch und sagt nichts.</p>
 ${eingabe("k1","Gesprächsangebot der Leitung: gemeinsamer Nenner, Beobachtung ohne Bewertung, was jede Person braucht, Vorschlag und Rückfrage (3 bis 4 Sätze)")}

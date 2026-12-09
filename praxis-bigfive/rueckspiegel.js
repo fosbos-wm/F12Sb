@@ -64,6 +64,7 @@ function beruf(){
 <p class="name">Name: ____________________ &nbsp; Datum: ____________</p>
 <div class="berufe">${L.slice(0,n).map(({b,p},i)=>`<div class="beruf"><div class="bk"><span class="bn">${i+1}</span><div><b>${b[1]}</b><small>${b[0]}</small></div><span class="bz">${ZP(p)}</span></div>
 <div class="bm">${"OCEAN".split("").map((k,j)=>{const F=FAKTOREN.find(x=>x.k===k);return `<span class="bf${b[2][j]==="○"?" aus0":""}" style="--f:${F.farbe}"><i>${k}</i>${SYM[b[2][j]]}</span>`}).join("")}<span class="bh">${b[3]}</span></div></div>`).join("")}</div>
+<p class="klein nur-schirm">Alle Berufe zum Ausdrucken: <a href="../aufgaben/LB2-04_Arbeitsblatt_Big-Five_Profil-und-Beruf.pdf" target="_blank" rel="noopener">Arbeitsblatt mit Berufeliste (PDF)</a></p>
 <div class="knoepfe nur-schirm"><button type="button" class="zweit" data-geh="1">Zurück zum Ergebnis</button><button type="button" class="zweit" data-alle="1">${S.alle?"Nur die ersten 10 zeigen":"Alle 50 Berufe zeigen"}</button><button type="button" class="haupt" data-druck="1">Als PDF sichern oder drucken</button></div>`;
 }
 function waage(){
