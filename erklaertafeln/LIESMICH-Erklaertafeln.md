@@ -9,8 +9,8 @@ Ordnung wie bei den Tafeln: `erklaertafeln/lb<N>/<thema>/`. Jede Erklärtafel l�
 
 ## Neues Thema anlegen
 1. Ordner kopieren, Folien und Seiten anpassen, `ablauf.json` schreiben.
-2. In `stundeneinstieg.js` in `TAFELN` eine Zeile ergänzen (`vorsatz: "Erklärtafel"`, `seiten`, `datei`, `ablauf`).
+2. In `stundeneinstieg.js` in `TAFELN` eine Zeile ergänzen (`ordner: "erklaer"` = Ordner „Erklär-Tafeln“, `vorsatz: "Erklärtafel"`, `seiten`, `datei`, `ablauf`).
 3. In `index.html` die Versionsnummer hinter `stundeneinstieg.js` erhöhen.
 
 ## Aufruf
-Lehrkräfte: Tafel-Übersicht → „Einführung in die Unterrichtsstunde“ → LB 2 → „Big Five am Beispiel (Erklärtafel)“, oder als Termin „Einführung ins Thema“ im Wochenplan.
+Lehrkräfte: Tafel-Übersicht → Ordner „Erklär-Tafeln“ → LB 2 → Thema wählen.

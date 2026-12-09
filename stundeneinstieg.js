@@ -14,11 +14,11 @@
       datei: "tafeln-einstieg/lb2/lb2-01_persoenlichkeit/01_rucksack.html?v=1",
       ablauf: "tafeln-einstieg/lb2/lb2-01_persoenlichkeit/ablauf.json?v=1",
       alt: /begriff.{0,6}pers(ö|oe)nlichkeit/i },
-    { lb: 2, nr: 2, titel: "Big Five am Beispiel (Erklärtafel)", vorsatz: "Erklärtafel", seiten: 5,
+    { lb: 2, nr: 1, titel: "Big Five am Beispiel (Erklärtafel)", vorsatz: "Erklärtafel", ordner: "erklaer", seiten: 5,
       datei: "erklaertafeln/lb2/lb2-04_big-five-beispiel/01_mias-profil.html?v=2",
       ablauf: "erklaertafeln/lb2/lb2-04_big-five-beispiel/ablauf.json?v=2",
       alt: /big.?five.{0,8}beispiel/i },
-    { lb: 2, nr: 3, titel: "Die Big-Five-Skalen einfach erklärt (Erklärtafel)", vorsatz: "Erklärtafel", seiten: 4,
+    { lb: 2, nr: 2, titel: "Die Big-Five-Skalen einfach erklärt (Erklärtafel)", vorsatz: "Erklärtafel", ordner: "erklaer", seiten: 4,
       datei: "erklaertafeln/lb2/lb2-04_big-five-skalen/01_skala-idee.html?v=2",
       ablauf: "erklaertafeln/lb2/lb2-04_big-five-skalen/ablauf.json?v=2",
       alt: /big.?five.{0,8}skalen/i }
@@ -461,35 +461,45 @@
     var anker = inhalt.querySelector(".wb-gitter");
     if (!anker) return;
 
-    var haupt = document.createElement("details");
-    haupt.className = "se-ordner";
-    haupt.open = true;
-    haupt.innerHTML = "<summary>Einführung in die Unterrichtsstunde</summary>";
+    /* Zwei Ordner mit gleicher Gliederung nach Lernbereichen */
+    var ordnerListe = [
+      { id: "ein", titel: "Einführung in die Unterrichtsstunde", art: "" },
+      { id: "erk", titel: "Erklär-Tafeln", art: "erklaer" }
+    ];
+    var rahmen = document.createDocumentFragment();
+    ordnerListe.forEach(function (o) {
+      var haupt = document.createElement("details");
+      haupt.className = "se-ordner";
+      haupt.open = true;
+      haupt.innerHTML = "<summary>" + o.titel + "</summary>";
 
-    [1, 2, 3, 4].forEach(function (n) {
-      var liste = TAFELN.filter(function (t) { return t.lb === n; });
-      var d = document.createElement("details");
-      d.className = "se-lb";
-      d.style.setProperty("--lb", LB[n].farbe);
-      d.open = ordnerOffen[n] !== undefined ? ordnerOffen[n] : liste.length > 0;
-      d.addEventListener("toggle", function () { ordnerOffen[n] = d.open; });
-      d.innerHTML = "<summary>LB " + n + " · " + LB[n].name + " <small>" + liste.length + "</small></summary>";
-      var gitter = document.createElement("div");
-      gitter.className = "se-gitter";
-      liste.forEach(function (t) {
-        var k = document.createElement("button");
-        k.type = "button";
-        k.className = "se-karte";
-        k.innerHTML = "<b></b><small>Nr. " + t.nr + " · " + (t.seiten || 3) + " Tafelseiten</small>";
-        k.querySelector("b").textContent = t.titel;
-        k.onclick = function () { oeffnen(t, null, true); };
-        gitter.appendChild(k);
+      [1, 2, 3, 4].forEach(function (n) {
+        var liste = TAFELN.filter(function (t) { return t.lb === n && (t.ordner || "") === o.art; });
+        var schl = o.id + n;
+        var d = document.createElement("details");
+        d.className = "se-lb";
+        d.style.setProperty("--lb", LB[n].farbe);
+        d.open = ordnerOffen[schl] !== undefined ? ordnerOffen[schl] : liste.length > 0;
+        d.addEventListener("toggle", function () { ordnerOffen[schl] = d.open; });
+        d.innerHTML = "<summary>LB " + n + " · " + LB[n].name + " <small>" + liste.length + "</small></summary>";
+        var gitter = document.createElement("div");
+        gitter.className = "se-gitter";
+        liste.forEach(function (t) {
+          var k = document.createElement("button");
+          k.type = "button";
+          k.className = "se-karte";
+          k.innerHTML = "<b></b><small>Nr. " + t.nr + " · " + (t.seiten || 3) + " Tafelseiten</small>";
+          k.querySelector("b").textContent = t.titel;
+          k.onclick = function () { oeffnen(t, null, true); };
+          gitter.appendChild(k);
+        });
+        if (!liste.length) gitter.innerHTML = '<span class="se-leer">Noch keine Tafel.</span>';
+        d.appendChild(gitter);
+        haupt.appendChild(d);
       });
-      if (!liste.length) gitter.innerHTML = '<span class="se-leer">Noch keine Tafel.</span>';
-      d.appendChild(gitter);
-      haupt.appendChild(d);
+      rahmen.appendChild(haupt);
     });
-    anker.parentNode.insertBefore(haupt, anker);
+    anker.parentNode.insertBefore(rahmen, anker);
   }
 
   /* ---------- Auswahl beim Einplanen: Art „Einführung ins Thema“ ---------- */
