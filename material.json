@@ -2894,17 +2894,6 @@
    "kurz": "Tiertest, 16-Typen-Test, Big Five: Drei Tests, ein Verdacht. Ihr füllt sie aus, prüft sie wie Detektive auf Herkunft, Gütekriterien und „passt auf jeden“ und fällt ein begründetes Urteil."
   },
   {
-   "id": "px-kita-team",
-   "wocheId": "t12_2_04",
-   "kategorie": "praxis",
-   "titel": "Du bist Chef/in des Kita-Teams, setze dein Team passend ein (PDF)",
-   "hinweis": "Zu zweit, zu dritt oder zu viert · ca. 30 Min. · Teamkarte und Kurzvortrag",
-   "url": "aufgaben/LB2-04_Praxis_Das-Kita-Team_Kurzfassung.pdf",
-   "ord": 10,
-   "bib": true,
-   "kurz": "Ab Montag leitet ihr ein Kita-Team, das ihr kaum kennt. In der Hand: fünf Persönlichkeitsprofile und ein paar Beobachtungen. Was sagen sie euch, und was nicht?"
-  },
-  {
    "id": "info204a",
    "wocheId": "t12_2_04",
    "kategorie": "lehrtext",
@@ -2930,6 +2919,7 @@
    "ord": 11,
    "bib": true,
    "kurz": "Schritt 1: Beantworte 30 Aussagen mit einem Klick pro Aussage und sieh dein Big-Five-Profil. Schritt 2: Vergleiche dein Profil mit 50 Berufen und finde heraus, welche Berufe sich mit deinem Profil decken. Die Berufeliste gibt es auch als PDF.",
+   "knopf": "Zum Big-Five-Test",
    "zusatz": [{"titel": "Berufeliste (PDF)", "url": "aufgaben/LB2-04_Arbeitsblatt_Big-Five_Profil-und-Beruf.pdf"}]
   },
   {

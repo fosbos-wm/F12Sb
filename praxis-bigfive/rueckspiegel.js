@@ -37,7 +37,7 @@ return `<p class="schritt">Schritt 1 von 2 · Was ist dein eigenes Big-Five-Prof
 
 ()=>`<p class="schritt">Schritt 1 von 2 · Was ist dein eigenes Big-Five-Profil?</p><h1>Dein Ergebnis</h1><p class="lead">Ein Profil ist eine Beschreibung, keine Bewertung. Beide Enden einer Linie sind gleich viel wert.</p>
 <p class="name">Name: ____________________ &nbsp; Datum: ____________</p>
-<section class="karte"><h2>Deine Wort-Waage</h2>${waage()}</section>
+<section class="karte"><h2>Dein Big-Five-Profil</h2>${waage()}</section>
 <section class="karte"><h2>Dein Ergebnis zum Übertragen</h2>
 <table><thead><tr><th scope="col">Faktor</th><th scope="col">Ausprägung</th><th scope="col">Testwert</th></tr></thead><tbody>${FAKTOREN.map(F=>{const m=werte(F.k),z=zone(m);return `<tr><th scope="row"><i style="background:${F.farbe}">${F.k}</i>${F.name}<small>${F.text[z]}</small></th><td><b>${ZONE[z]}</b></td><td>${komma(m)} von ${PUNKTE}</td></tr>`}).join("")}</tbody></table>
 <p class="satz">Testwert 1 bis 7: Je höher, desto stärker ist der Faktor bei dir ausgeprägt. „Niedrig“ bis „hoch“ gilt für den Faktor, wie er in der Tabelle steht, bei Neurotizismus also: niedrig = emotional eher stabil.</p></section>
