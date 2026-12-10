@@ -2931,7 +2931,9 @@
    "url": "praxis-kita/index.html",
    "ord": 12,
    "bib": true,
-   "kurz": "Ihr leitet ab Montag eine Kita mit fünf Personen. Verteilt mit Hilfe der Big-Five-Profile drei Aufgaben, begründet eure Wahl und plant ein Gespräch zu einem Konflikt im Team."
+   "kurz": "Ihr leitet ab Montag eine Kita mit fünf Personen. Verteilt mit Hilfe der Big-Five-Profile drei Aufgaben, begründet eure Wahl und plant ein Gespräch zu einem Konflikt im Team.",
+   "knopf": "Zum Kita-Team",
+   "zusatz": [{"titel": "Kita-Team-PDF", "url": "aufgaben/LB2-04_Praxis_Das-Kita-Team_Kurzfassung.pdf"}]
   },
   {
    "id": "info205",
