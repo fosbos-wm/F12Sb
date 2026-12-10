@@ -5722,8 +5722,8 @@ function basischeckEingabeHTML(f,t,typ){
  if(typ==="offen")return`<textarea id="bcOffenAntwort${t}" rows="3" placeholder="Deine Antwort …"></textarea>`;
  if(typ==="frei")return`<textarea id="bcFrei${t}" class="ci-frei" rows="4" placeholder="${esc(f.platzhalter||"Schreibe ein bis zwei Sätze in deinen eigenen Worten …")}"></textarea><p class="ci-hinw">${esc(f.hinweis||"Diese Aufgabe wird nicht bewertet. Danach siehst du eine Musterantwort zum Vergleichen.")}</p>`;
  if(typ==="zuordnung"){
-  const rechts=f.paare.map(p=>p.r).concat(f.extra||[]),reihe=checkinMischen(rechts.map((x,i)=>i),f.text+rechts.join("|"));
-  return`${(f.extra||[]).length?`<p class="ci-hinw">Achtung: ${(f.extra||[]).length} Antworten bleiben übrig.</p>`:""}<div class="ci-zu ci-zu2">${f.paare.map((p,a)=>`<div class="ci-zr"><span class="ci-zl">${esc(p.l)}</span><select id="bcZ${t}_${a}" aria-label="${esc(p.l)}"><option value="">– wählen –</option>${reihe.map(s=>`<option value="${s}">${esc(rechts[s])}</option>`).join("")}</select></div>`).join("")}</div>`;
+  const rechts=f.paare.map(p=>p.r).concat(f.extra||[]),reihe=checkinMischen(rechts.map((x,i)=>i).filter(i=>rechts.indexOf(rechts[i])===i),f.text+rechts.join("|")),ziele=new Set(f.paare.map(p=>p.r)),uebrig=reihe.length-ziele.size,doppelt=ziele.size<f.paare.length;
+  return`${uebrig>0||doppelt?`<p class="ci-hinw">Achtung: ${uebrig>0?`${uebrig===1?"Eine Antwort bleibt":uebrig+" Antworten bleiben"} übrig.`:""}${doppelt?" Eine Antwort kann auch mehrfach passen.":""}</p>`:""}<div class="ci-zu ci-zu2">${f.paare.map((p,a)=>`<div class="ci-zr"><span class="ci-zl">${esc(p.l)}</span><select id="bcZ${t}_${a}" aria-label="${esc(p.l)}"><option value="">– wählen –</option>${reihe.map(s=>`<option value="${s}">${esc(rechts[s])}</option>`).join("")}</select></div>`).join("")}</div>`;
  }
  if(typ==="lueckentext"){
   const teile=String(f.text).split("___");
@@ -5744,7 +5744,7 @@ function basischeckGradeFrage(f,t){
   return erg(a.every(Boolean),teil(ok,n,!!f.ci2),a.map(x=>x||"-").join(""));
  }
  if(typ==="offen"){const x=wert(`bcOffenAntwort${t}`).trim();return erg(!!x,x&&f.stichworte.every(s=>x.toLowerCase().includes(s.toLowerCase()))?1:0,x);}
- if(typ==="zuordnung"){const a=f.paare.map((p,s)=>wert(`bcZ${t}_${s}`)),ok=a.filter((x,s)=>x===String(s)).length;return erg(a.every(x=>x!==""),teil(ok,a.length,!!f.ci2),a.map(x=>x===""?"-":x).join(","));}
+ if(typ==="zuordnung"){const a=f.paare.map((p,s)=>wert(`bcZ${t}_${s}`)),rechts=f.paare.map(p=>p.r).concat(f.extra||[]),ok=a.filter((x,s)=>x!==""&&rechts[Number(x)]===f.paare[s].r).length;return erg(a.every(x=>x!==""),teil(ok,a.length,!!f.ci2),a.map(x=>x===""?"-":x).join(","));}
  if(typ==="lueckentext"){
   /* Lücke mitten im Wort: auch das ganz ausgeschriebene Wort zählt */
   const T=String(f.text||"").split("___"),alt=f.alt&&f.alt.map((l,s)=>{const v=(String(T[s]||"").match(/[A-Za-zÄÖÜäöüß-]*$/)||[""])[0],n=(String(T[s+1]||"").match(/^[A-Za-zÄÖÜäöüß-]*/)||[""])[0];return l.concat(...l.map(w=>[v+w,w+n,v+w+n]));});
