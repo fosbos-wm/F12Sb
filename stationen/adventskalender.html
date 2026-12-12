@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adventskalender</title>
+<style>
+:root{--bg:#0a1026;--panel:#141b3a;--panel2:#1b2450;--fg:#f3f0ff;--muted:#a9b0d6;--line:#34407a;--warm:#ffd36b;--warm2:#ffb347;--ok:#6ee7a8}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{background:radial-gradient(ellipse at 50% 0%,#1d2a63,#0a1026 70%);color:var(--fg);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;margin:0;line-height:1.15}
+button{font:inherit;color:inherit;cursor:pointer}
+.b{font-weight:800;border-radius:14px;border:2px solid var(--warm);background:var(--warm);color:#2a1d00;padding:12px 22px}
+.b.alt{background:transparent;color:var(--fg);border-color:var(--line)}
+.b:disabled{opacity:.5;cursor:default}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.chip{display:inline-block;border-radius:999px;border:1px solid var(--line);padding:2px 12px;font-size:.85em;color:var(--muted);background:rgba(255,255,255,.05)}
+/* ---------- Aula ---------- */
+#aula{height:100vh;height:100dvh;display:flex;flex-direction:column;padding:1.4vmin 2vmin;gap:1.2vmin;overflow:hidden}
+#aula header{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex:none}
+#aula header h1{font-size:clamp(22px,4vmin,44px);color:var(--warm);text-shadow:0 0 18px rgba(255,211,107,.35)}
+#aula header .r{color:var(--muted);font-size:clamp(14px,2.2vmin,24px);text-align:right}
+#aula main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) clamp(260px,24vw,460px);gap:2vmin}
+#dorf{width:100%;height:100%;min-height:0;display:block;border-radius:18px;border:2px solid var(--line);background:#0b1233}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:2px solid var(--line);border-radius:18px;padding:clamp(12px,2vmin,24px);display:flex;flex-direction:column;gap:1.2vmin;min-height:0}
+#heute h2{font-size:clamp(20px,3.4vmin,40px)}
+#heute .nr{font:800 clamp(16px,2.4vmin,26px) Georgia,serif;color:var(--warm)}
+#heute .txt{font-size:clamp(14px,2vmin,22px);color:#e5e2ff}
+#heute .qr{background:#fff;border-radius:14px;padding:6px;line-height:0;align-self:center}
+#heute .qr svg{width:clamp(130px,17vmin,260px);height:clamp(130px,17vmin,260px)}
+#heute .scan{text-align:center;color:var(--muted);font-size:clamp(12px,1.8vmin,20px)}
+#heute .beteil b{color:var(--warm)}
+#heute .beteil{font-size:clamp(14px,2.2vmin,26px);color:#fff}
+#heute .beteil .bar{height:clamp(8px,1.5vmin,16px);margin:8px auto 4px;max-width:90%;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden}
+#heute .beteil .bar i{display:block;height:100%;background:linear-gradient(90deg,#ffb347,#ffd36b);border-radius:99px;transition:width .8s}
+.zaehl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;color:var(--muted);font-size:clamp(12px,1.6vmin,18px)}
+.zaehl .b{padding:6px 12px;border-radius:10px}
+.zaehl input{width:5.5em;font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--line);background:#0c1230;color:var(--fg);text-align:center}
+.fenster{cursor:default}
+.fenster .scheibe{stroke:#0b1233;stroke-width:3}
+.fenster.zu .scheibe{fill:#5a6aa3}
+.fenster.zu text{fill:#e6ebff}
+.fenster.offen .scheibe{fill:#2a3066}
+.fenster.offen text{fill:#a3acde}
+.fenster.licht .scheibe{fill:var(--warm);filter:drop-shadow(0 0 calc(var(--h,1)*16px) rgba(255,214,110,var(--h,1))) drop-shadow(0 0 calc(var(--h,1)*38px) rgba(255,190,60,calc(var(--h,1)*.9)))}
+.fenster.licht text{fill:#3b2600}
+.fenster.heute .rahmen{stroke:#fff;stroke-width:4;fill:none;animation:puls 1.6s ease-in-out infinite}
+@keyframes puls{50%{stroke-opacity:.25}}
+.flocke{animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(880px)}}
+@keyframes wehen{50%{transform:skewY(-8deg) scaleX(.9)}}.flagge{transform-box:fill-box;transform-origin:left center;animation:wehen 1.8s ease-in-out infinite}
+@keyframes tw{50%{opacity:.12}}.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes rauch{0%{transform:translate(0,0) scale(.5);opacity:0}12%{opacity:.7}100%{transform:translate(20px,-78px) scale(2.2);opacity:0}}
+@keyframes pop{0%{transform:scale(0)}60%{transform:scale(1.35)}100%{transform:scale(1)}}
+.dgi{transform-box:fill-box;transform-origin:center bottom}.dgi.pop{animation:pop .7s ease-out both}
+.rauch circle{fill:#e6ebff;opacity:0;animation:rauch 7.6s ease-out infinite}
+@keyframes glut{50%{filter:drop-shadow(0 0 calc(var(--h,1)*26px) rgba(255,224,130,var(--h,1))) drop-shadow(0 0 calc(var(--h,1)*58px) rgba(255,196,70,var(--h,1)))}}
+.fenster.licht .scheibe{animation:glut 2.8s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.flocke,.fenster.heute .rahmen,.tw,.rauch circle,.fenster.licht .scheibe{animation:none}}
+@media (max-width:900px){#aula{height:auto;overflow:auto}#aula main{grid-template-columns:1fr}#dorf{height:auto}}
+/* ---------- Handy ---------- */
+#tag{max-width:560px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-left,0px)) 48px;display:flex;flex-direction:column;gap:14px}
+#tag .kopf{display:flex;align-items:center;gap:12px}
+#tag .kopf svg{width:78px;height:78px;flex:none}
+#tag .kopf h1{font-size:1.5rem;color:var(--warm)}
+#tag .sub{color:var(--muted);font-size:.92rem}
+#tag .titel{font-size:1.6rem}
+#tag .text{font-size:1.1rem}
+#tag .hinweis{border:2px dashed var(--warm);border-radius:14px;padding:14px;background:rgba(255,211,107,.08);font-size:1.15rem}
+#tag input[type=text]{font:inherit;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:#0c1230;color:var(--fg);width:100%}
+#tag .opt{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:rgba(255,255,255,.04)}
+#tag .opt.richtig{border-color:var(--ok);background:rgba(110,231,168,.15)}
+#tag .opt.falsch{border-color:#ff8a8a;background:rgba(255,138,138,.12)}
+#tag .msg{border-radius:12px;padding:10px 14px;background:rgba(110,231,168,.14);border:1px solid var(--ok)}
+#tag .msg.err{background:rgba(255,138,138,.12);border-color:#ff8a8a}
+#tag .sprech{display:flex;gap:10px;align-items:flex-start;color:#d5d9ff;font-style:italic}
+#liste{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+#liste a,#liste span{display:block;text-align:center;padding:8px 0;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--fg);font-weight:700}
+#liste span{opacity:.35}#liste a.erledigt{border-color:var(--ok);background:rgba(110,231,168,.15)}#liste a.jetzt{border-color:var(--warm);background:rgba(255,211,107,.2)}
+.fuss{color:var(--muted);font-size:.8rem;text-align:center}
+</style></head>
+<body>
+<div id="aula" hidden>
+ <header><h1 id="aTitel">Adventskalender</h1><div class="r" id="aInfo"></div></header>
+ <main>
+  <svg id="dorf" viewBox="0 0 1230 860" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Winterdorf mit 24 Fenstern, jedes Fenster ist ein Türchen"></svg>
+  <aside class="card" id="heute"></aside>
+ </main>
+</div>
+<div id="tag" hidden></div>
+
+<script type="module">
+import {qrSvg,esc} from "../js/ts-core.js";
+const $=id=>document.getElementById(id),q=new URLSearchParams(location.search);
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const demo=/^\d{4}-\d{2}-\d{2}$/.test(q.get("heute")||"")?q.get("heute"):"";
+const HEUTE=demo||iso(new Date());
+const fmt=(s,o)=>new Intl.DateTimeFormat("de-DE",o||{weekday:"short",day:"numeric",month:"numeric"}).format(new Date(s+"T12:00:00"));
+let D;
+try{D=await (await fetch("../inhalte/adventskalender.json",{cache:"no-cache"})).json()}catch(e){document.body.innerHTML="<p style='padding:24px'>Der Kalender konnte nicht geladen werden.</p>";throw e}
+const T=D.tuerchen;const WE=T.filter(x=>x.wochenende).map(x=>x.nr);let LICHT=new Set([...(D.lichter||[]),...WE]);
+/* Vorschau: ?heute=2026-12-01&lichter=1,2 zeigt, wie der Kalender an diesem Tag mit diesen brennenden Lichtern aussieht */
+if(demo&&q.get("lichter")!==null)LICHT=new Set([...q.get("lichter").split(",").map(Number).filter(n=>n>=1&&n<=24),...WE]);
+/* ---------- Beteiligung: Je mehr mitmachen, desto heller leuchtet das Fenster ----------
+   Die Anzahl der Mitmachenden je Türchen steht in der JSON ("beteiligung": {"1": 37, "2": 80}) oder wird am Aula-Rechner
+   mit ?zaehler=1 gezählt (bleibt nur in diesem Browser). "ziel" = Anzahl Mitmachender für volles Licht.
+   Es werden keine Personen erfasst, nur eine Zahl je Türchen. Vorschau: ?heute=2026-12-03&beteiligung=1:80,2:20&ziel=100 */
+const anz=v=>Math.max(0,Math.min(99999,Math.floor(+v)||0));
+const ZIEL=anz(demo&&q.get("ziel")||D.ziel)||100; /* Anzeige: "Volles Licht ab ZIEL Mitmachenden" */
+const ZIEL_LICHT=anz(demo&&q.get("zielintern")||D.zielIntern)||ZIEL; /* intern: ab so vielen Mitmachenden leuchtet das Fenster schon voll (JSON "zielIntern") */
+const ZIEL_GEM=anz(demo&&q.get("zielgemeinsam")||D.zielInternGemeinsam)||ZIEL_LICHT; /* intern für Türchen der Art "Nur gemeinsam" (JSON "zielInternGemeinsam") */
+const BET={};Object.entries(D.beteiligung||{}).forEach(([k,v])=>{if(+k>=1&&+k<=24)BET[+k]=anz(v)});
+const LSK="ak-beteiligung";let lokal={};
+try{lokal=JSON.parse(ls.get(LSK)||"{}")||{}}catch(e){lokal={}}
+if(!demo)Object.entries(lokal).forEach(([k,v])=>{if(+k>=1&&+k<=24)BET[+k]=anz(v)});
+if(demo&&q.get("beteiligung")!==null){Object.keys(BET).forEach(k=>delete BET[k]);q.get("beteiligung").split(",").forEach(p=>{const [a,b]=p.split(":");if(+a>=1&&+a<=24)BET[+a]=anz(b)})}
+/* Helligkeit 0 bis 1: 0 = niemand gezählt (Fenster dunkel), 1 = Ziel erreicht oder Licht von Hand gesetzt (Wochenende, "lichter") */
+/* Live-Zähler (optional): Ist in der JSON "live":{"projekt":"…","apiKey":"…"} eingetragen, zählt jedes Handy beim Mitmachen eine anonyme Zahl je Türchen hoch
+   (Firestore, Dokument adventskalender/zaehler, Felder t1 bis t24). Der Monitor liest die Zahlen alle 10 Sekunden. Es wird keine Person, kein Name und keine Kennung gespeichert. */
+const LIVE=(D.live&&D.live.projekt&&D.live.apiKey)?D.live:null;
+const LBASE=LIVE?((LIVE.basis||"https://firestore.googleapis.com")+"/v1/projects/"+encodeURIComponent(LIVE.projekt)+"/databases/(default)/documents"):"";
+const LDOC="projects/"+(LIVE?LIVE.projekt:"")+"/databases/(default)/documents/adventskalender/zaehler";
+async function liveLesen(){
+  if(!LIVE||demo)return false;
+  try{const r=await fetch(LBASE+"/adventskalender/zaehler?key="+encodeURIComponent(LIVE.apiKey),{cache:"no-store"});
+    if(r.status===404){for(let i=1;i<=24;i++)BET[i]=0;return true}
+    if(!r.ok)return false;const j=await r.json(),f=j.fields||{};
+    for(let i=1;i<=24;i++){const v=f["t"+i];BET[i]=v?anz(v.integerValue!==undefined?v.integerValue:v.doubleValue):0}
+    return true}catch(e){return false}
+}
+async function liveZaehlen(nr){
+  if(!LIVE||demo)return;
+  try{await fetch(LBASE+":commit?key="+encodeURIComponent(LIVE.apiKey),{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({writes:[{transform:{document:LDOC,fieldTransforms:[{fieldPath:"t"+nr,increment:{integerValue:"1"}}]}}]})})}catch(e){}
+}
+const GEM_N=anz(demo&&q.get("gemn")||(D.gemeinsamStufe&&D.gemeinsamStufe.anzahl))||0,GEM_H=Math.min(1,Math.max(0,+((demo&&q.get("gemh"))||(D.gemeinsamStufe&&D.gemeinsamStufe.helligkeit)||0)));
+/* "Nur gemeinsam": schon bei GEM_N Gelösten leuchtet das Fenster mit GEM_H (JSON "gemeinsamStufe":{"anzahl":5,"helligkeit":0.8}), voll bei ZIEL_GEM */
+const gemHell=b=>{if(GEM_N>0&&GEM_H>0&&GEM_N<ZIEL_GEM){return b>=ZIEL_GEM?1:b>=GEM_N?GEM_H+(1-GEM_H)*(b-GEM_N)/(ZIEL_GEM-GEM_N):GEM_H*b/GEM_N}return b/ZIEL_GEM};
+const hell=nr=>{const t=T[nr-1];if(!t||t.datum>HEUTE)return 0;if(LICHT.has(nr))return 1;const b=BET[nr]||0;return b<=0?0:Math.min(1,Math.max(.15,(anz(t.zielIntern)?b/anz(t.zielIntern):t.art==="Nur gemeinsam"?gemHell(b):b/ZIEL_LICHT)))};
+/* Einzelnes Türchen mit eigener Schwelle: in der JSON beim Türchen "zielIntern": 20 eintragen (geht den allgemeinen Werten vor). */
+const lichtZahl=()=>T.reduce((s,t)=>s+hell(t.nr),0);
+const zf=n=>new Intl.NumberFormat("de-DE",{maximumFractionDigits:1}).format(n);
+const mixc=h=>{const e=Math.pow(h,.65),a=[170,135,70],b=[255,238,160];return "rgb("+a.map((v,i)=>Math.round(v+(b[i]-v)*e)).join(",")+")"};
+function fensterStil(g){
+  const nr=+g.dataset.nr,tt=T[nr-1],h=hell(nr)*(+tt.leuchtstaerke>0?Math.min(1,+tt.leuchtstaerke):1),/* JSON beim Türchen "leuchtstaerke": 0.7 dämpft nur das Aussehen, nicht den Lichterzähler */auf=tt.datum<=HEUTE,sc=g.querySelector(".scheibe"),tx=g.querySelector("text");
+  g.classList.toggle("zu",!auf);g.classList.toggle("offen",auf&&h===0);g.classList.toggle("licht",auf&&h>0);
+  const jr=(Math.sin(nr*12.9898)*43758.5453)%1,jit=.35+.65*Math.abs(jr); /* jedes Fenster hat seine eigene feste Helligkeit (35 bis 100 %) */
+  const hv=h>0?Math.min(1,(.4+.6*h)*jit):0; /* dunkle Lichter aufgehellt: ein leuchtendes Fenster ist nie dunkler als 45 % (Zähler und Stimmung bleiben unverändert) */
+  g.style.setProperty("--h",hv.toFixed(2));
+  sc.style.animationDuration=(1.6+Math.abs((Math.sin(nr*78.233)*12345.678)%1)*3.4).toFixed(2)+"s";sc.style.animationDelay=(-Math.abs((Math.sin(nr*39.346)*9876.543)%1)*4).toFixed(2)+"s"; /* eigener Flacker-Rhythmus je Fenster */
+  sc.style.fill=auf&&hv>0?mixc(hv):"";tx.style.fill=auf&&hv>0?"#3b2600":"";
+}
+const heuteTuer=()=>{let t=null;T.forEach(x=>{if(x.datum<=HEUTE)t=x});return t};
+const gefuellt=t=>!!(t&&t.titel);
+const SPR0=["Ich bleibe hier. Und es ist dunkel. Passt.","Mein Dorf, meine Dunkelheit, meine Ruhe.","Licht? Das braucht kein Mensch."];
+
+/* ---------- Muffelwicht (eigene Figur): Stimmung 0 (muffelig) bis 4 (strahlend) ---------- */
+function wicht(m){
+  const mund=["M-14 18 Q0 8 14 18","M-12 16 L12 16","M-13 14 Q0 22 13 14","M-15 12 Q0 28 15 12","M-18 10 Q0 36 18 10"][m];
+  const brau=[[-1,1],[-.5,.5],[0,0],[.4,-.4],[.6,-.6]][m];
+  const arm=m>=4?`<path d="M-44 6 Q-62 -22 -52 -42" stroke="#7c92aa" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M44 6 Q62 -22 52 -42" stroke="#7c92aa" stroke-width="13" stroke-linecap="round" fill="none"/>`
+   :m===0?`<path d="M-40 14 Q0 40 40 14" stroke="#7c92aa" stroke-width="14" stroke-linecap="round" fill="none"/>`
+   :`<path d="M-44 8 Q-58 26 -50 42" stroke="#7c92aa" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M44 8 Q58 26 50 42" stroke="#7c92aa" stroke-width="13" stroke-linecap="round" fill="none"/>`;
+  return `<g class="wicht"><ellipse cx="0" cy="62" rx="36" ry="9" fill="rgba(0,0,0,.25)"/>
+ <ellipse cx="-20" cy="56" rx="15" ry="9" fill="#6f859d"/><ellipse cx="20" cy="56" rx="15" ry="9" fill="#6f859d"/>
+ <ellipse cx="0" cy="8" rx="52" ry="50" fill="#8fa5bb"/><ellipse cx="0" cy="22" rx="34" ry="30" fill="#b3c4d4"/>${arm}
+ <path d="M-46 -14 Q0 -78 46 -14 Z" fill="#5b4b8a"/><rect x="-48" y="-18" width="96" height="14" rx="7" fill="#7a68b4"/><circle cx="0" cy="-58" r="9" fill="#efe6ff"/>
+ <ellipse cx="-17" cy="-4" rx="10" ry="${m===4?9:7}" fill="#fff"/><ellipse cx="17" cy="-4" rx="10" ry="${m===4?9:7}" fill="#fff"/>
+ <circle cx="-17" cy="-3" r="4.2" fill="#1d2440"/><circle cx="17" cy="-3" r="4.2" fill="#1d2440"/>
+ <path d="M-30 ${-16+brau[0]*5} L-8 ${-16-brau[0]*5}" stroke="#46556b" stroke-width="5" stroke-linecap="round"/>
+ <path d="M30 ${-16+brau[0]*5} L8 ${-16-brau[0]*5}" stroke="#46556b" stroke-width="5" stroke-linecap="round"/>
+ ${m>=3?'<circle cx="-30" cy="10" r="7" fill="#f0a3b4" opacity=".7"/><circle cx="30" cy="10" r="7" fill="#f0a3b4" opacity=".7"/>':''}
+ <path d="${mund}" transform="translate(0 10)" stroke="#2c3550" stroke-width="5" stroke-linecap="round" fill="${m===4?'#2c3550':'none'}"/></g>`;
+}
+const stimmung=n=>n>=21?4:n>=15?3:n>=9?2:n>=4?1:0;
+
+/* ---------- Schülerinnen und Schüler: kommen vom linken Rand und gehen in die FOSBOS (Haus mit der Fahne) ----------
+   Eigene Zeichnung, Gruppengröße, Abstand, Aussehen und Tempo sind zufällig. ?schueler=oft zum Testen, ?schueler=aus schaltet ab. */
+const SCHUL_X=15+5*200+85,SCHUL_Y=650; /* Mitte und Unterkante der Schultür */
+const SCHUELER_SVG=`<defs><clipPath id="sclip"><rect width="1230" height="860"/></clipPath></defs>
+<g id="tuerAuf" style="opacity:0;transition:opacity .5s"><rect x="${SCHUL_X-21}" y="${SCHUL_Y-52}" width="42" height="52" rx="5" fill="#ffe39a"/><path d="M${SCHUL_X-21} ${SCHUL_Y}L${SCHUL_X-32} ${SCHUL_Y+16}H${SCHUL_X+32}L${SCHUL_X+21} ${SCHUL_Y}Z" fill="#ffd36b" opacity=".45"/><path d="M${SCHUL_X-21} ${SCHUL_Y-50}l9 5v43l-9 2z" fill="#4a3550"/></g>
+<g id="schueler" clip-path="url(#sclip)" aria-hidden="true"><g></g><g></g><g></g></g>`;
+function schuelerStart(){
+  const modus=q.get("schueler");if(modus==="aus")return;
+  const oft=modus==="oft",NS="http://www.w3.org/2000/svg";
+  const lagen=[...document.querySelectorAll("#schueler > g")],tuer=document.getElementById("tuerAuf");
+  const zufall=(a,b)=>a+Math.random()*(b-a),aus=a=>a[Math.floor(Math.random()*a.length)];
+  const JACKE=["#e0524f","#3f8fd8","#3fb68b","#f0a63a","#9b6fd6","#e873b4","#2fa7a0","#c9d14a","#46506e","#f2efe6"];
+  const HOSE=["#26304f","#3a3f4d","#4a6491","#5a4636","#1d1d28"],HAUT=["#f6d3b3","#eab98f","#c98f65","#9a6844","#6e4a32"];
+  const HAAR=["#2a1a12","#6b4226","#c28b45","#e8c46a","#a8442a","#14141a"];
+  const leute=[];
+  function figur(){
+    const j=aus(JACKE),h=aus(HOSE),haut=aus(HAUT),haar=aus(HAAR),frisur=aus(["kurz","lang","zopf","locken","muetze","muetze"]),mf=aus(JACKE),ranzen=aus(JACKE.filter(c=>c!==j));
+    const bein=k=>`<g class="${k}"><path d="M0 -16V-2" stroke="${h}" stroke-width="5" stroke-linecap="round"/><path d="M-1 -1.5H4" stroke="#14141f" stroke-width="3.6" stroke-linecap="round"/></g>`;
+    const arm=k=>`<g class="${k}"><path d="M0 -31V-19" stroke="${j}" stroke-width="4.4" stroke-linecap="round"/><circle cy="-18" r="2.2" fill="${haut}"/></g>`;
+    const hinten=frisur==="lang"?`<path d="M-8 -42Q-11 -28 -6 -28H3V-42Z" fill="${haar}"/>`:frisur==="zopf"?`<path d="M-5 -45Q-15 -44 -12 -30Q-8 -36 -4 -39Z" fill="${haar}"/>`:"";
+    const oben=frisur==="muetze"?`<path d="M-7.6 -43Q-7 -53 0 -53Q7 -53 7.6 -43Z" fill="${mf}"/><rect x="-8" y="-45" width="16" height="3.4" rx="1.7" fill="#fff"/><circle cy="-54" r="3" fill="#fff"/>`
+      :frisur==="locken"?[[-6,-44],[-4,-48],[0,-50],[4,-48],[-7,-40]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3.8" fill="${haar}"/>`).join("")
+      :`<path d="M-7.4 -40Q-9 -50 0 -49.5Q8 -49 7.2 -43Q1 -45 -2 -43Q-4 -40 -7.4 -40Z" fill="${haar}"/>`;
+    const g=document.createElementNS(NS,"g");
+    g.innerHTML=`<ellipse cy="1" rx="10" ry="2.6" fill="#1d2b66" opacity=".22"/>${arm("a2")}${bein("b2")}${bein("b1")}
+      <g class="rumpf">${hinten}<rect class="rs" x="-12" y="-33" width="9" height="15" rx="4" fill="${ranzen}"/>
+      <path d="M-7 -15L-6 -30Q-5 -35 0 -35Q6 -35 7 -30L8 -15Z" fill="${j}"/>
+      <circle cy="-41" r="7.4" fill="${haut}"/><g class="gesicht"><circle cx="3.6" cy="-41.5" r="1.1" fill="#1d1208"/><path d="M2.6 -37.6Q4.4 -36.6 5.8 -38" stroke="#7a3b32" stroke-width=".9" fill="none"/></g>
+      <circle class="hk" cy="-41" r="7.4" fill="${haar}" style="display:none"/>${oben}
+      <path d="M-5 -34Q1 -31 6 -34" stroke="${aus(JACKE)}" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>${arm("a1")}`;
+    const w=s=>g.querySelector(s);
+    return {g,b1:w(".b1"),b2:w(".b2"),a1:w(".a1"),a2:w(".a2"),rumpf:w(".rumpf"),rs:w(".rs"),gesicht:w(".gesicht"),hk:w(".hk")};
+  }
+  /* Eine Ankunft: meist wenige, manchmal ein ganzer Schwung (wie nach dem Bus oder Zug) */
+  function ankunft(){
+    const r=Math.random(),n=r<.35?1:r<.6?2:r<.85?3+Math.floor(Math.random()*2):6+Math.floor(Math.random()*5);
+    const tempo=zufall(48,82);let x=-18;
+    for(let i=0;i<n&&leute.length<30;i++){
+      const f=figur(),lage=Math.floor(Math.random()*3);
+      Object.assign(f,{x,y:[655,662,669][lage]+zufall(-2,2),v:tempo+zufall(-4,4),s:zufall(.92,1.14),phase:zufall(0,6.28),rein:0});
+      f.g.setAttribute("transform",`translate(${x} ${f.y})`);lagen[lage].appendChild(f.g);leute.push(f);
+      x-=zufall(14,38);
+    }
+  }
+  let warten=oft?.5:zufall(1,6),last=0;
+  const pause=()=>{if(oft)return zufall(1.5,4);const r=Math.random();return r<.5?zufall(4,12):r<.85?zufall(12,35):zufall(35,90)};
+  const dreh=(el,w,y)=>el.setAttribute("transform",`rotate(${w.toFixed(1)} 0 ${y})`);
+  function frame(ts){
+    const dt=Math.min(.05,(ts-last)/1000||0);last=ts;
+    if(!document.hidden){
+      warten-=dt;if(warten<=0){ankunft();warten=pause()}
+      let anTuer=false;
+      for(let i=leute.length-1;i>=0;i--){
+        const f=leute[i];let x=f.x,y=f.y,s=f.s,o=1;
+        f.phase+=dt*f.v*.13;
+        if(!f.rein){f.x+=f.v*dt;x=f.x;if(f.x>=SCHUL_X-4){
+            f.rein=.001;f.x0=f.x;f.gesicht.style.display="none";f.hk.style.display="";f.rs.setAttribute("x","-4.5");f.rumpf.appendChild(f.rs);}}
+        else{ /* abbiegen und von hinten gesehen durch die Tür gehen */
+          f.rein+=dt/1.2;const t=Math.min(1,f.rein);
+          x=f.x0+(SCHUL_X-f.x0)*t;y=f.y+(SCHUL_Y-1-f.y)*t;s=f.s*(1-.18*t);o=t<.7?1:1-(t-.7)/.3;
+          if(t>=1){f.g.remove();leute.splice(i,1);continue}
+        }
+        if(f.x>SCHUL_X-60)anTuer=true;
+        const p=Math.sin(f.phase),hub=-Math.abs(Math.cos(f.phase))*1.6;
+        dreh(f.b1,p*28,-16);dreh(f.b2,-p*28,-16);dreh(f.a1,-p*24,-31);dreh(f.a2,p*24,-31);
+        f.rumpf.setAttribute("transform",`translate(0 ${hub.toFixed(2)})`);
+        f.g.setAttribute("transform",`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s.toFixed(3)})`);
+        f.g.style.opacity=o;
+      }
+      tuer.style.opacity=anTuer?1:0;
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+
+/* ---------- Weihnachtsmann mit Rentieren (eigene Zeichnung): Schleifen, Geschenkwurf oder Landung mit Kamin-Besuch ---------- */
+function deerSvg(x){
+  const leg=(lx,b)=>`<line x1="${lx}" y1="8" x2="${lx}" y2="32" stroke="#6f4528" stroke-width="5" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="-26 ${lx} 8;26 ${lx} 8;-26 ${lx} 8" dur=".5s" begin="${b}s" repeatCount="indefinite"/></line>`;
+  return `<g transform="translate(${x} 0)">${leg(-17,-.25)}${leg(-9,0)}${leg(11,-.25)}${leg(19,0)}
+  <ellipse cx="0" cy="0" rx="25" ry="12" fill="#8a5a3a"/><ellipse cx="2" cy="5" rx="17" ry="6" fill="#b88a62"/>
+  <path d="M15 -7 L29 -27 L38 -22 L27 2 Z" fill="#8a5a3a"/>
+  <ellipse cx="41" cy="-26" rx="11" ry="7" transform="rotate(18 41 -26)" fill="#9b6a45"/><circle cx="50" cy="-23" r="2.8" fill="#3b2418"/><circle cx="43" cy="-28" r="1.6" fill="#1d1208"/>
+  <path d="M34 -31 L30 -37" stroke="#8a5a3a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M37 -32 L33 -49 M33 -49 L27 -53 M33 -49 L37 -58 M41 -33 L46 -48 M46 -48 L52 -52 M46 -48 L48 -57" stroke="#e6d4a8" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  <ellipse cx="-26" cy="-5" rx="6" ry="4" fill="#fff"/>
+  <path d="M-4 -12 Q10 -4 22 -12" stroke="#c0272d" stroke-width="3" fill="none"/><circle cx="12" cy="-6" r="3" fill="#f3c94b"/></g>`;
+}
+const DOORGIFTS=[0,1,2,3,4,5].map(k=>`<g transform="translate(${15+k*200+124} ${150+500-9})" id="dg${k}" style="display:none"><g class="dgi"><circle r="17" fill="#ffd36b" opacity=".28"/><rect x="-8" y="-8" width="16" height="16" rx="2" class="dgb" fill="#3fb68b"/><path d="M0 -8 V8 M-8 0 H8" stroke="#fff" stroke-width="2.6"/><path d="M0 -8 Q-6 -15 -3 -12 M0 -8 Q6 -15 3 -12" stroke="#fff" stroke-width="2.2" fill="none"/></g></g>`).join("");
+const SANTA_SVG=`<defs><clipPath id="kclip"><rect id="kclipR" x="0" y="0" width="1230" height="400"/></clipPath></defs>${DOORGIFTS}
+<g id="santa" style="display:none"><g id="santaS">
+  <path d="M60 -6 Q90 -4 118 -2 M146 -2 Q172 -4 196 -2" stroke="#e8d28a" stroke-width="1.8" fill="none"/>
+  ${deerSvg(205)}${deerSvg(128)}
+  <path d="M-52 -2 C-54 24 -30 28 -10 28 L38 28 C58 28 66 8 64 -18 C52 -8 44 -6 34 -6 L-40 -6 Z" fill="#c0272d" stroke="#f3c94b" stroke-width="2"/>
+  <path d="M-58 41 Q-20 47 50 41 Q69 39 67 24" stroke="#e6c14a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M-30 28 L-34 41 M30 28 L28 41" stroke="#e6c14a" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="-34" cy="-18" rx="21" ry="19" fill="#8b5a2b"/>
+  <rect x="-48" y="-44" width="15" height="15" rx="2" fill="#3fb68b"/><path d="M-40.5 -44 V-29 M-48 -36.5 H-33" stroke="#fff" stroke-width="2.5"/>
+  <rect x="-30" y="-48" width="13" height="13" rx="2" fill="#5aa9ff" transform="rotate(8 -24 -41)"/><path d="M-23 -48 V-35" stroke="#fff" stroke-width="2.5" transform="rotate(8 -24 -41)"/>
+  <g id="sit">
+   <path d="M-6 -6 Q-8 -34 8 -37 Q24 -34 21 -6 Z" fill="#d62839"/><rect x="-6" y="-15" width="27" height="6" fill="#2a1a14"/><rect x="5" y="-16" width="8" height="8" rx="1.5" fill="#f3c94b"/>
+   <circle cx="9" cy="-46" r="9.5" fill="#f2c9a5"/><circle cx="12" cy="-47" r="1.4" fill="#2a1a14"/><circle cx="14" cy="-43" r="2.6" fill="#f0a3a3" opacity=".7"/>
+   <path d="M0 -44 Q9 -20 20 -44 Q10 -36 0 -44 Z" fill="#fff"/>
+   <path d="M-1 -51 Q3 -76 25 -64 L21 -51 Z" fill="#d62839"/><rect x="-3" y="-54" width="26" height="7" rx="3.5" fill="#fff"/><circle cx="26" cy="-64" r="5.5" fill="#fff"/>
+   <path d="M17 -28 L46 -23" stroke="#d62839" stroke-width="8" stroke-linecap="round"/><circle cx="48" cy="-22" r="4.5" fill="#fff"/>
+   <g id="sootSit" style="opacity:0"><ellipse cx="5" cy="-47" rx="3.6" ry="2.7" fill="#111" opacity=".85"/><ellipse cx="13.5" cy="-45" rx="3.4" ry="2.5" fill="#111" opacity=".85"/><ellipse cx="9" cy="-52" rx="5" ry="2" fill="#111" opacity=".4"/>
+    <path d="M0 -44 Q9 -20 20 -44 Q10 -36 0 -44 Z" fill="#2b2b33" opacity=".85"/><ellipse cx="7" cy="-20" rx="12" ry="10" fill="#111" opacity=".3"/><ellipse cx="14" cy="-62" rx="8" ry="4" fill="#111" opacity=".3"/></g>
+  </g>
+</g></g>
+<g id="manClip"><g id="man" style="display:none">
+  <rect x="-9" y="-6" width="7.5" height="6" rx="2" fill="#2a1a14"/><rect x="2" y="-6" width="7.5" height="6" rx="2" fill="#2a1a14"/>
+  <rect x="-8" y="-21" width="16" height="16" fill="#b01f2e"/>
+  <path d="M-11 -20 Q-13 -45 0 -47 Q13 -45 11 -20 Z" fill="#d62839"/><rect x="-11" y="-23" width="22" height="4" fill="#fff"/><rect x="-11" y="-31" width="22" height="4.5" fill="#2a1a14"/><rect x="-3.5" y="-32" width="7" height="6.5" rx="1" fill="#f3c94b"/>
+  <circle cx="0" cy="-55" r="8.5" fill="#f2c9a5"/><circle cx="3.5" cy="-56" r="1.2" fill="#2a1a14"/>
+  <path d="M-7.5 -53 Q0 -33 7.5 -53 Q0 -47 -7.5 -53 Z" fill="#fff"/>
+  <path d="M-8.5 -59 Q-3 -80 14 -70 L10.5 -59 Z" fill="#d62839"/><rect x="-9.5" y="-62" width="21" height="5.5" rx="2.7" fill="#fff"/><circle cx="14.5" cy="-70" r="4.2" fill="#fff"/>
+  <path d="M7 -40 L17 -35" stroke="#d62839" stroke-width="6.5" stroke-linecap="round"/><circle cx="18" cy="-34.5" r="3.4" fill="#fff"/>
+  <g id="manGift"><rect x="15" y="-46" width="13" height="13" rx="1.5" id="manGiftB" fill="#3fb68b"/><path d="M21.5 -46 V-33 M15 -39.5 H28" stroke="#fff" stroke-width="2.2"/></g>
+  <g id="soot" style="opacity:0"><ellipse cx="-3.5" cy="-54" rx="3.2" ry="2.4" fill="#111" opacity=".85"/><ellipse cx="3.8" cy="-52.5" rx="3" ry="2.2" fill="#111" opacity=".85"/><ellipse cx="0" cy="-60" rx="4.5" ry="1.8" fill="#111" opacity=".4"/>
+   <path d="M-7.5 -53 Q0 -33 7.5 -53 Q0 -47 -7.5 -53 Z" fill="#2b2b33" opacity=".85"/><ellipse cx="0" cy="-34" rx="9.5" ry="9" fill="#111" opacity=".32"/><ellipse cx="6" cy="-68" rx="6" ry="3" fill="#111" opacity=".3"/><rect x="-8" y="-20" width="16" height="14" fill="#111" opacity=".25"/></g>
+</g></g>
+<g id="gift" style="display:none"><rect x="-9" y="-9" width="18" height="18" rx="2" id="giftB" fill="#3fb68b"/><path d="M0 -9 V9 M-9 0 H9" stroke="#fff" stroke-width="3"/><path d="M0 -9 Q-7 -17 -3 -14 M0 -9 Q7 -17 3 -14" stroke="#fff" stroke-width="2.4" fill="none"/></g>
+<text id="ho" x="0" y="0" text-anchor="middle" font-family="Georgia,serif" font-weight="800" font-size="30" fill="#ffe9a8" style="display:none;paint-order:stroke;stroke:#0b1233;stroke-width:6px;stroke-linejoin:round">Ho ho ho!</text>
+<g id="funken"></g>`;
+
+function santaStart(CH){
+  if(q.get("ruhig")==="1")return; /* ?ruhig=1 schaltet den Weihnachtsmann ab */
+  const NS="http://www.w3.org/2000/svg",$$=id=>document.getElementById(id);
+  const el=$$("santa"),sit=$$("sit"),sootSit=$$("sootSit"),man=$$("man"),manClip=$$("manClip"),manGift=$$("manGift"),manGiftB=$$("manGiftB"),soot=$$("soot"),
+        gift=$$("gift"),giftB=$$("giftB"),ho=$$("ho"),fk=$$("funken"),kR=$$("kclipR");
+  el.style.display="";
+  const S=.88,W=1230,COL=["#3fb68b","#5aa9ff","#f3c94b","#ee6fd4","#ff8a5c"];
+  const cr=(a,b,c,d,t)=>{const t2=t*t,t3=t2*t;return [0,1].map(i=>.5*((2*b[i])+(-a[i]+c[i])*t+(2*a[i]-5*b[i]+4*c[i]-d[i])*t2+(-a[i]+3*b[i]-3*c[i]+d[i])*t3))};
+  let prevK=-1,prevK2=-1,cyc=0,route=null,sx=1,tilt=0,gs=null,hoT=0,spawn=0,land=null,pause=0,fm=1,hoTxt="Ho ho ho!";
+  const sparks=[],puffs=[];
+  const circ=(col,r)=>{const c=document.createElementNS(NS,"circle");c.setAttribute("r",r);c.setAttribute("fill",col);fk.appendChild(c);return c};
+  function mkSpark(x,y,vx,vy,life,r,col){const c=circ(col||"#fff3b0",r);sparks.push({c,x,y,vx,vy,life,max:life});if(sparks.length>110){sparks.shift().c.remove()}}
+  function mkPuff(x,y,r0,r1,life,col,vx){const c=circ(col||"#4a4a55",r0);puffs.push({c,x,y,vx:vx||(Math.random()-.5)*26,vy:-18-Math.random()*22,life,max:life,r0,r1})}
+  const hoSay=(t,sec)=>{hoTxt=t;ho.textContent=t;hoT=sec};
+  function plan(){
+    let k;do{k=Math.floor(Math.random()*CH.length)}while((k===prevK||k===prevK2)&&CH.length>2);prevK2=prevK;prevK=k;
+    const [cx,cy]=CH[k],d=cx<560?-1:1,X=x=>d===1?x:W-x,cp=d===1?cx:W-cx;
+    const rr=Math.random(),mode=rr<.5?"land":rr<.8?"drop":"fly";
+    const two=cp>=760,R=92+Math.random()*20,Ly=185+Math.random()*40,Lx=Math.max(120,two?cp-640:cp-440);
+    const P=[[-240,250],[Lx-210,215]];
+    const loop=Cx=>{for(let i=0;i<8;i++){const th=(90-45*i)*Math.PI/180;P.push([Cx+R*Math.cos(th),Ly+R*Math.sin(th)])}P.push([Cx+R*2.3,Ly+R*.92])};
+    loop(Lx);if(two)loop(Lx+300);
+    P.push([cp-190,cy-190],[cp-85,cy-118]);const dropIdx=P.length;P.push([cp,cy-86]);
+    P.push([cp+95,cy-124],[cp+270,cy-200],[W+260,150]);
+    const pts=P.map(p=>[X(p[0]),p[1]]);
+    const ext=[pts[0],...pts,pts[pts.length-1]],samp=[];let len=0;
+    for(let i=1;i<ext.length-2;i++)for(let j=0;j<28;j++){const q2=cr(ext[i-1],ext[i],ext[i+1],ext[i+2],j/28);if(samp.length){const p=samp[samp.length-1];len+=Math.hypot(q2[0]-p[0],q2[1]-p[1])}samp.push([q2[0],q2[1],len,i-1])}
+    let sD=0;for(const q2 of samp){if(q2[3]>=dropIdx-1){sD=q2[2];break}}
+    route={samp,len,sD,s:0,idx:0,done:false,cx,cy,k,d,mode};
+    sootSit.style.opacity=0;sit.style.display="";
+  }
+  plan();
+  const oft=q.get("santa")==="oft"; /* ?santa=oft: häufige Flüge zum Testen */
+  const nextPause=()=>{if(oft)return 2+Math.random()*4;const r=Math.random();return r<.3?25+Math.random()*45:r<.7?70+Math.random()*140:240+Math.random()*480};
+  pause=oft?2.5:6+Math.random()*70;
+  function at(s){const a=route.samp;let i=route.idx;while(i<a.length-2&&a[i+1][2]<s)i++;route.idx=i;const p=a[i],q2=a[i+1],f=(s-p[2])/Math.max(.001,q2[2]-p[2]);return [p[0]+(q2[0]-p[0])*f,p[1]+(q2[1]-p[1])*f,q2[0]-p[0],q2[1]-p[1]]}
+  const ease=t=>t*t*(3-2*t);
+  const seatOf=(x,y)=>[x+sx*S*9,y-S*36];
+  function setMan(x,y,rot,clip){
+    man.style.display="";man.setAttribute("transform",`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(fm*S).toFixed(3)} ${S}) rotate(${rot.toFixed(1)})`);
+    if(clip)manClip.setAttribute("clip-path","url(#kclip)");else manClip.removeAttribute("clip-path");
+  }
+  function startLanding(x,y){
+    const rimY=CH[route.k][1]-8,[cx]=CH[route.k];
+    kR.setAttribute("height",rimY);
+    land={st:"wait",t:0,x,y,cx,rimY,delivered:false,puffT:0};
+    giftB.setAttribute("fill",COL[Math.floor(Math.random()*COL.length)]);manGiftB.setAttribute("fill",giftB.getAttribute("fill"));
+    manGift.style.display="";soot.style.opacity=0;
+  }
+  function stepLanding(dt,ts){
+    const L=land;L.t+=dt;
+    const hx=L.x,hy=L.y+Math.sin(ts/380)*3;
+    tilt+=(0-tilt)*Math.min(1,dt*5);
+    el.setAttribute("transform",`translate(${hx.toFixed(1)} ${hy.toFixed(1)}) scale(${(sx*S).toFixed(3)} ${S}) rotate(${(tilt*180/Math.PI).toFixed(1)})`);
+    const seat=seatOf(hx,hy),rim=[L.cx,L.rimY];fm=seat[0]<=L.cx?1:-1;
+    if(L.st==="wait"){if(L.t>.7){L.st="jump";L.t=0;sit.style.display="none";hoSay("Ho ho ho!",1.8)}}
+    else if(L.st==="jump"){const d=.8,t=Math.min(1,L.t/d),e=ease(t);
+      setMan(seat[0]+(rim[0]-seat[0])*e,seat[1]+S*30+(rim[1]-seat[1]-S*30)*e-Math.sin(Math.PI*t)*42,Math.sin(t*6.28)*8,false);
+      if(t>=1){L.st="in";L.t=0}}
+    else if(L.st==="in"){const d=1.5,t=Math.min(1,L.t/d);
+      setMan(rim[0]+Math.sin(t*14)*1.5,rim[1]+84*ease(t),Math.sin(t*18)*5,true);
+      if(t>=1){L.st="inside";L.t=0;man.style.display="none";L.dur=2.6+Math.random()*1.4}}
+    else if(L.st==="inside"){
+      L.puffT+=dt;if(L.puffT>.28&&L.t<L.dur-.4){L.puffT=0;mkPuff(rim[0]+(Math.random()-.5)*8,rim[1]-4,5,11,1.3,"#8a8a96")}
+      if(!L.delivered&&L.t>L.dur*.55){L.delivered=true;const g=$$("dg"+route.k);giftB&&(g.querySelector(".dgb").setAttribute("fill",giftB.getAttribute("fill")));g.style.display="";const gi=g.querySelector(".dgi");gi.classList.remove("pop");void gi.getBoundingClientRect();gi.classList.add("pop");
+        const gx=15+route.k*200+124,gy=150+500-9;for(let i=0;i<12;i++){const a=-Math.PI*(.1+.8*Math.random()),sp=40+Math.random()*70;mkSpark(gx,gy,Math.cos(a)*sp,Math.sin(a)*sp,.9+Math.random()*.5,1.6+Math.random()*1.8,["#fff3b0","#ffd36b","#fff","#ff9bd2"][i%4])}}
+      if(L.t>=L.dur){L.st="out";L.t=0;manGift.style.display="none";soot.style.opacity=1;
+        for(let i=0;i<10;i++)mkPuff(rim[0]+(Math.random()-.5)*10,rim[1]-6,8,22+Math.random()*10,1.8+Math.random()*.8,"#3d3d48",(Math.random()-.5)*50);
+        hoSay("Hust, hust!",2.2)}}
+    else if(L.st==="out"){const d=1.6,t=Math.min(1,L.t/d);
+      setMan(rim[0]+Math.sin(t*22)*2,rim[1]+84*(1-ease(t)),Math.sin(t*20)*7,true);
+      if(L.t<.8&&Math.random()<dt*14)mkPuff(rim[0]+(Math.random()-.5)*10,rim[1]-6,6,16,1.2,"#4a4a55");
+      if(t>=1){L.st="back";L.t=0}}
+    else if(L.st==="back"){const d=.85,t=Math.min(1,L.t/d),e=ease(t);
+      setMan(rim[0]+(seat[0]-rim[0])*e,rim[1]+(seat[1]+S*30-rim[1])*e-Math.sin(Math.PI*t)*42,-Math.sin(t*6.28)*8,false);
+      if(t>=1){man.style.display="none";sit.style.display="";sootSit.style.opacity=1;land=null;route.s+=3;pause=0}}
+  }
+  let last=0;
+  function frame(ts){
+    const dt=Math.min(.05,(ts-last)/1000||0);last=ts;
+    if(!document.hidden){
+      let x=0,y=0;
+      if(pause>0){pause-=dt;el.style.display="none"}
+      else if(land){const L0=land;el.style.display="";stepLanding(dt,ts);x=L0.x;y=L0.y}
+      else{
+        el.style.display="";
+        const r=route,dD=r.s-r.sD,slow=r.mode==="land"?.88:.62,v=235*(1-slow*Math.exp(-(dD*dD)/(2*90*90)));
+        r.s+=v*dt;
+        if(r.mode==="land"&&!r.done&&r.s>=r.sD-2){r.done=true;const p=at(r.sD);startLanding(p[0],p[1]);r.s=r.sD}
+        if(r.s>=r.len){plan();pause=nextPause()}
+        const a=at(Math.min(route.s,route.len-1));x=a[0];y=a[1];
+        const dx=a[2],dy=a[3],want=Math.abs(dx)<.4?sx:(dx>0?1:-1);sx+=(want-sx)*Math.min(1,dt*4.5);
+        const ta=Math.atan2(dy,Math.abs(dx)+.01),cl=Math.max(-.62,Math.min(.62,ta));tilt+=(cl-tilt)*Math.min(1,dt*6);
+        el.setAttribute("transform",`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(sx*S).toFixed(3)} ${S}) rotate(${(tilt*180/Math.PI).toFixed(1)})`);
+        if(r.mode==="drop"&&!r.done&&r.s>=r.sD){
+          r.done=true;giftB.setAttribute("fill",COL[Math.floor(Math.random()*COL.length)]);
+          gs={t:0,x0:x,y0:y+28,tx:CH[r.k][0],ty:CH[r.k][1]-6,rot:(Math.random()<.5?-1:1)*(220+Math.random()*160)};gift.style.display="";hoSay("Ho ho ho!",2.2);
+        }
+      }
+      if(gs){
+        gs.t+=dt/1.05;const t=Math.min(1,gs.t),e=t*t;
+        const gx=gs.x0+(gs.tx-gs.x0)*(.35*t+.65*t*t),gy=gs.y0+(gs.ty-gs.y0)*e,sc=t>.82?Math.max(.15,1-(t-.82)/.18*.85):1;
+        gift.setAttribute("transform",`translate(${gx.toFixed(1)} ${gy.toFixed(1)}) rotate(${(gs.rot*t).toFixed(0)}) scale(${sc.toFixed(2)})`);
+        gift.style.opacity=t>.95?(1-(t-.95)/.05):1;
+        if(t>=1){gift.style.display="none";const gx0=gs.tx,gy0=gs.ty;
+          for(let i=0;i<14;i++){const a=-Math.PI*(.1+.8*Math.random()),sp=60+Math.random()*90;mkSpark(gx0,gy0,Math.cos(a)*sp,Math.sin(a)*sp,.9+Math.random()*.5,1.8+Math.random()*2,["#fff3b0","#ffd36b","#ffffff","#ff9bd2"][i%4])}
+          gs=null}
+      }
+      if(hoT>0&&el.style.display!=="none"){hoT-=dt;ho.style.display="";ho.setAttribute("x",x.toFixed(0));ho.setAttribute("y",(y-82).toFixed(0));ho.style.opacity=Math.min(1,hoT*2.2)}else{ho.style.display="none";if(pause>0)hoT=0}
+      if(el.style.display!=="none"){spawn+=dt;while(spawn>.045){spawn-=.045;mkSpark(x-sx*52*S+(Math.random()-.5)*8,y+8*S+(Math.random()-.5)*10,(Math.random()-.5)*14,8+Math.random()*14,1.1+Math.random()*.6,1.2+Math.random()*1.6)}}
+      for(let i=sparks.length-1;i>=0;i--){const p=sparks[i];p.life-=dt;if(p.life<=0){p.c.remove();sparks.splice(i,1);continue}
+        p.vy+=(p.max>1.3?0:0)*dt+(Math.abs(p.vx)>30?150*dt:0);p.x+=p.vx*dt;p.y+=p.vy*dt;p.c.setAttribute("cx",p.x.toFixed(1));p.c.setAttribute("cy",p.y.toFixed(1));p.c.setAttribute("opacity",Math.min(1,p.life/p.max*1.4).toFixed(2))}
+      for(let i=puffs.length-1;i>=0;i--){const p=puffs[i];p.life-=dt;if(p.life<=0){p.c.remove();puffs.splice(i,1);continue}
+        const f=1-p.life/p.max;p.x+=p.vx*dt;p.y+=p.vy*dt;p.c.setAttribute("cx",p.x.toFixed(1));p.c.setAttribute("cy",p.y.toFixed(1));p.c.setAttribute("r",(p.r0+(p.r1-p.r0)*f).toFixed(1));p.c.setAttribute("opacity",(.8*(1-f)).toFixed(2))}
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+
+/* ---------- Ferienflieger: Das Rentier fliegt, der Weihnachtsmann sitzt genervt dahinter. Das Banner zeigt abwechselnd einen Mutmach-Spruch und den Countdown bis zu den Ferien ----------
+   Flug alle 20 bis 50 Sekunden von links nach rechts. Vorschau: ?flugzeug=oft (häufig), ?flugzeug=0 (aus), ?ruhig=1 schaltet auch ihn ab. Sprüche unten in FLUG_SPRUECHE ändern. */
+const FLUG_SPRUECHE=["Du schaffst das. Auch die nächste Klausur.","Heute lernen, später stolz sein.","Kleine Schritte bringen dich ans Ziel.","Fehler zeigen dir, was du schon kannst.","Du bist mehr als deine Note.","Fang an, auch wenn es nicht perfekt ist.","Gemeinsam lernt es sich leichter.","Pausen gehören zum Lernen dazu.","Fragen stellen macht dich klüger.","Dranbleiben schlägt Talent.","Du bist nicht allein. Frag nach Hilfe!","Atme durch. Du hast schon viel geschafft.","Jede Aufgabe ist eine Chance zu wachsen.","Glaub an dich. Wir tun es auch."];
+const FLUG_SVG=`<g id="flug" style="display:none"><g id="flugS">
+ <line x1="-66" y1="6" x2="-112" y2="6" stroke="#8a6a3a" stroke-width="2.5"/>
+ <g id="flugB" transform="translate(-112 6)"><path id="flugR" d="" fill="#fff6d8" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/><text id="flugT" x="0" y="11" text-anchor="middle" font-family="Georgia,serif" font-weight="800" font-size="31" fill="#7a1a1f"></text></g>
+ <path d="M20 20 L24 36" stroke="#555a70" stroke-width="3"/><circle cx="24" cy="38" r="7" fill="#2a2a33" stroke="#8a90a8" stroke-width="2"/>
+ <path d="M-66 -2 L-90 -34 L-80 -34 L-50 -10 Z" fill="#a81f26"/><path d="M-70 4 L-94 8 L-92 13 L-60 11 Z" fill="#a81f26"/>
+ <path d="M-74 2 Q-66 -20 -20 -24 L44 -22 Q74 -18 82 4 Q74 24 36 26 L-26 24 Q-66 22 -74 2 Z" fill="#c0272d" stroke="#7a1a1f" stroke-width="2"/>
+ <path d="M-64 8 Q0 18 74 10" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <ellipse cx="36" cy="-22" rx="15" ry="4" fill="#2a1414"/><ellipse cx="-8" cy="-22" rx="15" ry="4" fill="#2a1414"/>
+ <path d="M-14 12 Q8 6 30 12 Q8 20 -14 12 Z" fill="#f2d16b" stroke="#b8902f" stroke-width="2"/>
+ <!-- Weihnachtsmann (hinten, genervt) -->
+ <circle cx="-8" cy="-37" r="11" fill="#f2c9a5"/><circle cx="-1" cy="-33" r="3.2" fill="#9fd49a" opacity=".75"/>
+ <path d="M-18 -35 Q-8 -8 4 -34 Q-6 -24 -18 -35 Z" fill="#fff"/><ellipse cx="-1" cy="-32" rx="5" ry="2.2" fill="#fff"/>
+ <circle cx="-1" cy="-39" r="1.4" fill="#2a1a14"/><path d="M-6 -44 L3 -41" stroke="#2a1a14" stroke-width="1.8" stroke-linecap="round"/>
+ <path d="M-19 -43 Q-14 -66 8 -56 L3 -43 Z" fill="#d62839"/><rect x="-20" y="-47" width="24" height="6" rx="3" fill="#fff"/><circle cx="9" cy="-56" r="4.5" fill="#fff"/>
+ <path d="M-19 -50 q3 5 0 8 q-3 -3 0 -8z" fill="#7fd0ff"/>
+ <rect x="-23" y="-26" width="30" height="7" rx="3.5" fill="#7a1a1f"/>
+ <!-- Rentier-Pilot (vorne) -->
+ <path d="M31 -48 L27 -64 M27 -64 L20 -67 M27 -64 L29 -73 M40 -49 L45 -64 M45 -64 L52 -67 M45 -64 L43 -73" stroke="#e6d4a8" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+ <circle cx="36" cy="-37" r="12" fill="#8a5a3a"/><ellipse cx="27" cy="-35" rx="3" ry="6" fill="#6f4528"/>
+ <ellipse cx="47" cy="-33" rx="9" ry="6" fill="#a8744c"/><circle cx="55" cy="-34" r="3" fill="#2a1a14"/>
+ <path d="M24 -41 Q26 -57 38 -55 Q50 -54 49 -43 Q38 -47 24 -41 Z" fill="#5a3a24"/>
+ <path d="M37 -40 L24 -40" stroke="#2a1a14" stroke-width="2.5"/><circle cx="41" cy="-40" r="4" fill="#cfe8ff" stroke="#2a1a14" stroke-width="2.2"/><circle cx="42" cy="-40" r="1.5" fill="#2a1a14"/>
+ <rect x="21" y="-26" width="30" height="7" rx="3.5" fill="#7a1a1f"/>
+ <g class="flagge"><path d="M24 -27 L9 -31 L10 -23 L24 -20 Z" fill="#fff" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/></g>
+ <g transform="translate(82 2)"><ellipse rx="3" ry="25" fill="#dfe6ff" opacity=".6"><animateTransform attributeName="transform" type="scale" values="1 1;1 .2;1 1" dur=".2s" repeatCount="indefinite"/></ellipse></g><circle cx="82" cy="2" r="5" fill="#ffd36b"/>
+</g></g>`;
+function flugStart(){
+  if(q.get("ruhig")==="1"||q.get("flugzeug")==="0")return;
+  const $$=id=>document.getElementById(id),el=$$("flug"),S=$$("flugS"),bB=$$("flugB"),bT=$$("flugT"),bR=$$("flugR");
+  if(!el)return;
+  const W=1230,SC=.8,oft=q.get("flugzeug")==="oft"; /* SC = Größe des Flugzeugs */
+  let idx=Math.floor(Math.random()*FLUG_SPRUECHE.length),n=0,x=0,t=0,fly=false,pause=oft?1.2:4+Math.random()*8,last=0;
+  const countdown=()=>{
+    if(HEUTE>D.ende)return "Frohe Ferien und schöne Weihnachten!";
+    if(HEUTE===D.ende)return "Heute ist der letzte Schultag vor den Ferien!";
+    const tage=new Set(T.filter(z=>!z.wochenende&&z.datum>HEUTE&&z.datum<=D.ende).map(z=>z.datum)).size;
+    return "Noch "+tage+(tage===1?" Schultag":" Schultage")+" bis zu den Ferien!";
+  };
+  function start(){
+    const txt=n%2===0?FLUG_SPRUECHE[idx++%FLUG_SPRUECHE.length]:countdown();n++;
+    bT.textContent=txt;el.setAttribute("transform",`translate(-2000 110) scale(${SC})`);el.style.display="";
+    const len=bT.getComputedTextLength?bT.getComputedTextLength():txt.length*15;
+    const bw=Math.max(260,len+64);
+    bR.setAttribute("d",`M0 -30 L${-bw} -30 L${-bw+20} 0 L${-bw} 30 L0 30 Z`);bT.setAttribute("x",(-bw/2+10).toFixed(0));
+    x=-(bw*SC+160);t=0;fly=true;
+  }
+  function frame(ts){
+    const dt=Math.min(.05,(ts-last)/1000||0);last=ts;
+    if(!document.hidden){
+      if(!fly){pause-=dt;if(pause<=0)start()}
+      else{
+        x+=90*dt;t+=dt;
+        el.setAttribute("transform",`translate(${x.toFixed(1)} ${(110+Math.sin(t*1.3)*5).toFixed(1)}) scale(${SC})`);
+        S.setAttribute("transform",`rotate(${(Math.sin(t*1.3+.5)*2.2).toFixed(2)})`);
+        bB.setAttribute("transform",`translate(-112 6) rotate(${(Math.sin(t*2.4)*2.2).toFixed(2)})`);
+        if(x>W+150){fly=false;el.style.display="none";pause=oft?2:20+Math.random()*30}
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+
+/* =================== AULA-ANSICHT =================== */
+function aula(){
+  $("aula").hidden=false;document.title="Adventskalender FOSBOS Weilheim – Aula";
+  const t=heuteTuer(),offen=T.filter(x=>x.datum<=HEUTE).length,n=lichtZahl(),m=stimmung(n);
+  $("aTitel").textContent=D.titel+" FOSBOS Weilheim";
+  const kopf=()=>{$("aInfo").innerHTML=esc(fmt(HEUTE,{weekday:"long",day:"numeric",month:"long"}))+(demo?" (Vorschau)":"")+" · <b>"+zf(lichtZahl())+" von 24 Lichtern</b> leuchten"};
+  kopf();let mood=m;
+  // Dorf
+  const hauswand=["#3b3f78","#5a3a6b","#2f5a73","#6b4a3a","#3b6b5a","#59496d"],dach=["#7b3b3b","#2f3c6b","#6b3b5a","#3b5a6b","#6b5a3b","#4b3b6b"];
+  let s=`<defs><linearGradient id="him" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1233"/><stop offset="1" stop-color="#2a3a7a"/></linearGradient></defs>
+  <rect width="1230" height="860" fill="url(#him)"/>`;
+  const CH=[];let r=7;const rnd=()=>{r=(r*16807)%2147483647;return r/2147483647};
+  for(let i=0;i<70;i++){const tw=i%3===0;s+=`<circle${tw?` class="tw" style="animation-delay:${(-rnd()*4).toFixed(1)}s"`:""} cx="${rnd()*1230}" cy="${rnd()*380}" r="${.8+rnd()*1.6}" fill="#fff" opacity="${.35+rnd()*.5}"/>`}
+  s+=`<circle cx="1080" cy="110" r="46" fill="#f4f1d8"/><circle cx="1097" cy="99" r="42" fill="#0e1640" opacity=".18"/>`;
+  /* Berge im Hintergrund: zwei Reihen mit Schneekuppen */
+  const berge=(base,hMin,hMax,step,fill,cap,capOp)=>{
+    let x=-80,d=`M-80 ${base}`,kappen="";
+    while(x<1320){
+      const w=step*(.75+rnd()*.6),h=hMin+rnd()*(hMax-hMin),px=x+w*(.4+rnd()*.2),py=base-h,vy=base-h*(.18+rnd()*.14);
+      d+=` L${x.toFixed(0)} ${vy.toFixed(0)} L${(px-w*.18).toFixed(0)} ${(py+h*.12).toFixed(0)} L${px.toFixed(0)} ${py.toFixed(0)} L${(px+w*.16).toFixed(0)} ${(py+h*.14).toFixed(0)}`;
+      const k=h*.34,sl=(px-x)*.34,sr=w*.34;
+      kappen+=`<path d="M${px.toFixed(0)} ${py.toFixed(0)} L${(px-sl*.55).toFixed(0)} ${(py+k*.78).toFixed(0)} L${(px-sl*.28).toFixed(0)} ${(py+k*.6).toFixed(0)} L${(px-sl*.05).toFixed(0)} ${(py+k).toFixed(0)} L${(px+sr*.22).toFixed(0)} ${(py+k*.62).toFixed(0)} L${(px+sr*.5).toFixed(0)} ${(py+k*.85).toFixed(0)} Z" fill="${cap}" opacity="${capOp}"/>`;
+      x+=w;
+    }
+    d+=` L1320 ${base} V${base+120} H-80 Z`;
+    return `<path d="${d}" fill="${fill}"/>${kappen}`;
+  };
+  s+=`<linearGradient id="dunst" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4d99" stop-opacity="0"/><stop offset="1" stop-color="#3a4d99" stop-opacity=".55"/></linearGradient>`;
+  s+=berge(455,170,255,300,"#2f4286","#c9d7ff",.7);
+  s+=`<rect y="330" width="1230" height="125" fill="url(#dunst)"/>`;
+  s+=berge(468,115,185,230,"#24367a","#e6eeff",.85);
+  /* Weilheim-Silhouetten (vereinfacht gezeichnet): Stadtpfarrkirche, Apostelkirche, Heiliggeistkirche, Stadtmauer */
+  const FS="#17235a",KO="#2f4296",LI="#ffcf70";
+  const fen=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${w/2}" fill="${LI}" opacity=".85"/>`;
+  s+=`<g fill="${FS}" stroke="${KO}" stroke-width="1.3" stroke-linejoin="round">
+   <path d="M165 402 L192 356 L336 356 L350 402 L350 490 L165 490 Z"/>
+   <rect x="349" y="300" width="46" height="190"/>
+   <g transform="translate(372 300)"><path d="M-27 0 L27 0 C27 -9 20 -14 15 -20 C11 -25 15 -29 9 -34 C6 -37 9 -42 5 -46 L5 -52 L-5 -52 L-5 -46 C-9 -42 -6 -37 -9 -34 C-15 -29 -11 -25 -15 -20 C-20 -14 -27 -9 -27 0 Z"/>
+    <path d="M-7 -52 C-12 -61 -3 -65 0 -74 C3 -65 12 -61 7 -52 Z"/><path d="M0 -74 V-94 M-5 -88 H5" fill="none" stroke-width="2.4"/></g>
+   <rect x="600" y="410" width="76" height="80"/><path d="M593 412 L638 374 L683 412 Z"/>
+   <rect x="676" y="330" width="28" height="160"/><path d="M674 332 L706 332 L690 172 Z"/><path d="M690 172 V156 M685 163 H695" fill="none" stroke-width="2.2"/>
+   <g transform="translate(0 -52)"><rect x="928" y="404" width="114" height="86"/><path d="M920 406 L985 362 L1050 406 Z"/><path d="M958 362 Q985 326 1012 362 Z"/><rect x="982" y="320" width="6" height="16"/></g>
+   <g transform="translate(0 -26)"><rect x="1075" y="418" width="170" height="72"/>${[0,1,2,3,4,5,6,7].map(i=>`<rect x="${1077+i*22}" y="408" width="13" height="12"/>`).join("")}
+   <rect x="1158" y="372" width="44" height="118"/><path d="M1152 374 L1208 374 L1180 330 Z"/></g>
+  </g>`;
+  s+=fen(358,318,5,17)+fen(381,318,5,17)+fen(358,350,5,12)+fen(381,350,5,12);
+  for(let i=0;i<5;i++)s+=fen(182+i*30,414,7,17);
+  s+=fen(685,350,5,16)+fen(685,386,5,16)+fen(616,430,6,16)+fen(646,430,6,16);
+  for(let i=0;i<4;i++)s+=`<rect x="${940+i*27}" y="362" width="9" height="26" fill="#2a3a80" opacity=".9"/>`;
+  s+=fen(1172,370,5,15)+fen(1186,370,5,15);
+  s+=`<g transform="translate(0 150)"><path d="M0 330 Q200 250 420 320 T820 300 T1230 320 V520 H0Z" fill="#1d2b66"/>`;
+  for(let i=0;i<14;i++){const x=20+i*88+rnd()*30,h=70+rnd()*50;s+=`<path d="M${x} 330 l22 ${-h} l22 ${h}z" fill="#1a3a4a"/><path d="M${x+6} 330 l16 ${-h*.75} l16 ${h*.75}z" fill="#23566a"/>`}
+  s+=`<rect y="500" width="1230" height="260" fill="#dfe8ff"/><path d="M0 500 Q300 480 620 500 T1230 495 V520 H0Z" fill="#f4f7ff"/>`;
+  /* Türchen unregelmäßig: feste Mischung, damit alle Geräte dasselbe Dorf zeigen.
+     ORT = Türchennummer je Fensterplatz (4 je Haus), VERS = kleine Verschiebung [x,y] je Platz. */
+  const ORT=[17,3,22,9, 11,24,5,14, 1,19,13,7, 21,8,16,2, 6,15,23,12, 18,4,10,20];
+  const VERS=[[-6,-10],[4,-1],[1,-3],[-4,1], [3,-2],[-3,-11],[-6,0],[6,-4], [-1,-8],[6,-2],[4,0],[-5,-4],
+              [-5,-3],[2,-10],[5,-2],[-2,0], [6,-9],[-4,-1],[-3,-3],[4,1], [-4,-1],[5,-8],[2,1],[-6,-3]];
+  for(let h=0;h<6;h++){
+    const x0=15+h*200,hh=[200,215,195,210,200,205][h],top=500-hh;CH.push([x0+141,150+top-62]);
+    s+=`<rect x="${x0}" y="${top}" width="170" height="${hh}" fill="${hauswand[h]}"/>
+    <path d="M${x0-12} ${top} L${x0+85} ${top-62} L${x0+182} ${top}Z" fill="${dach[h]}"/><path d="M${x0-12} ${top} L${x0+85} ${top-62} L${x0+182} ${top} L${x0+170} ${top+6} L${x0+85} ${top-50} L${x0} ${top+6}Z" fill="#fff" opacity=".9"/>
+    <rect x="${x0+128}" y="${top-58}" width="26" height="42" fill="#5a3a30"/><path d="M${x0+128} ${top-44}h26M${x0+128} ${top-30}h26" stroke="#44281f" stroke-width="2"/><rect x="${x0+124}" y="${top-64}" width="34" height="9" rx="2" fill="#7b5546"/><rect x="${x0+123}" y="${top-70}" width="36" height="7" rx="3.5" fill="#fff" opacity=".95"/>
+    ${h===5?`<g><path d="M${x0+85} ${top-62} V${top-190}" stroke="#d9d9e8" stroke-width="2.6"/><g class="flagge"><rect x="${x0+86}" y="${top-190}" width="132" height="40" rx="2" fill="#fff" stroke="#9aa3c7" stroke-width="1"/><image href="data:image/png;base64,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" x="${x0+88}" y="${top-188}" width="128" height="36" preserveAspectRatio="xMidYMid meet"/></g></g>`:""}<g class="rauch">${[0,1,2,3].map(j=>`<circle cx="${x0+141}" cy="${top-75}" r="7" style="animation-delay:${(-h*1.3-j*1.9).toFixed(1)}s"/>`).join("")}</g>
+    <rect x="${x0+64}" y="${500-52}" width="42" height="52" rx="5" fill="#1c1a33"/><circle cx="${x0+98}" cy="${500-26}" r="3" fill="#ffd36b"/>`;
+    for(let k=0;k<4;k++){
+      const nr=ORT[h*4+k],col=k%2,row=k>>1,[vx,vy]=VERS[h*4+k],wx=x0+20+col*80+vx,wy=top+22+row*66+vy,tt=T[nr-1];
+      const kl=tt.datum>HEUTE?"zu":hell(nr)>0?"licht":"offen";
+      const cur=t&&t.nr===nr?" heute":"";
+      s+=`<g class="fenster ${kl}${cur}" data-nr="${nr}"><rect class="scheibe" x="${wx}" y="${wy}" width="52" height="54" rx="4"/>
+      <path d="M${wx} ${wy+40}H${wx+52}" stroke="#0b1233" stroke-width="3"/>
+      <text x="${wx+26}" y="${wy+30}" text-anchor="middle" font-size="22" font-weight="800" font-family="Georgia,serif" style="paint-order:stroke;stroke:rgba(0,0,0,.25);stroke-width:2px">${nr}</text>
+      ${cur?`<rect class="rahmen" x="${wx-5}" y="${wy-5}" width="62" height="64" rx="7"/>`:""}</g>`;
+    }
+  }
+  s+=`</g>`;
+  s+=`<g><rect x="1020" y="690" width="9" height="56" fill="#4a2f1d"/><rect x="1172" y="690" width="9" height="56" fill="#4a2f1d"/>
+   <rect x="978" y="668" width="244" height="46" rx="8" fill="#5b3a24" stroke="#f2c14e" stroke-width="3"/><path d="M974 670 Q1100 656 1226 670 Q1220 676 1210 674 Q1100 664 990 674 Q980 676 974 670 Z" fill="#fff"/>
+   <text x="1100" y="700" text-anchor="middle" font-family="Georgia,serif" font-weight="800" font-size="22" textLength="206" lengthAdjust="spacingAndGlyphs" fill="#fff6d8">FOSBOS Weilheim</text></g>`;
+  s+=SCHUELER_SVG;
+  s+=FLUG_SVG;
+  s+=SANTA_SVG;
+  for(let i=0;i<45;i++)s+=`<circle class="flocke" cx="${rnd()*1230}" cy="${-20}" r="${1.5+rnd()*2.6}" fill="#fff" opacity=".85" style="animation-duration:${7+rnd()*9}s;animation-delay:${-rnd()*14}s"/>`;
+  // Muffelwicht + Sprechblase
+  const spruch=(t&&t.spruch)||SPR0[0];
+  const wrap=(txt,max)=>{const w=txt.split(" ");const L=[];let c="";w.forEach(x=>{if((c+" "+x).trim().length>max){L.push(c);c=x}else c=(c+" "+x).trim()});if(c)L.push(c);return L.slice(0,3)};
+  const L=wrap(spruch,38);
+  s+=`<g id="wichtG" transform="translate(150 752) scale(1.5)">${wicht(m)}</g>`;
+  s+=`<g><rect x="252" y="${704-(L.length-1)*17}" width="620" height="${34+L.length*34}" rx="20" fill="#fff"/><path d="M254 745 l-34 22 l6 -40z" fill="#fff"/>
+  ${L.map((l,i)=>`<text x="278" y="${738-(L.length-1)*17+i*34}" font-size="28" fill="#26305a" font-family="Georgia,serif" font-style="italic">${esc(l)}</text>`).join("")}</g>`;
+  $("dorf").innerHTML=s;document.querySelectorAll("#dorf .fenster").forEach(fensterStil);santaStart(CH);flugStart();schuelerStart();
+  // Heute-Karte
+  const url=new URL(location.href);url.search="";url.hash="";url.searchParams.set("rolle","tag");if(t)url.searchParams.set("tag",t.nr);if(demo)url.searchParams.set("heute",demo);
+  const box=$("heute");
+  if(!t){
+    const tage=Math.max(0,Math.round((new Date(D.start+"T12:00:00")-new Date(HEUTE+"T12:00:00"))/864e5));
+    box.innerHTML=`<span class="chip">Bald geht es los</span><h2>Das Dorf ist dunkel.</h2><p class="txt">Ab ${esc(fmt(D.start,{weekday:"long",day:"numeric",month:"long"}))} öffnet sich jeden Schultag ein Türchen. Am Wochenende gehen die Lichter von allein an. Je mehr Leute mitmachen, desto heller leuchten die Fenster. Gemeinsam bringen wir die Lichter zurück.</p><p class="nr">Noch ${tage} Tag${tage===1?"":"e"}</p>`;return;
+  }
+  const lastDay=HEUTE>D.ende;
+  const zae=q.get("zaehler")==="1"&&!t.wochenende&&gefuellt(t); /* ?zaehler=1 am Aula-Rechner: Beteiligung heute zählen */
+  const mit=T.filter(x=>x.datum===t.datum&&x.nr!==t.nr);
+  box.innerHTML=`<span class="nr">Türchen ${t.nr} · ${esc(fmt(t.datum))}</span>${t.art?`<span class="chip" style="align-self:flex-start">${esc(t.art)}${t.dauer?" · "+t.dauer+" Min.":""}</span>`:""}
+  <h2>${esc(gefuellt(t)?t.titel:"Dieses Türchen gestaltet die SMV")}</h2>
+  <div class="txt">${esc(gefuellt(t)?t.text:"Hier erscheint die Aufgabe des Tages.")}</div>
+  ${mit.length?`<div class="scan" style="color:#ffd36b">Heute auch offen: Türchen ${mit.map(x=>x.nr).join(" und ")}${t.nr===24?"":""}</div>`:""}
+  ${t.wochenende?`<div class="scan" style="color:#ffd36b">Keine Aufgabe: Am Wochenende gehen die Lichter von allein an.</div>`:`<div class="qr" id="qrb"></div><div class="scan">Scannen und mitmachen – ohne Anmeldung</div>`}
+  ${!t.wochenende&&gefuellt(t)?`<div class="scan beteil" id="beteil"></div>`:""}
+  ${zae?`<div class="zaehl"><span>Beteiligung zählen</span><button class="b alt" type="button" data-d="-1">−1</button><input id="zIn" type="number" min="0" max="99999" inputmode="numeric" aria-label="Anzahl Mitmachende bei diesem Türchen"><button class="b alt" type="button" data-d="1">+1</button><button class="b alt" type="button" data-d="5">+5</button></div>`:""}
+  <div class="scan">${offen} von 24 Türchen offen${lastDay?" · Das Fest ist vorbei":""}</div>`;
+  if(!t.wochenende)qrSvg(url.href,260).then(v=>{$("qrb").innerHTML=v});
+  const beteil=()=>{const el=$("beteil");if(!el)return;const b=BET[t.nr]||0,h=hell(t.nr),pz=LICHT.has(t.nr)?100:Math.min(100,Math.round(b/ZIEL*100));
+    el.innerHTML=`<b>${b}</b> ${b===1?"Person macht":"Personen machen"} heute mit<br>Helligkeit: <b>${pz} %</b> von 100 %<div class="bar" role="img" aria-label="Helligkeit ${pz} Prozent"><i style="width:${pz}%"></i></div><span style="color:var(--muted);font-size:.7em">Volles Licht ab ${ZIEL} Mitmachenden${LIVE&&!demo?" · wird live aktualisiert":""}</span>`};
+  const refresh=()=>{
+    document.querySelectorAll("#dorf .fenster").forEach(fensterStil);kopf();beteil();
+    const mm=stimmung(lichtZahl());if(mm!==mood){mood=mm;$("wichtG").innerHTML=wicht(mm)}
+  };
+  beteil();
+  if(LIVE&&!demo){const poll=async()=>{if(await liveLesen())refresh()};poll();setInterval(poll,10000)}
+  if(zae){
+    const inp=$("zIn");inp.value=BET[t.nr]||0;
+    const setze=v=>{v=anz(v);BET[t.nr]=v;lokal[t.nr]=v;if(!demo)ls.set(LSK,JSON.stringify(lokal));inp.value=v;refresh()};
+    box.querySelectorAll(".zaehl button").forEach(b=>b.onclick=()=>setze((BET[t.nr]||0)+(+b.dataset.d)));
+    inp.onchange=()=>setze(inp.value);
+  }
+}
+
+/* =================== HANDY-ANSICHT =================== */
+const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ß/g,"ss").replace(/[^a-z0-9]/g,"");
+function handy(){
+  $("tag").hidden=false;
+  let t=T.find(x=>x.nr===+q.get("tag"))||heuteTuer();
+  const box=$("tag");
+  if(!t){box.innerHTML=`<div class="kopf"><svg viewBox="-70 -90 140 170">${wicht(0)}</svg><div><h1>Adventskalender</h1><div class="sub">Es geht am ${esc(fmt(D.start))} los.</div></div></div><p class="text">Das Dorf ist noch dunkel. Komm zum Start wieder.</p>`;return}
+  const gesperrt=t.datum>HEUTE,key="lk-"+t.nr,erledigt=ls.get(key+"-ok")==="1";
+  const m=stimmung(lichtZahl());
+  const nav=T.map(x=>x.datum<=HEUTE?`<a href="${esc(location.pathname+"?rolle=tag&tag="+x.nr+(demo?"&heute="+demo:""))}" class="${x.nr===t.nr?"jetzt":ls.get("lk-"+x.nr+"-ok")==="1"?"erledigt":""}">${x.nr}</a>`:`<span>${x.nr}</span>`).join("");
+  let body="";
+  if(gesperrt)body=`<p class="text">Dieses Türchen öffnet sich am ${esc(fmt(t.datum,{weekday:"long",day:"numeric",month:"long"}))}.</p>`;
+  else if(t.wochenende)body=`<div class="text">${esc(t.text)}</div>`;
+  else if(!gefuellt(t))body=`<p class="text">Dieses Türchen gestaltet die SMV. Schau später noch einmal vorbei.</p>`;
+  else{
+    body=`<div class="text">${esc(t.text)}</div>`;
+    if(t.art==="Nur gemeinsam"){
+      let v=ls.get(key+"-v");if(v===null||!(+v<t.hinweise.length)){v=String(Math.floor(Math.random()*t.hinweise.length));ls.set(key+"-v",v)}
+      body+=`<div class="hinweis"><b>Dein Hinweis (${+v+1} von ${t.hinweise.length}):</b><br>${esc(t.hinweise[+v])}</div><p class="sub">Such andere Leute mit einem anderen Hinweis. Ihr habt zusammen alle Teile. Weitergeben ist erlaubt – nur gemeinsam geht es.</p>
+      <input type="text" id="loe" placeholder="Lösung eingeben" autocomplete="off" autocapitalize="characters"><button class="b" id="pruef" type="button">Prüfen</button><div id="fb"></div>`;
+    }else if(t.art==="Quiz"){
+      const idx=t.antworten.map((_,i)=>i);for(let i=idx.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[idx[i],idx[j]]=[idx[j],idx[i]]}
+      body+=idx.map(i=>`<button class="opt" type="button" data-i="${i}">${esc(t.antworten[i])}</button>`).join("")+`<div id="fb"></div>`;
+    }else{
+      body+=`<button class="b" id="fertig" type="button" ${erledigt?"disabled":""}>${erledigt?"Erledigt ✓":"Habe ich gemacht"}</button><div id="fb">${erledigt?`<div class="msg">Schön, dass du dabei bist. Das zählt.</div>`:""}</div>`;
+    }
+  }
+  box.innerHTML=`<div class="kopf"><svg viewBox="-70 -90 140 170">${wicht(m)}</svg><div><h1>Adventskalender</h1><div class="sub">Türchen ${t.nr} · ${esc(fmt(t.datum))}${t.art?" · "+esc(t.art):""}</div></div></div>
+  <h2 class="titel">${esc(gefuellt(t)?t.titel:"Türchen "+t.nr)}</h2>${body}
+  ${!gesperrt&&!t.wochenende&&gefuellt(t)?`<p class="sub">💡 Je mehr Leute mitmachen, desto heller leuchtet das Fenster dieses Türchens in der Aula.</p>`:""}
+  ${t.spruch&&!gesperrt?`<div class="sprech">„${esc(t.spruch)}“<br>– der Muffelwicht</div>`:""}
+  <div><div class="sub" style="margin-bottom:6px">Alle Türchen</div><div id="liste">${nav}</div></div>
+  <div class="fuss">${LIVE&&!demo?"Es wird nur eine anonyme Zahl hochgezählt (ohne Namen, ohne Kennung). Dein Haken bleibt auf diesem Handy.":"Es werden keine Daten gesendet oder gespeichert (nur dein Haken auf diesem Handy)."}</div>`;
+  const done=()=>{const neu=ls.get(key+"-ok")!=="1";ls.set(key+"-ok","1");if(neu&&!gesperrt&&!t.wochenende&&gefuellt(t))liveZaehlen(t.nr)};
+  const fb=$("fb");
+  if($("pruef"))$("pruef").onclick=()=>{
+    const ok=[].concat(t.loesung).map(norm).includes(norm($("loe").value));
+    fb.innerHTML=ok?`<div class="msg">Das ist es! Ihr habt es gemeinsam gelöst. 🎉</div>`:`<div class="msg err">Noch nicht. Fragt andere nach ihrem Hinweis.</div>`;if(ok)done();
+  };
+  box.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+    const ok=+b.dataset.i===0;box.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.i===0)x.classList.add("richtig")});if(!ok)b.classList.add("falsch");
+    fb.innerHTML=`<div class="msg${ok?"":" err"}">${ok?"Richtig!":"Fast."} ${esc(t.erklaerung||"")}</div>`;done();
+  });
+  if($("fertig"))$("fertig").onclick=()=>{done();$("fertig").disabled=true;$("fertig").textContent="Erledigt ✓";fb.innerHTML=`<div class="msg">Schön, dass du dabei bist. Das zählt.</div>`};
+}
+if(q.get("rolle")==="tag")handy();else{
+  aula();
+  /* Automatischer Tageswechsel am Aula-Monitor: Ändert sich das Datum (oder der Rechner wacht aus dem Ruhezustand auf), lädt sich die Seite neu und zeigt das neue Türchen. Nicht in der Vorschau (?heute=). */
+  if(!demo)setInterval(()=>{if(iso(new Date())!==HEUTE)location.reload()},30000);
+}
+</script>
+</body></html>

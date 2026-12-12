@@ -3,8 +3,18 @@
  "start": "2026-12-01",
  "ende": "2026-12-23",
  "lichter": [],
- "ziel": 100,
+ "ziel": 30,
+ "zielIntern": 30,
+ "zielInternGemeinsam": 30,
+ "gemeinsamStufe": {
+  "anzahl": 5,
+  "helligkeit": 0.8
+ },
  "beteiligung": {},
+ "live": {
+  "projekt": "fosbos-teststation-30759",
+  "apiKey": "AIzaSyAdSpF0fNUtTJ0XHme9qHqY2M2Pcc0dr8g"
+ },
  "tuerchen": [
   {
    "nr": 1,
@@ -13,7 +23,7 @@
    "kalender": "2026-12-01",
    "art": "Aktion",
    "titel": "Der erste Funke",
-   "text": "Sag heute einer Person aus deiner Klasse, was du an ihr magst. Kurz und ehrlich, ein Satz reicht.",
+   "text": "Sag einer Person aus unserer Schule, was du an ihr magst. Kurz und ehrlich, ein Satz reicht.",
    "dauer": 2,
    "spruch": "Pah. Ein Kompliment. Davon geht doch kein Licht an."
   },
@@ -66,6 +76,7 @@
   },
   {
    "nr": 5,
+   "leuchtstaerke": 0.4,
    "datum": "2026-12-05",
    "wochentag": "Sa",
    "kalender": "2026-12-05",
@@ -78,6 +89,7 @@
   },
   {
    "nr": 6,
+   "leuchtstaerke": 0.5,
    "datum": "2026-12-06",
    "wochentag": "So",
    "kalender": "2026-12-06",
@@ -140,11 +152,11 @@
    "datum": "2026-12-10",
    "wochentag": "Do",
    "kalender": "2026-12-10",
-   "art": "Mitmachen",
-   "titel": "Der Hilfe-Stern",
-   "text": "Schreib auf einen Papierstern, wobei du anderen helfen kannst, und häng ihn an den Baum in der Aula. Wenn du magst, schreib dazu, wo man dich findet, einen Namen brauchst du nicht. Wer Hilfe braucht, nimmt einen Stern ab und fragt nach.",
-   "dauer": 4,
-   "spruch": "Hilfe anbieten. Einfach so. Und wenn dann wirklich jemand kommt?"
+   "art": "Aktion",
+   "titel": "Danke an das Kiosk-Team",
+   "dauer": 2,
+   "text": "Das Kiosk-Team sorgt jeden Tag für leckeres Essen und macht richtig gute Arbeit. Geh heute hin, bedank dich und sag, was dir besonders schmeckt. Ein ehrliches Danke macht den Tag der Leute hinter der Theke.",
+   "spruch": "Danke fürs Essen? Ich bedanke mich nur bei Keksen. Aber gut, ausnahmsweise."
   },
   {
    "nr": 11,
@@ -152,10 +164,10 @@
    "wochentag": "Fr",
    "kalender": "2026-12-11",
    "art": "Aktion",
-   "titel": "Danke an die Stillen",
-   "text": "Bedanke dich heute bei jemandem, der in der Schule viel tut und selten gehört wird, zum Beispiel Hausmeister, Sekretariat oder Reinigungsteam. Ein ehrliches Danke reicht.",
-   "dauer": 2,
-   "spruch": "Danke sagen an Leute, die alles am Laufen halten. Na gut. Die haben es verdient."
+   "titel": "Die Lächel-Staffel",
+   "text": "Lächle heute bewusst jede Person an, der du in der Schule begegnest, auf dem Gang, im Treppenhaus oder in der Pause. Schau, wie viele zurücklächeln. Ein Lächeln steckt an.",
+   "dauer": 1,
+   "spruch": "Alle anlächeln? Meine Mundwinkel stehen unter Tarifvertrag. Eher nach unten."
   },
   {
    "nr": 12,
@@ -186,55 +198,69 @@
    "datum": "2026-12-14",
    "wochentag": "Mo",
    "kalender": "2026-12-14",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Aktion",
+   "titel": "Die Erinnerungs-Nachricht",
+   "text": "Schick heute per WhatsApp einer Person eine Nachricht, die mit „Weißt du noch …“ beginnt. Eine schöne gemeinsame Erinnerung reicht, am besten mit einem Dankeschön dahinter.",
+   "dauer": 2,
+   "spruch": "„Weißt du noch“? Ich weiß noch, wo mein Keks liegt. Reicht mir."
   },
   {
    "nr": 15,
    "datum": "2026-12-15",
    "wochentag": "Di",
    "kalender": "2026-12-15",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Quiz",
+   "titel": "Wärmen im Pinguin-Kreis",
+   "text": "Kaiserpinguine überstehen eisige Stürme mit einem Trick. Welchem?",
+   "dauer": 1,
+   "spruch": "Abwechselnd außen stehen? Ich stehe lieber immer innen. Neben dem Ofen.",
+   "antworten": [
+    "Sie kuscheln sich dicht zusammen und wechseln ständig, sodass alle mal innen und mal außen stehen",
+    "Jeder Pinguin baut sich allein eine Schneehöhle",
+    "Sie schwimmen bei Sturm einfach nach Afrika",
+    "Der größte Pinguin steht immer außen und die anderen dahinter"
+   ],
+   "erklaerung": "Die Pinguine rücken eng zusammen und wandern langsam im Kreis, so dass jeder mal im warmen Inneren und mal am kalten Rand steht. Gemeinsam halten sie es aus, allein nicht."
   },
   {
    "nr": 16,
    "datum": "2026-12-16",
    "wochentag": "Mi",
    "kalender": "2026-12-16",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Nur gemeinsam",
+   "titel": "Man packt es ein",
+   "text": "Jede Person hat nur einen Teil des Rätsels. Findet andere mit anderen Hinweisen, tauscht euch aus und tippt das Lösungswort ein.",
+   "dauer": 5,
+   "spruch": "Ein Geschenk? Ich nehme es an. Ich sage nur nicht, dass ich mich freue.",
+   "hinweise": [
+    "Das Lösungswort hat 8 Buchstaben. Die ersten beiden sind GE.",
+    "Die Buchstaben 3 und 4 sind SC.",
+    "Die Buchstaben 5 und 6 sind HE.",
+    "Die letzten beiden Buchstaben sind NK. Man packt es ein und freut sich beim Auspacken, und es muss gar nicht teuer sein."
+   ],
+   "loesung": "GESCHENK"
   },
   {
    "nr": 17,
    "datum": "2026-12-17",
    "wochentag": "Do",
    "kalender": "2026-12-17",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Aktion",
+   "titel": "Der heimliche Zettel",
+   "text": "Schreib einen netten Satz auf einen Zettel, zum Beispiel „Schön, dass es dich gibt“, und leg ihn heimlich zu jemandem: aufs Pult, in die Jacke oder ins Fach. Ohne Absender. Du musst es nur selbst wissen.",
+   "dauer": 3,
+   "spruch": "Ein Zettel ohne Namen? Dann kann ich ja gar nicht petzen. Schade."
   },
   {
    "nr": 18,
    "datum": "2026-12-18",
    "wochentag": "Fr",
    "kalender": "2026-12-18",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Mitmachen",
+   "titel": "Die Pausen-Playlist",
+   "text": "Schreib den Titel eines Liedes auf einen Zettel, das dich gut gelaunt macht, und wirf ihn in die Box in der Aula. Die SMV spielt in der Pause eine Auswahl. Ob Weihnachtslied oder Rap, ist egal, es soll nur gute Laune machen.",
+   "dauer": 3,
+   "spruch": "Musik für alle? Und wenn mein Lied nicht dabei ist? Dann summe ich es halt selbst."
   },
   {
    "nr": 19,
@@ -265,33 +291,40 @@
    "datum": "2026-12-21",
    "wochentag": "Mo",
    "kalender": "2026-12-21",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Nur gemeinsam",
+   "titel": "Es wird heller",
+   "text": "Jede Person hat nur einen Teil des Rätsels. Findet andere mit anderen Hinweisen, tauscht euch aus und tippt das Lösungswort ein.",
+   "dauer": 5,
+   "spruch": "Flamme weitergeben und trotzdem nichts verlieren? Das klingt verdächtig nach Zusammenhalt.",
+   "hinweise": [
+    "Das Lösungswort hat 6 Buchstaben. Die ersten beiden sind KE.",
+    "Die Buchstaben 3 und 4 sind RZ.",
+    "Die letzten beiden Buchstaben sind EN.",
+    "Sie leuchten am Adventskranz. Gibt man ihre Flamme weiter, wird es heller, und sie selbst wird dabei nicht kleiner."
+   ],
+   "loesung": "KERZEN"
   },
   {
    "nr": 22,
    "datum": "2026-12-22",
    "wochentag": "Di",
    "kalender": "2026-12-22",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Aktion",
+   "titel": "Danke an die Stillen",
+   "text": "Bedanke dich heute bei jemandem, der in der Schule viel tut und selten gehört wird, zum Beispiel Hausmeister, Sekretariat oder Reinigungsteam. Ein ehrliches Danke reicht.",
+   "dauer": 2,
+   "spruch": "Danke sagen an Leute, die alles am Laufen halten. Na gut. Die haben es verdient."
   },
   {
    "nr": 23,
    "datum": "2026-12-23",
    "wochentag": "Mi",
    "kalender": "2026-12-23",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Aktion",
+   "titel": "Ein Anruf statt eines Emojis",
+   "text": "Ruf heute jemanden aus deiner Familie oder Verwandtschaft an, mit dem du lange nicht gesprochen hast, zum Beispiel Oma, Opa oder Tante, und wünsch frohe Weihnachten. Nur ein kurzes Gespräch, deine Stimme ist das Geschenk.",
+   "dauer": 5,
+   "spruch": "Anrufen? Mit Stimme? Hat man denn dafür keine Daumen-Emojis?"
   },
   {
    "nr": 24,

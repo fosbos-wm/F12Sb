@@ -1,62 +1,74 @@
-# Einrichtung 11Sb_2627 (Frankfurt, Pseudonym-Anmeldung, Wochenplan)
+# Teststation – Einrichtung (ohne Firebase, ohne Klassenverwaltung)
 
-## 1. Neues Firebase-Projekt (einmalig, Reihenfolge einhalten)
-1. console.firebase.google.com → **Projekt hinzufügen** (z. B. „11Sb_2627“). Google Analytics **ausschalten**.
-2. **Firestore Database → Datenbank erstellen**, Standort **`europe-west3` (Frankfurt)**, Produktionsmodus. Der Standort lässt sich später nicht mehr ändern.
-3. **Storage → Los geht's**, Standort ebenfalls **`europe-west3`** (Blaze-Tarif nötig; Budgetwarnung unter „Nutzung und Abrechnung“ einrichten).
-4. **Authentication → Anmeldemethode → E-Mail/Passwort** aktivieren (E-Mail-Link **nicht** nötig).
-5. **Authentication → Einstellungen → Autorisierte Domains**: `fosbos-wm.github.io` eintragen.
-6. **Firestore → Regeln**: Inhalt von `firestore.rules` einfügen, **Veröffentlichen**.
-7. **Storage → Regeln**: Inhalt von `storage.rules` einfügen, **Veröffentlichen**.
-8. **Projekteinstellungen → Allgemein → Meine Apps → Web-App** (</>) registrieren, „Firebase Hosting“ nicht aktivieren. Die angezeigte `firebaseConfig` kopieren.
-9. **App Check** (Build → App Check): Web-App mit reCAPTCHA Enterprise/v3 registrieren, danach Erzwingung für Firestore/Storage einschalten (erst nach dem Test, siehe unten).
-10. In der **Google-Cloud-Konsole → APIs & Dienste → Anmeldedaten** den Browser-API-Schlüssel auf den HTTP-Referrer `https://fosbos-wm.github.io/*` beschränken.
-11. **Authentication → Einstellungen → Passwortrichtlinie**: Mindestlänge 6 (Schüler-PIN) belassen.
+Reine statische Seite für GitHub Pages. Keine Konten, keine Datenbank, keine Klassen. Jede Übung hat einen Link.
 
-## 2. App mit dem Projekt verbinden
-Nur die Datei **`firebase-config.js`** bearbeiten: die Werte aus Schritt 8 einsetzen (alles, was mit `HIER_` beginnt). Danach alle Dateien des Ordners ins neue GitHub-Repo hochladen (z. B. `11Sb_2627`, GitHub Pages aktivieren). Der QR-Code auf den Zugangskarten wird aus der Adresse der geöffneten Seite erzeugt – die Karten also von der echten Adresse (`https://fosbos-wm.github.io/11Sb_2627/`) aus erzeugen, nicht von einer lokalen Kopie.
+## Veröffentlichen
+Alle Dateien samt Ordnern (`css`, `js`, `stationen`, `inhalte`) in ein GitHub-Repo, Settings → Pages → Branch `main`, Root.
+Schüler: `https://<konto>.github.io/<repo>/` · Lehrkraft: `…/lehrer.html`
 
-## 3. Erstes Admin-Konto
-1. Auf der Seite **Lehrkraft → Konto erstellen** mit dienstlicher E-Mail registrieren.
-2. Firebase-Konsole → Firestore → Sammlung `users` → Dokument mit deiner UID: `role` = `admin`, `status` = `approved` setzen.
-3. Neu anmelden. Weitere Lehrkräfte registrieren sich genauso und werden von dir in der Benutzerverwaltung freigeschaltet und zur Lehrkraft gemacht.
+## Im Unterricht
+1. `lehrer.html` öffnen, Übung(en) wählen, Einstellungen setzen (z. B. Mischungsnummer).
+2. Link kopieren oder QR-Code groß auf dem Beamer zeigen.
+   - Eine Übung gewählt: der Link startet sie sofort.
+   - Mehrere gewählt: die Schüler sehen nur diese Auswahl und tippen eine an.
+3. Optional: Teams nennen ihr Team (1–30) auf der Startseite. Nach der Übung zeigt jedes Team seinen **Ergebniscode**; diese unter „Rangliste“ eintragen → Beamer-Ansicht.
 
-## 4. Schüler einrichten
-1. Als Lehrkraft: **Benutzerverwaltung → Zugangskarten erzeugen**. Optional Namen eintragen (nur zum Ausdrucken der Lehrkraft-Liste, nichts wird gespeichert). Karten drucken und austeilen.
-2. Schüler: QR-Code scannen oder Seite öffnen → **Erstmals einrichten** → Code, Pseudonym und PIN wählen.
-3. Die Namensliste (CSV) vertraulich lokal aufbewahren, **nicht** in die App hochladen. Zum Anzeigen der Namen in deinem Browser in der Benutzerverwaltung **Namensliste (CSV) laden**.
-4. PIN vergessen: Benutzerverwaltung → **Zurücksetzen** (Admin) löscht die Daten der Person. Danach das Anmeldekonto in Firebase → Authentication löschen (Adresse `pseudonym@11sb2627.invalid`), neue Karte ausgeben.
+Hinweis: Ergebniscodes lassen sich theoretisch selbst erzeugen – die Rangliste ist für Unterrichtsspiele, nicht für Noten.
 
-## 5. Schuljahresende
-Als Admin in der Datenschutzerklärung: **Schuljahresende: Klasse löschen**. Danach Anmeldekonten (Authentication) und Dateien (Storage) in der Konsole löschen.
+## Neue Übung
+- Zuordnung: `inhalte/<name>.json` (`{titel, anleitung, paare:[[Begriff, Erklärung],…]}`); Eintrag in `stationen/katalog.json` mit `"datei":"zuordnung.html?set=<name>"`.
+- K-Prim: `inhalte/<name>.json` (`{titel, anleitung, aufgaben:[{frage, statements:[{text, richtig}]}]}`); `"datei":"kprim.html?set=<name>"`.
+- Eigene HTML-Seite in `stationen/`: erhält `?ts=1&team=N&…`; Ergebnis melden mit `parent.postMessage({tsResult:{punkte,max,zuege,sekunden}},"*")`. Keine externen Ressourcen laden.
 
-## 6. Test vor dem Einsatz
-- Karte erzeugen, mit einem zweiten Browser einrichten, anmelden, abmelden, erneut anmelden.
-- Zweiten Versuch mit demselben Code: muss abgelehnt werden.
-- Lehnt Firebase die technische Adresse ab (Fehler `auth/invalid-email`), in `firebase-config.js` `APP_MAILDOMAIN` auf eine andere Domain setzen (z. B. `11sb2627.example.com`) **vor** dem ersten Schülerkonto.
-- Erst wenn alles läuft, App Check erzwingen.
+## Ordner
+Die Startseite gliedert die Übungen automatisch in Ordner. In `stationen/katalog.json` bekommt jede Übung das Feld `"pfad"`, z. B.
+`"pfad": ["Pädagogik/Psychologie", "LB 1", "Entwicklung"]` (Fach > Lernbereich > Thema). Beliebig viele Ebenen sind möglich.
+Ohne `pfad` gilt `["fach", "thema"]`. Neues Fach, neuer Lernbereich oder neues Thema = einfach neuen Namen eintragen, der Ordner entsteht von selbst.
+Der QR-Code eines Ordners steht im aufgeklappten Ordner (Link: `index.html?ordner=Pädagogik/Psychologie/LB 1`).
 
-## 7. Inhalte aus dem alten Projekt (optional)
-Siehe Export/Import mit `gcloud firestore export/import`. Schülerdaten nicht mitnehmen.
+## Neue Spiele
+- `stationen/tetris.html` (Begriffe-Tetris): Inhalte als `inhalte/kurz-tetris-*.json` mit `{"titel","art":"bedeutung","anleitung","karten":[{"begriff","bedeutung","t"}],"faelle":[{"f","o","r","c","fall":1}]}`. `art` ist `"bedeutung"` (fallbezogene Bedeutung und Verständnis von Fachbegriffen) oder `"definition"` (dann heißen die Fragen „Definition“; die Textfelder heißen weiterhin `bedeutung`, alternativ `definition`). `faelle` sind Zuordnungsfragen zu Fällen (`fall`:1) oder Aussagen (`fall`:0). Mindestens 8 Karten, `t` = Unterthema.
+- `stationen/rennen.html` (Wichtel-Schubkarrenrennen für 2 bis 8 Teams an einem Bildschirm; Teamanzahl und Strecke werden in der Station gewählt, bei 3 bis 8 Teams antworten alle gleichzeitig über A/B/C/D-Tasten je Team): Inhalte als `inhalte/kurz-rennen-*.json` mit `{"titel","anleitung","fragen":[{"f","o":[Antworten],"r":Index der richtigen Antwort,"c":"Thema (optional)"}]}`. Mindestens 20 Fragen. Ohne Ergebniscode (`"ergebnis": false` im Katalog).
 
-## 8. Wochenplan (neu in 11Sb_2627)
-Alles liegt in `wochenplan.js` und `wochenplan.css`; die Firestore-Regeln dafür stehen am Ende von `firestore.rules` (Sammlungen `wp…`). Nach dem Veröffentlichen der Regeln:
-1. Als Lehrkraft **Mein Wochenplan → Lernbausteine**: Stundenzeiten prüfen (⚙ Stundenzeiten, Voreinstellung 08:00 … 15:45 – an den echten Stundenplan anpassen).
-2. **Einführungen, Gespräche & Termine**: feste Einführungen der Fächer, **Lernstandsgespräche** (fester Termin, von der Lehrkraft gesetzt) und Sprechzeiten anlegen (als Entwurf), **Lernbausteine** (Art u. a. Einführung, Lernbaustein, Check-out) anlegen, danach im Reiter **Klassenteam & Planung** „Woche für die Klasse freigeben“.
-3. Schüler:innen sehen erst, was auf *live* steht. Entwürfe, Team-Chat und Team-Notizen sind nur für Lehrkräfte lesbar.
-4. Test: mit einem Schülerkonto Lernbaustein in den Plan ziehen, Termin buchen (zweites Schülerkonto darf denselben Termin nicht mehr buchen können), Tutor-Anfrage senden und annehmen.
+## Musik: Trompete in B (Noten und Griffe)
 
-## Vertiefungs- / Übungsbausteine (Modulart „Übungsbaustein“, noch ohne Inhalt)
+`stationen/trompete.html` ist eine eigenständige Station ohne Datensatz (die 60 Töne der Grifftabelle stehen direkt in der Datei, geprüft gegen die Standard-Grifftabelle für Trompete in B). Katalogeintrag: Fach „Musik“, Pfad `["Musik","Trompete"]`, `ergebnis:false` (Selbstkontrolle, kein Ergebniscode). Auswahl von Umfang, Lage und Übungsart erfolgt in der Station selbst. Tasten: Leertaste = Aufdecken, → = gewusst, ← = nochmal, 1/2/3 = Ventile drücken.
 
-Im Unterrichtsplan gibt es **＋ Modul → Vertiefungs- / Übungsbaustein**. Der Katalog `uebungsbausteine/stationen/katalog.json` enthält 22 Übungen (je Thema höchstens 2 verschiedene Arten) für die 11. Klasse, geordnet nach **LB 1 › Thema › Art der Übung** und **LB 3 › Thema › Art der Übung**.
+## Aula: Blindflug – Das Nebelgewölbe
+`stationen/blindflug.html` (Katalogeintrag im Ordner **Aula**, ohne Ergebniscode). Spiel für zwei Teams an zwei Monitoren mit gleichem Bild, ohne Lernstoff, etwa 5–7 Minuten.
+- **Aufbau:** Die Seite am Aula-Rechner im Vollbild öffnen (am besten direkt `…/stationen/blindflug.html`, ohne Leiste). Team links steuert mit W A S D (Zauber: E), Team rechts mit den Pfeiltasten (Zauber: Shift rechts). Zwei Gamepads (Anschluss 1 und 2) gehen auch. Pause: Esc, Ton: M, Vollbild: F.
+- **Rollen:** Pilot:in steuert und sieht nur einen Lichtkreis. Navigator:in scannt den QR-Code der Startseite und sieht auf dem Handy die ganze Karte mit allen Fallgruben (aber nicht den Standort des Teams). Die Karte wird nur aus der Kartennummer berechnet, es gibt keine Verbindung zwischen Handy und Monitor und es werden keine Daten gespeichert oder gesendet.
+- **Spiel:** Erst fünf Schlüsselrunen einsammeln (Reihenfolge frei), dann den Tresor erreichen. Zauberkugeln, Chaos-Ereignisse und der Aufholbonus für das hintere Team sorgen für Überraschungen. Nach 7 Minuten gewinnt das Team, das dem Tresor näher ist.
+- **Anpassen:** Zeitlimit `ZEITLIMIT`, Anzahl der Schlüssel `NK`, Tempo in `speedOf` (oben in der Datei).
 
-- LB 1: Gegenstand der Psychologie, Gegenstand der Pädagogik, Alltagstheorie und wissenschaftliche Theorie, Merkmale wissenschaftlicher Aussagen, Das Experiment.
-- LB 3: Merkmale der Erziehung (Lehrtexte 1–4), Erziehungsstile nach Baumrind, Der Kindergarten, BayBEP.
-- Pro Thema gibt es zwei Arten (u. a. Blockfall, Zuordnung, Memory, Theorievergleich, K-Prim, Wichtel-Schubkarrenrennen für 2–8 Teams), dazu je Lernbereich „Alle Bereiche gemischt“ (Tetris, Rennen). Die Auswahl steht im Katalog und lässt sich dort ändern.
-- Die K-Prim-Aufgaben zu LB 3 stammen aus den Freitagstests (mit Fallvignette und Begründungen nach dem Prüfen); bei „Merkmale der Erziehung“ wählt die Nummer einen der vier Tests.
+## Aula: Adventskalender
+`stationen/adventskalender.html` mit den Inhalten in `inhalte/adventskalender.json` (Ordner **Aula**, ohne Ergebniscode, **ohne Zugangscode**: die Seite ist direkt per Link und QR-Code offen). Ein Winterdorf mit 24 Fenstern auf dem Aula-Monitor; jedes Fenster ist ein Türchen, das sich an einem Schultag öffnet (Türchen N = N. Dezember 2026; Start Di 1.12.; die Türchen vom Wochenende öffnen am Montag, Türchen 24 am Mi 23.12., dem letzten Schultag). Ein QR-Code führt zur Tagesaufgabe auf dem Handy.
+- **Aula-Monitor:** die Seite im Vollbild öffnen (`…/stationen/adventskalender.html`). Sie zeigt automatisch das Türchen des Tages. Um Mitternacht wechselt sie von selbst zum nächsten Türchen (die Seite prüft alle 30 Sekunden das Datum und lädt sich bei einem neuen Tag neu, auch nach dem Aufwachen aus dem Ruhezustand; in der Vorschau mit `?heute=` gibt es keinen Wechsel). An Wochenenden und in den Ferien bleibt das zuletzt geöffnete Türchen stehen. Vorschau an einem anderen Tag: `…/adventskalender.html?heute=2026-12-03&beteiligung=1:80,2:20,3:45` (Türchen:Anzahl Mitmachende; optional `&ziel=100`; `&lichter=1,2` setzt voll leuchtende Türchen). In der Vorschau wird nichts gespeichert.
+- **Handy:** der QR-Code öffnet `…?rolle=tag&tag=N`. Es werden keine Daten gesendet oder gespeichert; nur der Haken „erledigt“ bleibt auf dem Handy.
+- **Inhalte:** in `inhalte/adventskalender.json`. Je Türchen: `art` (Aktion, Nur gemeinsam, Quiz, Mitmachen), `titel`, `text`, `dauer`, `spruch` (Muffelwicht), bei „Nur gemeinsam“ `hinweise` (Liste, je Handy ein Hinweis) und `loesung`, beim Quiz `antworten` (die erste Antwort ist die richtige) und `erklaerung`. Die Lösung steht im Klartext in der Datei und ist im Quelltext lesbar.
+- **Beteiligung und Helligkeit:** Je mehr Leute bei einem Türchen mitmachen, desto heller leuchtet sein Fenster. Ohne Mitmachende bleibt es dunkel, bei `ziel` Mitmachenden (aktuell 30, zusammen mit `zielIntern` in `inhalte/adventskalender.json`) leuchtet es voll, dazwischen stufenlos (ab 1 Person ein schwacher Schein). Die Stimmung des Muffelwichts hängt an der Summe aller Helligkeiten (24 voll leuchtende Fenster = Höchstwert). Es werden keine Personen erfasst, nur eine Zahl je Türchen; die Handys melden nichts an den Aula-Monitor, die Zahl wird gezählt und eingetragen. Zwei Wege:
+  - **Am Aula-Rechner zählen:** die Seite mit `…/stationen/adventskalender.html?zaehler=1` öffnen. In der Tageskarte erscheinen −1, +1, +5 und ein Zahlenfeld; die Fenster ändern sich sofort. Der Wert bleibt nur in diesem Browser (kein Hochladen nötig) und gilt nur für das Türchen des Tages.
+  - **Dauerhaft in der Datei:** in `inhalte/adventskalender.json` unter `beteiligung` eintragen, z. B. `"beteiligung": {"1": 37, "2": 80}` (Türchen-Nummer: Anzahl). Werte aus dem Zähler-Modus überschreiben diese Angabe auf dem Aula-Rechner.
+  - **Live von den Handys (optional):** In `inhalte/adventskalender.json` unter `live` `projekt` (Firebase-Projekt-ID) und `apiKey` (Web-API-Schlüssel) eintragen. Dann zählt jedes Handy beim ersten „Habe ich gemacht“ (bzw. beim Lösen oder Antworten) eine anonyme Zahl je Türchen hoch (Firestore-Dokument `adventskalender/zaehler`, Felder `t1` bis `t24`), und der Aula-Monitor liest die Zahlen alle 10 Sekunden. Gespeichert wird nur diese Zahl, keine Person, kein Name, keine Kennung; ein Handy zählt je Türchen nur einmal. Bleiben `projekt` und `apiKey` leer, läuft alles wie oben ohne Server. Die Einrichtung (Projekt, Regeln) steht in `Firebase-Zaehler-Einrichtung.md`. Der Monitor zeigt bei jedem Türchen die Zahl der Mitmachenden und die erreichten Prozent von `ziel`.
+- **Volles Licht von Hand:** `lichter` ist die Liste der Türchen-Nummern, die unabhängig von der Beteiligung voll leuchten (z. B. `[1, 2, 3]`). Wochenend-Türchen leuchten immer von allein voll.
+- **Ferienflieger:** Auf dem Aula-Monitor fliegt alle 20 bis 50 Sekunden ein kleines rotes Flugzeug von links nach rechts: Das Rentier ist der Pilot, der Weihnachtsmann sitzt genervt dahinter. Das Banner wechselt zwischen einem Mutmach-Spruch für die Schüler und dem Countdown („Noch 8 Schultage bis zu den Ferien!“; am letzten Schultag „Heute ist der letzte Schultag vor den Ferien!“, danach „Frohe Ferien und schöne Weihnachten!“). Die Schultage zählt die Seite aus `tuerchen` (ohne Wochenenden, bis `ende`). Die Sprüche stehen in `stationen/adventskalender.html` in `FLUG_SPRUECHE`, die Größe des Flugzeugs steht bei `SC`. Vorschau: `…/adventskalender.html?flugzeug=oft` (häufige Flüge), `?flugzeug=0` schaltet ihn ab, `?ruhig=1` schaltet Weihnachtsmann und Flugzeug ab.
+- **Startseite:** Auf `index.html` steht bis zum 23.12. oben eine Info zum Adventskalender (mit Link auf das Türchen des Tages). Abschalten: in `inhalte/adventskalender.json` `"startseite": false` eintragen. Bei Ordner- und Auswahl-Links erscheint sie nicht.
+- **Vorschau:** `?heute=2026-11-26` simuliert ein Datum (auch auf dem Handy).
 
-In „Modul bearbeiten“ kann ein ganzer Ordner (z. B. „LB 1 › Das Experiment“) oder eine einzelne Übung gewählt werden. Schüler:innen markieren einen Baustein selbst als erledigt (nur im Browser des Geräts, nichts wird übertragen).
+## Deutsch: Furor – das Beziehungsgeflecht (13. Klasse)
+`stationen/beziehungsgeflecht.html` mit den Inhalten in `inhalte/deutsch-furor-beziehungsgeflecht.json` (Ordner **Deutsch > 13. Klasse > Furor**, ohne Ergebniscode). Einzelübung in vier Teilen: Figuren zuordnen, Beziehungen bestimmen (jede richtige Antwort zeichnet die Linie im Geflecht), Textbelege mit Seite/Zeile (Reclam-Ausgabe), Schreibaufgaben nach Anforderungsbereichen I–III. „Drucken / als PDF sichern“ am Ende.
+- **Erwartungshorizonte:** Direktlink `…/stationen/beziehungsgeflecht.html?set=deutsch-furor-beziehungsgeflecht&lk=1` zeigt bei Teil D die Erwartungen für die Lehrkraft (der Link über `station.html` blendet sie nicht ein).
+- **Anpassen:** Figuren (mit Position im Geflecht), Zuordnungen, Beziehungen mit je drei Aussagen (`r` = Index der richtigen), Aufgaben und Erwartungen stehen in der JSON-Datei.
+- Die Inhaltsangaben beruhen auf Programmheften zweier Theater, nicht auf dem Reclam-Text; Aussagen und Erwartungen bitte einmal gegen die eigene Ausgabe prüfen.
 
-## Karteikarten (Definitionen LB 1 bis LB 4)
+## Pädagogik/Psychologie: Big-Five-Test (BFI-10)
+`stationen/bfi10.html` (Katalog-Id `pp-bfi10`, Ordner **Pädagogik/Psychologie > Persönlichkeit und Testverfahren**, ohne Ergebniscode). Der Kurztest mit 10 Aussagen wird im Browser ausgewertet und zeigt das Profil als waagerechtes Balkenprofil mit Dimensionskarten (kein Netzdiagramm) (Wert 1 bis 5, Beschreibung ohne Wertung). Es wird nichts gespeichert oder gesendet. Am Ende erzeugt die Seite einen 10-stelligen Code aus den eigenen Antworten; mit dem Code einer anderen Person lässt sich ein zweites Profil darüberlegen (Partnervergleich oder Fremdbild).
+- **Ohne Zugangscode:** Die Seite lädt `js/gate.js` nicht. Direkter Link: `…/stationen/bfi10.html`. Der Link über die Leiste (`…/station.html?s=pp-bfi10`) ist ebenfalls offen, weil die Id in `js/gate.js` bei `FREIE_KURSE` steht. Die Startseite und der Ordner bleiben hinter dem Code.
+- **Auswertung:** Dimension = Mittelwert aus zwei Aussagen; die umgekehrt formulierten Aussagen (1, 3, 4, 5, 7) werden mit 6 minus Antwort umgepolt. Stufen nur beschreibend (bis 2,0 eher niedrig, 2,5 bis 3,5 mittel, ab 4,0 eher hoch), es gibt keine Normwerte.
+- **Anpassen:** Aussagen, Zuordnung zu den Dimensionen und Beschreibungen stehen oben im Skript (`ITEMS`, `DIM`).
 
-Im Unterrichtsplan: **＋ Modul → Karteikarten (Definitionen)**. Der Ordner `karteikarten/` enthält die Seite (`index.html`) und die 120 Karten (`karten.js`, aus „Definitionen Lernbereich 11.1 bis 11.4“). Beim Anlegen wählst du, welche Lernbereiche (LB 1 bis LB 4) freigeschaltet sind. Vorderseite: Begriff, Rückseite: Definition. Schüler:innen bewerten „Gewusst“ oder „Nochmal üben“, der Lernstand bleibt nur im Browser. Neue Karten ergänzt du in `karten.js` (Felder: id, lb, g = Thema, b = Begriff, z = Zusatz, d = Definition).
+## Pädagogik/Psychologie: Barnum-Einstieg „Dein persönliches Profil“
+`stationen/barnum.html` (Katalog-Id `pp-barnum`, derselbe Ordner wie der BFI-10, ohne Ergebniscode). Einstieg zu den Testverfahren: Die Schüler geben Vorname und Geburtsmonat an, beantworten vier Kurzfragen (ohne Wirkung) und bekommen nach einer kurzen „Auswertung“ ein „persönliches Profil“, das für alle gleich ist (nur der Vorname wird eingesetzt). Sie bewerten es von 1 bis 10. Danach erscheint die Schaltfläche „Auflösung anzeigen“ mit Erklärung des Barnum-Effekts und Bezug zur Validität. Nichts wird gespeichert oder gesendet.
+- **Ohne Zugangscode:** wie der BFI-10 (kein `js/gate.js` in der Datei, Id `pp-barnum` in `FREIE_KURSE`). Für die Schüler den direkten Link `…/stationen/barnum.html` geben, denn der Link über `station.html` zeigt den Titel in der Leiste.
+- **Titel bewusst neutral**, damit der Effekt nicht verraten wird. Die Beschreibung im Katalog (nur auf der Startseite hinter dem Code sichtbar) nennt den Hintergrund.
+- **Anpassen:** Profiltext (`PROFIL`) und Kurzfragen (`FRAGEN`) stehen oben im Skript.
