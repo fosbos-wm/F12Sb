@@ -2935,102 +2935,14 @@
    "knopf": "Start der Online-Variante",
    "zusatz": [{"titel": "Kita-Team-PDF", "url": "aufgaben/LB2-04_Praxis_Das-Kita-Team_Kurzfassung.pdf"}]
   },
-  {
-   "id": "info205",
-   "wocheId": "t12_2_05",
-   "kategorie": "lehrtext",
-   "titel": "Infotext: Carl Rogers und die personenzentrierte Theorie",
-   "url": "infotexte/LB2-05_Carl-Rogers-und-die-personenzentrierte-Theorie.pdf",
-   "ord": 5
-  },
-  {
-   "id": "ueb205b",
-   "wocheId": "t12_2_05",
-   "kategorie": "vertiefung1",
-   "titel": "AFB I: Carl Rogers und die personenzentrierte Theorie",
-   "url": "aufgaben/LB2-05_Basis_Carl-Rogers-und-die-personenzentrierte-Theorie.pdf",
-   "ord": 10
-  },
-  {
-   "id": "ueb205p",
-   "wocheId": "t12_2_05",
-   "kategorie": "vertiefung2",
-   "titel": "AFB II: Carl Rogers und die personenzentrierte Theorie",
-   "url": "aufgaben/LB2-05_Plus_Carl-Rogers-und-die-personenzentrierte-Theorie.pdf",
-   "ord": 11
-  },
-  {
-   "id": "ueb205v",
-   "wocheId": "t12_2_05",
-   "kategorie": "vertiefung3",
-   "titel": "AFB III: Carl Rogers und die personenzentrierte Theorie",
-   "url": "aufgaben/LB2-05_Vertieft_Carl-Rogers-und-die-personenzentrierte-Theorie.pdf",
-   "ord": 12
-  },
-  {
-   "id": "info206",
-   "wocheId": "t12_2_06",
-   "kategorie": "lehrtext",
-   "titel": "Infotext: Das Menschenbild der personenzentrierten Theorie",
-   "url": "infotexte/LB2-06_Das-Menschenbild-der-personenzentrierten-Theorie.pdf",
-   "ord": 6
-  },
-  {
-   "id": "ueb206b",
-   "wocheId": "t12_2_06",
-   "kategorie": "vertiefung1",
-   "titel": "AFB I: Das Menschenbild der personenzentrierten Theorie",
-   "url": "aufgaben/LB2-06_Basis_Das-Menschenbild-der-personenzentrierten-Theorie.pdf",
-   "ord": 10
-  },
-  {
-   "id": "ueb206p",
-   "wocheId": "t12_2_06",
-   "kategorie": "vertiefung2",
-   "titel": "AFB II: Das Menschenbild der personenzentrierten Theorie",
-   "url": "aufgaben/LB2-06_Plus_Das-Menschenbild-der-personenzentrierten-Theorie.pdf",
-   "ord": 11
-  },
-  {
-   "id": "ueb206v",
-   "wocheId": "t12_2_06",
-   "kategorie": "vertiefung3",
-   "titel": "AFB III: Das Menschenbild der personenzentrierten Theorie",
-   "url": "aufgaben/LB2-06_Vertieft_Das-Menschenbild-der-personenzentrierten-Theorie.pdf",
-   "ord": 12
-  },
-  {
-   "id": "info207",
-   "wocheId": "t12_2_07",
-   "kategorie": "lehrtext",
-   "titel": "Infotext: Aktualisierungstendenz und organismischer Bewertungsprozess",
-   "url": "infotexte/LB2-07_Aktualisierungstendenz-und-organismischer-Bewertungsprozess.pdf",
-   "ord": 7
-  },
-  {
-   "id": "ueb207b",
-   "wocheId": "t12_2_07",
-   "kategorie": "vertiefung1",
-   "titel": "AFB I: Aktualisierungstendenz und organismischer Bewertungsprozess",
-   "url": "aufgaben/LB2-07_Basis_Aktualisierungstendenz-und-organismischer-Bewertungsprozess.pdf",
-   "ord": 10
-  },
-  {
-   "id": "ueb207p",
-   "wocheId": "t12_2_07",
-   "kategorie": "vertiefung2",
-   "titel": "AFB II: Aktualisierungstendenz und organismischer Bewertungsprozess",
-   "url": "aufgaben/LB2-07_Plus_Aktualisierungstendenz-und-organismischer-Bewertungsprozess.pdf",
-   "ord": 11
-  },
-  {
-   "id": "ueb207v",
-   "wocheId": "t12_2_07",
-   "kategorie": "vertiefung3",
-   "titel": "AFB III: Aktualisierungstendenz und organismischer Bewertungsprozess",
-   "url": "aufgaben/LB2-07_Vertieft_Aktualisierungstendenz-und-organismischer-Bewertungsprozess.pdf",
-   "ord": 12
-  },
+  {"id": "info-rog-a", "wocheId": "t12_2_05", "kategorie": "lehrtext", "titel": "Infotext A: Carl Rogers und sein Menschenbild", "url": "infotexte/LB2-06a_Carl-Rogers-und-sein-Menschenbild.pdf", "ord": 1},
+  {"id": "info-rog-b", "wocheId": "t12_2_05", "kategorie": "lehrtext", "titel": "Infotext B: Die Aktualisierungstendenz", "url": "infotexte/LB2-07a_Die-Aktualisierungstendenz.pdf", "ord": 2},
+  {"id": "info-rog-c", "wocheId": "t12_2_05", "kategorie": "lehrtext", "titel": "Infotext C: Der organismische Bewertungsprozess", "url": "infotexte/LB2-07b_Der-organismische-Bewertungsprozess.pdf", "ord": 3},
+  {"id": "info-rog-d", "wocheId": "t12_2_05", "kategorie": "lehrtext", "titel": "Infotext D: Freud und Rogers im Vergleich", "url": "infotexte/LB2-06b_Freud-und-Rogers-im-Vergleich.pdf", "ord": 4},
+  {"id": "vid-rogers-neu", "wocheId": "t12_2_05", "kategorie": "video", "titel": "Interaktives Lernvideo: Rogers – Menschenbild und Aktualisierungstendenz", "hinweis": "ca. 12 Min. mit Aufgaben", "url": "videos/index.html?id=t12_2_05", "ord": 10},
+  {"id": "ueb-rog-1", "wocheId": "t12_2_05", "kategorie": "vertiefung1", "titel": "AFB I: Rogers – Grundlagen", "url": "aufgaben/LB2-05_Basis_Rogers-Menschenbild-Aktualisierungstendenz.pdf", "ord": 10},
+  {"id": "ueb-rog-2", "wocheId": "t12_2_05", "kategorie": "vertiefung2", "titel": "AFB II: Rogers – Anwenden", "url": "aufgaben/LB2-05_Plus_Rogers-Menschenbild-Aktualisierungstendenz.pdf", "ord": 11},
+  {"id": "ueb-rog-3", "wocheId": "t12_2_05", "kategorie": "vertiefung3", "titel": "AFB III: Rogers – Urteilen und Gestalten", "url": "aufgaben/LB2-05_Vertieft_Rogers-Menschenbild-Aktualisierungstendenz.pdf", "ord": 12},
   {
    "id": "info208",
    "wocheId": "t12_2_08",
@@ -7542,33 +7454,6 @@
    "titel": "Interaktives Lernvideo: Big Five",
    "hinweis": "ca. 8 Min. + Aufgaben",
    "url": "videos/index.html?id=t12_2_04",
-   "ord": 10
-  },
-  {
-   "id": "vid-t12_2_05",
-   "wocheId": "t12_2_05",
-   "kategorie": "video",
-   "titel": "Interaktives Lernvideo: Carl Rogers: personenzentrierte Theorie",
-   "hinweis": "ca. 8 Min. + Aufgaben",
-   "url": "videos/index.html?id=t12_2_05",
-   "ord": 10
-  },
-  {
-   "id": "vid-t12_2_06",
-   "wocheId": "t12_2_06",
-   "kategorie": "video",
-   "titel": "Interaktives Lernvideo: Rogers: Menschenbild",
-   "hinweis": "ca. 6 Min. + Aufgaben",
-   "url": "videos/index.html?id=t12_2_06",
-   "ord": 10
-  },
-  {
-   "id": "vid-t12_2_07",
-   "wocheId": "t12_2_07",
-   "kategorie": "video",
-   "titel": "Interaktives Lernvideo: Rogers: Aktualisierungstendenz",
-   "hinweis": "ca. 8 Min. + Aufgaben",
-   "url": "videos/index.html?id=t12_2_07",
    "ord": 10
   },
   {

@@ -1,319 +1,362 @@
 {
- "titel": "Carl Rogers und die personenzentrierte Theorie: Selbstlernkurs",
+ "titel": "Rogers: Menschenbild und Aktualisierungstendenz – Selbstlernkurs",
  "modulart": "selbstlern",
  "lb": 2,
- "einleitung": "Du lernst dieses Thema selbst: Du steigst mit einer Situation ein, klärst die wichtigsten Begriffe, erarbeitest die Theorie und wendest sie an. Etwa 45 Minuten.",
- "abschnitte": [
-  {
-   "kicker": "LB 12.2 · Rogers",
-   "titel": "Einstieg: Ein Psychologe, der dem Menschen vertraut",
-   "bloecke": [
-    {
-     "typ": "text",
-     "text": "**Das lernst du in diesem Kurs:**"
-    },
-    {
-     "typ": "text",
-     "text": "- Wer **Carl Rogers** war und wofür er stand\n- Was die **humanistische Psychologie** („dritte Kraft“) ausmacht\n- Welche **Fragen und Schlüsselbegriffe** die personenzentrierte Theorie behandelt"
-    },
-    {
-     "typ": "situation",
-     "text": "„Menschen sind genauso wundervoll wie ein Sonnenuntergang, wenn ich sie sein lassen kann.“ So beschreibt Carl Rogers eines seiner befriedigendsten Gefühle. Er will einen Menschen nicht formen, kontrollieren oder verbessern, er will ihn verstehen.",
-     "label": "Lernsituation"
-    },
-    {
-     "typ": "frei",
-     "frage": "Was bedeutet es, einen Menschen „sein zu lassen“? Wie würde sich ein Erzieher mit dieser Haltung verhalten?",
-     "hinweis": "3–4 Sätze",
-     "muster": "Individuelle Antwort. Die Haltung: Vertrauen in die Möglichkeiten des Menschen, nicht belehren oder korrigieren, sondern verstehen, zuhören und Raum geben."
-    }
-   ]
-  },
-  {
-   "kicker": "LB 12.2 · Rogers",
-   "titel": "Erklärt: Wer war Carl Rogers?",
-   "bloecke": [
-    {
-     "typ": "text",
-     "text": "**Carl Rogers** wurde am 8. Januar 1902 in Oak Park (USA) geboren. Seine Eltern betrieben Landwirtschaft, die Erziehung war streng religiös und von hartem, diszipliniertem Arbeiten geprägt. Er studierte zuerst Agrarwissenschaft, dann Theologie und schließlich Psychologie. Beruflich arbeitete er in der Erziehungsberatung und klinischen Psychologie und erprobte neue Techniken, die er zur **klientenzentrierten Therapie** zusammenfasste."
-    },
-    {
-     "typ": "text",
-     "text": "Aus seinen Therapieerfahrungen und Untersuchungen zur Veränderung von Verhalten entwickelte er später die **personenzentrierte Theorie der Persönlichkeit**. Er kritisierte eine Psychologie, die zu **abstrakt** und vom Menschen **entfremdet** ist. Er starb am 4. Februar 1987 im Alter von 85 Jahren."
-    },
-    {
-     "typ": "merke",
-     "text": "Rogers: erst **Therapiemethode** (klientenzentriert), daraus später die **personenzentrierte Persönlichkeitstheorie.**",
-     "label": "Merke"
-    }
-   ]
-  },
-  {
-   "kicker": "LB 12.2 · Rogers",
-   "titel": "Erklärt: Die humanistische Psychologie als „dritte Kraft“",
-   "bloecke": [
-    {
-     "typ": "text",
-     "text": "Rogers gehört zur **humanistischen Psychologie**. Sie gilt neben der **Psychoanalyse** und dem **Behaviorismus** als **„dritte Kraft“** der Psychologie. Die Psychoanalyse sieht den Menschen eher von Trieben bestimmt, der Behaviorismus eher von der Umwelt geformt. Die humanistische Richtung wird nicht durch eine einheitliche Theorie zusammengehalten, sondern durch ein gleichartiges **Menschenbild**: Der Mensch ist grundsätzlich **positiv und konstruktiv** und verdient **Respekt**."
-    },
-    {
-     "typ": "merke",
-     "text": "Humanistische Psychologie = „dritte Kraft“ neben Psychoanalyse und Behaviorismus; verbindend ist das **positive Menschenbild.**",
-     "label": "Merke"
-    }
-   ]
-  },
-  {
-   "kicker": "LB 12.2 · Rogers",
-   "titel": "Erklärt: Der rote Faden der personenzentrierten Theorie",
-   "bloecke": [
-    {
-     "typ": "text",
-     "text": "Die personenzentrierte Theorie beantwortet fünf Grundfragen. Sie sind der **rote Faden** für die folgenden Kurse: **(1) Was treibt den Menschen an?** → Aktualisierungstendenz. **(2) Wie bewertet der Mensch, was er erlebt?** → organismischer Bewertungsprozess und Bewertungsbedingungen. **(3) Wie sieht der Mensch sich selbst?** → Selbstkonzept mit Real-Selbst und Ideal-Selbst. **(4) Wann ist ein Mensch seelisch gesund – wann nicht?** → Kongruenz und Inkongruenz. **(5) Was braucht ein Mensch zum Wachsen?** → bedingungslose positive Beachtung."
-    },
-    {
-     "typ": "text",
-     "text": "Das Beispiel der Erzieherin: Sie korrigiert nicht die „falschen“ Farben, sondern fragt das Kind, wie es das gemeint hat. Sie vertraut darauf, dass das Kind seine Möglichkeiten selbst entfaltet – das ist die Haltung der Theorie im Alltag."
-    },
-    {
-     "typ": "merke",
-     "text": "Fünf Fragen – fünf Schlüsselbegriffe: **Aktualisierungstendenz – Bewertungsprozess – Selbstkonzept – Kongruenz/Inkongruenz – bedingungslose positive Beachtung.**",
-     "label": "Merke"
-    }
-   ]
-  },
-  {
-   "kicker": "LB 12.2 · Rogers",
-   "titel": "Üben: Wer war Carl Rogers?",
-   "bloecke": [
-    {
-     "typ": "zuordnung",
-     "titel": "Ordne den Lebensabschnitten die Stationen zu.",
-     "paare": [
-      [
-       "Herkunft",
-       "geboren am 8. Januar 1902 in Oak Park (USA); Eltern betrieben Landwirtschaft; streng religiöse Erziehung"
-      ],
-      [
-       "Studium",
-       "zuerst Agrarwissenschaft, dann Theologie, schließlich Psychologie"
-      ],
-      [
-       "Beruf",
-       "Erziehungsberatung und klinische Psychologie; Techniken, die er zur klientenzentrierten Therapie zusammenfasste"
-      ],
-      [
-       "Theorie",
-       "aus Therapieerfahrung entwickelte er später die personenzentrierte Theorie der Persönlichkeit"
-      ],
-      [
-       "Haltung",
-       "kritisierte eine Psychologie, die zu abstrakt und vom Menschen entfremdet ist; gestorben am 4. Februar 1987 mit 85 Jahren"
-      ]
-     ]
-    },
-    {
-     "typ": "mc",
-     "frage": "In welchem Beruf entwickelte Rogers seine Techniken?",
-     "optionen": [
-      "In der Erziehungsberatung und klinischen Psychologie",
-      "In der Landwirtschaft",
-      "Als Theologe in einer Gemeinde"
-     ],
-     "richtig": 0,
-     "erklaerung": "Aus der Beratung und Therapie entstand die klientenzentrierte Therapie und später die personenzentrierte Theorie."
-    }
-   ]
-  },
-  {
-   "kicker": "LB 12.2 · Rogers",
-   "titel": "Üben: Humanistische Psychologie: die „dritte Kraft“",
-   "bloecke": [
-    {
-     "typ": "text",
-     "text": "Rogers gehört zur **humanistischen Psychologie**. Sie gilt neben der **Psychoanalyse** und dem **Behaviorismus** als **„dritte Kraft“** der Psychologie. Die humanistische Richtung wird nicht durch eine einheitliche Theorie zusammengehalten, sondern durch ein gleichartiges **Menschenbild**: Der Mensch ist grundsätzlich positiv und konstruktiv und verdient Respekt."
-    },
-    {
-     "typ": "text",
-     "text": "Die personenzentrierte Theorie beantwortet vor allem diese Fragen. Sie sind der rote Faden des ganzen Lernbereichs:"
-    },
-    {
-     "typ": "zuordnung",
-     "titel": "Ordne der Frage den Schlüsselbegriff zu.",
-     "paare": [
-      [
-       "Was treibt den Menschen an?",
-       "Aktualisierungstendenz"
-      ],
-      [
-       "Wie bewertet der Mensch, was er erlebt?",
-       "organismischer Bewertungsprozess und Bewertungsbedingungen"
-      ],
-      [
-       "Wie sieht der Mensch sich selbst?",
-       "Selbstkonzept: Real-Selbst und Ideal-Selbst"
-      ],
-      [
-       "Wann ist ein Mensch seelisch gesund, wann nicht?",
-       "Kongruenz und Inkongruenz"
-      ],
-      [
-       "Was braucht ein Mensch zum Wachsen?",
-       "bedingungslose positive Beachtung"
-      ]
-     ]
-    },
-    {
-     "typ": "merke",
-     "text": "Carl Rogers begründete die personenzentrierte Theorie (humanistische Psychologie, „dritte Kraft“). Ihr Fundament ist ein positives Menschenbild und das Bemühen, die subjektive Erfahrung eines Menschen zu verstehen.",
-     "label": "Merke"
-    }
-   ]
-  },
-  {
-   "kicker": "LB 12.2 · Rogers",
-   "titel": "Anwenden: Rogers im Alltag",
-   "bloecke": [
-    {
-     "typ": "situation",
-     "text": "Eine Erzieherin sieht, dass ein Kind beim Basteln die Farben „falsch“ wählt. Statt zu korrigieren, fragt sie: „Erzähl mir, wie du das gemeint hast.“ Sie vertraut darauf, dass das Kind seine eigenen Möglichkeiten entfalten will.",
-     "label": "Fall"
-    },
-    {
-     "typ": "kprim",
-     "stamm": "Welche Aussagen zur Erzieherin passen zur personenzentrierten Theorie?",
-     "aussagen": [
-      {
-       "text": "Sie versucht, die subjektive Erfahrung des Kindes zu verstehen.",
-       "richtig": true,
-       "erklaerung": "Das ist das Fundament der Theorie."
-      },
-      {
-       "text": "Sie vertraut darauf, dass das Kind seine Möglichkeiten entfalten will.",
-       "richtig": true,
-       "erklaerung": "Das entspricht dem positiven Menschenbild und der Aktualisierungstendenz."
-      },
-      {
-       "text": "Sie korrigiert das Kind sofort, damit es nichts Falsches lernt.",
-       "richtig": false,
-       "erklaerung": "Rogers will nicht formen, kontrollieren oder verbessern."
-      },
-      {
-       "text": "Ihre Haltung gehört zur Psychoanalyse.",
-       "richtig": false,
-       "erklaerung": "Sie gehört zur humanistischen Psychologie, der „dritten Kraft“."
-      }
-     ]
-    },
-    {
-     "typ": "frei",
-     "frage": "Erkläre das Verhalten der Erzieherin mit dem Menschenbild der humanistischen Psychologie.",
-     "hinweis": "4–6 Sätze",
-     "muster": "Die humanistische Psychologie sieht den Menschen als grundsätzlich positiv und konstruktiv und verdient Respekt. Die Erzieherin vertraut deshalb dem Kind, korrigiert nicht und fragt nach, um seine subjektive Sicht zu verstehen. Damit zeigt sie die Haltung der personenzentrierten Theorie.",
-     "kriterien": [
-      "Menschenbild genannt",
-      "Verhalten erklärt",
-      "am Fall belegt"
-     ]
-    }
-   ]
-  },
-  {
-   "kicker": "LB 12.2 · Rogers",
-   "titel": "Ausblick: So kommt das in der Prüfung vor",
-   "bloecke": [
-    {
-     "typ": "text",
-     "text": "Dieses Thema ist in der Abschlussprüfung und im Fachaufsatz häufig gefragt. Typische Aufträge zu **Carl Rogers und die personenzentrierte Theorie**:"
-    },
-    {
-     "typ": "text",
-     "text": "- Nennen Sie die drei Kräfte der Psychologie.\n- Erklären Sie das Menschenbild der humanistischen Psychologie.\n- Verdeutlichen Sie am Fall die Haltung nach Rogers."
-    },
-    {
-     "typ": "text",
-     "text": "Ein guter Prüfungstext folgt dem Dreischritt **Nennen, Erklären, Verdeutlichen (Transfer)**. Am Beispiel:"
-    },
-    {
-     "typ": "aufbau",
-     "zeilen": [
-      {
-       "label": "Nennen",
-       "farbe": "pfirsich",
-       "text": "Rogers gehört zur humanistischen Psychologie, der „dritten Kraft“ neben Psychoanalyse und Behaviorismus."
-      },
-      {
-       "label": "Erklären",
-       "farbe": "blau",
-       "text": "Die humanistische Psychologie wird durch ein gleichartiges Menschenbild zusammengehalten: Der Mensch ist grundsätzlich positiv und konstruktiv und verdient Respekt. Rogers will die subjektive Erfahrung eines Menschen verstehen."
-      },
-      {
-       "label": "Verdeutlichen (Transfer)",
-       "farbe": "gruen",
-       "text": "Im Fall (Z. 2) fragt die Erzieherin „Erzähl mir, wie du das gemeint hast“, statt zu korrigieren. Sie vertraut darauf, dass das Kind sich entfalten will."
-      }
-     ],
-     "legende": [
-      {
-       "name": "Nennen",
-       "farbe": "pfirsich"
-      },
-      {
-       "name": "Erklären",
-       "farbe": "blau"
-      },
-      {
-       "name": "Verdeutlichen (Transfer)",
-       "farbe": "gruen"
-      }
-     ]
-    },
-    {
-     "typ": "merke",
-     "text": "Rogers will Menschen nicht formen, kontrollieren oder verbessern, sondern verstehen. Nutze diese Formulierung und belege mit dem Fall.",
-     "label": "Prüfungstipp"
-    },
-    {
-     "typ": "frei",
-     "frage": "Ein Erzieher greift ein, wenn ein Kind beim Bauen „etwas falsch macht“, und zeigt sofort die richtige Lösung. Beurteile sein Verhalten aus Sicht von Rogers.",
-     "hinweis": "4–6 Sätze, Dreischritt beachten",
-     "muster": "Aus Sicht von Rogers ist das Verhalten ungünstig: Er will Menschen nicht formen, kontrollieren oder verbessern, sondern verstehen. Der Erzieher geht nicht von einem positiven, konstruktiven Menschenbild aus und lässt dem Kind keinen Raum für eigene Möglichkeiten. Besser wäre, nachzufragen („Erzähl mir, wie du das gemeint hast“) und Vertrauen in die Entfaltung des Kindes zu zeigen.",
-     "kriterien": [
-      "Fachbegriff genannt",
-      "fachlich erklärt",
-      "am Fall verdeutlicht (Transfer)"
-     ]
-    }
-   ]
-  },
-  {
-   "kicker": "LB 12.2 · Rogers",
-   "titel": "Abschluss: Und jetzt?",
-   "bloecke": [
-    {
-     "typ": "text",
-     "text": "Du hast das Thema jetzt von der Situation über die Begriffe und die Theorie bis zur Prüfungsanwendung durchgearbeitet. Das kannst du jetzt:"
-    },
-    {
-     "typ": "text",
-     "text": "- Carl Rogers einordnen\n- die „dritte Kraft“ und ihr Menschenbild beschreiben\n- die Fragen und Schlüsselbegriffe der Theorie nennen\n- Rogers‘ Haltung auf pädagogische Situationen anwenden"
-    },
-    {
-     "typ": "merke",
-     "text": "Dein nächster Schritt: Geh zurück zum Thema und öffne **Üben**. Wähle dort die Übung, die zu deinem Stand passt: AFB I zum Sichern der Begriffe, AFB II zum Anwenden und Zuordnen, AFB III für Fall und Transfer. Fühlst du dich sicher, mache direkt den **Check-out**.",
-     "label": "Wie geht es weiter?"
-    },
-    {
-     "typ": "frei",
-     "frage": "Wie sicher fühlst du dich jetzt bei diesem Thema? Was kannst du schon gut, was möchtest du noch üben? (Nur für dich.)",
-     "hinweis": "2–3 Sätze",
-     "muster": "Individuelle Antwort. Hilfreich: Begriffe nennen, die noch wackeln, und eine passende Übung wählen."
-    }
-   ]
-  }
- ],
+ "einleitung": "Sie erarbeiten das Thema selbst: Fall, Texte A–D, Übungen mit Sofort-Rückmeldung und Anwendung. Etwa 60 Minuten.",
  "themen": [
   "t12_2_05"
  ],
- "voranlegen": true
+ "voranlegen": true,
+ "abschnitte": [
+  {
+   "kicker": "Informieren",
+   "titel": "Einstieg: Beim Einkaufen",
+   "bloecke": [
+    {
+     "label": "Lernsituation",
+     "text": "Auf dem Supermarkt-Parkplatz: Die **Tochter** (ca. 3 Jahre) will nicht an die Hand der Mutter und reagiert mit Unbehagen und Trotz. Sie läuft weg, direkt vor Ihr Fahrrad, und erkundet im Laden „unerforschtes Territorium“ zwischen den Regalen. Der **Sohn** (ca. 1 Jahr) ist noch unsicher beim Laufen. Er greift von sich aus nach der Hand der Mutter und quengelt in der Obstabteilung: Er will sofort Obst essen.",
+     "typ": "situation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Was treibt die beiden Kinder an – und warum verhalten sie sich so unterschiedlich? Notieren Sie Ihre erste Vermutung.",
+     "hinweis": "2–3 Sätze, noch ohne Fachbegriffe",
+     "muster": "Individuelle Vermutung. Am Ende des Kurses erklären Sie den Fall mit Rogers."
+    },
+    {
+     "label": "So arbeiten Sie",
+     "text": "Lesen Sie vorab oder nebenbei die Infotexte **A bis D** (beim Thema unter „Informieren“). Planen Sie etwa 60 Minuten ein.",
+     "typ": "merke"
+    }
+   ]
+  },
+  {
+   "kicker": "Erarbeiten",
+   "titel": "Text A: Wer war Carl Rogers?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Carl Rogers (1902–1987) wurde in Oak Park (USA) geboren. Er studierte zuerst Landwirtschaft, dann Theologie und entschied sich am Ende für die **Psychologie**. Er arbeitete in der Erziehungsberatung und als klinischer Psychologe. Daraus entwickelte er die **klientenzentrierte Therapie** und später die **personenzentrierte Theorie der Persönlichkeit**."
+    },
+    {
+     "typ": "text",
+     "text": "Rogers gehört zur **humanistischen Psychologie**. Sie wird oft die **„dritte Kraft“** genannt, neben der Psychoanalyse (Freud) und dem Behaviorismus. Humanistische Psychologen haben keine gemeinsame Theorie. Was sie verbindet, ist ein ähnliches Menschenbild."
+    },
+    {
+     "typ": "mc",
+     "frage": "Warum spricht man von der „dritten Kraft“?",
+     "optionen": [
+      "Sie steht neben Psychoanalyse und Behaviorismus",
+      "Sie besteht aus drei Grundannahmen",
+      "Rogers war der dritte Schüler Freuds"
+     ],
+     "richtig": 0,
+     "erklaerung": "Die humanistische Psychologie ist eine dritte Richtung neben Psychoanalyse und Behaviorismus."
+    }
+   ]
+  },
+  {
+   "kicker": "Erarbeiten",
+   "titel": "Text A: Das Menschenbild",
+   "bloecke": [
+    {
+     "label": "Merke",
+     "text": "Der Kern des Menschen ist **„gut“**. Rogers sieht die Natur des Menschen grundsätzlich positiv und aufbauend (konstruktiv).",
+     "typ": "merke"
+    },
+    {
+     "typ": "text",
+     "text": "**Aber:** Rogers sagt nicht, dass jeder Mensch einfach gut ist. Er sieht auch unvernünftige und zerstörerische Kräfte im Menschen. **Wenn das zwischenmenschliche Klima stimmt**, neigt der Mensch dazu, sich positiv zu entwickeln:"
+    },
+    {
+     "typ": "text",
+     "text": "- keine Angst und keine Bedrohung\n- einfühlendes Verstehen (**Empathie**)\n- **Wertschätzung** und Akzeptanz\n- **Echtheit** (Aufrichtigkeit)"
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Was trifft auf Rogers’ Menschenbild zu?",
+     "aussagen": [
+      {
+       "text": "Jeder Mensch ist immer gut.",
+       "richtig": false,
+       "erklaerung": "Rogers sieht auch zerstörerische Kräfte."
+      },
+      {
+       "text": "Die Natur des Menschen ist grundsätzlich positiv und konstruktiv.",
+       "richtig": true,
+       "erklaerung": "Das ist der Kern seines Menschenbilds."
+      },
+      {
+       "text": "Wird der gute Kern unterdrückt, kann der Mensch psychisch krank werden.",
+       "richtig": true,
+       "erklaerung": "Deshalb ist das Klima so wichtig."
+      },
+      {
+       "text": "Zur Entfaltung braucht es vor allem strenge Kontrolle.",
+       "richtig": false,
+       "erklaerung": "Nötig sind Angstfreiheit, Empathie, Wertschätzung und Echtheit."
+      }
+     ]
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Welches Merkmal des Klimas ist gemeint?",
+     "paare": [
+      [
+       "Empathie",
+       "Der andere versucht, mich von innen heraus zu verstehen."
+      ],
+      [
+       "Wertschätzung",
+       "Ich werde angenommen, wie ich bin."
+      ],
+      [
+       "Echtheit",
+       "Der andere ist ehrlich und spielt mir nichts vor."
+      ],
+      [
+       "Angstfreiheit",
+       "Niemand bedroht mich."
+      ]
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Nennen Sie das Menschenbild nach Rogers, erklären Sie es und verdeutlichen Sie es an einem Beispiel aus Schule oder Praktikum.",
+     "hinweis": "Nennen, Erklären, Verdeutlichen (Transfer)",
+     "muster": "Nennen: Rogers hat ein positives Menschenbild. Erklären: Der Kern des Menschen ist gut und konstruktiv; im richtigen Klima entwickelt er sich selbstregulierend. Verdeutlichen: Eine Erzieherin im Hort lässt ein Kind nach einem Streit selbst eine Lösung suchen, hört einfühlsam zu und vertraut ihm."
+    }
+   ]
+  },
+  {
+   "kicker": "Erarbeiten",
+   "titel": "Text B: Die Aktualisierungstendenz",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Nach Rogers gibt es **nur eine einzige Antriebskraft** für alles, was der Mensch tut: die **Aktualisierungstendenz**. Sie ist angeboren und wirkt das ganze Leben lang."
+    },
+    {
+     "label": "Definition: Aktualisierungstendenz",
+     "text": "Die Aktualisierungstendenz ist das angeborene und beständige Streben des Menschen, seine Entwicklungsmöglichkeiten zu erhalten, zu entfalten und zu verwirklichen sowie Unabhängigkeit und Selbstbestimmung zu erlangen. Sie ist das grundlegende Motiv menschlichen Verhaltens.",
+     "typ": "merke"
+    },
+    {
+     "typ": "text",
+     "text": "Mit **Organismus** meint Rogers den ganzen Menschen: Körper und Seele als Einheit."
+    },
+    {
+     "typ": "text",
+     "text": "- **Grundbedürfnisse befriedigen:** Wer hungrig ist, will satt werden.\n- **Ganzheitliches Wachstum und Differenzierung:** mehr können, vielfältiger werden.\n- **Freudvolle Spannung:** Ein Kleinkind lernt mühsam laufen, obwohl Krabbeln leichter wäre."
+    },
+    {
+     "zeilen": [
+      {
+       "label": "von …",
+       "farbe": "rot",
+       "text": "einfach · abhängig, von außen kontrolliert (Heteronomie) · starr"
+      },
+      {
+       "label": "zu …",
+       "farbe": "gruen",
+       "text": "vielfältig · unabhängig, selbstbestimmt (Autonomie) · offen für Veränderung"
+      }
+     ],
+     "typ": "aufbau"
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänzen Sie.",
+     "text": "Die {{Aktualisierungstendenz}} ist {{angeboren}}. Der Mensch will seine Möglichkeiten erhalten, {{entfalten}} und verwirklichen. Die Entwicklung geht von der Fremdbestimmung zur {{Selbstbestimmung}}.",
+     "woerter": [
+      "Aktualisierungstendenz",
+      "angeboren",
+      "entfalten",
+      "Selbstbestimmung",
+      "erlernt",
+      "unterdrücken"
+     ]
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Worum geht es jeweils?",
+     "kategorien": [
+      {
+       "name": "Grundbedürfnis",
+       "items": [
+        "bei Kälte eine Decke holen",
+        "etwas trinken, weil man Durst hat"
+       ]
+      },
+      {
+       "name": "Wachstum",
+       "items": [
+        "ein Instrument besser spielen lernen",
+        "eine neue Sprache beginnen"
+       ]
+      },
+      {
+       "name": "Freudvolle Spannung",
+       "items": [
+        "eine knifflige Kletterroute wagen",
+        "laufen üben, obwohl Krabbeln leichter wäre"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Erarbeiten",
+   "titel": "Text C: Der organismische Bewertungsprozess",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Der Organismus bewertet jede Erfahrung, meist ohne dass es dem Menschen ganz bewusst ist: Hilft sie mir, mich zu entwickeln, oder bremst sie mich?"
+    },
+    {
+     "label": "Definition: Organismischer Bewertungsprozess",
+     "text": "Der organismische Bewertungsprozess ist der Vorgang, bei dem der Organismus Erfahrungen aufnimmt und an der Aktualisierungstendenz misst, also danach bewertet, inwieweit sie das Streben nach Selbstverwirklichung fördern oder einschränken.",
+     "typ": "merke"
+    },
+    {
+     "typ": "text",
+     "text": "- **fördernd → positiv:** Der Mensch sucht die Erfahrung erneut.\n- **behindernd → negativ:** Der Mensch versucht, sie zu vermeiden."
+    },
+    {
+     "label": "Beispiel",
+     "text": "Eine Mutter sagt zu ihrer 16-jährigen Tochter: „Zieh eine Jacke an, draußen ist es kalt!“ Die Tochter möchte unabhängig sein. Wütend verlässt sie die Wohnung, natürlich ohne Jacke.",
+     "typ": "situation"
+    },
+    {
+     "label": "Wichtig",
+     "text": "Die Bewertung ist **subjektiv**. Es zählt nicht, ob etwas vernünftig ist, sondern wie der Organismus die Erfahrung erlebt.",
+     "typ": "merke"
+    },
+    {
+     "typ": "mc",
+     "frage": "Warum bewertet die Tochter die Aufforderung negativ?",
+     "optionen": [
+      "Sie erlebt sie als Einschränkung ihrer Selbstständigkeit",
+      "Eine Jacke ist bei Kälte unvernünftig",
+      "Sie hat keine Aktualisierungstendenz"
+     ],
+     "richtig": 0,
+     "erklaerung": "Maßstab ist die Aktualisierungstendenz: Ihr Streben nach Unabhängigkeit wird gebremst."
+    }
+   ]
+  },
+  {
+   "kicker": "Vergleichen",
+   "titel": "Text D: Freud und Rogers",
+   "bloecke": [
+    {
+     "zeilen": [
+      {
+       "label": "Freud",
+       "farbe": "rot",
+       "text": "eher negatives Menschenbild · Konflikt zwischen Trieben und Abwehr · Handeln, um Triebspannung abzubauen"
+      },
+      {
+       "label": "Rogers",
+       "farbe": "gruen",
+       "text": "positives Menschenbild · der Mensch ist aktiv und nicht hilflos · Handeln, um sich selbst zu verwirklichen"
+      }
+     ],
+     "typ": "aufbau"
+    },
+    {
+     "typ": "text",
+     "text": "**Gemeinsam:** In beiden Theorien gibt es zerstörerisch wirkende Kräfte, und die Antriebskraft ist angeboren."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Freud oder Rogers?",
+     "kategorien": [
+      {
+       "name": "Freud",
+       "items": [
+        "unbewusste Triebe beherrschen den Menschen zum Teil",
+        "Ziel: Triebe abwehren, bändigen oder umlenken"
+       ]
+      },
+      {
+       "name": "Rogers",
+       "items": [
+        "eine einzige Antriebskraft: Aktualisierungstendenz",
+        "Ziel: Selbstverwirklichung"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Rogers schreibt: „Ich habe kein euphorisches Bild von der menschlichen Natur.“ Widerspricht das seinem positiven Menschenbild? Begründen Sie.",
+     "hinweis": "3–4 Sätze",
+     "muster": "Nein. Rogers sieht auch zerstörerisches Verhalten, etwa aus Abwehr und innerer Angst. Er sagt nicht „Der Mensch ist gut“, sondern: In einem Klima ohne Angst, mit Empathie, Wertschätzung und Echtheit neigt er zu positiver Entwicklung."
+    }
+   ]
+  },
+  {
+   "kicker": "Anwenden",
+   "titel": "Anwenden: Zurück zum Einkaufen",
+   "bloecke": [
+    {
+     "label": "Lernsituation",
+     "text": "Auf dem Supermarkt-Parkplatz: Die **Tochter** (ca. 3 Jahre) will nicht an die Hand der Mutter und reagiert mit Unbehagen und Trotz. Sie läuft weg, direkt vor Ihr Fahrrad, und erkundet im Laden „unerforschtes Territorium“ zwischen den Regalen. Der **Sohn** (ca. 1 Jahr) ist noch unsicher beim Laufen. Er greift von sich aus nach der Hand der Mutter und quengelt in der Obstabteilung: Er will sofort Obst essen.",
+     "typ": "situation"
+    },
+    {
+     "typ": "frei",
+     "frage": "Erklären Sie den Fall in drei Schritten: Nennen Sie die Antriebskraft, erklären Sie sie und den Bewertungsprozess, verdeutlichen Sie beides an Tochter und Sohn.",
+     "hinweis": "Nennen, Erklären, Verdeutlichen (Transfer)",
+     "muster": "Nennen: Aktualisierungstendenz. Erklären: Die Aktualisierungstendenz ist das angeborene und beständige Streben des Menschen, seine Entwicklungsmöglichkeiten zu erhalten, zu entfalten und zu verwirklichen sowie Unabhängigkeit und Selbstbestimmung zu erlangen. Sie ist das grundlegende Motiv menschlichen Verhaltens. Der organismische Bewertungsprozess ist der Vorgang, bei dem der Organismus Erfahrungen aufnimmt und an der Aktualisierungstendenz misst, also danach bewertet, inwieweit sie das Streben nach Selbstverwirklichung fördern oder einschränken. Verdeutlichen: Die Tochter läuft schon sicher; die Hand erlebt sie als Einschränkung, also negativ → Trotz und Weglaufen; die Regale fördern ihr Wachstum → positiv. Der Sohn ist noch unsicher; die Hand hilft ihm → positiv. Sein Hunger ist ein Grundbedürfnis, er will die Spannung abbauen → Quengeln."
+    },
+    {
+     "typ": "frei",
+     "frage": "Beurteilen Sie: Wie könnte die Mutter im Sinne von Rogers reagieren, ohne die Sicherheit der Kinder zu gefährden?",
+     "hinweis": "3–4 Sätze, für Schnelle",
+     "muster": "Sie nimmt das Streben der Tochter ernst und bleibt ehrlich, z. B.: „Du willst allein gehen, das verstehe ich. Hier fahren Autos, deshalb nehme ich dich bis zur Tür an die Hand.“ Im Laden gibt sie Freiraum in Sichtweite. Dem Sohn bietet sie die Hand an und geht auf seinen Hunger ein."
+    }
+   ]
+  },
+  {
+   "kicker": "Prüfen",
+   "titel": "Selbstcheck",
+   "bloecke": [
+    {
+     "typ": "kprim",
+     "stamm": "Prüfen Sie jede Aussage.",
+     "aussagen": [
+      {
+       "text": "Rogers nimmt mehrere angeborene Antriebskräfte an.",
+       "richtig": false,
+       "erklaerung": "Es gibt nur eine: die Aktualisierungstendenz."
+      },
+      {
+       "text": "Mit „Organismus“ meint Rogers nur den Körper.",
+       "richtig": false,
+       "erklaerung": "Er meint Körper und Seele als Einheit."
+      },
+      {
+       "text": "Erfahrungen, die die Entwicklung fördern, werden positiv bewertet.",
+       "richtig": true,
+       "erklaerung": "Der Mensch sucht sie erneut."
+      },
+      {
+       "text": "Vernünftige Erfahrungen werden immer positiv bewertet.",
+       "richtig": false,
+       "erklaerung": "Die Bewertung ist subjektiv."
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "„Rogers glaubt, dass jeder Mensch gut ist.“ – Richtig oder falsch? Begründen Sie kurz.",
+     "hinweis": "2–3 Sätze",
+     "muster": "So zu einfach: Rogers hält den Kern des Menschen für gut, sieht aber auch irrationale und zerstörerische Kräfte. Entscheidend ist das Klima."
+    }
+   ]
+  }
+ ]
 }

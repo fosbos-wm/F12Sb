@@ -1,0 +1,334 @@
+{
+ "titel": "LB 12.2: Rogers – Menschenbild und Aktualisierungstendenz",
+ "kopf": "Pädagogik/Psychologie · Unterrichtsstunde · 90 Min.",
+ "idee": "Vom Kalenderspruch über ein Gruppenpuzzle zur Fallanalyse „Beim Einkaufen“, Kontrolle, Rogers-Check und Rückkehr zur Positionslinie.",
+ "ziel": "Die Schüler erklären Menschenbild, Aktualisierungstendenz und organismischen Bewertungsprozess und wenden sie auf einen Fall an.",
+ "material": [
+  "M1 Kalenderspruch und Lernsituation „Beim Einkaufen“",
+  "Texte A–D (in der App unter „Informieren“)",
+  "M4 Arbeitsaufträge und Spickzettel",
+  "M5 Begriffs- und Pfeilkarten, A3-Blätter, Kleber",
+  "M6 Fallkarte und Hilfekarten",
+  "M7 Lösungskarten und Feedbackkarten",
+  "Kreppband für die Positionslinie",
+  "Exit-Tickets; Rogers-Check vorher über „Teilen“ öffentlich freigeben"
+ ],
+ "zeilen": [
+  {
+   "zeit": "2 Min.",
+   "schritt": "Titel stehen lassen, ankommen – noch nichts zu Rogers verraten",
+   "form": "Plenum",
+   "impuls": "„Ist der Mensch im Kern gut?“",
+   "tafel": 1,
+   "von": 1,
+   "bis": 1
+  },
+  {
+   "zeit": "2 Min.",
+   "schritt": "Stiller Impuls: Kalenderspruch lesen, 1–2 Eindrücke sammeln",
+   "form": "Einzelarbeit",
+   "impuls": "„Wer hat das wohl gesagt?“",
+   "tafel": 1,
+   "von": 2,
+   "bis": 3
+  },
+  {
+   "zeit": "5 Min.",
+   "schritt": "Positionslinie (Foto machen)",
+   "form": "Plenum",
+   "impuls": "„Wo würde Freud stehen?“",
+   "tafel": 1,
+   "von": 4,
+   "bis": 4
+  },
+  {
+   "zeit": "1 Min.",
+   "schritt": "Name auflösen, Leitfrage und Fahrplan",
+   "form": "Plenum",
+   "impuls": "„Das finden wir heute selbst heraus.“",
+   "tafel": 1,
+   "von": 5,
+   "bis": 6
+  },
+  {
+   "zeit": "2 Min.",
+   "schritt": "Gruppenpuzzle erklären, Buchstaben verteilen",
+   "form": "Plenum",
+   "impuls": "„Erst Expert:in werden, dann erklären.“",
+   "tafel": 2,
+   "von": 1,
+   "bis": 1
+  },
+  {
+   "zeit": "5 Min.",
+   "schritt": "Text allein lesen, höchstens 5 Begriffe markieren",
+   "form": "Einzelarbeit",
+   "impuls": "„Was ist wirklich zentral?“",
+   "tafel": 2,
+   "von": 2,
+   "bis": 3
+  },
+  {
+   "zeit": "8 Min.",
+   "schritt": "Fragen klären, Spickzettel und Prüffrage",
+   "form": "Expertengruppen",
+   "impuls": "„Woran merkt ihr, dass man euch verstanden hat?“",
+   "tafel": 2,
+   "von": 4,
+   "bis": 4
+  },
+  {
+   "zeit": "8 Min.",
+   "schritt": "Sich gegenseitig erklären: B → C → A → D",
+   "form": "Stammgruppen",
+   "impuls": "„Kannst du dafür ein Beispiel nennen?“",
+   "tafel": 3,
+   "von": 1,
+   "bis": 2
+  },
+  {
+   "zeit": "7 Min.",
+   "schritt": "Strukturbild legen und Pfeile beschriften",
+   "form": "Stammgruppen",
+   "impuls": "„Wie hängen die Karten zusammen?“",
+   "tafel": 3,
+   "von": 3,
+   "bis": 4
+  },
+  {
+   "zeit": "2 Min.",
+   "schritt": "Lernsituation „Beim Einkaufen“ vorlesen",
+   "form": "Plenum",
+   "impuls": "„Warum verhalten sie sich so unterschiedlich?“",
+   "tafel": 4,
+   "von": 1,
+   "bis": 1
+  },
+  {
+   "zeit": "13 Min.",
+   "schritt": "Fallanalyse, Hilfekarten bei Bedarf",
+   "form": "Stammgruppen",
+   "impuls": "„Hilfe oder Kontrolle?“",
+   "tafel": 4,
+   "von": 2,
+   "bis": 4
+  },
+  {
+   "zeit": "5 Min.",
+   "schritt": "Selbstkontrolle mit Lösungskarte",
+   "form": "Gruppen",
+   "impuls": "„Entscheidend sind die Fachbegriffe.“",
+   "tafel": 5,
+   "von": 1,
+   "bis": 1
+  },
+  {
+   "zeit": "5 Min.",
+   "schritt": "Peer-Feedback: Stern und Wunsch; Lösung bei Bedarf besprechen",
+   "form": "Gruppen",
+   "impuls": "„Ein Stern, ein Wunsch.“",
+   "tafel": 5,
+   "von": 2,
+   "bis": 7
+  },
+  {
+   "zeit": "10 Min.",
+   "schritt": "Rogers-Check am Handy",
+   "form": "Partnerarbeit",
+   "impuls": "„Erst begründen, dann tippen.“",
+   "tafel": 6,
+   "von": 1,
+   "bis": 1
+  },
+  {
+   "zeit": "5 Min.",
+   "schritt": "Zwei Knackpunkte aus dem Quiz besprechen",
+   "form": "Plenum",
+   "impuls": "„Was meinen Sie?“",
+   "tafel": 6,
+   "von": 2,
+   "bis": 5
+  },
+  {
+   "zeit": "3 Min.",
+   "schritt": "Sicherung: Antwort auf die Leitfrage (erst die Klasse formulieren lassen)",
+   "form": "Plenum",
+   "impuls": "„Was nehmen wir mit?“",
+   "tafel": 7,
+   "von": 1,
+   "bis": 5
+  },
+  {
+   "zeit": "5 Min.",
+   "schritt": "Exit-Ticket",
+   "form": "Einzelarbeit",
+   "impuls": "„Kurz und in eigenen Worten.“",
+   "tafel": 7,
+   "von": 6,
+   "bis": 6
+  },
+  {
+   "zeit": "2 Min.",
+   "schritt": "Positionslinie reloaded, Ausblick",
+   "form": "Plenum",
+   "impuls": "„Wer hat sich bewegt – und warum?“",
+   "tafel": 7,
+   "von": 7,
+   "bis": 7
+  }
+ ],
+ "tafeln": [
+  {
+   "nr": 1,
+   "titel": "Ist der Mensch im Kern gut?",
+   "datei": "tafeln-einstieg/lb2/lb2-04_rogers/01_einstieg.html?v=1",
+   "inhalt": "Titel, Kalenderspruch, Positionslinie, Leitfrage, Fahrplan",
+   "fuehrtZu": "Leitfrage der Stunde",
+   "schritte": [
+    "Titel: Ist der Mensch im Kern gut?",
+    "Kalenderspruch (Material M1)",
+    "Impulsfragen zum Spruch",
+    "Positionslinie mit drei Aufträgen",
+    "Leitfrage und Auflösung: Carl Rogers",
+    "Fahrplan für 90 Minuten"
+   ]
+  },
+  {
+   "nr": 2,
+   "titel": "Werden Sie Expert:in",
+   "datei": "tafeln-einstieg/lb2/lb2-04_rogers/02_expertenphase.html?v=1",
+   "inhalt": "Gruppenpuzzle, Arbeitsauftrag, Spickzettel, Leitfragen",
+   "fuehrtZu": "Vier Expertenthemen A–D",
+   "schritte": [
+    "Die drei Schritte des Gruppenpuzzles",
+    "Arbeitsauftrag und Spickzettel",
+    "„Nur der Spickzettel kommt mit“",
+    "Leitfragen der Gruppen A–D"
+   ]
+  },
+  {
+   "nr": 3,
+   "titel": "Erklären Sie sich gegenseitig",
+   "datei": "tafeln-einstieg/lb2/lb2-04_rogers/03_stammgruppe.html?v=1",
+   "inhalt": "Reihenfolge, Strukturbild, Starthilfe",
+   "fuehrtZu": "Zusammenhänge der Begriffe",
+   "schritte": [
+    "Erklärreihenfolge B → C → A → D",
+    "Prüffrage und Nachfragen",
+    "Auftrag Strukturbild",
+    "Starthilfe mit Pfeil-Ideen (nur bei Bedarf)"
+   ]
+  },
+  {
+   "nr": 4,
+   "titel": "Erklären Sie den Fall mit Rogers",
+   "datei": "tafeln-einstieg/lb2/lb2-04_rogers/04_fallanalyse.html?v=1",
+   "inhalt": "Lernsituation, Aufgaben, zwei Hilfen",
+   "fuehrtZu": "Anwendung auf „Beim Einkaufen“",
+   "schritte": [
+    "Die beiden Kinder",
+    "Fünf Aufgaben",
+    "Hilfe 1",
+    "Hilfe 2"
+   ]
+  },
+  {
+   "nr": 5,
+   "titel": "Überprüfen und Feedback geben",
+   "datei": "tafeln-einstieg/lb2/lb2-04_rogers/05_kontrolle.html?v=1",
+   "inhalt": "Selbstkontrolle, Peer-Feedback, Musterlösung",
+   "fuehrtZu": "Gesicherte Fallanalyse",
+   "schritte": [
+    "Selbstkontrolle",
+    "Peer-Feedback",
+    "Lösung: Tochter, Hand der Mutter",
+    "Lösung: Tochter, Regale",
+    "Lösung: Sohn, Hand der Mutter",
+    "Lösung: Sohn, Hunger",
+    "Merksatz"
+   ],
+   "ergebnis": {
+    "titel": "Erwartete Lösung Fallanalyse (M7)",
+    "kopf": [
+     "Aufgabe",
+     "Erwartete Lösung"
+    ],
+    "zeilen": [
+     [
+      "Antriebskraft",
+      "Die Aktualisierungstendenz: die einzige, angeborene Kraft, sich zu erhalten und weiterzuentwickeln."
+     ],
+     [
+      "Tochter (ca. 3 Jahre)",
+      "Läuft schon sicher und strebt nach Selbstständigkeit. Die Hand erlebt sie als Einschränkung → negativ → Trotz, Weglaufen. Regale erkunden → Wachstum → positiv."
+     ],
+     [
+      "Sohn (ca. 1 Jahr)",
+      "Noch unsicher: Die Hand fördert das Gehenlernen → positiv. Quengeln nach Obst: Grundbedürfnis (Selbsterhaltung)."
+     ],
+     [
+      "Warum so unterschiedlich?",
+      "Die Bewertung ist subjektiv und hängt vom Entwicklungsstand ab."
+     ],
+     [
+      "★ Mutter",
+      "Sicherheit sichern und kurz erklären, im Laden Freiraum lassen, Verständnis statt Schimpfen."
+     ]
+    ],
+    "merksatz": "Eine Kraft, unterschiedliche Bewertung."
+   }
+  },
+  {
+   "nr": 6,
+   "titel": "Rogers-Check",
+   "datei": "tafeln-einstieg/lb2/lb2-04_rogers/06_rogers_check.html?v=1",
+   "inhalt": "QR-Code und zwei Knackpunkte",
+   "fuehrtZu": "Begriffe anwenden",
+   "schritte": [
+    "QR-Code zum Quiz",
+    "Knackpunkt 1: Frage",
+    "Knackpunkt 1: Antwort",
+    "Knackpunkt 2: Frage",
+    "Knackpunkt 2: Antwort"
+   ]
+  },
+  {
+   "nr": 7,
+   "titel": "Sicherung und Abschluss",
+   "datei": "tafeln-einstieg/lb2/lb2-04_rogers/07_abschluss.html?v=1",
+   "inhalt": "Vier Merkkarten, Exit-Ticket, Positionslinie",
+   "fuehrtZu": "Ausblick Selbstkonzept",
+   "schritte": [
+    "Überschrift Sicherung",
+    "Menschenbild",
+    "Aktualisierungstendenz",
+    "Organismischer Bewertungsprozess",
+    "Das richtige Klima",
+    "Exit-Ticket",
+    "Positionslinie reloaded"
+   ],
+   "ergebnis": {
+    "titel": "Erwartung Exit-Ticket",
+    "kopf": [
+     "Aufgabe",
+     "Erwartung"
+    ],
+    "zeilen": [
+     [
+      "1",
+      "Aktualisierungstendenz – angeborenes Streben, sich zu erhalten und die eigenen Möglichkeiten zu entfalten."
+     ],
+     [
+      "2",
+      "Einschränkung der Autonomie → negativ bewertet → Ärger, Trotz, Widerstand; die Bewertung ist subjektiv."
+     ],
+     [
+      "3",
+      "Falsch bzw. zu einfach: Rogers sieht auch zerstörerische Kräfte; in günstigem Klima neigt der Mensch zu positiver Entwicklung."
+     ]
+    ],
+    "merksatz": "Zurück zur Leitfrage."
+   }
+  }
+ ]
+}

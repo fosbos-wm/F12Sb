@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Überprüfen und Feedback geben | FOSBOS Weilheim</title><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#1d1a3a;font-family:Arial,Helvetica,sans-serif;color:#1d1a3a}
+body{display:grid;place-items:center}
+.board{--u:min(1vw,1.7778vh);width:calc(var(--u)*100);height:calc(var(--u)*56.25);background:#fbf6ef;display:flex;flex-direction:column;padding:calc(var(--u)*1) calc(var(--u)*3) calc(var(--u)*.9);font-size:calc(var(--u)*1.85);line-height:1.35;position:relative}
+.top{display:flex;align-items:center;gap:calc(var(--u)*1.2);border-bottom:2px solid #eadfd0;padding-bottom:calc(var(--u)*.7)}
+.schullogo{height:calc(var(--u)*4);width:auto;mix-blend-mode:multiply}
+.phase{margin-right:auto;font-weight:700;letter-spacing:.14em;font-size:.72em;color:#c0501f;text-transform:uppercase}
+.timer{border:2px solid #eadfd0;background:#fff;border-radius:99px;padding:.3em .9em;font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums}
+.soc{border-left:4px solid #e8632f;padding-left:.7em;font-weight:700;color:#55506e;font-size:.85em}
+h1{font-family:Georgia,serif;font-weight:700;font-size:2em;margin:calc(var(--u)*1) 0 calc(var(--u)*.7);line-height:1.12}
+.content{flex:1;min-height:0;position:relative}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:calc(var(--u)*1)}
+.hidden{visibility:hidden;opacity:0;pointer-events:none}.reveal{transition:opacity .3s,visibility .3s}
+.footer{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #eadfd0;padding-top:calc(var(--u)*.6);font-size:.68em;color:#6b6580}
+.controls{display:flex;align-items:center;gap:calc(var(--u)*.5)}
+button,.navlink{font:inherit;border:0;border-radius:8px;padding:.55em 1em;background:#1d1a3a;color:#fff;font-weight:700;cursor:pointer;text-decoration:none}
+button.secondary,.navlink.secondary{background:#efe6da;color:#1d1a3a}button:disabled{opacity:.35;cursor:default}
+.stepcount{font-weight:700;min-width:4.5em;text-align:center}
+.grid{display:grid;gap:calc(var(--u)*1.1)}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border-radius:calc(var(--u)*.8);padding:calc(var(--u)*1) calc(var(--u)*1.2);border-top:5px solid var(--c,#e8632f);box-shadow:0 4px 14px #1d1a3a14}
+.card h3{margin:0 0 .35em;font-size:1.08em}.card p{margin:.25em 0}.card ul{margin:.2em 0;padding-left:1.1em}
+.A{--c:#e8632f}.B{--c:#26845c}.C{--c:#c93a72}.D{--c:#3a66cc}
+.badge{display:inline-grid;place-items:center;width:1.7em;height:1.7em;border-radius:50%;background:var(--c,#1d1a3a);color:#fff;font-weight:700;margin-right:.4em;flex:none}
+.step{display:flex;align-items:flex-start;gap:.3em}.step>div{padding-top:.2em}
+.big{font-family:Georgia,serif;font-size:2em;line-height:1.2;text-align:center;margin:0}
+.merk{background:#1d1a3a;color:#fff;border-radius:calc(var(--u)*.8);padding:calc(var(--u)*.9) calc(var(--u)*1.3);text-align:center}
+.merk b{color:#ffb547}
+.auftrag{background:#fdeee2;border-left:7px solid #e8632f;border-radius:10px;padding:calc(var(--u)*.8) calc(var(--u)*1.2)}
+.min{display:inline-block;background:#e8632f;color:#fff;border-radius:99px;padding:.1em .7em;font-weight:700;font-size:.8em}
+.sonne{position:absolute;inset:0;background:none center/cover;border-radius:calc(var(--u)*1);color:#fff;display:flex;flex-direction:column;justify-content:flex-start;padding:calc(var(--u)*3) calc(var(--u)*3.5)}
+.sonne .big{text-align:left;font-size:2.7em}
+.kalender{background:#fffdf8;border:1px solid #e2d5c2;border-top:calc(var(--u)*2) solid #1d1a3a;border-radius:8px;padding:calc(var(--u)*1.2) calc(var(--u)*2.2);box-shadow:8px 10px 0 #1d1a3a12;font-family:Georgia,serif;font-style:italic;font-size:1.12em;line-height:1.5}
+.linie{height:calc(var(--u)*.8);border-radius:99px;background:linear-gradient(90deg,#3a66cc,#e9e1d8 50%,#e8632f)}
+.pole{display:flex;justify-content:space-between;font-weight:700}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:.92em}th{background:#1d1a3a;color:#fff;text-align:left}th,td{border:1px solid #ddd0bd;padding:.45em .7em;vertical-align:top}
+.pos{color:#1c7a50;font-weight:700}.neg{color:#c0392b;font-weight:700}
+.netz{position:relative;height:100%}.knoten{position:absolute;width:30%}.mitte{position:absolute;left:35%;top:36%;width:30%;text-align:center}
+.netz svg{position:absolute;inset:0;width:100%;height:100%}
+.pfeile span{display:inline-block;border:2px solid #e8632f;border-radius:99px;padding:.1em .8em;margin:.2em;color:#c0501f;font-weight:700;background:#fff}
+.qr{height:calc(var(--u)*28);width:auto;background:#fff;padding:calc(var(--u)*1);border-radius:14px;box-shadow:0 6px 20px #1d1a3a22}
+.plus{background:#e3f1ea;border-left:6px solid #26845c;border-radius:10px;padding:.6em .9em}
+</style></head><body><main class="board"><header class="top"><img class="schullogo" src="logo.jpg" alt="FOSBOS Weilheim"><span class="phase">Kontrolle · 55–65</span><span class="timer" id="timer" role="button" tabindex="0"></span><span class="soc">Gruppen</span></header><h1>Überprüfen und Feedback geben</h1><div class="content"><div class="scene reveal hidden" data-step="0" data-to="1"><div class="grid g2"><div class="card B"><h3>1 · Selbstkontrolle <span class="min">5 min</span></h3><p>Eine Person holt die <b>Lösungskarte</b> an der Lösungsstation (Pult).</p><p class="pos">Was passt: grün abhaken</p><p class="neg">Was fehlt oder falsch ist: rot ergänzen</p></div><div class="card A reveal hidden" data-step="1" style=""><h3>2 · Peer-Feedback <span class="min">5 min</span></h3><p>Tauschen Sie Ihr Strukturbild mit einer Nachbargruppe. Schreiben Sie ein Post-it:</p><p>★ <b>Ein Stern:</b> Das ist euch besonders gelungen …</p><p><b>Ein Wunsch:</b> Das könntet ihr noch klarer machen …</p></div></div><div class="auftrag reveal hidden" data-step="1" style="">Achten Sie auf: Sind alle Begriffe sinnvoll verbunden? Sind die Pfeile beschriftet? Ist der Unterschied zu Freud erkennbar?</div></div><div class="scene reveal hidden" data-step="2"><table><tr><th>Kind · Situation</th><th>Wie wird es erlebt?</th><th>Bewertung</th><th>Verhalten</th></tr><tr class="reveal hidden" data-step="2"><td><b>Tochter · Hand der Mutter</b></td><td>Einschränkung ihrer Selbstständigkeit (Autonomie)</td><td><span class="neg">negativ</span></td><td>Trotz, Weglaufen</td></tr><tr class="reveal hidden" data-step="3"><td><b>Tochter · Regale erkunden</b></td><td>Wachstum, Neues entdecken, freudvolle Spannung</td><td><span class="pos">positiv</span></td><td>sucht die Erfahrung</td></tr><tr class="reveal hidden" data-step="4"><td><b>Sohn · Hand der Mutter</b></td><td>Sicherheit und Hilfe beim Laufenlernen</td><td><span class="pos">positiv</span></td><td>greift selbst danach</td></tr><tr class="reveal hidden" data-step="5"><td><b>Sohn · Hunger</b></td><td>Grundbedürfnis: Spannung soll abgebaut werden (Selbsterhaltung)</td><td><span class="pos">Bedürfnis befriedigen</span></td><td>quengelt nach Obst</td></tr></table><div class="merk reveal hidden" data-step="6" style=""><b>Eine Kraft</b> – die Aktualisierungstendenz. <b>Anderer Entwicklungsstand</b> → andere Bewertung. Die Bewertung ist <b>subjektiv</b>: Dieselbe Hand ist für den einen Hilfe, für die andere Kontrolle.</div></div></div><footer class="footer"><span>FOSBOS Weilheim · Pädagogik / Psychologie · Lernbereich 12.2</span><div class="controls"><a class="navlink secondary" href="04_fallanalyse.html">Zurück</a><span class="stepcount" id="stepcount"></span><button id="next">Weiter</button><a class="navlink" href="06_rogers_check.html">Tafelbild 6</a></div></footer></main><script>
+const N=7;let step=0;const next=document.getElementById('next'),count=document.getElementById('stepcount');
+function show(n){step=Math.max(0,Math.min(N-1,n));document.querySelectorAll('[data-step]').forEach(el=>{const a=Number(el.dataset.step),b=el.dataset.to===undefined?Infinity:Number(el.dataset.to);el.classList.toggle('hidden',step<a||step>b)});count.textContent=(step+1)+' / '+N;next.textContent=step===N-1?'Fertig':'Weiter';next.disabled=step===N-1}
+next.addEventListener('click',()=>show(step+1));
+document.addEventListener('keydown',e=>{if(e.target.isContentEditable||/INPUT|TEXTAREA|BUTTON/.test(e.target.tagName))return;if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();next.click()}if(e.key==='ArrowLeft')show(step-1)});
+let rest=600,an=false;const t=document.getElementById('timer');function paint(){t.textContent=Math.floor(rest/60)+':'+String(rest%60).padStart(2,'0')}
+t.title='Timer starten / pausieren';t.onclick=()=>an=!an;t.addEventListener('keydown',e=>{if(e.key==='Enter'){e.stopPropagation();t.click()}});
+setInterval(()=>{if(!an)return;if(rest>0)rest--;paint();if(rest===0){an=false;t.style.borderColor='#e8632f'}},1000);
+const back=document.createElement('button');back.textContent='‹ Schritt';back.className='secondary';back.onclick=()=>show(step-1);count.before(back);paint();show(0);
+</script></body></html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Werden Sie Expert:in | FOSBOS Weilheim</title><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#1d1a3a;font-family:Arial,Helvetica,sans-serif;color:#1d1a3a}
+body{display:grid;place-items:center}
+.board{--u:min(1vw,1.7778vh);width:calc(var(--u)*100);height:calc(var(--u)*56.25);background:#fbf6ef;display:flex;flex-direction:column;padding:calc(var(--u)*1) calc(var(--u)*3) calc(var(--u)*.9);font-size:calc(var(--u)*1.85);line-height:1.35;position:relative}
+.top{display:flex;align-items:center;gap:calc(var(--u)*1.2);border-bottom:2px solid #eadfd0;padding-bottom:calc(var(--u)*.7)}
+.schullogo{height:calc(var(--u)*4);width:auto;mix-blend-mode:multiply}
+.phase{margin-right:auto;font-weight:700;letter-spacing:.14em;font-size:.72em;color:#c0501f;text-transform:uppercase}
+.timer{border:2px solid #eadfd0;background:#fff;border-radius:99px;padding:.3em .9em;font-weight:700;cursor:pointer;font-variant-numeric:tabular-nums}
+.soc{border-left:4px solid #e8632f;padding-left:.7em;font-weight:700;color:#55506e;font-size:.85em}
+h1{font-family:Georgia,serif;font-weight:700;font-size:2em;margin:calc(var(--u)*1) 0 calc(var(--u)*.7);line-height:1.12}
+.content{flex:1;min-height:0;position:relative}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:calc(var(--u)*1)}
+.hidden{visibility:hidden;opacity:0;pointer-events:none}.reveal{transition:opacity .3s,visibility .3s}
+.footer{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #eadfd0;padding-top:calc(var(--u)*.6);font-size:.68em;color:#6b6580}
+.controls{display:flex;align-items:center;gap:calc(var(--u)*.5)}
+button,.navlink{font:inherit;border:0;border-radius:8px;padding:.55em 1em;background:#1d1a3a;color:#fff;font-weight:700;cursor:pointer;text-decoration:none}
+button.secondary,.navlink.secondary{background:#efe6da;color:#1d1a3a}button:disabled{opacity:.35;cursor:default}
+.stepcount{font-weight:700;min-width:4.5em;text-align:center}
+.grid{display:grid;gap:calc(var(--u)*1.1)}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border-radius:calc(var(--u)*.8);padding:calc(var(--u)*1) calc(var(--u)*1.2);border-top:5px solid var(--c,#e8632f);box-shadow:0 4px 14px #1d1a3a14}
+.card h3{margin:0 0 .35em;font-size:1.08em}.card p{margin:.25em 0}.card ul{margin:.2em 0;padding-left:1.1em}
+.A{--c:#e8632f}.B{--c:#26845c}.C{--c:#c93a72}.D{--c:#3a66cc}
+.badge{display:inline-grid;place-items:center;width:1.7em;height:1.7em;border-radius:50%;background:var(--c,#1d1a3a);color:#fff;font-weight:700;margin-right:.4em;flex:none}
+.step{display:flex;align-items:flex-start;gap:.3em}.step>div{padding-top:.2em}
+.big{font-family:Georgia,serif;font-size:2em;line-height:1.2;text-align:center;margin:0}
+.merk{background:#1d1a3a;color:#fff;border-radius:calc(var(--u)*.8);padding:calc(var(--u)*.9) calc(var(--u)*1.3);text-align:center}
+.merk b{color:#ffb547}
+.auftrag{background:#fdeee2;border-left:7px solid #e8632f;border-radius:10px;padding:calc(var(--u)*.8) calc(var(--u)*1.2)}
+.min{display:inline-block;background:#e8632f;color:#fff;border-radius:99px;padding:.1em .7em;font-weight:700;font-size:.8em}
+.sonne{position:absolute;inset:0;background:none center/cover;border-radius:calc(var(--u)*1);color:#fff;display:flex;flex-direction:column;justify-content:flex-start;padding:calc(var(--u)*3) calc(var(--u)*3.5)}
+.sonne .big{text-align:left;font-size:2.7em}
+.kalender{background:#fffdf8;border:1px solid #e2d5c2;border-top:calc(var(--u)*2) solid #1d1a3a;border-radius:8px;padding:calc(var(--u)*1.2) calc(var(--u)*2.2);box-shadow:8px 10px 0 #1d1a3a12;font-family:Georgia,serif;font-style:italic;font-size:1.12em;line-height:1.5}
+.linie{height:calc(var(--u)*.8);border-radius:99px;background:linear-gradient(90deg,#3a66cc,#e9e1d8 50%,#e8632f)}
+.pole{display:flex;justify-content:space-between;font-weight:700}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:.92em}th{background:#1d1a3a;color:#fff;text-align:left}th,td{border:1px solid #ddd0bd;padding:.45em .7em;vertical-align:top}
+.pos{color:#1c7a50;font-weight:700}.neg{color:#c0392b;font-weight:700}
+.netz{position:relative;height:100%}.knoten{position:absolute;width:30%}.mitte{position:absolute;left:35%;top:36%;width:30%;text-align:center}
+.netz svg{position:absolute;inset:0;width:100%;height:100%}
+.pfeile span{display:inline-block;border:2px solid #e8632f;border-radius:99px;padding:.1em .8em;margin:.2em;color:#c0501f;font-weight:700;background:#fff}
+.qr{height:calc(var(--u)*28);width:auto;background:#fff;padding:calc(var(--u)*1);border-radius:14px;box-shadow:0 6px 20px #1d1a3a22}
+.plus{background:#e3f1ea;border-left:6px solid #26845c;border-radius:10px;padding:.6em .9em}
+</style></head><body><main class="board"><header class="top"><img class="schullogo" src="logo.jpg" alt="FOSBOS Weilheim"><span class="phase">Erarbeitung I · 10–25</span><span class="timer" id="timer" role="button" tabindex="0"></span><span class="soc">Expertengruppen</span></header><h1>Werden Sie Expert:in</h1><div class="content"><div class="scene reveal hidden" data-step="0" data-to="0"><div class="grid g3"><div class="card"><h3>Schritt 1 · Stammgruppe</h3><p>Jede:r bekommt einen Buchstaben: A, B, C oder D.</p></div><div class="card"><h3>Schritt 2 · Expertengruppen · 15 min</h3><p>A Person &amp; Menschenbild<br>B Aktualisierungstendenz<br>C Bewertungsprozess<br>D Freud vs. Rogers</p></div><div class="card"><h3>Schritt 3 · zurück in die Stammgruppe · 15 min</h3><p>Alle erklären ihr Thema – zusammen entsteht das ganze Bild.</p></div></div><p class="big">Erst Expert:in werden, dann erklären</p></div><div class="scene reveal hidden" data-step="1" data-to="2"><div class="grid" style="grid-template-columns:2.1fr 1fr"><div class="grid" style="gap:calc(var(--u)*.8)"><div class="step "><span class="badge">1</span><div>Lesen Sie Ihren Text allein. Markieren Sie <b>höchstens 5</b> Schlüsselbegriffe. (5 min)</div></div><div class="step "><span class="badge">2</span><div>Klären Sie offene Fragen in der Gruppe. Das Mini-Glossar hilft.</div></div><div class="step "><span class="badge">3</span><div>Schreiben Sie Ihren eigenen <b>Experten-Spickzettel</b> (Karteikarte).</div></div><div class="step "><span class="badge">4</span><div>Überlegen Sie sich eine <b>Prüffrage</b>: Woran merke ich, dass meine Stammgruppe mich verstanden hat? Zum Beispiel: „Erklär mal mit eigenen Worten: Was ist …?“</div></div></div><div class="card"><h3>Mein Spickzettel</h3><p>max. 5 Stichworte</p><p>1 Merksatz in eigenen Worten</p><p>1 eigenes Beispiel</p><p>1 Prüffrage</p></div></div><div class="auftrag reveal hidden" data-step="2" style=""><b>Der Text bleibt in der Expertengruppe.</b> Mit in die Stammgruppe darf nur der Spickzettel!</div></div><div class="scene reveal hidden" data-step="3"><div class="grid g4" style="font-size:.9em"><div class="card A"><span class="badge">A</span><h3 style="margin-top:.4em">Person &amp; Menschenbild</h3><ul><li>Warum heißt die humanistische Psychologie „dritte Kraft“?</li><li>Ist der Mensch nach Rogers einfach „gut“?</li><li>Welches Klima braucht er?</li></ul></div><div class="card B"><span class="badge">B</span><h3 style="margin-top:.4em">Aktualisierungstendenz</h3><ul><li>Was ist die einzige Antriebskraft nach Rogers?</li><li>Was meint er mit „Organismus“?</li><li>In welche Richtung entwickelt sich der Mensch?</li></ul></div><div class="card C"><span class="badge">C</span><h3 style="margin-top:.4em">Organismischer Bewertungsprozess</h3><ul><li>Wie bewertet der Organismus Erfahrungen?</li><li>Wonach richtet sich die Bewertung?</li><li>Erklären Sie das Jacken-Beispiel.</li></ul></div><div class="card D"><span class="badge">D</span><h3 style="margin-top:.4em">Freud vs. Rogers</h3><ul><li>Worin unterscheiden sich die Menschenbilder?</li><li>Welche Gemeinsamkeiten gibt es – finden Sie eine weitere!</li><li>Passt das Zitat „Ich habe kein euphorisches Bild …“?</li></ul></div></div><div class="merk">Die Texte A–D finden Sie in der App beim Thema unter <b>Informieren</b>. · 15 Minuten</div></div></div><footer class="footer"><span>FOSBOS Weilheim · Pädagogik / Psychologie · Lernbereich 12.2</span><div class="controls"><a class="navlink secondary" href="01_einstieg.html">Zurück</a><span class="stepcount" id="stepcount"></span><button id="next">Weiter</button><a class="navlink" href="03_stammgruppe.html">Tafelbild 3</a></div></footer></main><script>
+const N=4;let step=0;const next=document.getElementById('next'),count=document.getElementById('stepcount');
+function show(n){step=Math.max(0,Math.min(N-1,n));document.querySelectorAll('[data-step]').forEach(el=>{const a=Number(el.dataset.step),b=el.dataset.to===undefined?Infinity:Number(el.dataset.to);el.classList.toggle('hidden',step<a||step>b)});count.textContent=(step+1)+' / '+N;next.textContent=step===N-1?'Fertig':'Weiter';next.disabled=step===N-1}
+next.addEventListener('click',()=>show(step+1));
+document.addEventListener('keydown',e=>{if(e.target.isContentEditable||/INPUT|TEXTAREA|BUTTON/.test(e.target.tagName))return;if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();next.click()}if(e.key==='ArrowLeft')show(step-1)});
+let rest=900,an=false;const t=document.getElementById('timer');function paint(){t.textContent=Math.floor(rest/60)+':'+String(rest%60).padStart(2,'0')}
+t.title='Timer starten / pausieren';t.onclick=()=>an=!an;t.addEventListener('keydown',e=>{if(e.key==='Enter'){e.stopPropagation();t.click()}});
+setInterval(()=>{if(!an)return;if(rest>0)rest--;paint();if(rest===0){an=false;t.style.borderColor='#e8632f'}},1000);
+const back=document.createElement('button');back.textContent='‹ Schritt';back.className='secondary';back.onclick=()=>show(step-1);count.before(back);paint();show(0);
+</script></body></html>
