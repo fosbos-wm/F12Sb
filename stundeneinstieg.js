@@ -276,6 +276,8 @@
       zeichnen();
     }
     var kanal = null, bw = null, pc = null, bsEl = box.querySelector(".se-bs");
+    var req = null, presId = null, rcT = null, rcN = 0, beendet = false, wl = null, wlBusy = false;
+    var BEAMER_URL = "beamer.html?v=20261218a";
     try { if (window.BroadcastChannel) kanal = new BroadcastChannel("fosbos-beamer"); } catch (e) {}
     function senden() {
       var tf = a.tafeln.filter(function (x) { return x.nr === z.tafel; })[0];
@@ -284,10 +286,45 @@
       if (pc && pc.state === "connected") { try { pc.send(JSON.stringify(m)); } catch (e) {} }
       if (bw && !bw.closed && kanal) { try { kanal.postMessage(m); } catch (e) {} }
     }
+    /* Bildschirm wachhalten, solange der Beamer verbunden ist (Standby/Bildschirmschoner kappt sonst die Verbindung) */
+    function wachhalten(an) {
+      try {
+        if (!navigator.wakeLock) return;
+        if (an) {
+          if (wl || wlBusy || beendet) return;
+          wlBusy = true;
+          navigator.wakeLock.request("screen").then(function (s) {
+            wlBusy = false;
+            if (beendet) { try { s.release(); } catch (e) {} return; }
+            wl = s;
+            s.addEventListener("release", function () { if (wl === s) wl = null; });
+          }).catch(function () { wlBusy = false; });
+        } else if (wl) { var w0 = wl; wl = null; try { w0.release(); } catch (e) {} }
+      } catch (e) { wlBusy = false; }
+    }
     function bStatus() {
       var ok = (pc && pc.state === "connected") || (bw && !bw.closed);
-      bsEl.textContent = ok ? "● Beamer verbunden" : "";
+      if (ok) bsEl.textContent = "● Beamer verbunden";
+      else if (rcT) bsEl.textContent = "○ Beamer getrennt – verbinde neu …";
+      else if (pc && pc.state === "terminated") bsEl.textContent = "○ Beamer beendet – bitte „Tafel auf Beamer“ erneut klicken";
+      else bsEl.textContent = "";
+      wachhalten(!!ok);
       return ok;
+    }
+    /* Nach einem Abriss die laufende Präsentation selbst wieder aufnehmen (ohne Auswahlfenster) */
+    function neuVerbinden() {
+      if (beendet || rcT || !req || !presId) return;
+      rcN = 0;
+      var versuch = function () {
+        if (beendet || (pc && pc.state === "connected")) { rcT = null; bStatus(); return; }
+        rcN++;
+        req.reconnect(presId).then(function (c) { rcT = null; pcSetzen(c); }).catch(function (err) {
+          if ((err && err.name === "NotFoundError") || rcN >= 20) { rcT = null; bStatus(); return; }
+          rcT = setTimeout(versuch, 3000);
+        });
+      };
+      rcT = setTimeout(versuch, 1500);
+      bStatus();
     }
     function befehl(d) {
       if (!d) return;
@@ -297,7 +334,7 @@
     function popupOeffnen() {
       if (!kanal) { bsEl.textContent = "Dieser Browser unterstützt die Beamer-Ausgabe nicht."; return; }
       var hier = window;
-      bw = window.open("beamer.html", "fosbosBeamer", "popup,width=1280,height=720");
+      bw = window.open(BEAMER_URL, "fosbosBeamer", "popup,width=1280,height=720");
       if (!bw) { bsEl.textContent = "Pop-up blockiert – bitte Pop-ups für diese Seite erlauben."; return; }
       /* Der Fokus bleibt bei der Referentenansicht */
       var zurueckHolen = function () { try { hier.focus(); } catch (e) {} };
@@ -311,11 +348,13 @@
       setTimeout(function () { bStatus(); senden(); }, 600);
     }
     function pcSetzen(c) {
-      pc = c;
+      if (pc && pc !== c) { pc.onmessage = pc.onconnect = pc.onstatechange = pc.onclose = pc.onterminate = null; }
+      pc = c; presId = c.id;
       c.onmessage = function (e) { try { befehl(JSON.parse(e.data)); } catch (x) {} };
       c.onconnect = function () { bStatus(); senden(); };
-      c.onstatechange = bStatus;
-      c.onclose = c.onterminate = bStatus;
+      c.onstatechange = function () { if (pc === c) bStatus(); };
+      c.onclose = function () { if (pc === c) { bStatus(); neuVerbinden(); } };
+      c.onterminate = function () { if (pc === c) bStatus(); };
       bStatus(); senden();
     }
     function beamerOeffnen() {
@@ -323,11 +362,20 @@
       /* Bevorzugt: Präsentationsmodus des Browsers – die Tafel läuft direkt auf dem gewählten Beamer, kein Fenster am Laptop */
       if (window.PresentationRequest) {
         try {
-          var req = new PresentationRequest([new URL("beamer.html", location.href).href]);
-          req.start().then(pcSetzen).catch(function (err) {
-            if (err && err.name === "NotAllowedError") return;
-            popupOeffnen();
-          });
+          if (!req) req = new PresentationRequest([new URL(BEAMER_URL, location.href).href]);
+          var neuStarten = function () {
+            /* alte, hängende Verbindung sauber beenden, damit keine zweite Beamer-Seite danebenliegt */
+            try { if (pc && pc.state !== "terminated") pc.terminate(); } catch (e) {}
+            req.start().then(pcSetzen).catch(function (err) {
+              if (err && err.name === "NotAllowedError") return;
+              popupOeffnen();
+            });
+          };
+          if (rcT) { clearTimeout(rcT); rcT = null; }
+          if (pc && pc.state === "closed" && presId) {
+            /* Erst die bestehende Präsentation wieder aufnehmen */
+            req.reconnect(presId).then(pcSetzen).catch(neuStarten);
+          } else neuStarten();
           return;
         } catch (e) {}
       }
@@ -416,6 +464,7 @@
       if (ro) ro.disconnect();
       if (beobachter) beobachter.disconnect();
       clearInterval(bTakt);
+      beendet = true; if (rcT) { clearTimeout(rcT); rcT = null; } wachhalten(false);
       try { var em = { typ: "ende" }; if (pc && pc.state === "connected") { pc.send(JSON.stringify(em)); pc.terminate(); } if (kanal) { kanal.postMessage(em); kanal.close(); } } catch (e) {}
     };
 
