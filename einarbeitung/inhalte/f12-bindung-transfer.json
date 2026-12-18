@@ -2,15 +2,15 @@
  "titel": "Transfer lernen: Bindungstypen am Fall",
  "modulart": "selbstlern",
  "lb": 1,
- "einleitung": "Verbesserung zur Schulaufgabe 1: Lerne, Merkmale einer Theorie am Fall zu **begründen**, Zusammenhänge herzustellen und Schlüsse zu ziehen. Halte deine Schulaufgabe bereit (letzte Seite). Zeit: etwa 45–60 Minuten.",
+ "einleitung": "Verbesserung zur Schulaufgabe 1: Lerne, eine Theorie am Fall zu **begründen**. Du belegst den Begriff, erklärst das Verhalten mit der Theorie und deckst Zusammenhänge auf. Halte deine Schulaufgabe bereit (letzte Seite). Zeit: etwa 60 Minuten.",
  "abschnitte": [
   {
    "kicker": "Start",
-   "titel": "Was ist Transfer?",
+   "titel": "Was heißt: am Fall begründen?",
    "bloecke": [
     {
      "typ": "text",
-     "text": "Du verbesserst hier eine Sache: die **Anwendung am Fall**. Theorie wiedergeben ist der erste Teil. Beim Transfer zeigst du, **dass** und **warum** diese Theorie auf genau diesen Fall passt."
+     "text": "Im Transfer machst du eine Theorie am Fall **sichtbar**. Der Fall liefert **Beobachtungen**, die Theorie liefert **Begriffe und Erklärungen**. Deine Aufgabe ist die **Brücke** dazwischen."
     },
     {
      "typ": "aufbau",
@@ -26,37 +26,70 @@
        "text": "Was besagt die Theorie dazu (Kind **und** Bindungsperson)?"
       },
       {
-       "label": "3. Verdeutlichen",
+       "label": "3. Verdeutlichen (Transfer)",
        "farbe": "gruen",
-       "text": "Welche Textstellen zeigen das? Mit Zeilenangabe."
+       "text": "Die Theorie am Fall zeigen. Das ist die Brücke, sie hat drei Teile:"
       },
       {
-       "label": "4. Zusammenhang begründen",
-       "farbe": "rot",
-       "text": "Warum führt das Verhalten der Bindungsperson zum Verhalten des Kindes?"
+       "label": "a) Begriff begründen",
+       "farbe": "gruen",
+       "text": "Warum darf ich das so nennen? Beobachtung mit Zeile + Merkmal der Theorie."
+      },
+      {
+       "label": "b) Verhalten erklären",
+       "farbe": "gruen",
+       "text": "Wie kommt es dazu? Die Erklärung der Theorie auf den Fall anwenden."
+      },
+      {
+       "label": "c) Zusammenhang aufdecken",
+       "farbe": "gruen",
+       "text": "Was hängt womit zusammen? Bindungsperson ↔ Kind, Situation ↔ Situation."
       }
      ]
     },
     {
-     "typ": "mc",
-     "frage": "Welcher Satz ist ein Transfer?",
-     "optionen": [
-      "Bei der unsicher-vermeidenden Bindung meidet das Kind die Bindungsperson.",
-      "Jonas schiebt sein Auto weiter, als sein Vater kommt.",
-      "Jonas meidet seinen Vater beim Wiedersehen: Er dreht sich nicht um, sondern spielt weiter (Z. 3–4)."
+     "typ": "merke",
+     "label": "Merke",
+     "text": "**Beobachtung + Theorie = Begründung.** Nur die Beobachtung ist Nacherzählung. Nur die Theorie ist Auswendiglernen. Erst beides zusammen ist Transfer."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Was leistet der Satz?",
+     "hinweis": "Ordne jeden Satz zu.",
+     "kategorien": [
+      {
+       "name": "erzählt nur nach",
+       "items": [
+        "Jonas schiebt sein Auto weiter, als sein Vater kommt.",
+        "Herr Berger sagt: „Du bist doch schon groß“."
+       ]
+      },
+      {
+       "name": "nennt den Begriff ohne Begründung",
+       "items": [
+        "Jonas zeigt eine unsicher-vermeidende Bindung.",
+        "Das ist Meiden."
+       ]
+      },
+      {
+       "name": "begründet mit der Theorie",
+       "items": [
+        "Jonas dreht sich nicht um (Z. 3). Darin zeigt sich das Meiden beim Wiedersehen, ein Merkmal der unsicher-vermeidenden Bindung.",
+        "Weil der Vater das Weinen abwertet (Z. 6), lernt Jonas, dass Nähe suchen nichts bringt. Deshalb unterdrückt er sein Bindungsverhalten."
+       ]
+      }
      ],
-     "richtig": 2,
-     "erklaerung": "Der erste Satz ist nur Theorie, der zweite nur Nacherzählung. Der dritte verbindet das Merkmal mit dem Beleg und der Zeile."
+     "erklaerung": "Nur die letzten beiden Sätze verbinden Fall und Theorie: Sie sagen, was die Beobachtung zeigt und warum."
     }
    ]
   },
   {
    "kicker": "Schritt 1",
-   "titel": "Die Merkmale sicher kennen",
+   "titel": "Die Theorie als Werkzeug",
    "bloecke": [
     {
      "typ": "text",
-     "text": "Ohne Merkmale kein Transfer: Du kannst im Fall nur finden, wonach du suchst."
+     "text": "Die Theorie liefert dir zwei Dinge: **Merkmale** (Woran erkenne ich es?) und **Erklärungen** (Wie kommt es dazu?). Für den Transfer brauchst du beides."
     },
     {
      "typ": "sortieren",
@@ -80,12 +113,35 @@
        ]
       }
      ]
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Welche Erklärung gehört zum Merkmal?",
+     "paare": [
+      [
+       "wenig Protest bei der Trennung",
+       "Das Kind hat gelernt, dass Nähe suchen nichts bringt, und unterdrückt sein Bindungsverhalten."
+      ],
+      [
+       "Meiden beim Wiedersehen",
+       "Das Kind schützt sich so vor erneuter Zurückweisung durch die Bindungsperson."
+      ],
+      [
+       "Erstarren und Stereotypien",
+       "Das Kind gerät in einen unlösbaren Konflikt, weil die Bindungsperson zugleich Schutz und Angst bedeutet."
+      ],
+      [
+       "Nähern und Abwenden zugleich",
+       "Das Kind konnte keine einheitliche Strategie entwickeln."
+      ]
+     ],
+     "erklaerung": "Hinter jedem Merkmal steckt eine Erklärung. Genau sie brauchst du später am Fall."
     }
    ]
   },
   {
    "kicker": "Schritt 2 · Fall A",
-   "titel": "Textstellen finden",
+   "titel": "Belege finden",
    "bloecke": [
     {
      "typ": "situation",
@@ -135,7 +191,7 @@
   },
   {
    "kicker": "Schritt 3 · Fall A",
-   "titel": "Von der Beobachtung zum Fachbegriff",
+   "titel": "a) Den Begriff begründen",
    "bloecke": [
     {
      "typ": "situation",
@@ -153,8 +209,12 @@
      ]
     },
     {
+     "typ": "text",
+     "text": "Eine Begründung hat **drei Bausteine**: die **Beobachtung** (mit Zeile), das **Merkmal** aus der Theorie und die **Verbindung** dazwischen („Darin zeigt sich …“)."
+    },
+    {
      "typ": "zuordnung",
-     "titel": "Was zeigt die Beobachtung theoretisch?",
+     "titel": "Welches Merkmal der Theorie zeigt die Beobachtung?",
      "paare": [
       [
        "Jonas schaut beim Abschied kaum auf (Z. 2).",
@@ -179,15 +239,39 @@
      ]
     },
     {
+     "typ": "lueckentext",
+     "titel": "Baue die Begründung",
+     "text": "Jonas dreht sich nicht um und spielt weiter (Z. 3–4). {{Darin zeigt sich}} das Merkmal {{Meiden beim Wiedersehen}}. Es ist typisch für die {{unsicher-vermeidende}} Bindung, {{denn}} das Kind wendet sich von der Bindungsperson ab.",
+     "woerter": [
+      "Darin zeigt sich",
+      "Meiden beim Wiedersehen",
+      "unsicher-vermeidende",
+      "denn",
+      "desorganisierte",
+      "Obwohl"
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Begründung ist vollständig?",
+     "optionen": [
+      "Jonas ist unsicher-vermeidend gebunden, weil er sich nicht für seinen Vater interessiert.",
+      "Jonas dreht sich nicht um (Z. 3). Darin zeigt sich das Meiden beim Wiedersehen, ein Merkmal der unsicher-vermeidenden Bindung.",
+      "Jonas spielt gern mit Autos (Z. 3–4), das ist typisch für Kleinkinder."
+     ],
+     "richtig": 1,
+     "erklaerung": "Nur die zweite Antwort hat Beobachtung, Zeile, Merkmal und Verbindung. Die erste behauptet nur, die dritte nennt keinen Begriff der Theorie."
+    },
+    {
      "typ": "merke",
      "label": "Merke",
-     "text": "Eine Beobachtung wird erst zum Beleg, wenn du **sagst, was sie zeigt**: „Jonas dreht sich nicht um (Z. 3). **Darin zeigt sich**, dass er die Bindungsperson beim Wiedersehen meidet.“"
+     "text": "Eine Beobachtung wird erst zum Beleg, wenn du **sagst, was sie zeigt**: „Jonas dreht sich nicht um (Z. 3). **Darin zeigt sich** …“"
     }
    ]
   },
   {
    "kicker": "Schritt 4 · Fall A",
-   "titel": "Zusammenhänge herstellen",
+   "titel": "b) Das Verhalten erklären",
    "bloecke": [
     {
      "typ": "situation",
@@ -205,6 +289,28 @@
      ]
     },
     {
+     "typ": "text",
+     "text": "Jetzt fragst du **Warum?** Die Antwort kommt aus der Theorie: Sie sagt, welche Erfahrung zu welchem Verhalten führt. Du wendest diese Erklärung **auf den Fall** an."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Welche Erklärung der Theorie passt zum Verhalten?",
+     "paare": [
+      [
+       "Jonas schaut beim Abschied kaum auf (Z. 2).",
+       "Er hat gelernt, dass Protest nichts bringt, und unterdrückt sein Bindungsverhalten."
+      ],
+      [
+       "Er hört auf zu weinen und steht allein auf (Z. 6–7).",
+       "Er erwartet vermutlich keinen Trost mehr und versucht, allein zurechtzukommen."
+      ],
+      [
+       "Er spielt lange allein (Z. 9).",
+       "Er weicht auf das Spiel aus, statt Nähe zu suchen. So schützt er sich vor Zurückweisung."
+      ]
+     ]
+    },
+    {
      "typ": "reihenfolge",
      "titel": "Wie kommt es zu Jonas’ Verhalten?",
      "hinweis": "Bringe die Schritte mit den Pfeilen in die richtige Reihenfolge.",
@@ -217,6 +323,85 @@
      ],
      "erklaerung": "Bedürfnis → Reaktion des Vaters → Erfahrung des Kindes → Strategie → sichtbares Verhalten.",
      "okText": "✓ Richtig. So hängt eines am anderen."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Erklärung mit der Theorie?",
+     "aussagen": [
+      {
+       "text": "Herr Berger reagiert wenig feinfühlig: Er wertet das Weinen ab (Z. 6).",
+       "richtig": true,
+       "erklaerung": "Das ist ein Merkmal der Bindungsperson aus der Theorie, belegt mit Zeile."
+      },
+      {
+       "text": "Herr Berger ist ein schlechter Vater.",
+       "richtig": false,
+       "erklaerung": "Das ist eine Wertung. Die Theorie beschreibt sein Verhalten, nicht seinen Wert als Person."
+      },
+      {
+       "text": "Jonas wirkt ruhig, also hat er kein Bedürfnis nach Nähe.",
+       "richtig": false,
+       "erklaerung": "Nach der Theorie unterdrückt er sein Bedürfnis. Es ist trotzdem da (Z. 7–8)."
+      },
+      {
+       "text": "Eine Erklärung muss zeigen, warum das Verhalten des Kindes eine Folge des Verhaltens der Bindungsperson ist.",
+       "richtig": true,
+       "erklaerung": "Genau das ist der Kern von „erklären“."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Schritt 5 · Fall A",
+   "titel": "c) Zusammenhänge aufdecken",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Übungsfall A: Jonas und sein Vater",
+     "zeilen": [
+      "Herr Berger holt seinen 14 Monate alten Sohn Jonas aus der Kinderkrippe ab. Am Morgen",
+      "hatte Jonas beim Abschied kaum aufgeschaut und mit den Bauklötzen weitergespielt. Auch als",
+      "sein Vater jetzt den Raum betritt, dreht Jonas sich nicht zu ihm um, sondern schiebt sein",
+      "Auto weiter über den Teppich. Die Erzieherin berichtet, Jonas sei „ganz unkompliziert“.",
+      "Auf dem Heimweg stolpert Jonas, schlägt sich das Knie auf und beginnt zu weinen. Herr Berger",
+      "sagt: „Stell dich nicht so an, das war doch gar nichts“, und geht weiter. Jonas hört auf zu",
+      "weinen, steht allein auf und schaut auf den Boden. Zu Hause streckt er einmal die Arme nach",
+      "seinem Vater aus. Herr Berger sagt: „Du bist doch schon groß“, und drückt ihm ein Spielzeug",
+      "in die Hand. Jonas setzt sich damit in eine Ecke und spielt lange allein."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Zusammenhänge machen einen Transfer stark. Drei Arten findest du fast immer: **Ursache → Wirkung** zwischen Bindungsperson und Kind, **gleiche Strategie** in verschiedenen Situationen und **Schein ↔ Bedeutung**, wenn etwas anders wirkt, als es nach der Theorie ist."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Welchen Zusammenhang deckt der Satz auf?",
+     "hinweis": "Ordne jeden Satz zu.",
+     "kategorien": [
+      {
+       "name": "Bindungsperson → Kind (Ursache und Wirkung)",
+       "items": [
+        "Weil der Vater das Weinen abwertet (Z. 6), unterdrückt Jonas sein Bindungsverhalten.",
+        "Weil statt Nähe ein Spielzeug kommt (Z. 8–9), spielt Jonas allein."
+       ]
+      },
+      {
+       "name": "Situation ↔ Situation (gleiche Strategie)",
+       "items": [
+        "Beim Abschied (Z. 2) und beim Wiedersehen (Z. 3) hält Jonas dieselbe Distanz.",
+        "Nach dem Sturz (Z. 6–7) und zu Hause (Z. 9) bleibt Jonas allein: Die Strategie zieht sich durch."
+       ]
+      },
+      {
+       "name": "Schein ↔ Bedeutung",
+       "items": [
+        "„Unkompliziert“ (Z. 4) wirkt entspannt, zeigt aber, dass Jonas sein Bedürfnis nicht mehr äußert.",
+        "Das ruhige Spielen wirkt gelassen, ist nach der Theorie aber Ausweichen vor Nähe."
+       ]
+      }
+     ]
     },
     {
      "typ": "lueckentext",
@@ -233,7 +418,7 @@
    ]
   },
   {
-   "kicker": "Schritt 5 · Fall A",
+   "kicker": "Schritt 6 · Fall A",
    "titel": "Schlüsse ziehen, ohne zu erfinden",
    "bloecke": [
     {
@@ -253,7 +438,7 @@
     },
     {
      "typ": "text",
-     "text": "Ein **Schluss** geht über den Text hinaus, lässt sich aber aus ihm begründen. **Dazugedichtet** ist, wofür es keine Stelle gibt. Ein selbst konstruiertes Beispiel musst du klar als solches kennzeichnen."
+     "text": "Ein **Schluss** geht über den Text hinaus, lässt sich aber aus ihm und der Theorie begründen. **Dazugedichtet** ist, wofür es keine Stelle gibt. Ein selbst konstruiertes Beispiel musst du klar als solches kennzeichnen."
     },
     {
      "typ": "sortieren",
@@ -281,7 +466,7 @@
      "frage": "Warum ist „Jonas ist eben selbstständig“ kein guter Schluss?",
      "optionen": [
       "Weil Selbstständigkeit in keiner Theorie vorkommt.",
-      "Weil er das Zurückziehen nicht mit den Zurückweisungen (Z. 6, Z. 8) in Verbindung bringt.",
+      "Weil er das Zurückziehen nicht mit den Zurückweisungen (Z. 6, Z. 8) und der Theorie in Verbindung bringt.",
       "Weil man im Fachaufsatz keine Schlüsse ziehen darf."
      ],
      "richtig": 1,
@@ -291,7 +476,7 @@
   },
   {
    "kicker": "Jetzt du · Fall A",
-   "titel": "Ein ganzer Gedankengang",
+   "titel": "Begründen, erklären, verbinden",
    "bloecke": [
     {
      "typ": "situation",
@@ -310,7 +495,18 @@
     },
     {
      "typ": "frei",
-     "frage": "Begründen Sie den Zusammenhang zwischen dem Verhalten des Vaters und dem Verhalten von Jonas.",
+     "frage": "a) Begründen Sie, dass Jonas den Vater beim Wiedersehen meidet.",
+     "hinweis": "Beobachtung (Z.) + „Darin zeigt sich“ + Merkmal der Theorie.",
+     "muster": "Jonas dreht sich nicht zu seinem Vater um, als dieser den Raum betritt, sondern spielt mit seinem Auto weiter (Z. 3–4). Darin zeigt sich das Meiden beim Wiedersehen, ein Merkmal der unsicher-vermeidenden Bindung.",
+     "kriterien": [
+      "Ich habe eine Beobachtung mit Zeile genannt.",
+      "Ich habe das Merkmal der Theorie genannt.",
+      "Ich habe beides mit „Darin zeigt sich“ verbunden."
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "b) Erklären Sie mit der Theorie, warum sich Jonas so verhält, und decken Sie den Zusammenhang zum Vater auf.",
      "hinweis": "Nutze: Weil … (Z.), … Deshalb … (Z.). Typisch für …, denn …",
      "muster": "Weil Herr Berger auf Jonas’ Weinen abwertend reagiert („Stell dich nicht so an“, Z. 6) und ihm statt Nähe ein Spielzeug gibt (Z. 8–9), erlebt Jonas, dass sein Bedürfnis nach Nähe zurückgewiesen wird. Deshalb unterdrückt er sein Bindungsverhalten: Er protestiert beim Abschied kaum (Z. 2) und meidet den Vater beim Wiedersehen (Z. 3–4). So schützt er sich vor erneuter Zurückweisung. Dies ist typisch für die unsicher-vermeidende Bindung.",
      "kriterien": [
@@ -324,7 +520,7 @@
   },
   {
    "kicker": "Fall B",
-   "titel": "Ein neuer Fall – weniger Hilfe",
+   "titel": "Ein neuer Fall: weniger Hilfe",
    "bloecke": [
     {
      "typ": "situation",
@@ -342,7 +538,7 @@
     },
     {
      "typ": "zuordnung",
-     "titel": "Was zeigt die Beobachtung?",
+     "titel": "Welches Merkmal der Theorie zeigt die Beobachtung?",
      "paare": [
       [
        "Anschreien ohne Anlass (Z. 2)",
@@ -367,6 +563,17 @@
      ]
     },
     {
+     "typ": "mc",
+     "frage": "Welche Erklärung nutzt die Theorie für Milas Verhalten?",
+     "optionen": [
+      "Mila ist müde und deshalb launisch.",
+      "Der Vater ist für Mila zugleich Schutz und Quelle von Angst (Z. 2–3). Deshalb kann sie keine einheitliche Strategie entwickeln.",
+      "Mila meidet ihren Vater, weil er sie zurückweist."
+     ],
+     "richtig": 1,
+     "erklaerung": "Nur die zweite Antwort erklärt mit der Theorie und dem Verhalten des Vaters. Die dritte verwechselt den Typ: Mila sucht ja zuerst seine Nähe (Z. 5)."
+    },
+    {
      "typ": "reihenfolge",
      "titel": "Bringe die Begründung in die richtige Reihenfolge.",
      "hinweis": "Bringe die Schritte mit den Pfeilen in die richtige Reihenfolge.",
@@ -379,16 +586,34 @@
      ],
      "erklaerung": "Der Kern beim desorganisierten Typ ist der unlösbare Konflikt zwischen Nähe suchen und Angst.",
      "okText": "✓ Richtig. So hängt eines am anderen."
+    },
+    {
+     "typ": "merke",
+     "label": "Zusammenhang aufdecken",
+     "text": "Bei Mila lohnt der Blick auf eine **Spiegelung**: Der Widerspruch im Verhalten des Vaters (Z. 2–4) findet sich im Verhalten des Kindes wieder (Z. 5–8)."
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Decke den Zusammenhang auf",
+     "text": "Der Vater wechselt zwischen {{Anschreien}} und {{Zuwendung}} (Z. 2–3). Mila wechselt entsprechend zwischen {{Annäherung}} und {{Abwendung}} (Z. 5–7). {{Dadurch}} kann sie sein Verhalten nicht vorhersehen und keine einheitliche Strategie entwickeln.",
+     "woerter": [
+      "Anschreien",
+      "Zuwendung",
+      "Annäherung",
+      "Abwendung",
+      "Dadurch",
+      "Obwohl"
+     ]
     }
    ]
   },
   {
    "kicker": "Unterscheiden",
-   "titel": "Sieht ähnlich aus – ist es aber nicht",
+   "titel": "Einen Begriff begründen heißt auch: andere ausschließen",
    "bloecke": [
     {
      "typ": "text",
-     "text": "Jonas und Mila wenden sich beide ab. Trotzdem sind es verschiedene Bindungstypen. Entscheidend ist, **ob dahinter eine Strategie** erkennbar ist."
+     "text": "Jonas und Mila wenden sich beide ab. Trotzdem sind es verschiedene Bindungstypen. Entscheidend ist, **ob dahinter eine Strategie** erkennbar ist. Wer einen Begriff begründet, zeigt auch, **warum ein anderer nicht passt**."
     },
     {
      "typ": "kprim",
@@ -467,16 +692,16 @@
        "muster": "Bei der desorganisierten Bindung verhält sich das Kind widersprüchlich: Es nähert sich an und wendet sich zugleich ab, erstarrt oder zeigt Stereotypien. Eine geordnete Strategie fehlt. Die Bindungsperson wirkt häufig ängstigend, selbst verängstigt oder unberechenbar."
       },
       {
-       "titel": "Verdeutlichen (Transfer)",
+       "titel": "Verdeutlichen (Transfer): Begriff begründen",
        "farbe": "gruen",
-       "hilfe": "Kind und Vater, je höchstens zwei Belege mit Zeilen. Sage, was sie zeigen.",
-       "muster": "Herr Kurz schreit Mila ohne Anlass an und reißt sie kurz darauf an sich (Z. 2–3). Darin zeigt sich sein unberechenbares Verhalten. Mila läuft auf ihn zu, erstarrt dann aber (Z. 5–6) und dreht auf seinem Arm den Kopf weg (Z. 7–8). Ihr Verhalten ist widersprüchlich."
+       "hilfe": "Kind und Vater, je höchstens zwei Belege mit Zeilen. Sage jeweils: Darin zeigt sich … (Merkmal).",
+       "muster": "Herr Kurz schreit Mila ohne Anlass an und reißt sie kurz darauf an sich (Z. 2–3). Darin zeigt sich sein unberechenbares Verhalten. Mila läuft auf ihn zu, erstarrt dann aber (Z. 5–6) und dreht auf seinem Arm den Kopf weg (Z. 7–8). Darin zeigt sich ihr widersprüchliches Verhalten aus Annähern und Abwenden."
       },
       {
-       "titel": "Zusammenhang begründen",
-       "farbe": "rot",
-       "hilfe": "Schutz und Angst: Warum kann Mila sich nicht entscheiden?",
-       "muster": "Weil der Vater für Mila zugleich Quelle von Schutz und von Angst ist, gerät sie in einen unlösbaren Konflikt: Sie braucht seine Nähe und fürchtet sie. Deshalb kann sie keine einheitliche Strategie entwickeln. Das zeigt sich im Loslaufen und plötzlichen Erstarren (Z. 5–6)."
+       "titel": "Verdeutlichen (Transfer): Verhalten erklären und Zusammenhang aufdecken",
+       "farbe": "gruen",
+       "hilfe": "Schutz und Angst: Warum kann Mila sich nicht entscheiden? Was spiegelt sich im Verhalten von Vater und Kind?",
+       "muster": "Weil der Vater für Mila zugleich Quelle von Schutz und von Angst ist, gerät sie in einen unlösbaren Konflikt: Sie braucht seine Nähe und fürchtet sie. Der Wechsel des Vaters zwischen Anschreien und Zuwendung (Z. 2–3) findet sich in Milas Wechsel zwischen Annäherung und Abwendung wieder (Z. 5–7). Deshalb kann sie keine einheitliche Strategie entwickeln."
       }
      ]
     }
@@ -488,7 +713,7 @@
    "bloecke": [
     {
      "typ": "text",
-     "text": "Nimm jetzt deine Schulaufgabe und den Fall daraus zur Hand. Markiere in deinem Text: **blau** Nennen, **gelb** Erklären, **grün** Transfer, **rot** Zusammenhang. Was fehlt oder ist zu kurz?"
+     "text": "Nimm jetzt deine Schulaufgabe und den Fall daraus zur Hand. Prüfe deinen Transfer mit **drei Fragen**: Habe ich den Begriff **begründet** (Beobachtung + Merkmal)? Habe ich das Verhalten mit der Theorie **erklärt** (weil, deshalb)? Habe ich einen **Zusammenhang** aufgedeckt (Bindungsperson ↔ Kind)?"
     },
     {
      "typ": "strukturstreifen",
@@ -497,16 +722,22 @@
      "hinweis": "Die Muster sind hier Satzgerüste. Setze deine Belege aus dem Fall der Schulaufgabe ein.",
      "felder": [
       {
-       "titel": "Verdeutlichen (Transfer)",
+       "titel": "Begriff begründen",
        "farbe": "gruen",
-       "hilfe": "Textstelle, Zeile, und was sie zeigt.",
+       "hilfe": "Textstelle, Zeile, und welches Merkmal sie zeigt.",
        "muster": "… (Person) … (Verhalten) (Z. …). Darin zeigt sich … (Merkmal der Theorie)."
       },
       {
-       "titel": "Zusammenhang begründen",
+       "titel": "Verhalten erklären",
+       "farbe": "gelb",
+       "hilfe": "Welche Erfahrung führt nach der Theorie zu diesem Verhalten?",
+       "muster": "Weil … (Bindungsperson) … (Z. …), erlebt das Kind, dass … Deshalb … (Z. …)."
+      },
+      {
+       "titel": "Zusammenhang aufdecken",
        "farbe": "rot",
        "hilfe": "Bindungsperson → Erfahrung des Kindes → Verhalten des Kindes → Bindungstyp.",
-       "muster": "Weil … (Bindungsperson) … (Z. …), erlebt das Kind, dass … Deshalb … (Z. …). Dies ist typisch für die … Bindung, denn …"
+       "muster": "Das Verhalten von … (Bindungsperson, Z. …) findet sich im Verhalten von … (Kind, Z. …) wieder. Dies ist typisch für die … Bindung, denn …"
       }
      ]
     },
@@ -514,10 +745,10 @@
      "typ": "frei",
      "frage": "Was hat in deiner Schulaufgabe beim Transfer gefehlt, und woran denkst du beim nächsten Mal?",
      "hinweis": "Ein bis zwei Sätze.",
-     "muster": "Beispiel: Ich habe die Textstellen nur nacherzählt. Beim nächsten Mal schreibe ich nach jedem Beleg, was er zeigt, und begründe mit „weil“ und „deshalb“ den Zusammenhang.",
+     "muster": "Beispiel: Ich habe die Textstellen nur nacherzählt. Beim nächsten Mal schreibe ich nach jedem Beleg, welches Merkmal er zeigt, und erkläre mit „weil“ und „deshalb“ den Zusammenhang.",
      "kriterien": [
       "Jeder Beleg hat eine Zeilenangabe.",
-      "Nach jedem Beleg steht, was er zeigt.",
+      "Nach jedem Beleg steht, welches Merkmal er zeigt.",
       "Verhalten der Bindungsperson und des Kindes sind verknüpft."
      ]
     }
